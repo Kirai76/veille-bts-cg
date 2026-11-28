@@ -1,41 +1,41 @@
 {
- "updated": "2026-11-28T20:03:24+00:00",
- "last_success": "2026-11-28T20:03:24+00:00",
+ "updated": "2026-11-28T20:58:38+00:00",
+ "last_success": "2026-11-28T20:58:38+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
    "ok": true,
-   "count": 100
+   "count": 61
   },
   {
    "query": "e-reporting facture plateforme agréée",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 34
+   "count": 95
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 86
+   "count": 33
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 27
+   "count": 9
   },
   {
    "query": "DSN employeurs paie",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "query": "plan comptable général ANC",
@@ -45,22 +45,22 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 57
+   "count": 40
   },
   {
    "query": "aide embauche apprenti",
    "ok": true,
-   "count": 22
+   "count": 34
   },
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 31
+   "count": 14
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 33
+   "count": 41
   }
  ],
  "items": [
@@ -562,6 +562,13 @@
    "theme": "fact"
   },
   {
+   "title": "Grille de salaires 2027 dans la branche hôtels, cafés, restaurants (HCR)",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNmY5VXNIeXo5c2tsRDBWTWE4aXEwSzBHeFlfMUhUU21ha3d2cDhPdFpDbFB0WUZoLUJGU2F1VHlwNDhCQnVPUmZvU0NackJicXJQWkRPZ181Q0R0MWhiRHhUbHZpSC1DNUlVd1VLMGtkTTJPaW53NVRidmdLZERqbmM1NERCWEdpN2ZhMUF2UFotOTBhajM0bTRyR0JQWE1OdGZkb0VnbDJOTWdsaTlXNm9B?oc=5",
+   "source": "Juritravail",
+   "ts": 1795680000,
+   "theme": "alt"
+  },
+  {
    "title": "PLF 2027 : amnistie douanière, avantages fiscaux et soutien aux entreprises, les principales mesures adoptées en commission",
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxObkVEM0xKd2FLbFNLNHZfb25tdVJwbVoyVkltUjhSZS1teGlQdWxwWUEyelpUR1ZPNUJnR01ZeGpDTC1zTlhWbTVqdzJGbHZVNVZVakdlWVVwSGhnT2VXeklMSGVOSmFzekZLV3doWkZ2RlY5QzJ3Y0sxN05yaHJkSFU5c1BuaS0zenlfSFJVVEhnNVRXemxYU0txZkVUamlNcVFpQmxyRVdGYTdsVXZLNms0QXUtWFRoeVk0cHplNGdDTjNXdzk3QkxxQzhpbWhLM3lTZENlNUV2QlNkLThCZE1CTGVHWGxkNkNnN1Y5a3hBNkpLbi1WUk1Edw?oc=5",
    "source": "Business News",
@@ -884,18 +891,18 @@
    "theme": "alt"
   },
   {
+   "title": "Rémunération des cadres 2026 : la médiane recule à 54 000€",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXWVJBRlk3Z1FYRDZyLUVoRWpXdXZxdzItazFwSHdrZ1Z5MGE5bDdoQVN1cTBqdk9UZnpUcndVbFdUa2tBd2E5d080X2t1VnNEaHFvQ3dyWFctb3FLemcxd2RCTTFrWWFhcTJUNg?oc=5",
+   "source": "Compta Online",
+   "ts": 1795593600,
+   "theme": "alt"
+  },
+  {
    "title": "Séance publique du 25 novembre 2026 (soir)",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2ZteHNHbkRLbXRuRFA1R1ZlNlR6RnNDcHA2S2phSWdLV2tmVWZHWGdJVDViNTlwSjUtNG1qYy1QN3BVY2lnb3VvRlNOT21yWjliUEI3bWpMY3kzSk82MlJpVmgwdDBENER2c29lbF9Wd0Z2TmRpeG11eDdaMDYyU1VFaThtU2J0R004eGxZOWRrYjllT3hF?oc=5",
    "source": "Contexte",
    "ts": 1795593600,
    "theme": "fisc"
-  },
-  {
-   "title": "Rémunération des cadres 2026 : la médiane recule à 54 000€",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXWVJBRlk3Z1FYRDZyLUVoRWpXdXZxdzItazFwSHdrZ1Z5MGE5bDdoQVN1cTBqdk9UZnpUcndVbFdUa2tBd2E5d080X2t1VnNEaHFvQ3dyWFctb3FLemcxd2RCTTFrWWFhcTJUNg?oc=5",
-   "source": "Compta Online",
-   "ts": 1795593600,
-   "theme": "compta"
   },
   {
    "title": "Étude Cegid, Silae et Shine : les dirigeants saluent leur expert-comptable mais sont divisés sur l'IA",
@@ -1105,13 +1112,6 @@
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTV9MLVYzejBJWV9UaW9OWDR6dXdsNTJheDBqRnI5dWtkZ2FXQXhqcldwUUF0Y05ad3V5eGJBa2h2YjNQaEdUa2dGSHgwUGxTS0tSMmVlenBPSmI2RDhfQndmSVc3VDhxcm9JMU1VWnZNMWQxOHY3ZmJPcXZTdEtrTzF6Y2VzeHNvRlFfVERoWDltUVlSdjEtMzhVQnNWY1ZHY2xJUWxPeURkMy1HdXlpZXJJdHExTWRmbzI3ZkxHSDU3N2U3cHQzcTZpbVcyUDFEYmhpRWxvbHI2cUhYcGhHcG9tY3Y4UQ?oc=5",
    "source": "Lefebvre Dalloz Compétences",
    "ts": 1795535606,
-   "theme": "fisc"
-  },
-  {
-   "title": "Électricité. La TVA passe à 20 % sans hausse des tarifs pour les consommateurs | L'observateur",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVmJabnU1SUVQcjE3ZFpIYzhJX0hCWVBsajBzWV9YbW8tRC1janYwdkZrTGdTTHhHRTMzZXc1dzNWbXV0dmFoMzBVMzFLZjN3d2ZOQ2lPSHhPWl95RWZMSWJFejdBRmRDVTZCUThzZzExSEJnYkNhZVZYc2tBTEU5aXYwaHNFY0Y1SVdpSks0cGZTTUk5VF9aRTlJOUZmcXRzM0owY2xZQldYbjhXN1M2Q2dkMzItUjM3Qy1QM0xRQlV1UzjSAVZBVV95cUxQcFBub0NUQWhmT0ZxeE1rcUVJVEpZZUNNWE1rcmdRTERraEpOZHF2RXlRX2YxdkpucG5lVUh2bmhmTUpuY3o5RW4tTFAyRUpsR3A1VllDZw?oc=5",
-   "source": "L'observateur",
-   "ts": 1795535460,
    "theme": "fisc"
   }
  ]
