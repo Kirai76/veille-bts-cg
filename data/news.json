@@ -1,26 +1,26 @@
 {
- "updated": "2026-11-28T20:58:38+00:00",
- "last_success": "2026-11-28T20:58:38+00:00",
+ "updated": "2026-11-28T21:56:40+00:00",
+ "last_success": "2026-11-28T21:56:40+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
    "ok": true,
-   "count": 61
+   "count": 100
   },
   {
    "query": "e-reporting facture plateforme agréée",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 95
+   "count": 34
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "query": "impôt sur les sociétés",
@@ -55,12 +55,12 @@
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 14
+   "count": 31
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 41
+   "count": 42
   }
  ],
  "items": [
@@ -793,6 +793,13 @@
    "theme": "alt"
   },
   {
+   "title": "Les aides à l’apprentissage font l’objet de nombreux abus et fraudes, selon la Cour des comptes",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOYW5WV3NuZzVqV09ZdnI0R2tKdGpiYVE2emF1ZkxiN0dCS2Q5OFVFQkNWUUpPOVRpWnlPQ3JWUzdudzREWWd5Nm1sa1N3eElGUmJ4QkZpeXNZbmZUVF9DT2xhWHptQnFDX0l1UWlZSG51SDZ2SEluU2ZuT1l5ZUtUSzBUejFTdC14ZV9PQTg0RGVOM3Y0WlZEZVRkcjc2WlpSdDdBZXRMbWRkRXdCVjd1bjlrSjJ4V3JZNFZFVUF4NUJjQktDdnA1MFZfMUR5eVVLSUU3NHZEQ2x4Q2NEdE9MZjVPNjRlbWNQWm5SU2FkTEhfOGk2Q1Y4ZnBR?oc=5",
+   "source": "Le Monde.fr",
+   "ts": 1795608337,
+   "theme": "alt"
+  },
+  {
    "title": "3 milliards d’euros détournés : la Cour des comptes épingle le manque de contrôle des fraudes liées aux contrats d’apprentissage",
    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQSjl2d1dmMU01elAxeHFtbGdyMWoxYVZpSk1pSGVpLU1wRDRwUnAyWVZLRWtFSWIyR21GaThRTUIxQzdHQ3FXaDRqNW9SbGlhUTZJV3V0bUpCdUlGYmNYQjUwbWVPemFmaXY1QUw4dkJqUzltcEtneTJZdHZOSktjWW9jN1h2Sll0ZUJiTkNfUmM3dTZJT1VXdlJ4UWV1aThmellZTk1MU3lCdk5tQW4zcG9tNGtSTG1CeXpsYkZzc1JfazEwUGlWQkt3S3RLSTFhYU1FNlNrbjVZMnBHRjB3dEhZMXlWRDJrMFdMVWE5cGNyMWlOYzVDMnRNVXI0VWtlUVZ3UFVWYjMzQnlzVXZ1bw?oc=5",
    "source": "L'Humanité",
@@ -1106,13 +1113,6 @@
    "source": "Le réveil de midi",
    "ts": 1795536991,
    "theme": "fact"
-  },
-  {
-   "title": "Holding luxembourgeoise : le régime mère-fille peut faire obstacle à l'application de l'article 123 bis du CGI",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTV9MLVYzejBJWV9UaW9OWDR6dXdsNTJheDBqRnI5dWtkZ2FXQXhqcldwUUF0Y05ad3V5eGJBa2h2YjNQaEdUa2dGSHgwUGxTS0tSMmVlenBPSmI2RDhfQndmSVc3VDhxcm9JMU1VWnZNMWQxOHY3ZmJPcXZTdEtrTzF6Y2VzeHNvRlFfVERoWDltUVlSdjEtMzhVQnNWY1ZHY2xJUWxPeURkMy1HdXlpZXJJdHExTWRmbzI3ZkxHSDU3N2U3cHQzcTZpbVcyUDFEYmhpRWxvbHI2cUhYcGhHcG9tY3Y4UQ?oc=5",
-   "source": "Lefebvre Dalloz Compétences",
-   "ts": 1795535606,
-   "theme": "fisc"
   }
  ]
 }
