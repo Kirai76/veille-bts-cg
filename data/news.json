@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T20:05:00+00:00",
- "last_success": "2026-11-29T20:05:00+00:00",
+ "updated": "2026-11-29T20:59:42+00:00",
+ "last_success": "2026-11-29T20:59:42+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
@@ -15,7 +15,7 @@
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 92
+   "count": 34
   },
   {
    "query": "TVA entreprises réforme",
@@ -25,12 +25,12 @@
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 82
+   "count": 33
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 30
+   "count": 10
   },
   {
    "query": "DSN employeurs paie",
@@ -45,7 +45,7 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 52
+   "count": 51
   },
   {
    "query": "aide embauche apprenti",
@@ -60,7 +60,7 @@
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 40
+   "count": 41
   }
  ],
  "items": [
@@ -111,6 +111,13 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQclk1Y3gyMGI3TFVsU3Jad0FpV2FzeGNSZGY4dzM2VXdsd0dRQmp3by1KYWxfUWVQY1ZsU3BZc08tNXBPVlc2b1FNYV9sZHRKUW4ySTRjV1ctNDUzMlBBTW02Y080VVZZZlkwNk5lOTNma0Yya29mV1d1T25DOXVoZ0NqdEJ3Vk51US1fT3MxM3pjeDlIODI3UWhPZHh5a1hCYkJjVQ?oc=5",
    "source": "Reda KOHEN",
    "ts": 1795946220,
+   "theme": "fisc"
+  },
+  {
+   "title": "Loi de finances 2027 : relance économique et État social en ligne de mire",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlpnUnFXN3puSFJhMWU2dnMydkYzUk5GNVdiV3FndldiYzl5ck95MHI3N2QxdWtFaGhSSExHYVA0TXJZNEk5RXBhSzlVdHc2Z1lZTFZSRXNEekV0V0FodFR6YXRuTWZodkJKVFgtYnFJNy1hZ0tDbDhsOC0yMFIzY0k3TXpmak5mWEU1SVZsdGFOSU95STIwcEhtMXVVOFkweWdoU2I2TlVPaERNVjJfcEtDWmFMeHJGOW5kbQ?oc=5",
+   "source": "Leconomiste Maghrebin",
+   "ts": 1795945596,
    "theme": "fisc"
   },
   {
@@ -1010,18 +1017,18 @@
    "theme": "alt"
   },
   {
-   "title": "Séance publique du 25 novembre 2026 (soir)",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2ZteHNHbkRLbXRuRFA1R1ZlNlR6RnNDcHA2S2phSWdLV2tmVWZHWGdJVDViNTlwSjUtNG1qYy1QN3BVY2lnb3VvRlNOT21yWjliUEI3bWpMY3kzSk82MlJpVmgwdDBENER2c29lbF9Wd0Z2TmRpeG11eDdaMDYyU1VFaThtU2J0R004eGxZOWRrYjllT3hF?oc=5",
-   "source": "Contexte",
-   "ts": 1795593600,
-   "theme": "fisc"
-  },
-  {
    "title": "Rémunération des cadres 2026 : la médiane recule à 54 000€",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXWVJBRlk3Z1FYRDZyLUVoRWpXdXZxdzItazFwSHdrZ1Z5MGE5bDdoQVN1cTBqdk9UZnpUcndVbFdUa2tBd2E5d080X2t1VnNEaHFvQ3dyWFctb3FLemcxd2RCTTFrWWFhcTJUNg?oc=5",
    "source": "Compta Online",
    "ts": 1795593600,
    "theme": "alt"
+  },
+  {
+   "title": "Séance publique du 25 novembre 2026 (soir)",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2ZteHNHbkRLbXRuRFA1R1ZlNlR6RnNDcHA2S2phSWdLV2tmVWZHWGdJVDViNTlwSjUtNG1qYy1QN3BVY2lnb3VvRlNOT21yWjliUEI3bWpMY3kzSk82MlJpVmgwdDBENER2c29lbF9Wd0Z2TmRpeG11eDdaMDYyU1VFaThtU2J0R004eGxZOWRrYjllT3hF?oc=5",
+   "source": "Contexte",
+   "ts": 1795593600,
+   "theme": "fisc"
   },
   {
    "title": "Étude Cegid, Silae et Shine : les dirigeants saluent leur expert-comptable mais sont divisés sur l'IA",
@@ -1106,13 +1113,6 @@
    "source": "Les Echos",
    "ts": 1795582808,
    "theme": "fisc"
-  },
-  {
-   "title": "Jusqu’à 3 milliards d’euros détournés : comment des escrocs profitent des failles colossales des aides à l’apprentissage",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxONlJEU2M3eWFrWjU0dm9rX3NWekNIVzZUOGprdUNKQmc2Rk9DaGstRHZ4RDhCWDNKM2NZelFkd0xrY1FPcnZYaEhjbG8yLVVFNk1ydVluRUNmRlJTOFphVUpWLTBHSmVwMU5fV2VkMnZBcDZhWFJsSGIxU1FtQmJMN2JETmZUa3lCNlR4ajBOUEtES0VVNHhDU2d6Yks1dFFBdXVfMmJmbjM0WFlIdW82WHRwODVMWmdGSlVwQTBoblFjcl9jZGZYMlpSX19CZUZHLXBQOWdMUkI0RUhZWkJLU29JbnJzVl9mM3N3dTk2V05rOXJJVjUteXR5Y2tzZkx5X0dSOHZzeGM?oc=5",
-   "source": "Le Parisien",
-   "ts": 1795582800,
-   "theme": "alt"
   }
  ]
 }
