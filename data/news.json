@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T22:58:20+00:00",
- "last_success": "2026-11-29T22:58:20+00:00",
+ "updated": "2026-11-29T23:56:53+00:00",
+ "last_success": "2026-11-29T23:56:53+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
@@ -25,17 +25,17 @@
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 33
+   "count": 84
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "query": "DSN employeurs paie",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "query": "plan comptable général ANC",
@@ -45,7 +45,7 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 35
+   "count": 52
   },
   {
    "query": "aide embauche apprenti",
@@ -55,15 +55,22 @@
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 11
+   "count": 31
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 42
+   "count": 41
   }
  ],
  "items": [
+  {
+   "title": "Les PME paient-elles proportionnellement plus d'IS ?",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMHl0SmdFQks2Y0NVMThmYUZCWXFmSWVpcFpaYW5DMDQtTWljMlFSaXB0YXJyWVBGRGNyX0d3WFB1ZkVMc2lRNVE3VjhYS3pNN1k3RVlsRzNyby1GRXhqc1hPZWFMZVpsaGp6VnVMNkFNZmZhU3h5LUdTQ2k2TEZoNi1EYl95akZpYlYzN2VIU1pXYms?oc=5",
+   "source": "LégiFiscal",
+   "ts": 1795993215,
+   "theme": "fisc"
+  },
   {
    "title": "Budget 2027: le Sénat adopte la partie \"recettes\" du projet de loi de finances après l'avoir modifiée",
    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPV2ZqdXI5NldJbjJ4RWxaOHZRV040ZDQtZ3JBcWV1UjAtc1Z1SjJRckw0UGJPSFhZbVRRbk82NzJDNnhKdWVXbWZtcmtab19UT281b1JPUFF3MlNEOTJDeDhydnJoekdvLTQyNHdmOEczNGRscGZxNDhlWGkwd1N2MllkYlMxSlBWc2xfTm93eFNJVmc0aExnR2JvSGdfMUxCaHpZdGdoRlhLN1plUDZkM2JTZ0R1dHNnMEZMaEZDN25HNk9KM0JBUWUyVDZ4ZzV5Qzh0VzlHZUNGT01DS3NoSGMzTUpDU2xzSXhPbWJLYllwVTJUeHpnc2Vfa1JWWVdTLWMwWHVlemxVQUo4MmRNRkpR?oc=5",
@@ -1017,18 +1024,18 @@
    "theme": "alt"
   },
   {
-   "title": "Rémunération des cadres 2026 : la médiane recule à 54 000€",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXWVJBRlk3Z1FYRDZyLUVoRWpXdXZxdzItazFwSHdrZ1Z5MGE5bDdoQVN1cTBqdk9UZnpUcndVbFdUa2tBd2E5d080X2t1VnNEaHFvQ3dyWFctb3FLemcxd2RCTTFrWWFhcTJUNg?oc=5",
-   "source": "Compta Online",
-   "ts": 1795593600,
-   "theme": "alt"
-  },
-  {
    "title": "Séance publique du 25 novembre 2026 (soir)",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2ZteHNHbkRLbXRuRFA1R1ZlNlR6RnNDcHA2S2phSWdLV2tmVWZHWGdJVDViNTlwSjUtNG1qYy1QN3BVY2lnb3VvRlNOT21yWjliUEI3bWpMY3kzSk82MlJpVmgwdDBENER2c29lbF9Wd0Z2TmRpeG11eDdaMDYyU1VFaThtU2J0R004eGxZOWRrYjllT3hF?oc=5",
    "source": "Contexte",
    "ts": 1795593600,
    "theme": "fisc"
+  },
+  {
+   "title": "Rémunération des cadres 2026 : la médiane recule à 54 000€",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXWVJBRlk3Z1FYRDZyLUVoRWpXdXZxdzItazFwSHdrZ1Z5MGE5bDdoQVN1cTBqdk9UZnpUcndVbFdUa2tBd2E5d080X2t1VnNEaHFvQ3dyWFctb3FLemcxd2RCTTFrWWFhcTJUNg?oc=5",
+   "source": "Compta Online",
+   "ts": 1795593600,
+   "theme": "alt"
   },
   {
    "title": "Étude Cegid, Silae et Shine : les dirigeants saluent leur expert-comptable mais sont divisés sur l'IA",
@@ -1106,13 +1113,6 @@
    "source": "Le Journal du Centre",
    "ts": 1795583160,
    "theme": "alt"
-  },
-  {
-   "title": "« La tech doit s'imposer dans la campagne présidentielle » : les 24 propositions de France Digitale",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSFRNUjRBbWZ2OXk4TDhmWFQzTUxwWjRMd213MVdmaEtGc19BeWJXeTRMQ2ZjMk0xWjhhVHVxM19qOENoMEQ0TTZHd3dJanFoUGx6RkFheVk2YkZTMkZCWjJfT19zd2h2cElEaGpOT3lMME1yeGpuMl9venBINjJESHhoeUtuSTVFdmk1eDhmNjEzTkhnM25LS2RGXy1RVnhzelBpa192VEJWUmxLYmFocXJNNEQtLW9ESEpER2VOcFNGSHczMDhlZ3BFeVNPZmYyVlN1M2VFYmMtM29S?oc=5",
-   "source": "Les Echos",
-   "ts": 1795582808,
-   "theme": "fisc"
   }
  ]
 }
