@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T11:00:15+00:00",
- "last_success": "2026-11-29T11:00:15+00:00",
+ "updated": "2026-11-29T11:58:09+00:00",
+ "last_success": "2026-11-29T11:58:09+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
@@ -15,12 +15,12 @@
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 34
+   "count": 90
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 49
+   "count": 33
   },
   {
    "query": "impôt sur les sociétés",
@@ -45,7 +45,7 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 37
+   "count": 53
   },
   {
    "query": "aide embauche apprenti",
@@ -69,6 +69,13 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQclk1Y3gyMGI3TFVsU3Jad0FpV2FzeGNSZGY4dzM2VXdsd0dRQmp3by1KYWxfUWVQY1ZsU3BZc08tNXBPVlc2b1FNYV9sZHRKUW4ySTRjV1ctNDUzMlBBTW02Y080VVZZZlkwNk5lOTNma0Yya29mV1d1T25DOXVoZ0NqdEJ3Vk51US1fT3MxM3pjeDlIODI3UWhPZHh5a1hCYkJjVQ?oc=5",
    "source": "Reda KOHEN",
    "ts": 1795946220,
+   "theme": "fisc"
+  },
+  {
+   "title": "Tunisie : les principales mesures sociales et économiques du projet de loi de finances 2027",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51MjV6ZEgtRDlRRXJXV2hNaHJQVVNWVE1OSk1GTVEzaWVoU3NuZXRKZHNueU5FSUhCSjNudTlUNnE1bmZtZDJNRjEwOFk3c0U0NG8tNmQtOXZFUkZULUd2bjdubG5XWkZsS3pvVFNlMDJybjhyUEh6bEEzWVZOZw?oc=5",
+   "source": "Tuniscope",
+   "ts": 1795942817,
    "theme": "fisc"
   },
   {
@@ -944,7 +951,7 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXWVJBRlk3Z1FYRDZyLUVoRWpXdXZxdzItazFwSHdrZ1Z5MGE5bDdoQVN1cTBqdk9UZnpUcndVbFdUa2tBd2E5d080X2t1VnNEaHFvQ3dyWFctb3FLemcxd2RCTTFrWWFhcTJUNg?oc=5",
    "source": "Compta Online",
    "ts": 1795593600,
-   "theme": "alt"
+   "theme": "compta"
   },
   {
    "title": "Séance publique du 25 novembre 2026 (soir)",
@@ -1105,13 +1112,6 @@
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdDluNEtlTXlGeEtkMFg0UHZ3VkFMOFB0ekFHYjBhQnF5ZHVOYlN4bXc4OTM5NXhmYXNLU1ItS2oxMl90eG9tbkVrS0hrcGtERVNvcGhzT3JKWW9EOHNicUc4VlQ1aE4yejhtT3RqVGNZTEVzLVJSekdmWF9jaGZiOXA5dlhZcDBFN1lYaldWWW1HRktqcFl4dGUzZ3BlTF9qYjRqT1h0aV9DTnRpVElaZjFoWnU0dlQ4VFotTU5NSC04UXRBajhFVXRn?oc=5",
    "source": "L'Union",
    "ts": 1795547732,
-   "theme": "fisc"
-  },
-  {
-   "title": "Budget 2027: Sébastien Lecornu va recevoir les présidents des groupes parlementaires \"la semaine prochaine\"",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcmNRMUszbldlMDZKSDFmV2Rrb1VQZHNSQ0xrT2tKNjA0MHJ3QUJpX25KbnQydkRITmNEaGF5NHpIUk9NWktmdldTQ1RCYVE1V21TUkttbk1lQUFkc1FBWElYWG1JWThYYkhGODNPT3M1UzhUY1dCY0lkVnAtV25pMEttZlVzTnBYWFdJNWxiZ2NKd3FxaHVJWlhQZGNuY0p4MFBkek5yaVBHbGYtVXFrSGt1N1pVeGZPYm1yQmFhMGxIY0xxb0lfNHVfaWgtbHNlUGl0Q29qeHBXb0VZMkJ0U09MWXQ5aXFOaUx2aElyWVZiMmtTMFp0MktaLUlOUQ?oc=5",
-   "source": "BFM",
-   "ts": 1795546945,
    "theme": "fisc"
   }
  ]
