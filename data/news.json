@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T10:02:14+00:00",
- "last_success": "2026-11-29T10:02:14+00:00",
+ "updated": "2026-11-29T11:00:15+00:00",
+ "last_success": "2026-11-29T11:00:15+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
@@ -20,7 +20,7 @@
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 48
+   "count": 49
   },
   {
    "query": "impôt sur les sociétés",
@@ -35,7 +35,7 @@
   {
    "query": "DSN employeurs paie",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "query": "plan comptable général ANC",
@@ -45,7 +45,7 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 54
+   "count": 37
   },
   {
    "query": "aide embauche apprenti",
@@ -55,15 +55,22 @@
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 43
+   "count": 31
   }
  ],
  "items": [
+  {
+   "title": "Cotisation syndicale et impôt : quelle case, crédit d’impôt de 66 % et cas des frais réels",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQclk1Y3gyMGI3TFVsU3Jad0FpV2FzeGNSZGY4dzM2VXdsd0dRQmp3by1KYWxfUWVQY1ZsU3BZc08tNXBPVlc2b1FNYV9sZHRKUW4ySTRjV1ctNDUzMlBBTW02Y080VVZZZlkwNk5lOTNma0Yya29mV1d1T25DOXVoZ0NqdEJ3Vk51US1fT3MxM3pjeDlIODI3UWhPZHh5a1hCYkJjVQ?oc=5",
+   "source": "Reda KOHEN",
+   "ts": 1795946220,
+   "theme": "fisc"
+  },
   {
    "title": "Les hôpitaux publics doivent déclarer l'impôt sur les sociétés pour la période antérieure à 2025, calculé à un taux de 2 % des recettes médicales.",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcTQwQmhObWtQQTR0RFBGMmFyQ0ZueUZTbzNYZjVDMEVTQk1va1IxS0FRakxldldnZjFuaGw5eHJZSThxb2NBdUo0ZGdjdmFVUlBrdUlJZ3oydlVOVEx5azRRZnhwa3I5S1c1N05yNzl6UkF2WUN5MUpLUXExU2ZWUVdna281YUJBQUIyVzRDNHNoU2FKSjJjYm5SeTlhZ2dYYmdLM2Nuc2hWNk51RlJDdzVSY2pSMUpjVWRPOF83eUtHcVoyWWF1TnBB?oc=5",
@@ -809,7 +816,7 @@
   {
    "title": "La Cour des comptes alerte sur des risques de fraude et d'abus dans les formations en apprentissage",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOR1RLeFgtZTUzTDgzdWRfcVRmUmZsSThORi04WHRncWFrUGFJZzY0dUNxUHUtelp3bDZRU3lYbGdEWGozY2JleFV5c0hWaHFNUWxUYXdyY1JzTEhfc2RyNFIzc3k2TU9vSDJ0UW10YzQwMER3ZTRlamhVdnRnMmJSSlZKQUMzR19qTWtMbHdtZVAyYWxEa0U3NXFHcG5YX0JOTGFheEZvdzF3MG5qQWdHZkVKTHh4WmtBcWVuWW5hbDMzWE96YWVrLXFMdnFLZXlXbkhGMV9hYW5XN2s?oc=5",
-   "source": "franceinfo",
+   "source": "Franceinfo",
    "ts": 1795609253,
    "theme": "alt"
   },
@@ -937,7 +944,7 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXWVJBRlk3Z1FYRDZyLUVoRWpXdXZxdzItazFwSHdrZ1Z5MGE5bDdoQVN1cTBqdk9UZnpUcndVbFdUa2tBd2E5d080X2t1VnNEaHFvQ3dyWFctb3FLemcxd2RCTTFrWWFhcTJUNg?oc=5",
    "source": "Compta Online",
    "ts": 1795593600,
-   "theme": "compta"
+   "theme": "alt"
   },
   {
    "title": "Séance publique du 25 novembre 2026 (soir)",
@@ -1105,13 +1112,6 @@
    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcmNRMUszbldlMDZKSDFmV2Rrb1VQZHNSQ0xrT2tKNjA0MHJ3QUJpX25KbnQydkRITmNEaGF5NHpIUk9NWktmdldTQ1RCYVE1V21TUkttbk1lQUFkc1FBWElYWG1JWThYYkhGODNPT3M1UzhUY1dCY0lkVnAtV25pMEttZlVzTnBYWFdJNWxiZ2NKd3FxaHVJWlhQZGNuY0p4MFBkek5yaVBHbGYtVXFrSGt1N1pVeGZPYm1yQmFhMGxIY0xxb0lfNHVfaWgtbHNlUGl0Q29qeHBXb0VZMkJ0U09MWXQ5aXFOaUx2aElyWVZiMmtTMFp0MktaLUlOUQ?oc=5",
    "source": "BFM",
    "ts": 1795546945,
-   "theme": "fisc"
-  },
-  {
-   "title": "Portugal: le budget 2027 pourrait faire basculer le pays dans le déficit public après quatre années consécutives d'excédents",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOSmNuNmpDSXkwUXhTenU5VlBod3E4LVFoVVBCTFJWMFVGaFA4Z191VE9oVXFLWWFMSjBmVmxWZXpBdmxIcjZhU0ZNWmJFNWZlTWdNeU5GWTUyNlhHa0c2RHhldFI4WVlFdGtOS01FdkktcjRjUUJ1djNxb0dBM0tOZFA1MmlSSHRKclBndy01bFNka3I3UDVZeTR2NmRHUmlCV1pzeTJqazdrdWJUeWNlZWgwUVJxbmtNSUFEN1dXSDk3RlZlNkZ2RHdfbHJTWjltTmIyeHZjTXZJMkR6UkZjc1pVaGd1Z0dKRGdXQ2NPX0w2MmZOaWd3azNnc3cyOFcxNlhSdml0bW5TeUF3cFNqaTB3LWNweGJn?oc=5",
-   "source": "BFM",
-   "ts": 1795546907,
    "theme": "fisc"
   }
  ]
