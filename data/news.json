@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T19:06:20+00:00",
- "last_success": "2026-11-29T19:06:20+00:00",
+ "updated": "2026-11-29T20:05:00+00:00",
+ "last_success": "2026-11-29T20:05:00+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
@@ -15,22 +15,22 @@
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 34
+   "count": 92
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 33
+   "count": 50
   },
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 33
+   "count": 82
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 10
+   "count": 30
   },
   {
    "query": "DSN employeurs paie",
@@ -45,12 +45,12 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 35
+   "count": 52
   },
   {
    "query": "aide embauche apprenti",
    "ok": true,
-   "count": 22
+   "count": 35
   },
   {
    "query": "BTS comptabilité gestion",
@@ -60,10 +60,17 @@
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 32
+   "count": 40
   }
  ],
  "items": [
+  {
+   "title": "Budget 2027: le Sénat adopte la partie \"recettes\" du projet de loi de finances après l'avoir modifiée",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPV2ZqdXI5NldJbjJ4RWxaOHZRV040ZDQtZ3JBcWV1UjAtc1Z1SjJRckw0UGJPSFhZbVRRbk82NzJDNnhKdWVXbWZtcmtab19UT281b1JPUFF3MlNEOTJDeDhydnJoekdvLTQyNHdmOEczNGRscGZxNDhlWGkwd1N2MllkYlMxSlBWc2xfTm93eFNJVmc0aExnR2JvSGdfMUxCaHpZdGdoRlhLN1plUDZkM2JTZ0R1dHNnMEZMaEZDN25HNk9KM0JBUWUyVDZ4ZzV5Qzh0VzlHZUNGT01DS3NoSGMzTUpDU2xzSXhPbWJLYllwVTJUeHpnc2Vfa1JWWVdTLWMwWHVlemxVQUo4MmRNRkpR?oc=5",
+   "source": "BFM",
+   "ts": 1795974957,
+   "theme": "fisc"
+  },
   {
    "title": "Budget 2027: le Sénat adopte la partie \"recettes\" du projet de loi de finances après l'avoir modifié",
    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPV2ZqdXI5NldJbjJ4RWxaOHZRV040ZDQtZ3JBcWV1UjAtc1Z1SjJRckw0UGJPSFhZbVRRbk82NzJDNnhKdWVXbWZtcmtab19UT281b1JPUFF3MlNEOTJDeDhydnJoekdvLTQyNHdmOEczNGRscGZxNDhlWGkwd1N2MllkYlMxSlBWc2xfTm93eFNJVmc0aExnR2JvSGdfMUxCaHpZdGdoRlhLN1plUDZkM2JTZ0R1dHNnMEZMaEZDN25HNk9KM0JBUWUyVDZ4ZzV5Qzh0VzlHZUNGT01DS3NoSGMzTUpDU2xzSXhPbWJLYllwVTJUeHpnc2Vfa1JWWVdTLWMwWHVlemxVQUo4MmRNRkpR?oc=5",
@@ -96,7 +103,7 @@
    "title": "Tunisie : les principales mesures sociales et économiques du projet de loi de finances 2027",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51MjV6ZEgtRDlRRXJXV2hNaHJQVVNWVE1OSk1GTVEzaWVoU3NuZXRKZHNueU5FSUhCSjNudTlUNnE1bmZtZDJNRjEwOFk3c0U0NG8tNmQtOXZFUkZULUd2bjdubG5XWkZsS3pvVFNlMDJybjhyUEh6bEEzWVZOZw?oc=5",
    "source": "Tuniscope",
-   "ts": 1795950225,
+   "ts": 1795950277,
    "theme": "fisc"
   },
   {
@@ -696,7 +703,7 @@
   },
   {
    "title": "ARP – CNRD : Le Projet de Loi de finances 2027 adopté en commission",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaXFEVEdwcTRPS3REQWw4UWJQMk9BTUx4ZDZUT1dRTWViaHpUQVZhc3VlbFJGSnRhQkcyVFRWYnZpX1hKWFZJZXBSUndkTGIxdFhxdV9QeEQwMWRuXzB4eEo2T3JiNmVUWk1XdHVZTk5wVzN2MGtiYW16TVgtWFBHNzNBeVZsRjR3Y1B6bjR5MXlZNlZhQVc0VEpueDdsMW0wdmhyWV83NF9ndTFodlV2MTdQNldhdEZFd3c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQzBDemkxWks3OGpTbUdvQXR3YVo3SlV3Sm9NaU5ZbUJNbTRkYlVqMVhQUjZNWXZMbzNHOVozeXVMdHg1ZnN5TW5ZVDk5dURBRml4NUlLQXFDSk5CY2h1N3psUFJXOUJvcWNEUzJHM2VjNUFuX0hsMm1NS08xVkI1S3RYN0VmbEJNZndRMHlpRXpRblZkNGR4Q1JZa1lvSERfWGprNEpFbWN3NWo0OC1LMEN1WHFpOTZNc0w1b3hDOA?oc=5",
    "source": "Mosaique FM",
    "ts": 1795674000,
    "theme": "fisc"
@@ -879,7 +886,7 @@
   {
    "title": "La Cour des comptes alerte sur des risques de fraude et d'abus dans les formations en apprentissage",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOR1RLeFgtZTUzTDgzdWRfcVRmUmZsSThORi04WHRncWFrUGFJZzY0dUNxUHUtelp3bDZRU3lYbGdEWGozY2JleFV5c0hWaHFNUWxUYXdyY1JzTEhfc2RyNFIzc3k2TU9vSDJ0UW10YzQwMER3ZTRlamhVdnRnMmJSSlZKQUMzR19qTWtMbHdtZVAyYWxEa0U3NXFHcG5YX0JOTGFheEZvdzF3MG5qQWdHZkVKTHh4WmtBcWVuWW5hbDMzWE96YWVrLXFMdnFLZXlXbkhGMV9hYW5XN2s?oc=5",
-   "source": "Franceinfo",
+   "source": "franceinfo",
    "ts": 1795609253,
    "theme": "alt"
   },
@@ -1003,18 +1010,18 @@
    "theme": "alt"
   },
   {
-   "title": "Rémunération des cadres 2026 : la médiane recule à 54 000€",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXWVJBRlk3Z1FYRDZyLUVoRWpXdXZxdzItazFwSHdrZ1Z5MGE5bDdoQVN1cTBqdk9UZnpUcndVbFdUa2tBd2E5d080X2t1VnNEaHFvQ3dyWFctb3FLemcxd2RCTTFrWWFhcTJUNg?oc=5",
-   "source": "Compta Online",
-   "ts": 1795593600,
-   "theme": "alt"
-  },
-  {
    "title": "Séance publique du 25 novembre 2026 (soir)",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2ZteHNHbkRLbXRuRFA1R1ZlNlR6RnNDcHA2S2phSWdLV2tmVWZHWGdJVDViNTlwSjUtNG1qYy1QN3BVY2lnb3VvRlNOT21yWjliUEI3bWpMY3kzSk82MlJpVmgwdDBENER2c29lbF9Wd0Z2TmRpeG11eDdaMDYyU1VFaThtU2J0R004eGxZOWRrYjllT3hF?oc=5",
    "source": "Contexte",
    "ts": 1795593600,
    "theme": "fisc"
+  },
+  {
+   "title": "Rémunération des cadres 2026 : la médiane recule à 54 000€",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXWVJBRlk3Z1FYRDZyLUVoRWpXdXZxdzItazFwSHdrZ1Z5MGE5bDdoQVN1cTBqdk9UZnpUcndVbFdUa2tBd2E5d080X2t1VnNEaHFvQ3dyWFctb3FLemcxd2RCTTFrWWFhcTJUNg?oc=5",
+   "source": "Compta Online",
+   "ts": 1795593600,
+   "theme": "alt"
   },
   {
    "title": "Étude Cegid, Silae et Shine : les dirigeants saluent leur expert-comptable mais sont divisés sur l'IA",
@@ -1102,13 +1109,6 @@
   },
   {
    "title": "Jusqu’à 3 milliards d’euros détournés : comment des escrocs profitent des failles colossales des aides à l’apprentissage",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxONlJEU2M3eWFrWjU0dm9rX3NWekNIVzZUOGprdUNKQmc2Rk9DaGstRHZ4RDhCWDNKM2NZelFkd0xrY1FPcnZYaEhjbG8yLVVFNk1ydVluRUNmRlJTOFphVUpWLTBHSmVwMU5fV2VkMnZBcDZhWFJsSGIxU1FtQmJMN2JETmZUa3lCNlR4ajBOUEtES0VVNHhDU2d6Yks1dFFBdXVfMmJmbjM0WFlIdW82WHRwODVMWmdGSlVwQTBoblFjcl9jZGZYMlpSX19CZUZHLXBQOWdMUkI0RUhZWkJLU29JbnJzVl9mM3N3dTk2V05rOXJJVjUteXR5Y2tzZkx5X0dSOHZzeGM?oc=5",
-   "source": "Le Parisien",
-   "ts": 1795582800,
-   "theme": "alt"
-  },
-  {
-   "title": "Fraude à l’apprentissage : la Cour des comptes dénonce une « faille systémique dans le contrôle des aides",
    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxONlJEU2M3eWFrWjU0dm9rX3NWekNIVzZUOGprdUNKQmc2Rk9DaGstRHZ4RDhCWDNKM2NZelFkd0xrY1FPcnZYaEhjbG8yLVVFNk1ydVluRUNmRlJTOFphVUpWLTBHSmVwMU5fV2VkMnZBcDZhWFJsSGIxU1FtQmJMN2JETmZUa3lCNlR4ajBOUEtES0VVNHhDU2d6Yks1dFFBdXVfMmJmbjM0WFlIdW82WHRwODVMWmdGSlVwQTBoblFjcl9jZGZYMlpSX19CZUZHLXBQOWdMUkI0RUhZWkJLU29JbnJzVl9mM3N3dTk2V05rOXJJVjUteXR5Y2tzZkx5X0dSOHZzeGM?oc=5",
    "source": "Le Parisien",
    "ts": 1795582800,
