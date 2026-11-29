@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T11:58:09+00:00",
- "last_success": "2026-11-29T11:58:09+00:00",
+ "updated": "2026-11-29T13:13:31+00:00",
+ "last_success": "2026-11-29T13:13:31+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
@@ -15,27 +15,27 @@
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 90
+   "count": 34
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 33
+   "count": 49
   },
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 27
+   "count": 9
   },
   {
    "query": "DSN employeurs paie",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "query": "plan comptable général ANC",
@@ -45,7 +45,7 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 53
+   "count": 37
   },
   {
    "query": "aide embauche apprenti",
@@ -60,7 +60,7 @@
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 31
+   "count": 43
   }
  ],
  "items": [
@@ -300,6 +300,13 @@
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZ09VUzFxVDFrMnlQOXdiQVExc3RESEZMc0JvdlBqbHlsS0w2VHhnTFc4blRMLTJ2VWUwV1YyTjc0NkF0bktoNzR0dDZTelY2U3VvLXBHU2xtZTZ4eFoxVnM4REgxS3BLZWhmelVpWnJGY0Q0VE1aLXRkTkgwNm9VUkFpSnR3bnBxWWhpU09MSjJXYldydFEwWXExeGdFa1plbUc2ZHlqb0pXXzdMdUk5OWo5d0ppaThYN29kVWVaZ1lWbVB4X0hRb3RQTXF3Zw?oc=5",
    "source": "Lefebvre Dalloz Compétences",
    "ts": 1795766589,
+   "theme": "fisc"
+  },
+  {
+   "title": "VO Impôts : 22 idées reçues à la loupe pour une fiscalité plus juste",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQzVCeHJ6S3RPLW5velpZaWNUY0RJQUpOUnM0NnBCWG0xM2k5VFNfdFJXTUl5OHpFaTl6b044aHFpdkNmMEZEa0dZSGxZUkVLOURjSzNKWTdGUlNnODZBNHdRaU80RmE1bDNtVUluMW1NdV90aDhsdXpBeHp2cWs4eXBZVURqNUs5M3c?oc=5",
+   "source": "NVO",
+   "ts": 1795766400,
    "theme": "fisc"
   },
   {
@@ -951,7 +958,7 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXWVJBRlk3Z1FYRDZyLUVoRWpXdXZxdzItazFwSHdrZ1Z5MGE5bDdoQVN1cTBqdk9UZnpUcndVbFdUa2tBd2E5d080X2t1VnNEaHFvQ3dyWFctb3FLemcxd2RCTTFrWWFhcTJUNg?oc=5",
    "source": "Compta Online",
    "ts": 1795593600,
-   "theme": "compta"
+   "theme": "alt"
   },
   {
    "title": "Séance publique du 25 novembre 2026 (soir)",
@@ -1105,13 +1112,6 @@
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORHJrNVJGV1EzXzE4a2lPZHUzdUxSaFNJQ2JFYzRzeExJT2FhbDU2LVJDMjNxQTRnMnJCemNSNHpqWkFwdkJZVk5PVG9ibjBaSm5oR2sxeURWb2QtT1RaOUtqVnFKMkVCdnpKSVNLYm1OenZUTkdDV2xpT2szcUk5S1pKUUl1R05iUS1rU1lzR01CR0xScjVzeUNkdlFPY2tQWkxfQzVXb1g3Z3Z0Q3NWTU0taTdkVjg5cC0tUWNYZjhudkFnendNSVpVZXZpdVd2ZlF2V0d3?oc=5",
    "source": "Le Bien Public",
    "ts": 1795548182,
-   "theme": "fisc"
-  },
-  {
-   "title": "Présidentielle 2027 : « Baisser la TVA à 5,5 % sur l’énergie, c’est la première des urgences » selon Marine Le Pen",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdDluNEtlTXlGeEtkMFg0UHZ3VkFMOFB0ekFHYjBhQnF5ZHVOYlN4bXc4OTM5NXhmYXNLU1ItS2oxMl90eG9tbkVrS0hrcGtERVNvcGhzT3JKWW9EOHNicUc4VlQ1aE4yejhtT3RqVGNZTEVzLVJSekdmWF9jaGZiOXA5dlhZcDBFN1lYaldWWW1HRktqcFl4dGUzZ3BlTF9qYjRqT1h0aV9DTnRpVElaZjFoWnU0dlQ4VFotTU5NSC04UXRBajhFVXRn?oc=5",
-   "source": "L'Union",
-   "ts": 1795547732,
    "theme": "fisc"
   }
  ]
