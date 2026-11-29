@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T09:01:35+00:00",
- "last_success": "2026-11-29T09:01:35+00:00",
+ "updated": "2026-11-29T10:02:14+00:00",
+ "last_success": "2026-11-29T10:02:14+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
    "ok": true,
-   "count": 48
+   "count": 100
   },
   {
    "query": "e-reporting facture plateforme agréée",
@@ -20,7 +20,7 @@
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 33
+   "count": 48
   },
   {
    "query": "impôt sur les sociétés",
@@ -45,7 +45,7 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 37
+   "count": 54
   },
   {
    "query": "aide embauche apprenti",
@@ -55,7 +55,7 @@
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 30
+   "count": 12
   },
   {
    "query": "apprentissage alternance réforme",
@@ -779,6 +779,13 @@
    "theme": "fact"
   },
   {
+   "title": "Projet de budget 2027 : ultime vote à l’Assemblée, date limite pour les ordonnances ou la loi spéciale… Quelles sont les échéances à venir",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNb3VKVzRzSGhfTXZpRm1QMm5CYm5mWjF5akpvWjhsdUtYV3lBdGdlUnJZQnJ6c1A1Z25ySG9RY3N6cUo4NDltYXdPRDNpYmJwaDJObzNlQWk5Z0RzVThjSXRjbkVpZ09pR1FucWZXcllrTXEwT0hVVnFIZzdtdHd6UUE3LXZYTTZNU2Y4LXNWcWJ4VlRldVBoQUhrVkxFaDJVT0xSVXg1Y2FFX1RaWlFKdmhXVVh0M0FWRjJkRTNNa0VSVm9VMl9aWWpaM0FyYXNKWFJGZlBLSDNYOEU3eFNZcWx4UEtzN3F5Y2N6cWJxTlJLbFR3MVRZM1Rsa3AwZTRYbGZSY3Vzck1OQko4?oc=5",
+   "source": "Le Télégramme",
+   "ts": 1795622403,
+   "theme": "fisc"
+  },
+  {
    "title": "Gersycoop et deux cabinets d’expertise comptable proposent aux agriculteurs d’apprendre à maîtriser leurs coûts de revient et leurs marges",
    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNWdrWTVJN1JBYjRWWjZYejQtR0VuWUhxVklPeVFDQVQ2ZHdHVXdZSWcxeVNHV2lBMHd0SklNMHNlV0RDVWlObjVyNjJvVGtPM09fc29neTJ1eW8wRkl5dkdrOVlINlhZN0QzMkcwb1hhbDFTenMwc3A3U2ZIdzJyTC1sdHc3WVc3OXdQalBaR1ExNWtFTWZGWkh2S2h4ZVVWb3VkOWNtMnphRzAxVVByNjFTT01rajhBa1FkbWtBbEZnSnF2OFlaRmU0d0V3VU5OMWRZQzRMM0NsLXQwTUhLXy1CNzdrbV9lRkh5WmpiOHBna2tyUk1ycUdrQlhZV2NUWTJpTlNBdVQzRHRrVTNGRk5TQQ?oc=5",
    "source": "ladepeche.fr",
@@ -930,7 +937,7 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXWVJBRlk3Z1FYRDZyLUVoRWpXdXZxdzItazFwSHdrZ1Z5MGE5bDdoQVN1cTBqdk9UZnpUcndVbFdUa2tBd2E5d080X2t1VnNEaHFvQ3dyWFctb3FLemcxd2RCTTFrWWFhcTJUNg?oc=5",
    "source": "Compta Online",
    "ts": 1795593600,
-   "theme": "alt"
+   "theme": "compta"
   },
   {
    "title": "Séance publique du 25 novembre 2026 (soir)",
@@ -1106,13 +1113,6 @@
    "source": "BFM",
    "ts": 1795546907,
    "theme": "fisc"
-  },
-  {
-   "title": "Édouard Philippe et la formation pro : l’interview de Franck Morel",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ1FWVjQyMXhMVjNYSHBNN1djYlhlS3hJc2tGVC1QV1BrSHJHQzdLTDY3MEl5MlpXTVpJQ1FqWi1aYzVHWGx1aEtFcnZOY3B5bktaZHFfZWdENGR0N051NlByN0NFSF9LN0JNZEJZcXFpeDlrdEt5b1VKQ2l2ZmZudVhfR2pJWUFBVHlHOUFwNzNKQQ?oc=5",
-   "source": "CPFORMATION",
-   "ts": 1795543993,
-   "theme": "alt"
   }
  ]
 }
