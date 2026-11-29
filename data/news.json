@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T17:56:15+00:00",
- "last_success": "2026-11-29T17:56:15+00:00",
+ "updated": "2026-11-29T19:06:20+00:00",
+ "last_success": "2026-11-29T19:06:20+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
    "ok": true,
-   "count": 100
+   "count": 48
   },
   {
    "query": "e-reporting facture plateforme agréée",
@@ -15,27 +15,27 @@
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 94
+   "count": 34
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 49
+   "count": 33
   },
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 28
+   "count": 10
   },
   {
    "query": "DSN employeurs paie",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "query": "plan comptable général ANC",
@@ -45,7 +45,7 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 53
+   "count": 35
   },
   {
    "query": "aide embauche apprenti",
@@ -60,10 +60,17 @@
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 41
+   "count": 32
   }
  ],
  "items": [
+  {
+   "title": "Budget 2027: le Sénat adopte la partie \"recettes\" du projet de loi de finances après l'avoir modifié",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPV2ZqdXI5NldJbjJ4RWxaOHZRV040ZDQtZ3JBcWV1UjAtc1Z1SjJRckw0UGJPSFhZbVRRbk82NzJDNnhKdWVXbWZtcmtab19UT281b1JPUFF3MlNEOTJDeDhydnJoekdvLTQyNHdmOEczNGRscGZxNDhlWGkwd1N2MllkYlMxSlBWc2xfTm93eFNJVmc0aExnR2JvSGdfMUxCaHpZdGdoRlhLN1plUDZkM2JTZ0R1dHNnMEZMaEZDN25HNk9KM0JBUWUyVDZ4ZzV5Qzh0VzlHZUNGT01DS3NoSGMzTUpDU2xzSXhPbWJLYllwVTJUeHpnc2Vfa1JWWVdTLWMwWHVlemxVQUo4MmRNRkpR?oc=5",
+   "source": "BFM",
+   "ts": 1795974957,
+   "theme": "fisc"
+  },
   {
    "title": "Surtaxe sur les grandes entreprises : l’exceptionnel devient permanent",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTkxPQ3NkcTFxRlF6RFl3bS1hR1J6T1p1THpoVHFubDhiNkJ1cU9sdmpvTjAzTnlCRVN0N2VSZXJUc1J0SEVQLXN2ODFDTnZENFVJSVhnWWQ5RHpzSEJ0NnJKcngybzloZTQxeEFHTUlLX3l3UHRwMS1Jay12YWo0aFR5MklUTXVWRV92azQ4d1R4eGpNVkY3bQ?oc=5",
@@ -210,6 +217,13 @@
    "source": "mesinfos",
    "ts": 1795791900,
    "theme": "fisc"
+  },
+  {
+   "title": "Salaire alternance 2026 : avec l'augmentation du Smic, combien gagnerez-vous ?",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY3dUbUo0QnRUQjBTREhuZHlSSGdFZ1l2a1ZTTHZINDMxVDFMUE5wTmJmUlVURThhNXloNlJUY1BqWGJZa1UwR0d2MFlMdjhTd2lpVElWLWtucC1ySmJ1V1MtRXdudjlhVjdwNHIxbDFhZGJZMTB5dkViTVR6ZVdiS08xV3d0YnB0TU5CaGRZSFBwQTZGSXlIeWIxTUdMbkpmSjJfQjlB?oc=5",
+   "source": "L'Etudiant",
+   "ts": 1795788460,
+   "theme": "alt"
   },
   {
    "title": "Le groupe Matmut se dote d’une société de réassurance pour diversifier ses revenus à l’international",
@@ -842,6 +856,13 @@
    "theme": "compta"
   },
   {
+   "title": "RQTH et aides financières : combien pouvez-vous toucher ?",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nQnFPVVowdDJPb3JMVDR5dVNqQWZ5WWNwenhvdlFFLURQNGlQdVNMZy10ejI3TTFZellGcUJQd0tfRUVzQ3FBMU4xWWE1MkhsY1l3ZTVxQzFnTzROOGxRMXh3?oc=5",
+   "source": "WIZBII",
+   "ts": 1795614682,
+   "theme": "alt"
+  },
+  {
    "title": "Justice fiscale au Maroc : l’exécutif sur le grill",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc0VRZlRFYmI3bzJrSEVHRmMtaGZFN3ktVHhnaklQenNiNVRjWlZMYVZmOExsMjhzVGRGcHpUYmkwYmRnd1VqVG96dFNpN19BNnZibHZwX3RvVElsRHNhWXFjLVBaZVo4MVBmYTQxa19KdmpETWtEbUM0TDNPQnRjWTNHVmhtRXdQRlQ4?oc=5",
    "source": "Le Courrier de l'Atlas",
@@ -1092,27 +1113,6 @@
    "source": "Le Parisien",
    "ts": 1795582800,
    "theme": "alt"
-  },
-  {
-   "title": "Acompte d'IS du 15 décembre 2026",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd3dVeEs3WU9JcV9BajFnc1BVSjRYZDJ5dlMyUlc1alZPTkg4ZnlrZzdkWHpvRlpkUVYzeThIWW1ZbzNKakJOTE9UZlR3aHY4SmxEQlBMbWFGUTZTRU9HYjVpYkJqeWJyZGxpRm9vQmd4THZZak9tRVZFNjA4ZWNHaThRenZWSjBUb2sw?oc=5",
-   "source": "LégiFiscal",
-   "ts": 1795561377,
-   "theme": "fisc"
-  },
-  {
-   "title": "Facturation électronique : le premier bilan - 24/11",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2U0VlhtS1BLaE1Dd1NsWlJiaUl5UmVxLVYyTV81dDc1ZlVlN2NzSnRFWTVkUGJUcm5aNnVjM3ptUE94RU9EMGlQNERZUG5hX2ZVZFRMRDZyX1ptY1U4Yzd4NVhPZ01JMXpSRmhaQzRzWTlKZDRVUmpyazh3WllRRmJDaVJNNU1GeHpjSnl6eHpya2NuSW9udEZHVTFLbWt3N2ZfTHhpVDBFUQ?oc=5",
-   "source": "Orange Actualités",
-   "ts": 1795553400,
-   "theme": "fact"
-  },
-  {
-   "title": "Makutano 2026 : le gouvernement pour la réduction du taux d’impôt sur les sociétés",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOXBNLTFVSjhRQnJfT3Vob0lOQmZ6N09sMkdIa0tOTWlTbjJfVHBfR2U4ZXV2Y1lmVEFLSVlKWEpOMWtwNUFZeF95ODRXRUtVVUtkVVhqalhvaG8zTEM2LVAtakdJM0RXczR4Q1ZqMHhuTnRMaTU4T254Z1VzeDM3WDFVMHJhWWJKZkxrai1oOTJqZERuaFhtNm9vdS1wVF9aTzVlUDF6VQ?oc=5",
-   "source": "ACP | Agence Congolaise de Presse",
-   "ts": 1795553212,
-   "theme": "fisc"
   }
  ]
 }
