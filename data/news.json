@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T10:36:44+00:00",
- "last_success": "2026-11-30T10:36:44+00:00",
+ "updated": "2026-11-30T12:18:32+00:00",
+ "last_success": "2026-11-30T12:18:32+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
@@ -15,12 +15,12 @@
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 84
+   "count": 85
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 48
+   "count": 33
   },
   {
    "query": "impôt sur les sociétés",
@@ -30,7 +30,7 @@
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "query": "DSN employeurs paie",
@@ -45,25 +45,32 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 34
+   "count": 53
   },
   {
    "query": "aide embauche apprenti",
    "ok": true,
-   "count": 35
+   "count": 22
   },
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 11
+   "count": 30
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 38
+   "count": 33
   }
  ],
  "items": [
+  {
+   "title": "Facturation électronique : une transition contrastée en France",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR2tsaW9kMXc0Z0NscTAxWWg1eUZCRm1lajllODZIQkwwdkZjbUsyeE5Ca054TTZMbEtHQW5WVGNVSlBBQzktYXFWZkZTU3JNWUdneVpMQkM5dEpiZXRZNTVLMmRJdzFYRFkzeENzbUpxVHF4Sy13d0FWVFBoRGVhb1h1UHlNQ3FPdjhCaHU1dVdkNWQzRk5fSGxEWWJiNC13Uk9hNXlscC1kZUpiZnBnV0JqSHBwUQ?oc=5",
+   "source": "Presse Agence",
+   "ts": 1796036400,
+   "theme": "fact"
+  },
   {
    "title": "Fiscalité de l’assurance vie, TSCA, surtaxe d’impôt sur les sociétés, management packages : ce que contient le projet de Budget pour 2027 adopté par les sénateurs",
    "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQLW1TWWxld1VyWG1zeVRSMllNM0dHelVnZkJjSjVNcFlTeXd6bl9DSkRSTF84UjltN3FrQndkWEJwNF83YlpNRnRuUFhUQjN3eE9MQXVwREpoUThYMkpxdE9DNFJPaHFwQWtpSTVwdlRyU2F0UWVsZ04yUm8wN1VnN1JXb1A3cGZYMWZDdEljWGNDZGNxOTFWdlhfZDZqUkhyNUhiUEc4N2JDdllSQVpNTkx0cm9SZTV2VmZBUGs3RlVKOUxkcmNqMGxmZTlVbU9Ea0g2YUZoNWszenhjR1ZQWmU1Rm1nYVZGWE9GSUdrS0U0eEVtb2dTTTRpRktzUl9JZ0dnRHEzaUtSUURTbkp6TC1RQkcxc3dnUllFbWhFN2JEMUxCNURmaV92ZzJHUUk0YXBxTGVtcmhJNm95dFBLWFhQMktwTTVSRFIwVFFYZ0VCWGVOYjh5dXExRGhPVF96T3E5V0x6bFRVU0tnbHc?oc=5",
@@ -91,6 +98,13 @@
    "source": "Daf-Mag.fr",
    "ts": 1796023810,
    "theme": "fact"
+  },
+  {
+   "title": "Quelle est la fortune de Teddy Riner ?",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mM3hvTG41Mkh3NDRZMmdacTJQREF3Q2g0NGVad0M3aGdXTkJtUkptc0RkNUhabExzYkhkMDZWX0JTRkZYQmxQMU1KOTdQNEFxemFTN0x5ZmcwTzJReUJpeWMwUk9wa1djbTZqOURJSXBjTU05Umg5dHp3?oc=5",
+   "source": "L'Essentiel de l'Éco",
+   "ts": 1796020217,
+   "theme": "fisc"
   },
   {
    "title": "Suisse : l’UDC Genève réagit aux résultats des votations du 29 novembre 2026",
@@ -450,6 +464,13 @@
    "theme": "fisc"
   },
   {
+   "title": "Voiture de société : quelle hausse des taxes en 2026",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTDRFYm1kNWU1OVZ3WXZaUHY0eU5rRWtaTmdpRUhsNmpOblNOeUItYy16MHUtdGlvZjMweE13amxiQm5XZ1NCZFoyb1FCcnExUU02Z1ZtY01JYWlKNWtTbzVnYUFkVTVzeTlybXRfX2htQVpGN3BPTTFsMUhLZHJpaFlXNjlpVkM2UVE?oc=5",
+   "source": "Gérant de SARL",
+   "ts": 1795766400,
+   "theme": "fisc"
+  },
+  {
    "title": "VO Impôts : 22 idées reçues à la loupe pour une fiscalité plus juste",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQzVCeHJ6S3RPLW5velpZaWNUY0RJQUpOUnM0NnBCWG0xM2k5VFNfdFJXTUl5OHpFaTl6b044aHFpdkNmMEZEa0dZSGxZUkVLOURjSzNKWTdGUlNnODZBNHdRaU80RmE1bDNtVUluMW1NdV90aDhsdXpBeHp2cWs4eXBZVURqNUs5M3c?oc=5",
    "source": "NVO",
@@ -622,7 +643,7 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXWVJBRlk3Z1FYRDZyLUVoRWpXdXZxdzItazFwSHdrZ1Z5MGE5bDdoQVN1cTBqdk9UZnpUcndVbFdUa2tBd2E5d080X2t1VnNEaHFvQ3dyWFctb3FLemcxd2RCTTFrWWFhcTJUNg?oc=5",
    "source": "Compta Online",
    "ts": 1795698258,
-   "theme": "alt"
+   "theme": "compta"
   },
   {
    "title": "Facturation électronique : le grand saut de l'automne 2026, entre flou juridique et urgence opérationnelle",
@@ -1091,27 +1112,6 @@
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTWhaU2N3ajhBZUhWLWZyWUhGR3ZKWVR6SmZ4SVhpOTFWVzhBdHNwUnJEVTFWWlVFRlRrVWZMR2kyMGZSNkdaMG9fZ1R4NWs5RDVvRGJKeWI3VFdfc1lDU25rSHlTSk9fSFVKRklVb2dZb2ZLelNFM2pSbUVtOHdnM3dZcEQ2dE9aV0Fid3FxNDJvVzNNZkpwY1FIN0kxblQzM2Q4dXFoS0ZuSEtuS19NSzFCYmhJU1ExRGJMdEJET3EtMGhPbWlIUDZWWlJWMFhDaWF1N2RQOWtSMnZqelNTeVlGM2VmUQ?oc=5",
    "source": "Leconomiste Maghrebin",
    "ts": 1795596326,
-   "theme": "fisc"
-  },
-  {
-   "title": "Fraude à l’apprentissage : 20% des aides publiques détournées",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaFRHbGxaY0pEcHl3bzJwYXpscklPN250b0xPWkRaN1huMUVmQXlUdDhRNndfb0xfb0psR01NN1dmekhpYkg2bkludGhBd2tKQlpSZ0Vncl9KejJLWWRvRXhsWC1ZVjhNSHYyenllanVPQnpZekg1NzFjNzUzRUlIWmRjeDJNMGxs?oc=5",
-   "source": "Economie Matin",
-   "ts": 1795595968,
-   "theme": "alt"
-  },
-  {
-   "title": "Comprendre la réduction d’impôt FCPI et son rôle dans l’économie lyonnaise",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRE93SjIyZ3hDUkloZV9jT0JmOWFJLXdCSnpYNTZiVzEwMm1XUm9EVXhncEREWkxVdlk5VWE2dGFfSzkwaDBBQ0JZVmQxT241ZlU2N19ILUM0aXpaYnJveS1VQWo5bXRnOElMems5cl9XX3FYUzRTbVlzRzJ0T0dRRF9kMjJteUlDRnZhWnNMU2NraXdhTE41TWtXYl9KN0QtM0pNZkxSRmhOSl9UWG9JNjBXSkJ6VVdVTlZBSFRB?oc=5",
-   "source": "Lyon Entreprises [LE]",
-   "ts": 1795595855,
-   "theme": "fisc"
-  },
-  {
-   "title": "Les boulangers paient pour les start-up",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SWklKUlc5UEh0eGJ0QXE2TUpKd2J1ZENpbzR6TW5CbDZMdE9zbnNPVnVPNElDcGpQdm9NdEw3M1FnLTU1Q3FFa0ZlYTBKUjVqcXozdkhkWmJCaS1nOEpob1M3MFZtVjdUdG81Vk5rZlVQSm14Tzlz?oc=5",
-   "source": "Economie Matin",
-   "ts": 1795595700,
    "theme": "fisc"
   }
  ]
