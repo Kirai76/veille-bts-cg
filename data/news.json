@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T14:36:14+00:00",
- "last_success": "2026-11-30T14:36:14+00:00",
+ "updated": "2026-11-30T16:17:38+00:00",
+ "last_success": "2026-11-30T16:17:38+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
    "ok": true,
-   "count": 51
+   "count": 100
   },
   {
    "query": "e-reporting facture plateforme agréée",
@@ -25,7 +25,7 @@
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 33
+   "count": 83
   },
   {
    "query": "paie cotisations sociales Urssaf",
@@ -45,25 +45,32 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 53
+   "count": 35
   },
   {
    "query": "aide embauche apprenti",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 30
+   "count": 11
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 31
+   "count": 37
   }
  ],
  "items": [
+  {
+   "title": "A Bruxelles, la réforme du chômage n’a pas eu l’effet escompté",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbFdmZGpWUUhleU5WUk5jMFYtc2N5STJFWVhWMG1BZ2tDbFhLQXdFd2RaRmtxbmplbVdqOFdIUzFMcFBBLUlZeU10TVpVMTlsTTh3bno4YWxibkQ3Y2I5dkJVdWZyZ2hsejNQQmgzRHFuNnJuSFdKenBDRjk1bXE1SjdnVmlsVTZRUEJ5S21QMlRFbjQ0RW02aEE3WFEycDNjbWlxQ1VGaUw?oc=5",
+   "source": "Le Soir",
+   "ts": 1796054177,
+   "theme": "alt"
+  },
   {
    "title": "IA en cabinet : où se loge désormais la valeur de l'expert-comptable ?",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqSWdzMVZkRU5ZMC1VSl9GcDBhWFpxdFE2TTNvd3dDTXpsbjN3OEM5b3JhWlFoa1JtRktvQW5LV1F5TldUamhiTUowMlpqUm4yeURlc0VnMWdzR0M2bWF5QURBc09INTdKVURtSUIzeC1zWld3UFE?oc=5",
@@ -132,7 +139,7 @@
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUW5EbHhsRWk3WXN6aExWOFJ1VjcxcHZEWDdxRnR2NDVGaF9RN2ktQlJpU3pNWk11U1ViOFhvYVY1THhwb2N2Z3NCVm1KejViUVdneVZPN0UtOU02WEJ6THlyZmlrdklQOWJURS1wWnRrcmV4RDdDdWM4YVh6ME83cWFSTm14bWJsOVUtUGdGZWpMc2IwS3huU1B0RUlCVVZCdllOVk1PaDB5a1BQcDNPTlExLXpxbXd3SGhacVBtblJDNTdiNVEwa05YeDB0WGE3ZE9GOFdERHhaQ0VMLTZPdWVxdUdNb1ZvTTFHMENMaEItd9IB9wFBVV95cUxQSHlUN25ZSGliUWNES3ZFODNNS2FLR3NtUXhoTEEwVmktX1V3eEFTbjU3amlqMjJwWmZfQ09yM1FpNlVKY1F0U09NRnY4V0MyN0VXU2c0Q05IX19wQ0RvSG01UlJwMDE0UElnZjVXV2tOX1lrSjA0dFJIVnYyRzBaWnlVb0M1M1NXbGhocHNfMTVjRkJpWUs1NEUycTlnLTliSmdRbkxUa015aHAwUXBBd2ZySVlpVEw5eGlkbkpNMW1VWTNNOWdhVXRPM3d1X2xoUnNXVG5zbEV4WGNTczg2THNDYU5YYlhwZDFqY2dGdFB3b1M4YndV?oc=5",
    "source": "Daf-Mag.fr",
    "ts": 1796023810,
-   "theme": "fisc"
+   "theme": "fact"
   },
   {
    "title": "Quelle est la fortune de Teddy Riner ?",
@@ -814,6 +821,13 @@
    "theme": "fact"
   },
   {
+   "title": "Budget 2027 : où en est le projet de loi de finances ?",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jVnlLdFZRRFZ1aHpWaDZ1bGtMSGQxUEJrWGUxakZ2MnFINW9YcTc1YWM0VEgwSkhVTHQtZVB5eEZsNkRDam5rZE5aMnZwdHVUU0poREQwMEw3SmxKMm1pNg?oc=5",
+   "source": "Club Patrimoine",
+   "ts": 1795680000,
+   "theme": "fisc"
+  },
+  {
    "title": "Projet de loi de financement de la sécurité sociale (PLFSS 2027) : qu'est-il prévu ?",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUThSNU9mdy1mWUV6RDhIazRDeUZ1MFNTUUJFZUllOTE4YjZPeFd2UVJ1THFBXzQtR0pKTU9TSUJQY1ZSUzExMHB1ZkppeWdPSFdUSmJXWXBUS2FzRnNDYTJheFZRX0ZhajRyRTFXTXRBT0tPN29vc2pjb3ItRlV6WjhwOHJuX09yVXg3TUV6XzlDOVVBQW4zV3k4NU5fMjdhN3F3Nm5CeU52TnhuMjZOekFqaVZ2b1ZINlBtZVdPZFFsX2c?oc=5",
    "source": "Juritravail",
@@ -1098,20 +1112,6 @@
    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPVFdHSXpCZzE1ekVJYlNrTHdES3hMS2dqclp2R0tIMXVheUFock5VOUFsa2lCR0ZYSkdQYWRzM1N4eG1VMElaUVdfdjFRbi1xWU5kN1VZM0JrN1JUajUwLWt0bUVKaVFPbVZjRUZIZVlsbzIxcDRmV1JzTFY0VDFjVklUanQtS0ZaeXhOMng1S19tUjZuS3lOMzJiRXk0RjdPRm1QZUJ0Zm80VWs0ODBkNUwzYU5wLU5CNUdEQjNkdHByNDhScXQ3WGhHeFJ5ZmpuZ0RvSlN0TFFtenJJekREM0xtTWVFVUtCNnFsSGd3bjRCelhINXAwV2RuTm9sMk9HQUZoQkx0LVRSVDYtTm5Dc1VR0gGSAkFVX3lxTE9UV0dJekJnMTV6RUliU2tMd0RLeExLZ2pyWnZHS0gxdWF5QWhyTlU5QWxraUJHRlhKR1BhZHMzU3h4bVUwSVpRV192MVFuLXFZTmQ3VVkzQms3UlRqNTAta3RtRUppUU9tVmNFRkhlWWxvMjFwNGZXUnNMVjRUMWNWSVRqdC1LRlp5eE4yeDVLX21SNm5LeU4zMmJFeTRGN09GbVBlQnRmbzRVazQ4MGQ1TDNhTnAtTkI1R0RCM2R0cHI0OFJxdDdYaEd4Unlmam5nRG9KU3RMUW16ckl6REQzTG1NZUVVS0I2cWxIZ3duNEJ6WEg1cDBXZG5Ob2wyT0dBRmhCTHQtVFJUNi1ObkNzVVE?oc=5",
    "source": "Boursorama",
    "ts": 1795602761,
-   "theme": "alt"
-  },
-  {
-   "title": "TVA sur l’électricité : Les précisions du département de l’Économie",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNHJWTmF2ckhaczBhdmNmLXVSbXh2SWM1eXdPU1pWT2cyZ3F3TkllMVdiUnJxSXdyZTZacWN3UnphOEp0aWNWZ2k4WUpta3JxNVM3bFk3NUhYN25pWkprVVl6YkM0cXZyeE0zSjlQeXFZTXNab0tJb1psRXZBRHhQSEtlRWhFUQ?oc=5",
-   "source": "La Nouvelle Tribune",
-   "ts": 1795602068,
-   "theme": "fisc"
-  },
-  {
-   "title": "Apprentissage : 1,5 milliard d’euros de fraude aux aides, ce qui va changer pour les alternants",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MUVpRcV9uTnhWdzhhMlhGSkNhblNkalkzNWFVQTk4QVNlN1pFZTdWdGpyVDZHQXlzbGpfUVRzRXc5OW1DZDJUQXpRbS1RYzJreGIzaGRidTlaa2doYWFjU1VGdjRMNldxeGZ3bXM5LThJTFFBd2dVLWpQVlJlQQ?oc=5",
-   "source": "MCE TV",
-   "ts": 1795600962,
    "theme": "alt"
   }
  ]
