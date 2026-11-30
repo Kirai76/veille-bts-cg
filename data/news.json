@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T12:18:32+00:00",
- "last_success": "2026-11-30T12:18:32+00:00",
+ "updated": "2026-11-30T14:36:14+00:00",
+ "last_success": "2026-11-30T14:36:14+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
    "ok": true,
-   "count": 100
+   "count": 51
   },
   {
    "query": "e-reporting facture plateforme agréée",
@@ -15,17 +15,17 @@
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 85
+   "count": 34
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 33
+   "count": 48
   },
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "query": "paie cotisations sociales Urssaf",
@@ -50,7 +50,7 @@
   {
    "query": "aide embauche apprenti",
    "ok": true,
-   "count": 22
+   "count": 35
   },
   {
    "query": "BTS comptabilité gestion",
@@ -60,10 +60,31 @@
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 33
+   "count": 31
   }
  ],
  "items": [
+  {
+   "title": "IA en cabinet : où se loge désormais la valeur de l'expert-comptable ?",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqSWdzMVZkRU5ZMC1VSl9GcDBhWFpxdFE2TTNvd3dDTXpsbjN3OEM5b3JhWlFoa1JtRktvQW5LV1F5TldUamhiTUowMlpqUm4yeURlc0VnMWdzR0M2bWF5QURBc09INTdKVURtSUIzeC1zWld3UFE?oc=5",
+   "source": "Compta Online",
+   "ts": 1796045416,
+   "theme": "compta"
+  },
+  {
+   "title": "Le Sénat veut séparer voitures et utilitaires dans la taxe qui pousse les grandes flottes à se verdir",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZmRkZC0wSU5QYjBKRW1kVU1IeDNqaUdFUWVteTRaRmkxamZFcWlWNGNKTGFVeUdMY2NnQ2JETDhOVGJJZVlMSDE1QUNhYU9qYVI4U1IxSk01dlJVTHRZcXRMM1FnTXNQN1RONDRVelVzdkhvd2gtZnVkRENaRmdqVmFEdl9VeXJ0OF9mYmkwT2prR2hpMXFNUE9mODBVWnpvdUE?oc=5",
+   "source": "L'Auto-Journal",
+   "ts": 1796045400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Créer ou reprendre un cabinet d'expertise comptable : le guide ECMA",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2E3X1BHQUh1OG9WX2daZFBkN21kRlN3a3FvVm03c2w2TUM4N3Qzd1Rnd0ZsT3J2M3I3TjNpNDFoU0lMMVAyd1hKdWJlbzVyNGRmZHFLTndqbW9GVlgzMmp6WVk0eXZTYUhiWU9vYm9IQWFaR1Fya3AwV0tHVG5xZ2RIVXRhMlQ4NHVz?oc=5",
+   "source": "Compta Online",
+   "ts": 1796044353,
+   "theme": "compta"
+  },
   {
    "title": "Facturation électronique : une transition contrastée en France",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR2tsaW9kMXc0Z0NscTAxWWg1eUZCRm1lajllODZIQkwwdkZjbUsyeE5Ca054TTZMbEtHQW5WVGNVSlBBQzktYXFWZkZTU3JNWUdneVpMQkM5dEpiZXRZNTVLMmRJdzFYRFkzeENzbUpxVHF4Sy13d0FWVFBoRGVhb1h1UHlNQ3FPdjhCaHU1dVdkNWQzRk5fSGxEWWJiNC13Uk9hNXlscC1kZUpiZnBnV0JqSHBwUQ?oc=5",
@@ -72,10 +93,24 @@
    "theme": "fact"
   },
   {
+   "title": "Le projet de loi de finances pour 2027 sonne-t-il la fin de l’insertion par l’activité économique ?",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOVRiNFNTZ2hpU0ZYQTNfVld1aFVDSmhzcDhiMFRvV2dMRGhwWGJuendXU2RyNVJ3VDN4MlZ2SHJoVk9pcWpJbEFKSGNxTGJzdnNRS19XTWJjdk9zMlF4Y3ZxMTl3OW9pUG9KYVJHeHhleFo5OVBGSHFraWFMTXRtaHkzREdWaHFJaGpRZV9TOUpnUDBIQ01FLXFMdnFBcl9VUTIwOWJCcFdyUEhRRlFGaTlnZDV5ZDJhdUpuMTFpbm5HVnNRODNoQmhn?oc=5",
+   "source": "The Conversation",
+   "ts": 1796034121,
+   "theme": "fisc"
+  },
+  {
    "title": "Fiscalité de l’assurance vie, TSCA, surtaxe d’impôt sur les sociétés, management packages : ce que contient le projet de Budget pour 2027 adopté par les sénateurs",
    "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQLW1TWWxld1VyWG1zeVRSMllNM0dHelVnZkJjSjVNcFlTeXd6bl9DSkRSTF84UjltN3FrQndkWEJwNF83YlpNRnRuUFhUQjN3eE9MQXVwREpoUThYMkpxdE9DNFJPaHFwQWtpSTVwdlRyU2F0UWVsZ04yUm8wN1VnN1JXb1A3cGZYMWZDdEljWGNDZGNxOTFWdlhfZDZqUkhyNUhiUEc4N2JDdllSQVpNTkx0cm9SZTV2VmZBUGs3RlVKOUxkcmNqMGxmZTlVbU9Ea0g2YUZoNWszenhjR1ZQWmU1Rm1nYVZGWE9GSUdrS0U0eEVtb2dTTTRpRktzUl9JZ0dnRHEzaUtSUURTbkp6TC1RQkcxc3dnUllFbWhFN2JEMUxCNURmaV92ZzJHUUk0YXBxTGVtcmhJNm95dFBLWFhQMktwTTVSRFIwVFFYZ0VCWGVOYjh5dXExRGhPVF96T3E5V0x6bFRVU0tnbHc?oc=5",
    "source": "L'Argus de l'assurance",
    "ts": 1796033344,
+   "theme": "fisc"
+  },
+  {
+   "title": "Valeurs immobilières : le contrôle de cohérence de l'expert-comptable",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaE5RWTNyU2xRZkltemhJb01wcm9fczBFRF91SGdOSWF4Qk93c0tVUjBtc0ozQlpDUlpuMTJxdW1semJXTUYyUDRNd0I1V1ExZkd1blZCY1Etc3VCLVJjaXQ2TXdPS1BHWko5TWVUYThqX2k5Ym1oZXplWHd0WnByQXZjZVFxTHNrSVFr?oc=5",
+   "source": "Compta Online",
+   "ts": 1796030692,
    "theme": "fisc"
   },
   {
@@ -97,7 +132,7 @@
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUW5EbHhsRWk3WXN6aExWOFJ1VjcxcHZEWDdxRnR2NDVGaF9RN2ktQlJpU3pNWk11U1ViOFhvYVY1THhwb2N2Z3NCVm1KejViUVdneVZPN0UtOU02WEJ6THlyZmlrdklQOWJURS1wWnRrcmV4RDdDdWM4YVh6ME83cWFSTm14bWJsOVUtUGdGZWpMc2IwS3huU1B0RUlCVVZCdllOVk1PaDB5a1BQcDNPTlExLXpxbXd3SGhacVBtblJDNTdiNVEwa05YeDB0WGE3ZE9GOFdERHhaQ0VMLTZPdWVxdUdNb1ZvTTFHMENMaEItd9IB9wFBVV95cUxQSHlUN25ZSGliUWNES3ZFODNNS2FLR3NtUXhoTEEwVmktX1V3eEFTbjU3amlqMjJwWmZfQ09yM1FpNlVKY1F0U09NRnY4V0MyN0VXU2c0Q05IX19wQ0RvSG01UlJwMDE0UElnZjVXV2tOX1lrSjA0dFJIVnYyRzBaWnlVb0M1M1NXbGhocHNfMTVjRkJpWUs1NEUycTlnLTliSmdRbkxUa015aHAwUXBBd2ZySVlpVEw5eGlkbkpNMW1VWTNNOWdhVXRPM3d1X2xoUnNXVG5zbEV4WGNTczg2THNDYU5YYlhwZDFqY2dGdFB3b1M4YndV?oc=5",
    "source": "Daf-Mag.fr",
    "ts": 1796023810,
-   "theme": "fact"
+   "theme": "fisc"
   },
   {
    "title": "Quelle est la fortune de Teddy Riner ?",
@@ -643,7 +678,7 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXWVJBRlk3Z1FYRDZyLUVoRWpXdXZxdzItazFwSHdrZ1Z5MGE5bDdoQVN1cTBqdk9UZnpUcndVbFdUa2tBd2E5d080X2t1VnNEaHFvQ3dyWFctb3FLemcxd2RCTTFrWWFhcTJUNg?oc=5",
    "source": "Compta Online",
    "ts": 1795698258,
-   "theme": "compta"
+   "theme": "alt"
   },
   {
    "title": "Facturation électronique : le grand saut de l'automne 2026, entre flou juridique et urgence opérationnelle",
@@ -1078,41 +1113,6 @@
    "source": "MCE TV",
    "ts": 1795600962,
    "theme": "alt"
-  },
-  {
-   "title": "Apprentissage : pourquoi l’État n’a pas vu venir les fraudes massives",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaTdnOFluRVhiVHhlaDI1QzF3SkpIaHNjZ1M3UzJJLV9vaWJWem5FZ3FzZnpsRklMOGxiT0JNOXEzY0x1VDhoQ1ZCVXI2SXQta1o0RnZCVGs4LXRCX1dtOVVOQVdWblRsSGFGLXNNbHRQNXFONTEwajd5X0ZaeTJTZmZfLUdyNDh4NEE?oc=5",
-   "source": "Politique Matin",
-   "ts": 1795599075,
-   "theme": "alt"
-  },
-  {
-   "title": "Dernière du classement fiscal de l‘OCDE, la France se cherche encore un impôt…",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVTBiZE5rQXYxMHdhem5FS0FxY20wa3Y4SVRTSGhPTWFqZzJ0TWV6OUk4aDJzWUZGWkxKSjZrb2pidWpXTEI2dEVUaW9XQXF6S0paOUxQRVprZkxPOGV6a3JBa2I4YjA4Y3NxMjdNQjlWVmM3VHdxU1RlZFZIZ3lqRGR0c1o1a3pNaWVvQXlrWnZDaG9DTmlXeTNGX1V5bGNKUXRqOEU0Z3R4cGUzem1CV1RwOWN0c3JZeE5xNFFLWEVHa1lqeTBqSlZMSVlqdWMyY2NFZmtfbUxJSW5KaTZqQ2x2Zi1qUmstcmJr?oc=5",
-   "source": "Décideurs Magazine",
-   "ts": 1795598660,
-   "theme": "fisc"
-  },
-  {
-   "title": "Dernière du classement fiscal de l‘OCDE classe fiscale, la France se cherche encore un impôt…",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVTBiZE5rQXYxMHdhem5FS0FxY20wa3Y4SVRTSGhPTWFqZzJ0TWV6OUk4aDJzWUZGWkxKSjZrb2pidWpXTEI2dEVUaW9XQXF6S0paOUxQRVprZkxPOGV6a3JBa2I4YjA4Y3NxMjdNQjlWVmM3VHdxU1RlZFZIZ3lqRGR0c1o1a3pNaWVvQXlrWnZDaG9DTmlXeTNGX1V5bGNKUXRqOEU0Z3R4cGUzem1CV1RwOWN0c3JZeE5xNFFLWEVHa1lqeTBqSlZMSVlqdWMyY2NFZmtfbUxJSW5KaTZqQ2x2Zi1qUmstcmJr?oc=5",
-   "source": "DECIDEURS MAGAZINE",
-   "ts": 1795598660,
-   "theme": "fisc"
-  },
-  {
-   "title": "Apport d’une entreprise individuelle en société et PLF2027 : l’imputation de la moins-value sur titres revient au Sénat",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUWhlNnNKVW5peGt6NktCQ2RpMHFkNUZaUG9YOWpIZDdFQmVQYjhDVk1jQ3FpeHNfUVhyWXdCUUh2d0pFMW1QQWQtTmpnd3YtZ1ZyNGRpZEpvcGhJSmJ1UjkyWk9nZEJrR3dUOHpoSjhtMVIzYU42YVZodXNQOERJSk1ZZXcwNmNkbUt6alRMeElsaGlld3QxZjNaWWd5OHdLUmxlTmhGY204MkROSlE?oc=5",
-   "source": "Fiscalonline",
-   "ts": 1795597200,
-   "theme": "fisc"
-  },
-  {
-   "title": "PLF 2027 : vers l’abandon des pénalités de retard au RNE pour faciliter la régularisation des entreprises",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTWhaU2N3ajhBZUhWLWZyWUhGR3ZKWVR6SmZ4SVhpOTFWVzhBdHNwUnJEVTFWWlVFRlRrVWZMR2kyMGZSNkdaMG9fZ1R4NWs5RDVvRGJKeWI3VFdfc1lDU25rSHlTSk9fSFVKRklVb2dZb2ZLelNFM2pSbUVtOHdnM3dZcEQ2dE9aV0Fid3FxNDJvVzNNZkpwY1FIN0kxblQzM2Q4dXFoS0ZuSEtuS19NSzFCYmhJU1ExRGJMdEJET3EtMGhPbWlIUDZWWlJWMFhDaWF1N2RQOWtSMnZqelNTeVlGM2VmUQ?oc=5",
-   "source": "Leconomiste Maghrebin",
-   "ts": 1795596326,
-   "theme": "fisc"
   }
  ]
 }
