@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T19:26:07+00:00",
- "last_success": "2026-11-30T19:26:07+00:00",
+ "updated": "2026-11-30T20:59:10+00:00",
+ "last_success": "2026-11-30T20:59:10+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
    "ok": true,
-   "count": 52
+   "count": 100
   },
   {
    "query": "e-reporting facture plateforme agréée",
@@ -25,12 +25,12 @@
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 83
+   "count": 82
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "query": "DSN employeurs paie",
@@ -50,12 +50,12 @@
   {
    "query": "aide embauche apprenti",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 12
+   "count": 30
   },
   {
    "query": "apprentissage alternance réforme",
@@ -64,6 +64,20 @@
   }
  ],
  "items": [
+  {
+   "title": "Finances : pas de mesures touchant l’épargne, selon la ministre",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMVJSdTBUTTRNWXg0b0dyMDluMjB0QVY5WnNEM3FvVEZYVkhoTTlheW5MWi1MMlRXME9ibTl1bTVTTTlXazR3RXg1dnQ0OXlXYjd0TEhFdWNBSkFIRzNNRkdUWFBsRDlqTHhXT0VwZ0FGbktZLTBqVDFhWUlDVFJFYkdDV1JCRGlpem5DdjBTcnNUeUVGUUgxcl9KMndqYTV2blFIZk5ab0ZqZ9IBrwFBVV95cUxPVVJ5RkhvbE1FTmxsUV9ZcFdwU1ZNUnJPQW13TE1DUU5fOEZsSXZXdGVhWXdjdURHZnZqVXhuejR3UkhLaWlzcjl0NWZMZHczZ0tHMl9yTDFhTWhoZm1jNkgwRTVNY3lFT2VROW5GSFctU2N2aEVmXzV1eDF5SW5OdjBQWFExaF9tUmg5dWcxS1J2c2YzZWNkNU1mNTBxQjltZGU4czNDbE9BUzhMZUZj?oc=5",
+   "source": "Nessma TV",
+   "ts": 1796066520,
+   "theme": "fisc"
+  },
+  {
+   "title": "Budget 2027 : 11,8 milliards de dinars consacrés aux subventions",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTXNlR0VhY1JCQ0JadWV0NElvdGpUel8xVmd5aktpQmhxeko2dC1USGx0alFUcmlXWmoyYUVnRTFEZWtZV2k5RmQ2REprOVhfZHdMc3ptcDZsMWxUTDd1LVV2MVpka01JX0tuZHo2Y2RVaXJkSUpFOTFsRk5DYWhnUE03aFUySkVKcVV4eUNISkZiOVRBM2JTdTd1dmtGZHZRaTgtc0k2ZHhRQzlIakRiU081cHpqT0Fy?oc=5",
+   "source": "Mosaique FM",
+   "ts": 1796066160,
+   "theme": "fisc"
+  },
   {
    "title": "[Fiche pratique] Le nouvel enjeu de la facturation électronique",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNElHTlJIV2xEcnl3b2FPOUNqUE01bzBabTNpUVdKUDZFb3ZhblBJd2Y2aEdEVUtzNUtiMEJramNfQkZuVTQzcjlUYU5NdzZoeEtuMEFDdXJpam1pZ2VXa3dobzZDUVBXRnVrX2VyazF1eE5vUjZtVlBQdzhPd05HTFdfNldVV2pWanF0QU5NdnVmVHg1aktqVTFWeW5jQkZVQmpj?oc=5",
@@ -100,6 +114,13 @@
    "theme": "fisc"
   },
   {
+   "title": "Concours de Recrutement Bank Al Maghrib 2026 (2 Postes à Rabat)",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ0pYMzJ5X0lqRnJVUjljbG8taGdsVGxaUXFrMklHQm1idWdZVUlheGFEcjdPVjRoYWxNMkJRVVh1RnZmZ3EzLXRDUWJmUUpSNjNwZW1lWlpRVmh1MHZnWWNCZWp2dmdxUEdMVW0tV2lBUnJSZEVvQlZoeTR3b29nbm4zSGlsRExQcEVnSkUzcUZzcUYxbU82eFh4TzlOODM0M1E?oc=5",
+   "source": "Dreamjob.ma",
+   "ts": 1796055748,
+   "theme": "alt"
+  },
+  {
    "title": "A Bruxelles, la réforme du chômage n’a pas eu l’effet escompté",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbFdmZGpWUUhleU5WUk5jMFYtc2N5STJFWVhWMG1BZ2tDbFhLQXdFd2RaRmtxbmplbVdqOFdIUzFMcFBBLUlZeU10TVpVMTlsTTh3bno4YWxibkQ3Y2I5dkJVdWZyZ2hsejNQQmgzRHFuNnJuSFdKenBDRjk1bXE1SjdnVmlsVTZRUEJ5S21QMlRFbjQ0RW02aEE3WFEycDNjbWlxQ1VGaUw?oc=5",
    "source": "Le Soir",
@@ -112,6 +133,13 @@
    "source": "https://malijet.com/",
    "ts": 1796052119,
    "theme": "compta"
+  },
+  {
+   "title": "Le groupe morbihannais Aserti nomme Aymeric Wallaert directeur du développement et de la croissance externe",
+   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOZE5GandtTFBwcm9fWEQxUGRMOEpiS2dOSzNaa2c1MUZlSVVTd2tTWDhRRlZBb2wtUlVQcFhjOTRhWW1BendqenJoOWUzV2pZU0o5QUV4RE9zbHRPbWZYM29sSzZmZkpwMW9ZU3VEVGJGSmZKblNUaFVFU3RjRTlVa2tMbTVSbEJwZ3htQmRsOFRXNllXZXVZbndpR280YTRZeE5qM214TzFxa1dnZWlPTlN2dFJxOHFWc285UG1tVlBjWlJPTzZGMWFUMDNVWm9zUElLMGszSWtUbUpHcmVJdWQ5TTF0R2ZTQnhnMlB4N0MtVGpraTB4RklaYjNQY3lZMGxGRmV5VmNyWEJ4S0t0eGY1Nk5TVTRLb1pvMUdnS3Y3RlZQYnAwSzl5Umxlb0FvUTRTejlsNHJvYkU?oc=5",
+   "source": "Ouest-France",
+   "ts": 1796045907,
+   "theme": "fisc"
   },
   {
    "title": "IA en cabinet : où se loge désormais la valeur de l'expert-comptable ?",
@@ -556,7 +584,7 @@
   },
   {
    "title": "Après 18 ans dans la gestion de la paie, Jessy Manivel crée à Maizières sa propre entreprise pour travailler autrement",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcjdyWE81d0VBNDJxc3FWTkZUeGpQWnlpZlF6NTRHUnhEbldSbzdRVnQ0Y0I1ZmxLWnRDb0RhTlR6WnplT0xHNHFScGw4SEZDZ25ULXhFbGU1QnVzQjVQLUJwcUYwVndQMk81WnFYb05EMU51dC1UYk9PQXphWjFWSFk2YUlZRzdxemJyQ3ROR2xMR0NWSXVfUW9WSVp0bUlCdVBzTF92Tmo4ZG5kMkNsRnZacFRwSWtqdjZsV010cEM0T3hIR2VnWFRjcVJXd2s5WU10ZnhTal9JQXZvSDkycTVSelBTMDJiblBkUWk2Yjl1cHdMcml2MEx3T2hnZW1KMVUzcA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOTkVVQk9CTUZfNHotVUo0VTdWRzBMYzdReHlna2lNa1BWdnVBUnM2V2pNa01EY3hhWllIVkdIWUx1eFBfNUJZazdhWG5GR2s3V0hUek0wdmhYaWVjaGNNc2l4WC1yV1V1Ui1OMXR6Q0V1eE43Szl6QW92eF81UzNKekJqRGtqLWVoTjI5VEd1dXg4VmwxOVo2Sjhac2JCY0VIR0tDdms0QTJKclhETkhiY01FTERORWJMUTJCOEtydWU0bE5vWWRId1k5M281WGhfbnVVR1Vzc0NqTVZZakFNMkNoZFRCNTZpTzg4cWpCQUhROHAyWU1MUmlZZExKTEJHMzJQSzVMM29lSnRJTDVMRWx3LWN3dUg5bmVHTA?oc=5",
    "source": "maville.com",
    "ts": 1795769400,
    "theme": "alt"
@@ -1085,34 +1113,6 @@
    "source": "RTL",
    "ts": 1795626232,
    "theme": "alt"
-  },
-  {
-   "title": "Aides à l’apprentissage : la Cour des comptes pointe des fraudes et abus importants",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZy16a19NZkkweE5sS1pQdFRJbnNfcTNoWk5XQ1Z0X3hIVHNNdExscDlzUVRKQlBtOG5OaU1WcG5NaU5GTVBsX29KRnFRLU0ycnYwX01rOHFwbm1NYURjZnZJZndFVjFMQmZDMjVNMXlfWGkteHhtaDFVSVRUbjRBU296dE1mSjRDSm9fNUwxYXo0eGtTd01UcmU1aVJfeXhCYS1fTVM4N01WM255cWRFZzAzOF9XcVlLLWZSX3RXeTBLbThXVDNsMjV3?oc=5",
-   "source": "L'Etudiant",
-   "ts": 1795626000,
-   "theme": "alt"
-  },
-  {
-   "title": "Facture électronique : un rodage freiné par l’interopérabilité des systèmes IT",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONFlfYzRHeENfSzhVM2F5Z0FPRFVLbEVkQ0lJWllsUlIzYVptaWljZEZQdmRXN2NrdzRic2o5MTVRYTJmUW9ia1BFQ0tac3RrRHdjdzdyMTNvWXR1RVNyZno1Q29KbEIyU1VDMDFSMHIyRlhyOENCM1Mxdkp0RzBwdjF3bmxBbVpEeGNWTHNKSm1SSXRkME52aEhuMmIzbjFLbk5WWm5sSzh4NkVCZ1FEeTZKdlNUSHFmY3hZ?oc=5",
-   "source": "Le Mag IT",
-   "ts": 1795625546,
-   "theme": "fact"
-  },
-  {
-   "title": "Projet de budget 2027 : ultime vote à l’Assemblée, date limite pour les ordonnances ou la loi spéciale… Quelles sont les échéances à venir",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNb3VKVzRzSGhfTXZpRm1QMm5CYm5mWjF5akpvWjhsdUtYV3lBdGdlUnJZQnJ6c1A1Z25ySG9RY3N6cUo4NDltYXdPRDNpYmJwaDJObzNlQWk5Z0RzVThjSXRjbkVpZ09pR1FucWZXcllrTXEwT0hVVnFIZzdtdHd6UUE3LXZYTTZNU2Y4LXNWcWJ4VlRldVBoQUhrVkxFaDJVT0xSVXg1Y2FFX1RaWlFKdmhXVVh0M0FWRjJkRTNNa0VSVm9VMl9aWWpaM0FyYXNKWFJGZlBLSDNYOEU3eFNZcWx4UEtzN3F5Y2N6cWJxTlJLbFR3MVRZM1Rsa3AwZTRYbGZSY3Vzck1OQko4?oc=5",
-   "source": "Le Télégramme",
-   "ts": 1795622403,
-   "theme": "fisc"
-  },
-  {
-   "title": "Gersycoop et deux cabinets d’expertise comptable proposent aux agriculteurs d’apprendre à maîtriser leurs coûts de revient et leurs marges",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNWdrWTVJN1JBYjRWWjZYejQtR0VuWUhxVklPeVFDQVQ2ZHdHVXdZSWcxeVNHV2lBMHd0SklNMHNlV0RDVWlObjVyNjJvVGtPM09fc29neTJ1eW8wRkl5dkdrOVlINlhZN0QzMkcwb1hhbDFTenMwc3A3U2ZIdzJyTC1sdHc3WVc3OXdQalBaR1ExNWtFTWZGWkh2S2h4ZVVWb3VkOWNtMnphRzAxVVByNjFTT01rajhBa1FkbWtBbEZnSnF2OFlaRmU0d0V3VU5OMWRZQzRMM0NsLXQwTUhLXy1CNzdrbV9lRkh5WmpiOHBna2tyUk1ycUdrQlhZV2NUWTJpTlNBdVQzRHRrVTNGRk5TQQ?oc=5",
-   "source": "ladepeche.fr",
-   "ts": 1795621740,
-   "theme": "compta"
   }
  ]
 }
