@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T06:30:54+00:00",
- "last_success": "2026-11-30T06:30:54+00:00",
+ "updated": "2026-11-30T08:56:30+00:00",
+ "last_success": "2026-11-30T08:56:30+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
    "ok": true,
-   "count": 46
+   "count": 100
   },
   {
    "query": "e-reporting facture plateforme agréée",
@@ -15,27 +15,27 @@
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 90
+   "count": 34
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 48
+   "count": 47
   },
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 33
+   "count": 83
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "query": "DSN employeurs paie",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "query": "plan comptable général ANC",
@@ -45,25 +45,46 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 35
+   "count": 51
   },
   {
    "query": "aide embauche apprenti",
    "ok": true,
-   "count": 35
+   "count": 22
   },
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 31
+   "count": 29
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 32
+   "count": 33
   }
  ],
  "items": [
+  {
+   "title": "Provisions pour créances douteuses sur filiales : la situation financière dégradée suffit...même sans procédure collective",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeTRsb3l5eDRBSWhqUkpheTRKWExiYVpaRTluOWhOdWVvaktwdUZvamttNE5CdlNHSDBPS0xoTVVoVFRaT05uSlRIWjRHY005TWUzdzhHNGphNDBBZUtLOGZfaXpFZVBvQ1VuNGU3WFJFeWdrTkpCTWwwcmt5Y2VlUGxVZmJYTUlCSHdUSkdOR2lCOFV6aFMtWkxLYUhZNVF5V21hVTlTdw?oc=5",
+   "source": "Fiscalonline",
+   "ts": 1796025600,
+   "theme": "fisc"
+  },
+  {
+   "title": "Suisse : l’UDC Genève réagit aux résultats des votations du 29 novembre 2026",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVkFKazVHU0ItSFJ0RzFZOEc4TFlJMGprbXJqaHYtSmVlTVdvVzdqUEtrSlJkNm5EUTJ4VHJoc2RGbTlvR2hzQTlmNVljYkJXOXBlMS1sb1V6ZVpZOEk1bHg2b2tDYzBTZ0VYX0NVSU1pVXpRaEpfMXVqcm9oZkVZbjRSZHNLLWNQTGFGX1hRbzFjQmZMZTRtSC14clNKaHppZjZIdkpDOFprUHJTQm9kMjU3TUpXRng4ZmJiNVMtQQ?oc=5",
+   "source": "La Radio Plus",
+   "ts": 1796020200,
+   "theme": "fisc"
+  },
+  {
+   "title": "EDITO | PLF 2027 : la Tunisie face à l’équation de son modèle économique",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdjBUSUZNUEVBZFlnOVdrTGd2RW9fQlZHWXlqdVNUWXNINm5FdjdBVG5mUmFSMGlyZlFVWk8tMGloZkRnTFAtZzEtUjRJaVRGZFI2NlQ0MTd2Vlk2Q0NmcVo1Q2F3OVJ0Z2tlWExRc3hxNVR2RmQtWGVNdW9ESjlrMUdIaXdNdmFvYWk2NENsVUk4ZU1SazR2MkExU0VTMlI2U0ZtZmhSZDYzZV9EeHBDNnduaUcxVjdKNEV3?oc=5",
+   "source": "Webmanagercenter",
+   "ts": 1796020108,
+   "theme": "fisc"
+  },
   {
    "title": "La synchronisation des incitations fiscales donnera un coup de pouce aux petites et moyennes entreprises.",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUng5SlptandpLWp1TDdHX3dUYXJHQjlwOXZScWFkSmkxVVpNdzVnVmtFTXpwSXJfTlRpSGZtUjNQZUV1UXlHaEcxcUR5U3lFX0hIVW5LbTMzS3lhd3pKeU8zdGJNSVgwZk9taFhJX01ISVJYLVhlWWp4TUs5MUxWbjZEaUV3aXlCLXJVT01wT1I4X00?oc=5",
@@ -290,7 +311,7 @@
   },
   {
    "title": "Marine Le Pen va-t-elle réussir à mettre les patrons dans sa poche ?",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeTFPN0tSQTlEWV9Dc0FpNmNfcXpRUXpIR05mMjZIOUtpMmU1Qlh0b2ZjVVFZX1V4cUw2aXRmZ1JiSWowS1pfelFNRGxadzlMSGJ6M1p3VWVoN3ZpM3pGS2RiY3ZhMW9VWlFDN0FHTXI5N2JmdWtFcmg4RFVSZDl0LUxiNkFQNHRYcjJBdlotV29hbFFRMEJfYlJkeFBHSlhNSloyMXk5QWZCTHhQMWF3S2lrMWo0X2RndldVSDZpeEFES0ZxVTRGQXlPZXEwVUQzblpNc19acWxiNnlCRkRMclNR0gHiAUFVX3lxTFB5MU83S1JBOURZX0NzQWk2Y19xelFRekhHTmYyNkg5S2kyZTVCWHRvZmNVUVlfVXhxTDZpdGZnUmJJajBLWl96UU1EbFp3OUxIYnozWndVZWg3dmkzekZLZGJjdmExb1VaUUM3QUdNcjk3YmZ1a0VyaDhEVVJkOXQtTGI2QVA0dFhyMkF2Wi1Xb2FsUVEwQl9iUmR4UEdKWE1KWjIxeTlBZkJMeFAxYXdLaWsxajRfZGd2V1VINml4QURLRnFVNEZBeU9lcTBVRDNuWk1zX1pxbGI2eUJGRExyU1E?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU21WTTRveWF0MDE3UGFKeVVrVFhiTl9xWldrOU1xMDlXQzFBblphSlBMbGk1WkhBWlBMeE1ibkhrS3FXLW5jR1NtbFdTbUdZY1IzNmNMYmlKaU1YSUdGYzdUbGtYcEtoU1RxNlFZbndYSFFucEs1QTFicU4xZklkSV9QVWRoV3NlZG1IMVJlZkh1b0lQMS1rSW1lVm9VX3ZiU0NyQi1WYlg4WnFzampJNW5OUzNvYjJZaEpxR3Q1bHBydTZ4MnRzd2FOLWtNTmFUdW04bW9HNFgtWWt40gHiAUFVX3lxTFB5MU83S1JBOURZX0NzQWk2Y19xelFRekhHTmYyNkg5S2kyZTVCWHRvZmNVUVlfVXhxTDZpdGZnUmJJajBLWl96UU1EbFp3OUxIYnozWndVZWg3dmkzekZLZGJjdmExb1VaUUM3QUdNcjk3YmZ1a0VyaDhEVVJkOXQtTGI2QVA0dFhyMkF2Wi1Xb2FsUVEwQl9iUmR4UEdKWE1KWjIxeTlBZkJMeFAxYXdLaWsxajRfZGd2V1VINml4QURLRnFVNEZBeU9lcTBVRDNuWk1zX1pxbGI2eUJGRExyU1E?oc=5",
    "source": "Boursorama",
    "ts": 1795784700,
    "theme": "fisc"
@@ -388,7 +409,7 @@
   },
   {
    "title": "Après 18 ans dans la gestion de la paie, Jessy Manivel crée à Maizières sa propre entreprise pour travailler autrement",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOTkVVQk9CTUZfNHotVUo0VTdWRzBMYzdReHlna2lNa1BWdnVBUnM2V2pNa01EY3hhWllIVkdIWUx1eFBfNUJZazdhWG5GR2s3V0hUek0wdmhYaWVjaGNNc2l4WC1yV1V1Ui1OMXR6Q0V1eE43Szl6QW92eF81UzNKekJqRGtqLWVoTjI5VEd1dXg4VmwxOVo2Sjhac2JCY0VIR0tDdms0QTJKclhETkhiY01FTERORWJMUTJCOEtydWU0bE5vWWRId1k5M281WGhfbnVVR1Vzc0NqTVZZakFNMkNoZFRCNTZpTzg4cWpCQUhROHAyWU1MUmlZZExKTEJHMzJQSzVMM29lSnRJTDVMRWx3LWN3dUg5bmVHTA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcjdyWE81d0VBNDJxc3FWTkZUeGpQWnlpZlF6NTRHUnhEbldSbzdRVnQ0Y0I1ZmxLWnRDb0RhTlR6WnplT0xHNHFScGw4SEZDZ25ULXhFbGU1QnVzQjVQLUJwcUYwVndQMk81WnFYb05EMU51dC1UYk9PQXphWjFWSFk2YUlZRzdxemJyQ3ROR2xMR0NWSXVfUW9WSVp0bUlCdVBzTF92Tmo4ZG5kMkNsRnZacFRwSWtqdjZsV010cEM0T3hIR2VnWFRjcVJXd2s5WU10ZnhTal9JQXZvSDkycTVSelBTMDJiblBkUWk2Yjl1cHdMcml2MEx3T2hnZW1KMVUzcA?oc=5",
    "source": "maville.com",
    "ts": 1795769400,
    "theme": "alt"
@@ -427,6 +448,13 @@
    "source": "Ouest-France",
    "ts": 1795757432,
    "theme": "compta"
+  },
+  {
+   "title": "Le rennais Digital4better veut lever 7 M€ pour internationaliser Fruggr sa solution de gouvernance IA",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPb0Q3Q3BsN0QySzJNMDR2XzdkWW5QZzFuWFF4ZHdqY0dhWHJTYms3c1dHUExkTk5JX0dFQzgyQ2RZNTNZR01Ud2NrT0J0bm9YRG1qWW16aW8xbmprRmVIdWd4d3haYXIwLTVNWUVvdWdOTTdsSGxMUGI2RFhucXJSWVdTRWFOSHJuZ25HeTZuYUlMMHZtbTRpdXUzbF9STFVzNWJZeWswWHRMaTUtQVAteXN3cEpkZVBUQ2dkZWlMTUw3RWNCSlpsWFZvS1paU3dMMXZZSzRVeDdyc2lYNVVmZjRkNGlreGt0WDlyOWM0eDNNNGQwSk1RRldvbmxkODllVGpHU1VQLUEzZ2UxbnN0ZXhDSGJJc1k?oc=5",
+   "source": "Ouest-France",
+   "ts": 1795757423,
+   "theme": "fisc"
   },
   {
    "title": "Budget 2027 : le Sénat maintient la surtaxe sur les grandes entreprises, à 5 milliards d’euros",
@@ -1059,18 +1087,18 @@
    "theme": "alt"
   },
   {
-   "title": "Rémunération des cadres 2026 : la médiane recule à 54 000€",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXWVJBRlk3Z1FYRDZyLUVoRWpXdXZxdzItazFwSHdrZ1Z5MGE5bDdoQVN1cTBqdk9UZnpUcndVbFdUa2tBd2E5d080X2t1VnNEaHFvQ3dyWFctb3FLemcxd2RCTTFrWWFhcTJUNg?oc=5",
-   "source": "Compta Online",
-   "ts": 1795593600,
-   "theme": "alt"
-  },
-  {
    "title": "Séance publique du 25 novembre 2026 (soir)",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2ZteHNHbkRLbXRuRFA1R1ZlNlR6RnNDcHA2S2phSWdLV2tmVWZHWGdJVDViNTlwSjUtNG1qYy1QN3BVY2lnb3VvRlNOT21yWjliUEI3bWpMY3kzSk82MlJpVmgwdDBENER2c29lbF9Wd0Z2TmRpeG11eDdaMDYyU1VFaThtU2J0R004eGxZOWRrYjllT3hF?oc=5",
    "source": "Contexte",
    "ts": 1795593600,
    "theme": "fisc"
+  },
+  {
+   "title": "Rémunération des cadres 2026 : la médiane recule à 54 000€",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXWVJBRlk3Z1FYRDZyLUVoRWpXdXZxdzItazFwSHdrZ1Z5MGE5bDdoQVN1cTBqdk9UZnpUcndVbFdUa2tBd2E5d080X2t1VnNEaHFvQ3dyWFctb3FLemcxd2RCTTFrWWFhcTJUNg?oc=5",
+   "source": "Compta Online",
+   "ts": 1795593600,
+   "theme": "alt"
   },
   {
    "title": "Étude Cegid, Silae et Shine : les dirigeants saluent leur expert-comptable mais sont divisés sur l'IA",
@@ -1085,34 +1113,6 @@
    "source": "Compta Online",
    "ts": 1795593142,
    "theme": "compta"
-  },
-  {
-   "title": "Contrats fictifs, surfacturation… : jusqu’à 3 milliards d’euros d’abus et de fraudes dans l’apprentissage épinglés par la Cour des comptes",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNS0wzSkgwRDE3V2dRQmVmYW9IM2U4ZXRxNXRwWnZDdGk4UXl0NjJIV3QzcTFEQ2w5T0ZzLUJWSlhEYmM2Vzk0QW1BYTNwakh6RWlZZTlsa05CUjlJLVNKWVl0OVZnWFkzRGVCSTI5dUJIcXIyU0djWEpfcklmTHNhT19uRWsyQ21zZ0tpLWNKMU1MUFZOblZ4UnB0NzM1d2hwVlRHS3hsLUlCYWU3YWNrdE1ySHEtX28wUXpLVzlLSmZHMDdVN3lndnJHdENuTEpQeC1KT3pGWFc0emJfUEh0UVFlSC1Wa09IRDBtR2NkNXVKRHlRdVd6ZU5KanBCc013VV9kQ1dZTFA?oc=5",
-   "source": "Nice-Matin",
-   "ts": 1795592828,
-   "theme": "alt"
-  },
-  {
-   "title": "Faux apprentis, entreprises fictives, aides versées après la rupture du contrat... Les gabegies à 3 milliards d'euros des aides à l'apprentissage (sur 16 milliards dépensés)",
-   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPSkJOMTRLWi1yNktPUEhvb2NXeWcyTzJKRUx6Vkt4cHAzeEIzMDdreF9jZkJqUGgxVmtabWZYNDhzVldqa29TQlM5bk83RzFmVXIxb0NxR3pEQXZzTkk0ekpzOFJhc0h5WTVsaWF1bm96Y3VEaUIwc0ZUNEItSHdpVjNPN0x6d3RZUFROZlUyMXotUXhUcUxUU1VTSFJFb0lpQ2ZUQlhCR0ZlbGZ2Nm1LUnNLcHpRcjJETW1oQUZJWWYyQk8zTGo1RjBmWDNMOGlRSVBPMEJRVlFENXQ1eHcwd2NmMVVIbGRwNXlMQ3VaT0hJYVFodDZuTXFWNXkzZVhvWDREcmZrX1ZFWTdvcjVBbUFBODVmOU05aDNTU1ZtM0tpekc1M3FMeUtTNXJ3M0xNdDJGWWFKWmw0TDEwUk1SaEFZUVdzQ0laUXdEYTdYcjhXc0ZiX1dBei1FUHRfSWNCM0pRMVFwWm05cDBXYmc?oc=5",
-   "source": "BFM",
-   "ts": 1795591792,
-   "theme": "alt"
-  },
-  {
-   "title": "Apprentissage : le soutien des pouvoirs publics a généré « 1,5 milliard d’euros » de fraudes et « jusqu’à 3 milliards d’euros en incluant les abus », estime la Cour des comptes",
-   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPeTRmbVBwZGlteHB0Vi1VX29kb1JzSTR6TlgwcDFsQzFiSU1HdGN4THVsMFV1djd3VWRqQk9oVHN5QzZGd1RXZlJQQ1ctOXdYNWVLYlRlczVqQ0VkNU1qcng0Y0RXVS14a3RYVWZmaVhSTjJBdWRfTlJScGR5eThhSDR6ZXNpZHBiaEJoX3dTdXBEeFdrMF9KMEhDdlZ3VTlpbjFmbVE3djlyaFpjZFZOQXNYbllFaVgtYkJiM2VvYWFPM1ZSbUxxREVpbFducHhycWdnSFM2bC1VdGtBRDVaNlBZaFJCUHRKU1gxeE8tZXp3NXl2R01sVVM2dGo5VENOcjdReDRYOGQydFYta25yNy02YXdyRjU2OUtvR0VMdm9FWDNyU1QyWkNUOE01UnRxd3FvV1dxX2x4NzdPSGc?oc=5",
-   "source": "Sud Ouest",
-   "ts": 1795589599,
-   "theme": "alt"
-  },
-  {
-   "title": "Jusqu’à 3 milliards d’euros : le montant exorbitant de la fraude et des abus aux aides à l’apprentissage",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdlhhc3h2VTFjSnhGVjBJMmVCNEhXSjJQUHAwNjFoemJ0NkNtVHhkci05LW1nb1BDM1RibGVWQkowTUdDRWd5aFJPRVFXUTk0YlZzVkdCbG9zOXIyc2tfaXEzMmVUckhQYWFXZmFheXNTQnNOaEFQbEhnU1FnNDd3c0RJY0FfTWxPUWxtU3NhRWppbGE3SC1wdXdobkoxSEtBMElIeTVZSWNzaUNZcTdvQVhVMTB5ZURlYW1Vd2lHOEYtOG5vTTVTd1JQR1lDdDA1QlZRc2hoUW4ybU44MXhWZkw3dw?oc=5",
-   "source": "Le Figaro",
-   "ts": 1795589496,
-   "theme": "alt"
   }
  ]
 }
