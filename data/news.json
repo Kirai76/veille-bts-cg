@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T16:17:38+00:00",
- "last_success": "2026-11-30T16:17:38+00:00",
+ "updated": "2026-11-30T18:15:28+00:00",
+ "last_success": "2026-11-30T18:15:28+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
@@ -20,17 +20,17 @@
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 48
+   "count": 49
   },
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 83
+   "count": 33
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "query": "DSN employeurs paie",
@@ -50,20 +50,34 @@
   {
    "query": "aide embauche apprenti",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 37
+   "count": 39
   }
  ],
  "items": [
+  {
+   "title": "La Fédération nationale des directeurs de centres de formation d'apprentis veut préserver la confiance dans l'écosystème",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBSNHBrMUJ4SGw0ZWxRbjMyRnBCeUNiTTRUVlJqUnBmT0pMbW5pNGRxaWFQZWZabDE1aHBRSW1pclJwS2VyM1E5OUtaYmRsUQ?oc=5",
+   "source": "AEF info",
+   "ts": 1796060359,
+   "theme": "alt"
+  },
+  {
+   "title": "Contrats S06-S10 : les banques et les syndicats des énergies renouvelables alertent le Premier ministre",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVlFFMk14OWQyaWZUZkpTRlRrTmh1cHZYdHFTRk8zbmhWREx0Q3pUY0JxR2Z0Vk5mazdiRkhneS1sbG9SRWtRcS1ybHZZNFhQN0haYmhieGNJSWRsODJmVW5RR20tZHRfdnNNNDFVdW05SlEzRGJOQ2FSQzlXWXhrYmhLbm9QWkF2eTU5cjZmRjQ5d1BkYWFPRndHNmtxX05jY1Vhb0J2cUZnQVdLSnNHajE5ZnVOVUJXMWVhR1hIdTdWUGNlYmIwQ1Rn?oc=5",
+   "source": "Tecsol Quotidien",
+   "ts": 1796055893,
+   "theme": "fisc"
+  },
   {
    "title": "A Bruxelles, la réforme du chômage n’a pas eu l’effet escompté",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbFdmZGpWUUhleU5WUk5jMFYtc2N5STJFWVhWMG1BZ2tDbFhLQXdFd2RaRmtxbmplbVdqOFdIUzFMcFBBLUlZeU10TVpVMTlsTTh3bno4YWxibkQ3Y2I5dkJVdWZyZ2hsejNQQmgzRHFuNnJuSFdKenBDRjk1bXE1SjdnVmlsVTZRUEJ5S21QMlRFbjQ0RW02aEE3WFEycDNjbWlxQ1VGaUw?oc=5",
@@ -111,6 +125,13 @@
    "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQLW1TWWxld1VyWG1zeVRSMllNM0dHelVnZkJjSjVNcFlTeXd6bl9DSkRSTF84UjltN3FrQndkWEJwNF83YlpNRnRuUFhUQjN3eE9MQXVwREpoUThYMkpxdE9DNFJPaHFwQWtpSTVwdlRyU2F0UWVsZ04yUm8wN1VnN1JXb1A3cGZYMWZDdEljWGNDZGNxOTFWdlhfZDZqUkhyNUhiUEc4N2JDdllSQVpNTkx0cm9SZTV2VmZBUGs3RlVKOUxkcmNqMGxmZTlVbU9Ea0g2YUZoNWszenhjR1ZQWmU1Rm1nYVZGWE9GSUdrS0U0eEVtb2dTTTRpRktzUl9JZ0dnRHEzaUtSUURTbkp6TC1RQkcxc3dnUllFbWhFN2JEMUxCNURmaV92ZzJHUUk0YXBxTGVtcmhJNm95dFBLWFhQMktwTTVSRFIwVFFYZ0VCWGVOYjh5dXExRGhPVF96T3E5V0x6bFRVU0tnbHc?oc=5",
    "source": "L'Argus de l'assurance",
    "ts": 1796033344,
+   "theme": "fisc"
+  },
+  {
+   "title": "IFI, SCI, loyers : comment l'expert-comptable peut-il apprécier la cohérence des valeurs immobilières ?",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaE5RWTNyU2xRZkltemhJb01wcm9fczBFRF91SGdOSWF4Qk93c0tVUjBtc0ozQlpDUlpuMTJxdW1semJXTUYyUDRNd0I1V1ExZkd1blZCY1Etc3VCLVJjaXQ2TXdPS1BHWko5TWVUYThqX2k5Ym1oZXplWHd0WnByQXZjZVFxTHNrSVFr?oc=5",
+   "source": "Compta Online",
+   "ts": 1796030692,
    "theme": "fisc"
   },
   {
@@ -420,6 +441,13 @@
    "source": "Académie d'Aix-Marseille",
    "ts": 1795782051,
    "theme": "alt"
+  },
+  {
+   "title": "La facturation électronique en France : guide complet pour la conformité",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kTW1jcldRNTByUndDM1VMOEdMWW1FeUNMSHZ0S19qS3FMZWY2QWIxdXVnaFllUnVfcXZ6OExZeHFUb2FqdWhqNXdQNXpFZ0RGM0hCT0cxWGhUWnhPcS0wSGdLLTJzM0RQUHVuaHVOT0U1Q2s?oc=5",
+   "source": "Namirial Corporate",
+   "ts": 1795781860,
+   "theme": "fact"
   },
   {
    "title": "Cameroun : le gouvernement prévoit un budget de 9 762 milliards FCFA en 2027, en hausse de 10,7 %",
@@ -1084,34 +1112,6 @@
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOYW5WV3NuZzVqV09ZdnI0R2tKdGpiYVE2emF1ZkxiN0dCS2Q5OFVFQkNWUUpPOVRpWnlPQ3JWUzdudzREWWd5Nm1sa1N3eElGUmJ4QkZpeXNZbmZUVF9DT2xhWHptQnFDX0l1UWlZSG51SDZ2SEluU2ZuT1l5ZUtUSzBUejFTdC14ZV9PQTg0RGVOM3Y0WlZEZVRkcjc2WlpSdDdBZXRMbWRkRXdCVjd1bjlrSjJ4V3JZNFZFVUF4NUJjQktDdnA1MFZfMUR5eVVLSUU3NHZEQ2x4Q2NEdE9MZjVPNjRlbWNQWm5SU2FkTEhfOGk2Q1Y4ZnBR?oc=5",
    "source": "Le Monde.fr",
    "ts": 1795608337,
-   "theme": "alt"
-  },
-  {
-   "title": "3 milliards d’euros détournés : la Cour des comptes épingle le manque de contrôle des fraudes liées aux contrats d’apprentissage",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQSjl2d1dmMU01elAxeHFtbGdyMWoxYVZpSk1pSGVpLU1wRDRwUnAyWVZLRWtFSWIyR21GaThRTUIxQzdHQ3FXaDRqNW9SbGlhUTZJV3V0bUpCdUlGYmNYQjUwbWVPemFmaXY1QUw4dkJqUzltcEtneTJZdHZOSktjWW9jN1h2Sll0ZUJiTkNfUmM3dTZJT1VXdlJ4UWV1aThmellZTk1MU3lCdk5tQW4zcG9tNGtSTG1CeXpsYkZzc1JfazEwUGlWQkt3S3RLSTFhYU1FNlNrbjVZMnBHRjB3dEhZMXlWRDJrMFdMVWE5cGNyMWlOYzVDMnRNVXI0VWtlUVZ3UFVWYjMzQnlzVXZ1bw?oc=5",
-   "source": "L'Humanité",
-   "ts": 1795608000,
-   "theme": "alt"
-  },
-  {
-   "title": "Pacte Dutreil : attention, certaines activités de votre société peuvent faire perdre l'exonération de 75",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYTRxNHBzZjhoLXBtN3I5NlgwS2o3TV9hbm83VXRHUUtPSGxHVEp1T1lOejNJaEdTRi1pS0Y1MVNaVnhGU1RpN19MWVFIQm1LTkk2LTdIMHhvOWE0aVdJaXhTYVh0REVLVUVtbGNlY3RBd0EzLU1qM2hhWDhpUzlwUTBLUDNmQQ?oc=5",
-   "source": "Gérant de SARL",
-   "ts": 1795605886,
-   "theme": "fisc"
-  },
-  {
-   "title": "Le projet de loi de finances 2027 adopté en Commission",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1uSUNjclZ6ZlpqQXNGOWwtSXFDdmhGaVM5MTlSYndDUDBfcE9iSF9LTHBwTU14SjRrYzhYSFctYkZUc2ZRRVo1VkJR?oc=5",
-   "source": "La Presse de Tunisie",
-   "ts": 1795603320,
-   "theme": "fisc"
-  },
-  {
-   "title": "La Cour des comptes épingle fraudes et abus dans l'essor non contrôlé de l'apprentissage",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPVFdHSXpCZzE1ekVJYlNrTHdES3hMS2dqclp2R0tIMXVheUFock5VOUFsa2lCR0ZYSkdQYWRzM1N4eG1VMElaUVdfdjFRbi1xWU5kN1VZM0JrN1JUajUwLWt0bUVKaVFPbVZjRUZIZVlsbzIxcDRmV1JzTFY0VDFjVklUanQtS0ZaeXhOMng1S19tUjZuS3lOMzJiRXk0RjdPRm1QZUJ0Zm80VWs0ODBkNUwzYU5wLU5CNUdEQjNkdHByNDhScXQ3WGhHeFJ5ZmpuZ0RvSlN0TFFtenJJekREM0xtTWVFVUtCNnFsSGd3bjRCelhINXAwV2RuTm9sMk9HQUZoQkx0LVRSVDYtTm5Dc1VR0gGSAkFVX3lxTE9UV0dJekJnMTV6RUliU2tMd0RLeExLZ2pyWnZHS0gxdWF5QWhyTlU5QWxraUJHRlhKR1BhZHMzU3h4bVUwSVpRV192MVFuLXFZTmQ3VVkzQms3UlRqNTAta3RtRUppUU9tVmNFRkhlWWxvMjFwNGZXUnNMVjRUMWNWSVRqdC1LRlp5eE4yeDVLX21SNm5LeU4zMmJFeTRGN09GbVBlQnRmbzRVazQ4MGQ1TDNhTnAtTkI1R0RCM2R0cHI0OFJxdDdYaEd4Unlmam5nRG9KU3RMUW16ckl6REQzTG1NZUVVS0I2cWxIZ3duNEJ6WEg1cDBXZG5Ob2wyT0dBRmhCTHQtVFJUNi1ObkNzVVE?oc=5",
-   "source": "Boursorama",
-   "ts": 1795602761,
    "theme": "alt"
   }
  ]
