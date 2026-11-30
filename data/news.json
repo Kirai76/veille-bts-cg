@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T08:56:30+00:00",
- "last_success": "2026-11-30T08:56:30+00:00",
+ "updated": "2026-11-30T10:36:44+00:00",
+ "last_success": "2026-11-30T10:36:44+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
@@ -15,22 +15,22 @@
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 34
+   "count": 84
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 47
+   "count": 48
   },
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 83
+   "count": 34
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "query": "DSN employeurs paie",
@@ -45,31 +45,52 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 51
+   "count": 34
   },
   {
    "query": "aide embauche apprenti",
    "ok": true,
-   "count": 22
+   "count": 35
   },
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 29
+   "count": 11
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 33
+   "count": 38
   }
  ],
  "items": [
+  {
+   "title": "Fiscalité de l’assurance vie, TSCA, surtaxe d’impôt sur les sociétés, management packages : ce que contient le projet de Budget pour 2027 adopté par les sénateurs",
+   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQLW1TWWxld1VyWG1zeVRSMllNM0dHelVnZkJjSjVNcFlTeXd6bl9DSkRSTF84UjltN3FrQndkWEJwNF83YlpNRnRuUFhUQjN3eE9MQXVwREpoUThYMkpxdE9DNFJPaHFwQWtpSTVwdlRyU2F0UWVsZ04yUm8wN1VnN1JXb1A3cGZYMWZDdEljWGNDZGNxOTFWdlhfZDZqUkhyNUhiUEc4N2JDdllSQVpNTkx0cm9SZTV2VmZBUGs3RlVKOUxkcmNqMGxmZTlVbU9Ea0g2YUZoNWszenhjR1ZQWmU1Rm1nYVZGWE9GSUdrS0U0eEVtb2dTTTRpRktzUl9JZ0dnRHEzaUtSUURTbkp6TC1RQkcxc3dnUllFbWhFN2JEMUxCNURmaV92ZzJHUUk0YXBxTGVtcmhJNm95dFBLWFhQMktwTTVSRFIwVFFYZ0VCWGVOYjh5dXExRGhPVF96T3E5V0x6bFRVU0tnbHc?oc=5",
+   "source": "L'Argus de l'assurance",
+   "ts": 1796033344,
+   "theme": "fisc"
+  },
+  {
+   "title": "Macronie ou populisme, pourquoi choyer les petites entreprises oublie le vrai marché de l'emploi",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWGVFbUNMUUk2d0hua0ptTGJpRFNyQVBGR1hIVXpEQklGN3M5bERpNTJkdmM1ekZYR3hoeDBIendiMnhad0s0Y1M3UnQzSXltYnNQdWZOaHhqbmxoMzdZVVhsc3ZjYjlxTVRFd29Zak54NGx4aVZRNVpUdmlUQnhtcHlBcXNPdzh2eHhkNkJ1amMyOUIwbDlCNzJGUmdDWXg1ZFhFeEtfdDk3WWoyMHc?oc=5",
+   "source": "Atlantico",
+   "ts": 1796026344,
+   "theme": "fisc"
+  },
   {
    "title": "Provisions pour créances douteuses sur filiales : la situation financière dégradée suffit...même sans procédure collective",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeTRsb3l5eDRBSWhqUkpheTRKWExiYVpaRTluOWhOdWVvaktwdUZvamttNE5CdlNHSDBPS0xoTVVoVFRaT05uSlRIWjRHY005TWUzdzhHNGphNDBBZUtLOGZfaXpFZVBvQ1VuNGU3WFJFeWdrTkpCTWwwcmt5Y2VlUGxVZmJYTUlCSHdUSkdOR2lCOFV6aFMtWkxLYUhZNVF5V21hVTlTdw?oc=5",
    "source": "Fiscalonline",
    "ts": 1796025600,
    "theme": "fisc"
+  },
+  {
+   "title": "Facturation électronique : 200 milliards d’euros de factures émises depuis le 1er septembre 2026",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUW5EbHhsRWk3WXN6aExWOFJ1VjcxcHZEWDdxRnR2NDVGaF9RN2ktQlJpU3pNWk11U1ViOFhvYVY1THhwb2N2Z3NCVm1KejViUVdneVZPN0UtOU02WEJ6THlyZmlrdklQOWJURS1wWnRrcmV4RDdDdWM4YVh6ME83cWFSTm14bWJsOVUtUGdGZWpMc2IwS3huU1B0RUlCVVZCdllOVk1PaDB5a1BQcDNPTlExLXpxbXd3SGhacVBtblJDNTdiNVEwa05YeDB0WGE3ZE9GOFdERHhaQ0VMLTZPdWVxdUdNb1ZvTTFHMENMaEItd9IB9wFBVV95cUxQSHlUN25ZSGliUWNES3ZFODNNS2FLR3NtUXhoTEEwVmktX1V3eEFTbjU3amlqMjJwWmZfQ09yM1FpNlVKY1F0U09NRnY4V0MyN0VXU2c0Q05IX19wQ0RvSG01UlJwMDE0UElnZjVXV2tOX1lrSjA0dFJIVnYyRzBaWnlVb0M1M1NXbGhocHNfMTVjRkJpWUs1NEUycTlnLTliSmdRbkxUa015aHAwUXBBd2ZySVlpVEw5eGlkbkpNMW1VWTNNOWdhVXRPM3d1X2xoUnNXVG5zbEV4WGNTczg2THNDYU5YYlhwZDFqY2dGdFB3b1M4YndV?oc=5",
+   "source": "Daf-Mag.fr",
+   "ts": 1796023810,
+   "theme": "fact"
   },
   {
    "title": "Suisse : l’UDC Genève réagit aux résultats des votations du 29 novembre 2026",
@@ -223,6 +244,13 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQczBBMWpYU0QwcHJwS19qZURTX1BwNkNqbDNzUFRMUjRzRWsyRTBpTjdNUDhET1BhWUxPX0toc3h6VGhtcXVpSjVlX29FWG82Y1g4Zk1tTUtQbXJ5QXNFWk01Mm1aNXBtc0N1dndxVTRrTkdQdkJVekRSTjVSQlRPdHZrTk5KaW1rRGJadVAwSFBoWU1Xdko5YVRLN0tQdkxubG9EZUtwdVo0eTdaTllXTWJxTzJ0MWIzVmRkUTBMMA?oc=5",
    "source": "JDN",
    "ts": 1795849220,
+   "theme": "fisc"
+  },
+  {
+   "title": "INTERVIEW. Gabriel Zucman sur les milliardaires : « L’extrême richesse est toujours un extrême pouvoir »",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOVdCOGZ6LUtNRGlmcFQ1S005RE5iU2hVUWVEWVl0VEw3YjFQTzk1SlBoMk5xUmFsTkd0M0pEMzVHNTZJUFYzNVEtNm9HdEhkTjgtbk5jWU8yQVVSZWRMOTJ1eG5MWXBPR3JBalNQbF8tU0dUWHAtbl9rWGJ4LXlJSlFnWHhpTUdFRUpBR0FtNldYSXF5VEN2UEJuTUR5VW5fM09reWJlYVBmNWR6VEhfNnVwYzRQMExqRnVXTHFsRlZ4UWxZa0p2X1ZLTzJmcEhaT0prOWd0WnJ1WEd3SVBsck0wNTNrRndoVENZV090TGs?oc=5",
+   "source": "Sud Ouest",
+   "ts": 1795845600,
    "theme": "fisc"
   },
   {
@@ -588,6 +616,13 @@
    "source": "webdo",
    "ts": 1795698720,
    "theme": "fisc"
+  },
+  {
+   "title": "Rémunération des cadres 2026 : la médiane recule à 54 000€",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXWVJBRlk3Z1FYRDZyLUVoRWpXdXZxdzItazFwSHdrZ1Z5MGE5bDdoQVN1cTBqdk9UZnpUcndVbFdUa2tBd2E5d080X2t1VnNEaHFvQ3dyWFctb3FLemcxd2RCTTFrWWFhcTJUNg?oc=5",
+   "source": "Compta Online",
+   "ts": 1795698258,
+   "theme": "alt"
   },
   {
    "title": "Facturation électronique : le grand saut de l'automne 2026, entre flou juridique et urgence opérationnelle",
@@ -1078,41 +1113,6 @@
    "source": "Economie Matin",
    "ts": 1795595700,
    "theme": "fisc"
-  },
-  {
-   "title": "Faux apprentis, employeurs douteux, organismes de formation fantômes… le bilan cinglant de la Cour des comptes sur l'apprentissage",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQd04yNDJjUkhLdVZUYUdQV3V6bmhlUHpGTmo3dHM5MDJBWHNKZEF0MWRiVlROMUJCV2FjMm12dllMSWlBVGhoSmJLYzdUZ1E3eUxhdGx5NW0yT1U0QW94Tjh3UlJla2FYTEltMFVuTnRuQ2lZcG0yODdpRGJIWmFhUnQzT3UwdFhkb2Fqc2xlelczNXg4TV84eGk3cEVBbGlmZmtPY3F4cDBqNDJpdTlRTjJudTVoSjhlY1Y0b0JqNU5QZXFtY3JzbG5oam1VWjdmOXE5aWIxbTNSY0E0ZFhJSEdUMGJWQUpEMXZkQjNtZFp4R1l2VlZfOTY4bXdjYThnOWctNXd1NERYU2xVR0E?oc=5",
-   "source": "Les Echos",
-   "ts": 1795593904,
-   "theme": "alt"
-  },
-  {
-   "title": "Séance publique du 25 novembre 2026 (soir)",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2ZteHNHbkRLbXRuRFA1R1ZlNlR6RnNDcHA2S2phSWdLV2tmVWZHWGdJVDViNTlwSjUtNG1qYy1QN3BVY2lnb3VvRlNOT21yWjliUEI3bWpMY3kzSk82MlJpVmgwdDBENER2c29lbF9Wd0Z2TmRpeG11eDdaMDYyU1VFaThtU2J0R004eGxZOWRrYjllT3hF?oc=5",
-   "source": "Contexte",
-   "ts": 1795593600,
-   "theme": "fisc"
-  },
-  {
-   "title": "Rémunération des cadres 2026 : la médiane recule à 54 000€",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXWVJBRlk3Z1FYRDZyLUVoRWpXdXZxdzItazFwSHdrZ1Z5MGE5bDdoQVN1cTBqdk9UZnpUcndVbFdUa2tBd2E5d080X2t1VnNEaHFvQ3dyWFctb3FLemcxd2RCTTFrWWFhcTJUNg?oc=5",
-   "source": "Compta Online",
-   "ts": 1795593600,
-   "theme": "alt"
-  },
-  {
-   "title": "Étude Cegid, Silae et Shine : les dirigeants saluent leur expert-comptable mais sont divisés sur l'IA",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNmFGSUxvb0thdkFPTklZQl8xZEpTOVhyZkVWTVpOamJmVjNDeEJGZG5RaHpVQWF1V3VUSC1mSjl1Rk1RbnZpMm5zVmkzZDVrbDRVRUhOb2JkbEFFd2NxTjNHYUFHcXFmWU9oXzZJeFlWY20ySGk5LWo0WGJIeEdrZmNxVk5kMFNmRTlB?oc=5",
-   "source": "Compta Online",
-   "ts": 1795593142,
-   "theme": "compta"
-  },
-  {
-   "title": "Expert-comptable : 96% des dirigeants satisfaits, l'IA les divise",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNmFGSUxvb0thdkFPTklZQl8xZEpTOVhyZkVWTVpOamJmVjNDeEJGZG5RaHpVQWF1V3VUSC1mSjl1Rk1RbnZpMm5zVmkzZDVrbDRVRUhOb2JkbEFFd2NxTjNHYUFHcXFmWU9oXzZJeFlWY20ySGk5LWo0WGJIeEdrZmNxVk5kMFNmRTlB?oc=5",
-   "source": "Compta Online",
-   "ts": 1795593142,
-   "theme": "compta"
   }
  ]
 }
