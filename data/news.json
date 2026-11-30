@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T18:15:28+00:00",
- "last_success": "2026-11-30T18:15:28+00:00",
+ "updated": "2026-11-30T19:26:07+00:00",
+ "last_success": "2026-11-30T19:26:07+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
    "ok": true,
-   "count": 100
+   "count": 52
   },
   {
    "query": "e-reporting facture plateforme agréée",
@@ -20,17 +20,17 @@
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 49
+   "count": 33
   },
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 33
+   "count": 83
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 10
+   "count": 36
   },
   {
    "query": "DSN employeurs paie",
@@ -45,7 +45,7 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 35
+   "count": 54
   },
   {
    "query": "aide embauche apprenti",
@@ -60,10 +60,31 @@
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 39
+   "count": 33
   }
  ],
  "items": [
+  {
+   "title": "[Fiche pratique] Le nouvel enjeu de la facturation électronique",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNElHTlJIV2xEcnl3b2FPOUNqUE01bzBabTNpUVdKUDZFb3ZhblBJd2Y2aEdEVUtzNUtiMEJramNfQkZuVTQzcjlUYU5NdzZoeEtuMEFDdXJpam1pZ2VXa3dobzZDUVBXRnVrX2VyazF1eE5vUjZtVlBQdzhPd05HTFdfNldVV2pWanF0QU5NdnVmVHg1aktqVTFWeW5jQkZVQmpj?oc=5",
+   "source": "Tendances restauration",
+   "ts": 1796066095,
+   "theme": "fact"
+  },
+  {
+   "title": "Cameroun - Loi de finances 2027 : nouvelles obligations douanières pour Amazon, Alibaba, Temu et les plateformes d’e-commerce",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMTRHcDBmZFpES21mMUVFOTNrRTV4WG9FVVVFeWJzdjc1cTRmdDlZeDhNenZoOFFYZjB0aG1xYXgzRzZRd09ieW5feTh2ZWxLNW1iYkJQUV9WdlRXajEwLXB4cFp1QUQzc3BjZ2dMSEpsNTh5UWlLbTBONEdjZlp5R2d4eE96d2xaeHJ0MTlKQnowc0VuU01ZOWFJWHZCeFVjcmhRejY3MzJNbFlNV2c0cjNQMjU0bUJfOUxiZ2VnTlNGWWJCZXdwNVZMQ2hKM2EtYWhPSXdkb2U1TG1DeEhMZ3lkQllYUmpCRmc?oc=5",
+   "source": "Digital Business Africa",
+   "ts": 1796062081,
+   "theme": "fisc"
+  },
+  {
+   "title": "Fiscalité des géants du numérique : le Cameroun maintient l’impôt de 3 % sur les revenus et introduit une option de taxation à 30 % sur les bénéfices",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQLWpKaEFRdUtPMlJxY0RfUmdXTVlyamFGYk1oZmZ6UDFSb3g2YkdiX1BoMlZsNm1ZSmxOVVdrdzZSLUZHM2R3TndyenM3b3ZNMHd5VkhVM29zYThjaEQxdk04OXREMGVrRktrdFZvUXNXSzAwcTgxSWRVeVdOUW5SanhNTVZrRS11RmVQb2dHOUdadUpaclo4YVdHSHpGNllHc21UbWJva1BQaHJWUXRyekFzTWlRblpjZUoybmdxMW9iQi1UQmxQWVpIb18tLS1FX3dnU1dHMkZyOGlnY0tOdG5QN1hZNENPWXZPRjVyUVJwX200U1lDbXk3eWxxZ05QbDllNHY5MndrUQ?oc=5",
+   "source": "Digital Business Africa",
+   "ts": 1796061540,
+   "theme": "fisc"
+  },
   {
    "title": "La Fédération nationale des directeurs de centres de formation d'apprentis veut préserver la confiance dans l'écosystème",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBSNHBrMUJ4SGw0ZWxRbjMyRnBCeUNiTTRUVlJqUnBmT0pMbW5pNGRxaWFQZWZabDE1aHBRSW1pclJwS2VyM1E5OUtaYmRsUQ?oc=5",
@@ -86,6 +107,13 @@
    "theme": "alt"
   },
   {
+   "title": "Diplôme d'expertise comptable de l'UEMOA : 141 candidats en lice à Bamako",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbXVpYlItY3J1aDdlTVVDM3dUTGRGXzZoOUdHSXpXdXlXZ1ItQ2lzYXI2c3lDVjc4TXNRclY2RFVuYkZoLVc3Y3lGM2JTQ3lqQlRhVzd0V1dBYllKaVAzX2hzQkszMXhHTjFqOWhCY2ZHNGlZMmJWU0VDYThDS012bFdkdS1Pb2w1MUdFdW5BWE00NFJ2VEhaa0R0LWpDLUgtN0ZIRkxBTExQQmtFcmZmMEw2NjFKaVk4ZVE?oc=5",
+   "source": "https://malijet.com/",
+   "ts": 1796052119,
+   "theme": "compta"
+  },
+  {
    "title": "IA en cabinet : où se loge désormais la valeur de l'expert-comptable ?",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqSWdzMVZkRU5ZMC1VSl9GcDBhWFpxdFE2TTNvd3dDTXpsbjN3OEM5b3JhWlFoa1JtRktvQW5LV1F5TldUamhiTUowMlpqUm4yeURlc0VnMWdzR0M2bWF5QURBc09INTdKVURtSUIzeC1zWld3UFE?oc=5",
    "source": "Compta Online",
@@ -98,6 +126,13 @@
    "source": "L'Auto-Journal",
    "ts": 1796045400,
    "theme": "fisc"
+  },
+  {
+   "title": "Créer ou reprendre un cabinet : ECMA publie un guide complet pour réussir son installation",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2E3X1BHQUh1OG9WX2daZFBkN21kRlN3a3FvVm03c2w2TUM4N3Qzd1Rnd0ZsT3J2M3I3TjNpNDFoU0lMMVAyd1hKdWJlbzVyNGRmZHFLTndqbW9GVlgzMmp6WVk0eXZTYUhiWU9vYm9IQWFaR1Fya3AwV0tHVG5xZ2RIVXRhMlQ4NHVz?oc=5",
+   "source": "Compta Online",
+   "ts": 1796044353,
+   "theme": "compta"
   },
   {
    "title": "Créer ou reprendre un cabinet d'expertise comptable : le guide ECMA",
@@ -527,6 +562,13 @@
    "theme": "alt"
   },
   {
+   "title": "Conjoint collaborateur déclaré avant 2022 : sans démarche avant le 31 décembre, il devient salarié par défaut",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT0hXbTgtbFlNQXZIa3Z6NHlKYU95bUZpMUZkb250YmhWUTNUbHNTUjFidncydVMzLXZqSVBwMlpGRWJ4aVdwTnF4STNNeTFDZ3BydW5IS3dHVTBVaXVYSjdka1dLX2xzUHdVOUk0dlp1QzMyaWdyclFjNTE2T2t1N1Rvbi1yRWVSZEVGTDc3WmE0WFMya3lVZA?oc=5",
+   "source": "Selectra",
+   "ts": 1795767732,
+   "theme": "soc"
+  },
+  {
    "title": "Carry-back : quelles conséquences en cas de fermeture d’un établissement stable en France",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZ09VUzFxVDFrMnlQOXdiQVExc3RESEZMc0JvdlBqbHlsS0w2VHhnTFc4blRMLTJ2VWUwV1YyTjc0NkF0bktoNzR0dDZTelY2U3VvLXBHU2xtZTZ4eFoxVnM4REgxS3BLZWhmelVpWnJGY0Q0VE1aLXRkTkgwNm9VUkFpSnR3bnBxWWhpU09MSjJXYldydFEwWXExeGdFa1plbUc2ZHlqb0pXXzdMdUk5OWo5d0ppaThYN29kVWVaZ1lWbVB4X0hRb3RQTXF3Zw?oc=5",
    "source": "Lefebvre Dalloz Compétences",
@@ -849,13 +891,6 @@
    "theme": "fact"
   },
   {
-   "title": "Budget 2027 : où en est le projet de loi de finances ?",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jVnlLdFZRRFZ1aHpWaDZ1bGtMSGQxUEJrWGUxakZ2MnFINW9YcTc1YWM0VEgwSkhVTHQtZVB5eEZsNkRDam5rZE5aMnZwdHVUU0poREQwMEw3SmxKMm1pNg?oc=5",
-   "source": "Club Patrimoine",
-   "ts": 1795680000,
-   "theme": "fisc"
-  },
-  {
    "title": "Projet de loi de financement de la sécurité sociale (PLFSS 2027) : qu'est-il prévu ?",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUThSNU9mdy1mWUV6RDhIazRDeUZ1MFNTUUJFZUllOTE4YjZPeFd2UVJ1THFBXzQtR0pKTU9TSUJQY1ZSUzExMHB1ZkppeWdPSFdUSmJXWXBUS2FzRnNDYTJheFZRX0ZhajRyRTFXTXRBT0tPN29vc2pjb3ItRlV6WjhwOHJuX09yVXg3TUV6XzlDOVVBQW4zV3k4NU5fMjdhN3F3Nm5CeU52TnhuMjZOekFqaVZ2b1ZINlBtZVdPZFFsX2c?oc=5",
    "source": "Juritravail",
@@ -868,6 +903,13 @@
    "source": "Juritravail",
    "ts": 1795680000,
    "theme": "alt"
+  },
+  {
+   "title": "Budget 2027 : où en est le projet de loi de finances ?",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jVnlLdFZRRFZ1aHpWaDZ1bGtMSGQxUEJrWGUxakZ2MnFINW9YcTc1YWM0VEgwSkhVTHQtZVB5eEZsNkRDam5rZE5aMnZwdHVUU0poREQwMEw3SmxKMm1pNg?oc=5",
+   "source": "Club Patrimoine",
+   "ts": 1795680000,
+   "theme": "fisc"
   },
   {
    "title": "PLF 2027 : amnistie douanière, avantages fiscaux et soutien aux entreprises, les principales mesures adoptées en commission",
@@ -1071,48 +1113,6 @@
    "source": "ladepeche.fr",
    "ts": 1795621740,
    "theme": "compta"
-  },
-  {
-   "title": "RQTH et aides financières : combien pouvez-vous toucher ?",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nQnFPVVowdDJPb3JMVDR5dVNqQWZ5WWNwenhvdlFFLURQNGlQdVNMZy10ejI3TTFZellGcUJQd0tfRUVzQ3FBMU4xWWE1MkhsY1l3ZTVxQzFnTzROOGxRMXh3?oc=5",
-   "source": "WIZBII",
-   "ts": 1795614682,
-   "theme": "alt"
-  },
-  {
-   "title": "Justice fiscale au Maroc : l’exécutif sur le grill",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc0VRZlRFYmI3bzJrSEVHRmMtaGZFN3ktVHhnaklQenNiNVRjWlZMYVZmOExsMjhzVGRGcHpUYmkwYmRnd1VqVG96dFNpN19BNnZibHZwX3RvVElsRHNhWXFjLVBaZVo4MVBmYTQxa19KdmpETWtEbUM0TDNPQnRjWTNHVmhtRXdQRlQ4?oc=5",
-   "source": "Le Courrier de l'Atlas",
-   "ts": 1795612224,
-   "theme": "fisc"
-  },
-  {
-   "title": "Cameroun : entre le fisc et les brasseurs, d’âpres négociations autour d’une hausse du prix de la bière en 2027",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQmlVOHQwSlNublBjU2czRGpLdUhJUDJpeGNlcGFTWHA2ZGhXVFJ2aFJ4U3FVdXVPQ0lEd3ZSN2JoRDk1dnNYQXhrZGVwMUZLeTM4Q0xMUW5fYzNfdTZhc0ZvYWpjYklKOG0yY25GQ0ZpRnVsNG9UNTNKSW1kanczcW1PdzlGTk5CWnRaUXYwYzFKZW1TQTlYMldaUURpdGdfSkVNMkgtWmxoQWFlb3dSMFdtVG5fd0d6WUVsa0ZFLUZvUXBMRnc?oc=5",
-   "source": "EcoMatin",
-   "ts": 1795610107,
-   "theme": "fisc"
-  },
-  {
-   "title": "La Cour des comptes alerte sur des risques de fraude et d'abus dans les formations en apprentissage",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOR1RLeFgtZTUzTDgzdWRfcVRmUmZsSThORi04WHRncWFrUGFJZzY0dUNxUHUtelp3bDZRU3lYbGdEWGozY2JleFV5c0hWaHFNUWxUYXdyY1JzTEhfc2RyNFIzc3k2TU9vSDJ0UW10YzQwMER3ZTRlamhVdnRnMmJSSlZKQUMzR19qTWtMbHdtZVAyYWxEa0U3NXFHcG5YX0JOTGFheEZvdzF3MG5qQWdHZkVKTHh4WmtBcWVuWW5hbDMzWE96YWVrLXFMdnFLZXlXbkhGMV9hYW5XN2s?oc=5",
-   "source": "franceinfo",
-   "ts": 1795609253,
-   "theme": "alt"
-  },
-  {
-   "title": "Contrats fictifs, formations bidon… Comment les aides à l'apprentissage, payées par nos impôts, peuvent être détournées",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNejZvMEV5VEVIRm1lZTZOdGhxb3A1eWtuV3M2OWlKRHBBZDNYVC1iWGw1YjN5dXZpeFNITlQ0VURBa05nMVpwbV9BSk1YWXV1Y0wta1N5UUJfVHdXa0NBQ2U4emJKS0NFTUYzVEtPazJSR1B2UnJHekU2SWJWYnVMSTBGTUNLcmVQVEVTR3FXM0x0VVdjQ2NWWl9DXzAza1FFTmNhUV8tcklxNy1zRFU4endRbzZpcFp1ZWluUno3ZExLZnpIcHpjdTd3d1hiUHRrWGdpUzlxMUFqSWtGU2w3Y0JrQWQyZGZD?oc=5",
-   "source": "Actu.fr",
-   "ts": 1795608481,
-   "theme": "alt"
-  },
-  {
-   "title": "Les aides à l’apprentissage font l’objet de nombreux abus et fraudes, selon la Cour des comptes",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOYW5WV3NuZzVqV09ZdnI0R2tKdGpiYVE2emF1ZkxiN0dCS2Q5OFVFQkNWUUpPOVRpWnlPQ3JWUzdudzREWWd5Nm1sa1N3eElGUmJ4QkZpeXNZbmZUVF9DT2xhWHptQnFDX0l1UWlZSG51SDZ2SEluU2ZuT1l5ZUtUSzBUejFTdC14ZV9PQTg0RGVOM3Y0WlZEZVRkcjc2WlpSdDdBZXRMbWRkRXdCVjd1bjlrSjJ4V3JZNFZFVUF4NUJjQktDdnA1MFZfMUR5eVVLSUU3NHZEQ2x4Q2NEdE9MZjVPNjRlbWNQWm5SU2FkTEhfOGk2Q1Y4ZnBR?oc=5",
-   "source": "Le Monde.fr",
-   "ts": 1795608337,
-   "theme": "alt"
   }
  ]
 }
