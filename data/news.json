@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T01:31:58+00:00",
- "last_success": "2026-11-30T01:31:58+00:00",
+ "updated": "2026-11-30T03:15:50+00:00",
+ "last_success": "2026-11-30T03:15:50+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
@@ -15,27 +15,27 @@
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 90
+   "count": 34
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 33
+   "count": 48
   },
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 84
+   "count": 82
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "query": "DSN employeurs paie",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "query": "plan comptable général ANC",
@@ -50,25 +50,39 @@
   {
    "query": "aide embauche apprenti",
    "ok": true,
-   "count": 35
+   "count": 22
   },
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 11
+   "count": 31
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 32
+   "count": 39
   }
  ],
  "items": [
   {
+   "title": "Les 11 opérateurs de compétences (Opco) en France : rôles, secteurs et périmètres d’intervention",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hQnVDQ1pYTTVzY2tGblo2U09IVUVrWlJ6aEpVMXlRVWhZMzhrbXBmMXRDR1NUWTdNNjFlRGpnMVBSN0VtSU04dndBb2Y5YUg2aFJOVUxVY2hzOF91UzExM2hkWlVBd0xwZ2M4VmprRmM?oc=5",
+   "source": "https://horticulture-abadie-pyrenees.com/",
+   "ts": 1795999624,
+   "theme": "alt"
+  },
+  {
    "title": "Les PME paient-elles proportionnellement plus d'IS ?",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMHl0SmdFQks2Y0NVMThmYUZCWXFmSWVpcFpaYW5DMDQtTWljMlFSaXB0YXJyWVBGRGNyX0d3WFB1ZkVMc2lRNVE3VjhYS3pNN1k3RVlsRzNyby1GRXhqc1hPZWFMZVpsaGp6VnVMNkFNZmZhU3h5LUdTQ2k2TEZoNi1EYl95akZpYlYzN2VIU1pXYms?oc=5",
    "source": "LégiFiscal",
-   "ts": 1795993215,
+   "ts": 1795993780,
+   "theme": "fisc"
+  },
+  {
+   "title": "Budget : que contient la partie recettes adoptée par le Sénat ?",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUVItbHJGN1JIaHZJcl9LR1B3NjR4NUY1d1QzbWc0cy1WZ3RnMTY3TW1UaWdFcDliOVlfbUhFSld4RWZ6RG0tbjZxVU5wV0FyYkg3MXJiWHhXVmUybVFXTU9WZ0VEdlk4WXlqcWpodmRRMktpVnZJR2ljWTRWOE1TSzFONDBvUGhjZmhoZkpUNUJpNE1TdWVZdndtUzdpWmROVTVZQTJ4M2FZb3c?oc=5",
+   "source": "Public Sénat",
+   "ts": 1795978954,
    "theme": "fisc"
   },
   {
@@ -107,6 +121,13 @@
    "theme": "fisc"
   },
   {
+   "title": "Plafond Sécurité sociale 2027 : 4 075 €, tranches et net",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yeFVLdkNJTFdpMGJxRnFlMkFFeVdsUVAweWRYQW9mcWRUWl9qR19uWGk3Ym4zRTlHc3M1TW92cmN6eFpfWVNMSUxmVU9HTElPZS03YllHY2gzU19FanQ0N2hVcFF1ZUU?oc=5",
+   "source": "Comptanoo",
+   "ts": 1795954508,
+   "theme": "soc"
+  },
+  {
    "title": "Tunisie : les principales mesures sociales et économiques du projet de loi de finances 2027",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51MjV6ZEgtRDlRRXJXV2hNaHJQVVNWVE1OSk1GTVEzaWVoU3NuZXRKZHNueU5FSUhCSjNudTlUNnE1bmZtZDJNRjEwOFk3c0U0NG8tNmQtOXZFUkZULUd2bjdubG5XWkZsS3pvVFNlMDJybjhyUEh6bEEzWVZOZw?oc=5",
    "source": "Tuniscope",
@@ -133,13 +154,6 @@
    "source": "Vietnam.vn",
    "ts": 1795919697,
    "theme": "fisc"
-  },
-  {
-   "title": "Les 11 opérateurs de compétences (Opco) en France : rôles, secteurs et périmètres d’intervention",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hQnVDQ1pYTTVzY2tGblo2U09IVUVrWlJ6aEpVMXlRVWhZMzhrbXBmMXRDR1NUWTdNNjFlRGpnMVBSN0VtSU04dndBb2Y5YUg2aFJOVUxVY2hzOF91UzExM2hkWlVBd0xwZ2M4VmprRmM?oc=5",
-   "source": "https://horticulture-abadie-pyrenees.com/",
-   "ts": 1795908151,
-   "theme": "alt"
   },
   {
    "title": "La facturation électronique",
@@ -1099,20 +1113,6 @@
    "source": "Éditions Tissot",
    "ts": 1795588200,
    "theme": "soc"
-  },
-  {
-   "title": "La société rennaise Candela productions bientôt transmise à un producteur québécois",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSVVLMkV3LVB1c0dPdjNLVmp1aDB6dVZiVTA2dEtLRFhkZFd0Mm9XVlhpa2Q2a0gxWWNxMWJyQXVRY01jZGt3ejBBU2Y2SmdJZS1xM1NYdjBFZ2s4UzNHcVk2dUg1N2k5aFJ0a3ozb28zSzBhM0dKMlljTUpnSEZINEhpQVk4UWZPNVc2STFUd0hDWnJ1RG90VjVpS1B5NnBZaEVLMVdaVGtVSlhFU2dpd0lFYk5SWUVSRHFxZ2lyUEYxeFI3MUhaNjBhWjVLZHEzQldCMnc4TzFILWFEQ2pLSVdFUzFrREVxRkFjUzA3OW50eEFmSkJGVEpzUW1aM1dEVDhRbWVlWQ?oc=5",
-   "source": "Ouest-France",
-   "ts": 1795584642,
-   "theme": "fisc"
-  },
-  {
-   "title": "5 femmes de l’industrie nivernaise racontent leur quotidien : “des métiers diversifiés, des opportunités et une fierté”",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSXJPcmVCcU9iZ3NxNkJ0eDhFc1p3SXRuUnRjZ01RcFZpVHhjLW8xZEZUMEtIQzY1MmU2VmlhQjEwWGJ1cmFELXFyOEZkNDZSN09WclBNbkJBSkJ5SnF2NWVOVlBXVlBYS3BKWEhkNTlNS2dPQXJpUkhWbDc3eEdhRmdKa01zOGZmWHhyNVVQbHo5VklkN2xDMEg4SnJQNWJXRXhVMEpNbDNfbVd1dDl5MncydkhOQ0JDQVFKczI0V1puOFNnS2tnUkdGYXBVNGMwUkxUN1hNdHFmTnB3Vm1WZ3pvbkFZdUV4Yjk5VHhSdWh1OHJjNHVwUVdR?oc=5",
-   "source": "Le Journal du Centre",
-   "ts": 1795583160,
-   "theme": "alt"
   }
  ]
 }
