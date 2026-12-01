@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T23:24:43+00:00",
- "last_success": "2026-11-30T23:24:43+00:00",
+ "updated": "2026-12-01T02:00:43+00:00",
+ "last_success": "2026-12-01T02:00:43+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
    "ok": true,
-   "count": 52
+   "count": 53
   },
   {
    "query": "e-reporting facture plateforme agréée",
@@ -15,17 +15,17 @@
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 34
+   "count": 88
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 33
+   "count": 47
   },
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 33
+   "count": 82
   },
   {
    "query": "paie cotisations sociales Urssaf",
@@ -60,10 +60,17 @@
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 33
+   "count": 39
   }
  ],
  "items": [
+  {
+   "title": "Réserve spéciale de participation 2026 : cas pratique complet",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTFJWc01EY3RiMHJKUzBYTDRjemh6VjhjZFNSbE5LSWZFZTVzWVctdHdWdktJNl80d1hGRUJUYnpKODVxc3ZBdExfOE04SVM1UG1tRHVKMDN2VXdkbmU4aXg2czBOaE1ZMXV6dlZGcklWc3dWYzZCN0RzSlI3TUQxRDhCdWhyOHNjQ3BBQmtwVHZYaE1ZOWVQeGlNd0YwNk92b05qYnBEWU5tSldsd05UMEh6SkVPMndpSmFaLWFZZERsYUFVa2xMdVBLcFY?oc=5",
+   "source": "LégiFiscal",
+   "ts": 1796083698,
+   "theme": "fisc"
+  },
   {
    "title": "Entrées gratuites offertes aux salariés : pas de présomption d'acte anormal de gestion",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXZWcjRGYXdFV2xBVFk2bWRJalNISFJuOUhjMkdiWW5HaUl5YTRWM0hXcDU2bi1SNXhrQldHN0VobHhlbnZUbVBSS3lBMmxpbUd5ZXk4WmtqenBCSDNvdDB0WjVSckQxUVVHOHpPcDB3YUxsRWxtTU1hNi14OGxNNjJxMWZiYWF3SDRWOHNPOXc2TjlIVEpOYzB4S3VNZVF5ai1ScVU3MHlHdXV1ZGIyRzhqVGtfSW12ajVFN2RFUERzN0lRci1v?oc=5",
@@ -86,18 +93,18 @@
    "theme": "fisc"
   },
   {
+   "title": "[Fiche pratique] Le nouvel enjeu de la facturation électronique",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNElHTlJIV2xEcnl3b2FPOUNqUE01bzBabTNpUVdKUDZFb3ZhblBJd2Y2aEdEVUtzNUtiMEJramNfQkZuVTQzcjlUYU5NdzZoeEtuMEFDdXJpam1pZ2VXa3dobzZDUVBXRnVrX2VyazF1eE5vUjZtVlBQdzhPd05HTFdfNldVV2pWanF0QU5NdnVmVHg1aktqVTFWeW5jQkZVQmpj?oc=5",
+   "source": "Tendances restauration",
+   "ts": 1796066380,
+   "theme": "fact"
+  },
+  {
    "title": "Budget 2027 : 11,8 milliards de dinars consacrés aux subventions",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTXNlR0VhY1JCQ0JadWV0NElvdGpUel8xVmd5aktpQmhxeko2dC1USGx0alFUcmlXWmoyYUVnRTFEZWtZV2k5RmQ2REprOVhfZHdMc3ptcDZsMWxUTDd1LVV2MVpka01JX0tuZHo2Y2RVaXJkSUpFOTFsRk5DYWhnUE03aFUySkVKcVV4eUNISkZiOVRBM2JTdTd1dmtGZHZRaTgtc0k2ZHhRQzlIakRiU081cHpqT0Fy?oc=5",
    "source": "Mosaique FM",
    "ts": 1796066160,
    "theme": "fisc"
-  },
-  {
-   "title": "[Fiche pratique] Le nouvel enjeu de la facturation électronique",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNElHTlJIV2xEcnl3b2FPOUNqUE01bzBabTNpUVdKUDZFb3ZhblBJd2Y2aEdEVUtzNUtiMEJramNfQkZuVTQzcjlUYU5NdzZoeEtuMEFDdXJpam1pZ2VXa3dobzZDUVBXRnVrX2VyazF1eE5vUjZtVlBQdzhPd05HTFdfNldVV2pWanF0QU5NdnVmVHg1aktqVTFWeW5jQkZVQmpj?oc=5",
-   "source": "Tendances restauration",
-   "ts": 1796066095,
-   "theme": "fact"
   },
   {
    "title": "Transférer le siège de sa holding après la cession en 2027",
@@ -251,7 +258,7 @@
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUW5EbHhsRWk3WXN6aExWOFJ1VjcxcHZEWDdxRnR2NDVGaF9RN2ktQlJpU3pNWk11U1ViOFhvYVY1THhwb2N2Z3NCVm1KejViUVdneVZPN0UtOU02WEJ6THlyZmlrdklQOWJURS1wWnRrcmV4RDdDdWM4YVh6ME83cWFSTm14bWJsOVUtUGdGZWpMc2IwS3huU1B0RUlCVVZCdllOVk1PaDB5a1BQcDNPTlExLXpxbXd3SGhacVBtblJDNTdiNVEwa05YeDB0WGE3ZE9GOFdERHhaQ0VMLTZPdWVxdUdNb1ZvTTFHMENMaEItd9IB9wFBVV95cUxQSHlUN25ZSGliUWNES3ZFODNNS2FLR3NtUXhoTEEwVmktX1V3eEFTbjU3amlqMjJwWmZfQ09yM1FpNlVKY1F0U09NRnY4V0MyN0VXU2c0Q05IX19wQ0RvSG01UlJwMDE0UElnZjVXV2tOX1lrSjA0dFJIVnYyRzBaWnlVb0M1M1NXbGhocHNfMTVjRkJpWUs1NEUycTlnLTliSmdRbkxUa015aHAwUXBBd2ZySVlpVEw5eGlkbkpNMW1VWTNNOWdhVXRPM3d1X2xoUnNXVG5zbEV4WGNTczg2THNDYU5YYlhwZDFqY2dGdFB3b1M4YndV?oc=5",
    "source": "Daf-Mag.fr",
    "ts": 1796023810,
-   "theme": "fact"
+   "theme": "fisc"
   },
   {
    "title": "Quelle est la fortune de Teddy Riner ?",
@@ -293,6 +300,13 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMHl0SmdFQks2Y0NVMThmYUZCWXFmSWVpcFpaYW5DMDQtTWljMlFSaXB0YXJyWVBGRGNyX0d3WFB1ZkVMc2lRNVE3VjhYS3pNN1k3RVlsRzNyby1GRXhqc1hPZWFMZVpsaGp6VnVMNkFNZmZhU3h5LUdTQ2k2TEZoNi1EYl95akZpYlYzN2VIU1pXYms?oc=5",
    "source": "LégiFiscal",
    "ts": 1795993780,
+   "theme": "fisc"
+  },
+  {
+   "title": "Marine Le Pen propose un impôt sur les sociétés progressif et une réduction fiscale de 20 milliards d’euros",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdUNIVE8tem9BTml4YS1aRUxza0N4OV9tcjVrdzNEX1lVVG55VlR3YnVLOW1zdndrcV9rdDlxYmRPN0JqaWsyT1VvYU9QNTY1YmVLSkkyOVlmU0hOT2w3aFhHYzA1TS1rcU5CaE9DQWJBZ2Z0TjFXaUNhSkcxRFEyQkZyZW5Yb1cwcnlsX2VCSDdUekVVREZQZQ?oc=5",
+   "source": "Traders Union",
+   "ts": 1795989724,
    "theme": "fisc"
   },
   {
@@ -538,7 +552,7 @@
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kTW1jcldRNTByUndDM1VMOEdMWW1FeUNMSHZ0S19qS3FMZWY2QWIxdXVnaFllUnVfcXZ6OExZeHFUb2FqdWhqNXdQNXpFZ0RGM0hCT0cxWGhUWnhPcS0wSGdLLTJzM0RQUHVuaHVOT0U1Q2s?oc=5",
    "source": "Namirial Corporate",
    "ts": 1795781860,
-   "theme": "fact"
+   "theme": "fisc"
   },
   {
    "title": "Cameroun : le gouvernement prévoit un budget de 9 762 milliards FCFA en 2027, en hausse de 10,7 %",
@@ -646,16 +660,16 @@
    "theme": "fisc"
   },
   {
-   "title": "Voiture de société : quelle hausse des taxes en 2026",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTDRFYm1kNWU1OVZ3WXZaUHY0eU5rRWtaTmdpRUhsNmpOblNOeUItYy16MHUtdGlvZjMweE13amxiQm5XZ1NCZFoyb1FCcnExUU02Z1ZtY01JYWlKNWtTbzVnYUFkVTVzeTlybXRfX2htQVpGN3BPTTFsMUhLZHJpaFlXNjlpVkM2UVE?oc=5",
-   "source": "Gérant de SARL",
+   "title": "Une réduction d'impôt de 30 % dynamisera le développement de l'économie privée à Ha Tinh.",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQjNsX2pwcERCNVB2emNqOVp1X25yTHlGRHN5YkpLTFA0azJPcXEzRTd1N3AyU2VpaTJNYWRPZU9SSDBpVmRVWkVhNTg3WFVyb080NXRNS01WSG9DeXVJUkhfdEpoY0txNENOcUJabHZ0Ry1Ec1pVLVNCWU9QMHNKRVdjcWdnYnFwd0ZOcEtSVQ?oc=5",
+   "source": "Vietnam.vn",
    "ts": 1795766400,
    "theme": "fisc"
   },
   {
-   "title": "Une réduction d'impôt de 30 % dynamisera le développement de l'économie privée à Ha Tinh.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQjNsX2pwcERCNVB2emNqOVp1X25yTHlGRHN5YkpLTFA0azJPcXEzRTd1N3AyU2VpaTJNYWRPZU9SSDBpVmRVWkVhNTg3WFVyb080NXRNS01WSG9DeXVJUkhfdEpoY0txNENOcUJabHZ0Ry1Ec1pVLVNCWU9QMHNKRVdjcWdnYnFwd0ZOcEtSVQ?oc=5",
-   "source": "Vietnam.vn",
+   "title": "Voiture de société : quelle hausse des taxes en 2026",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTDRFYm1kNWU1OVZ3WXZaUHY0eU5rRWtaTmdpRUhsNmpOblNOeUItYy16MHUtdGlvZjMweE13amxiQm5XZ1NCZFoyb1FCcnExUU02Z1ZtY01JYWlKNWtTbzVnYUFkVTVzeTlybXRfX2htQVpGN3BPTTFsMUhLZHJpaFlXNjlpVkM2UVE?oc=5",
+   "source": "Gérant de SARL",
    "ts": 1795766400,
    "theme": "fisc"
   },
@@ -777,6 +791,13 @@
    "source": "Les Echos",
    "ts": 1795711279,
    "theme": "fisc"
+  },
+  {
+   "title": "Carrière des personnels d'inspection",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDdDNyWF9LX1c1RExyOEJKQk1UaG95YWV1eV9rWTJFWjFxRURhRWFYNGVHOTBpMVpxNTJTVTRrdUxkVzlYTHpMcjY4YzIyNVd3WjhJOHFFdXVMa0lCeEJhZGhhMFc1aklsN2tqWHRNLVFkTFUtaldaU0tsVQ?oc=5",
+   "source": "Ministère de l'Éducation nationale",
+   "ts": 1795708800,
+   "theme": "alt"
   },
   {
    "title": "Projet de Loi de finances 2027: Les nouvelles mesures adoptées en commission",
@@ -1092,27 +1113,6 @@
    "source": "Webmanagercenter",
    "ts": 1795639110,
    "theme": "fisc"
-  },
-  {
-   "title": "Fraude à l'apprentissage : suspension des aides, contrôle du CFA et sanctions, ce que risquent l'entreprise et l'organisme de formation",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMkhJckM1VjJxN3lsNk9jYTUtSjNtZDlHUlg5YlZxMDVETjgzMENCTTdzNmtuSzhqbjlDbm5aUGItNXlPaExIZmd1Z0FmOGZwOFVpb19PVGs5cS1WZldreXJySi1HdFVBYlBENkNFWXRaa09xT2h3d3VsLWJrVW54MTdTMU5CeFZoSkItQVdFSktRVTRVUTJBc0l3TVJwUGtBbjZMbTJWcnRzYUhwbzN2cDRVdm1GYnNCbUhMOWtrSERlR2doeVE?oc=5",
-   "source": "Reda KOHEN",
-   "ts": 1795639080,
-   "theme": "alt"
-  },
-  {
-   "title": "Exercice illégal de la profession d’expert-comptable à Guémené-sur-Scorff : un septuagénaire et sa femme jugés",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQRUhZaXdSd2xXZFN5RTI3SkNzZG03amN3UXpBS295dGczTzdKbFRkSm1HYWVfTGh2M0xkNWJrcms3dUYwOS1kQ0RlZXd0LUFCY0FJRTNMLWZ4cGNKWEw3UVdzbUFKQXlBdmVTWEpnY1NDT3d5RDJLXzhWWTJBUnIzY3k1OXhqeVJNckYwVDBhMTdPeTJNR0lJMVlGcm9WTFBjNlJucHNOcE0wX2NmaEpUTDBlZkplUFhlcEdqUDlTQlJFV3Y2TFRHUWxscFYtaThnWDc2VktpTXlCU3V2U1hhUXZLeWJEQ25pVGI3MkFxRThZaVZSa3NndDdlQWhhNTVT?oc=5",
-   "source": "maville.com",
-   "ts": 1795636980,
-   "theme": "compta"
-  },
-  {
-   "title": "Jusqu'à trois milliards d'euros de fraude : la Cour des comptes dresse un bilan cinglant de l'apprentissage",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcU9wNUhuZURzQWwyWDZNZEdOOWg0YVo5MWZSeUpQUnVyckNHXzdmb3dfMlRWUzVBUjNnOFZQZktBQXFrSWJmNjRFVTV4R1N2akVJTEplWDdvSjNuVDgtd2xDMzNSc3QxZ1hWVnRUWUxhb2xmNE92QlhQYlh4Qm9KNUo4MFM2c0dXdXl5OWY2WEZqZVZ4ZDRlM0FtdUFlQzU0bFhrODYxankxTlpvODB0bElFcGtFNGt3c2tFUHQwelJSSndQUW9yWHZHOVNsZGJ5Wk9NdXVIcGx3UdIB3wFBVV95cUxOaVppQnFmczVLdDdPNnhKUTc5bFhTVW9OamRkVTkzX0JlWDJVdDJtbWszazlqRlJtZzJQUzY5TDRSZGdVNTJFTTU5UWxFTzg4YUotMHNnZE9pZlNXWjZ1Q3E4QWZOV1JWZjJjUlY0NmVOcFh6V0U5MlpoYTZTek5OVnNHcDl3NVNKYlRpZ2JqWWV5Z2ppTHdjS1U1a2ZoSEdtclRiNjFBa29QYUs2Nm9wbU9fNFdXQ29EeDRMYWhmTnNRQWZIYldmcVJIWUxxMGpjekdjZmJnNnFhUElzdk5Z?oc=5",
-   "source": "Europe 1",
-   "ts": 1795635047,
-   "theme": "alt"
   }
  ]
 }
