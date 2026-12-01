@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-01T18:10:51+00:00",
- "last_success": "2026-12-01T18:10:51+00:00",
+ "updated": "2026-12-01T20:16:02+00:00",
+ "last_success": "2026-12-01T20:16:02+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
    "ok": true,
-   "count": 64
+   "count": 63
   },
   {
    "query": "e-reporting facture plateforme agréée",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 35
+   "count": 100
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 51
+   "count": 34
   },
   {
    "query": "impôt sur les sociétés",
@@ -30,7 +30,7 @@
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 10
+   "count": 33
   },
   {
    "query": "DSN employeurs paie",
@@ -45,7 +45,7 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 54
+   "count": 38
   },
   {
    "query": "aide embauche apprenti",
@@ -55,20 +55,90 @@
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 9
+   "count": 29
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 42
+   "count": 33
   }
  ],
  "items": [
   {
+   "title": "PLF 2027 : 35 MDT pour les startups et les micro-entreprises",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHF5SEJEM2J0YWo5WHJza2FTdlJIN2w3RlVTUGM2dGlOQjRDa2o1b2RyLWtHWXBnYU4zUWZSaUlVLV9sUFBZdkJBeG5CeUhkZlhEY2d6TWRveU42cGo1bHlWbUh5ak5qRC1vQkJKUXNhNzJ1UkpzUV9sWUZBSHI3UWZnOVNiTmQzc3Yzb0hGM2tOakZoMWxQRHRGMmx2SWdwc2VJLXF0N1FUSzg?oc=5",
+   "source": "Leconomiste Maghrebin",
+   "ts": 1796155771,
+   "theme": "fisc"
+  },
+  {
+   "title": "BTP : une facture sur trois payée après 30 jours",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbW10NjRsYjFIcHk1NXVqbnJRSVJNYVZvcE5KcGltckJkYzBHams3TGw0T2ZHYmlBdjdhOG56ZjBSQ09HVGJTc2YtQUl0ek9UOGM3eXNhQUNzbm9QYlBucl9BdHhkQU1rTWk3SVNQYXREVHFHbnVVdDRwSnBPWmdraEgzUncwY285RkdhazJFNDJVQ1U?oc=5",
+   "source": "Batiweb",
+   "ts": 1796151809,
+   "theme": "fact"
+  },
+  {
+   "title": "Ordonnances, 49.3, loi spéciale… Lecornu prêt à tous les scénarios sur le budget et à quelques gestes pour les lycéens et les entreprises",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOUjRtXzQzSHVOY3NoQXV6S1EyREE4VnR6Q2haWGlIbDNEZXpRbWlfc0NWckVibzJUUUFpSnRKSEdGenk1d2p4T0FNM1RfUkE2VEYwV1c1djM2THNIOWpXYUJOVkJLMmVMUG01alpuaDZVbGRXeEhmVkVuUS0zMzFTQmRkUlVFeUdtalhZdW1MUjZqVXM5QXVndGVnbWl2Y1dUeHZFaF9BQ1N3ZlhEWlNxY29UT0Q3bGNuWXJjN3pGVDBvd3BUUlZ4OVA2RDVoNVZkeGpFY3JpWXdxbFA0aXVyN1Y1OGF4Mktqd1kzMk9DUGx5eW5yVE56eEpJZVBSYnBjMjM3WjBzQnBQaEJialpPZUtldndvQkNETVd2WHNVUVdQUGky?oc=5",
+   "source": "Les Echos",
+   "ts": 1796150518,
+   "theme": "fisc"
+  },
+  {
+   "title": "Adoption de l’apurement des dettes de quatre entreprises publiques",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ3ByejBDOWJ2TGNZTkt1bFZTVXhZZFFXV0wtaWx5cnBxRVVObXhpY29PUkNnZGJRM2hxdTdoQWFoYy14OC1MNEFjTFBQRTJ4UTlvSFRPT0lYT08zRG5SX29TblJaZHVsZnI5ZkpIMjRWQ2kyODF5aXBGemkxamF5RXVKSlc4TEdSem16Skd5MHk5QXBSbUd6Smx2Wm4zcml3R3Zpb3FaRl9FN0VPWENGQnl30gG3AUFVX3lxTE9jckFrTzNpMHZlS0hyMjNqZ2pfRVRqd3A3WnVycjlyanNmZGdPLW1LbHdsa3VZTlliRVNGZHdlYklIVFRRdVJmQ3ZVLUpKOUZNZlgyZ2ROMGFLY3NBaS1wcVM2ZTZjX3BIY0JKbTNROGNlTXlubVBJUFN6YUJzOWdRdk0ySi1vTjJhT1p2bmtEUEtHWU02RGs0dnRCM2tzVTFpdnhLY1I4M0N3bnhrQkxUMW5tVk1DOA?oc=5",
+   "source": "Nessma TV",
+   "ts": 1796150460,
+   "theme": "fisc"
+  },
+  {
+   "title": "Demain, dernier délai pour l’inscription au baccalauréat 2027",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR01JZjRPMVJJaDltV3RKZ1RzSUNpcVpHaG9xLU45Z0JtdU5Ub3JMMFU2aGV1M0EyaENCek5pQ19fUFhSVU5PQlZmUThRa2l4alQwSXc1LTVlc3FzSzNfZHo3bV9lSXE0cUk2S2o2dm9yNkJwa2NvTHRuSHpnQlprel9mZWFzakZtLXRnOFQ4bnBtZk1Ib0d0QU9icFhIbDZJSTdYdTZRMkdRUdIBrwFBVV95cUxPb3h4YUJlclR4YlpwQ2tPb3VQSzJCODRqUG9GYzlNOTFTWFU5MmVpNldFSlJOWkxHbjFQMFRFaUdaa3l3X2JqWEFBWlcybl9mbHpLVGM1NkZPNk9vMUUtb1dZN3hXTzN2ZWlGN3d1a2FEbHcyemptc21CSjQ1clVFQWdQNWsxT1VGSXU3YmxnQkNmUnVFS2YwamhnblpsT1FOZGFGeUhBWnV4OFAyYW80?oc=5",
+   "source": "Nessma TV",
+   "ts": 1796150400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Projet de loi de finances 2027 : adoption des articles 24 à 33",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQjBLbG9yRF9OdnVfNTlFVy11UVA5cGxNT2wzdG92anEybEFhdGhHSVdsVzhGX1ZWSHVXdmJnc1VEZk9ESm1iVk1JQzR3SUJtTVJ4TVNjS1ZTSnhDNG9qYmxJdDNUQjRQMzdaZXNfdmtXYXVvVG5tYkNZU011eFoyQVVjTWU1YnJRUHBRdW1KN3dtT2NaWDJ1cUh6ajZUcWFTQkNvYzYwSjI4TjjSAbABQVVfeXFMTk82NGFKcExtYkp2blduc3lRS0tkbGNnOTVtUVltWU9MSjRLUERMS3FfeHdtUzNzZm9LM0ROS3pzWnRVVDlXaW1NaXZHZGQ2M2ZHMEJzWTNCTXRXZWhUeVotR3pZX05OZFRua1VrcHRmdV9abWxHZlZ2bDllQlRHbHdrWHBqSzI0czVNZ1dDdWdzU3JqNmdwQnFtRjJRSUdxVnU4cjd4cmZqY3FvTC1yazg?oc=5",
+   "source": "Nessma TV",
+   "ts": 1796150340,
+   "theme": "fisc"
+  },
+  {
+   "title": "Allocation de 35 millions de dinars de plus pour les entreprises communautaires",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ29ZTFpqdDhUYzNQczNHM0ZNQTBnOGJUV1U0bEZkMjFhWkhMRU4xUzBXNTJrZG5iY0lxb0ZIRVJQRC0zdWgtaGhPbzA5dWpSdUtTZ1E0YmVkVG5WSDloazdUbFlaS3pGWWJxblhjTHFsdlAwY2ZWSTlMSTQ1U25lUVhsOVplVW4yMGhOQWNmalBnUXVPZ08talJLdTg5aEpyTnpqdHZURDVTQVFYTy1CSWpldHJNYUYtOEtzWXQwcXZoWmU30gHKAUFVX3lxTE80eWU1VHZLYzE1Rm96Wm1Lem1rY1BBRFhVcm5sYzZJQzlYeWN0dF90VkpRLS1YTjB3dENHa3Nnb1dDRS0wcmw3RUtwSzRmY0dVVmV6VWVjcjVDNm1LX0YxazdwTzFoOHBxZGdEeHhfTUN3NmUwTk00NUpWd2RkVFhhXzdYcVhFSktETjZGT3RjR3pIYm45cXJ6dGpUaDRjRnVTdDJTaUFGSTBPamUtczU4MHMxb2FzeF9DWVE3SDlaN1ZEeWpQRjlaRXc?oc=5",
+   "source": "Nessma TV",
+   "ts": 1796150280,
+   "theme": "fisc"
+  },
+  {
+   "title": "Impôt sur les pétroliers : la CGEM veut réserver le taux de 40 % aux bénéfices qui dépassent 100 millions de dirhams",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNU5BWkFQZG5xUkdfcHM0akNRM2xyS1RSU2I1eTlrNVV2dVE1dGNWcHFJaTIxMUxqZlloV1MtbmNuYjd1SkkyeDd2Nkg4dFZkWHRXQVFvQXROdnRRR0JHQWkyczFhQ3dMdG9DM0xUZWl4S1RBbkUwSFIwUmFmMUxYaVVoWnZ5RGpXSjEyOEp4dkZOem8yUVJOR242X3lRMTNUNGhrWWVha1pKQ0ZseENGWEF5YlBoX0dfcjVvOHdIQWtMU3E3WkxRWHQyUHg3c25ES0dXZUd5RU5UazBVLU93M3JNOTJpRnpCc1J1aUhUVWtBWVk?oc=5",
+   "source": "Telquel.ma",
+   "ts": 1796149853,
+   "theme": "fisc"
+  },
+  {
+   "title": "PLF 2027 : 35 MD pour soutenir les startups et les petites entreprises",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOXzV1ZTFDZW1XaXNQclBfaC04eHB6N0V6MV95ZDZCVk44cnV4UUczam1CNXUyTEN0VVgzLVY0NnFtd2hLTXh1bkxZQzZ1MHpmVERpTE9hVmlRM2h0T0gtUnk2U0RYTHJld1c5MS0tdVZ6U1VRZUhPS0Q1Y2x4S0hidlpnZmgtaEpZYkNNZm94SlhGVWs4ZmhYVklraDY0V29QeVBUNkptcjBET3VTazZ6VnptRDhLSG82U0lF?oc=5",
+   "source": "webdo",
+   "ts": 1796149500,
+   "theme": "fisc"
+  },
+  {
+   "title": "le lycée Notre-Dame d’Espérance ouvre ses portes les 4 et 5 décembre",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX28yRE0zTTBnOThhc1JicjJoSTVRRDJoOXFTaDRRaVhMZGFnNlpvd1Frd0FmcE83cEVYSlZaeldwUHFXQjFtQUNzWXpoUi1UOThwQXJOdlEzSzF5TUVZNmRoSERWOGV0Sk5wbWtoUEs3UFpTdTI5VnJkTTNQNGpwTkNobWtxemtFT1U0NmRUUmpUOERBb1JrcnRvRUV1YjZLOEJfYi1lT1NwX2psUzRyMTZmaGtFbFh6a0ZR?oc=5",
+   "source": "SaintNazaireNews.fr",
+   "ts": 1796147821,
+   "theme": "alt"
+  },
+  {
    "title": "Le Sénat relève les crédits du PIC IAE et pourrait revoir dimanche les réformes de l'apprentissage et du CPF (PLF 2027)",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeEtFU00yVlRZaFMxQmRTNHdua3NsM00wQWxvYkstbnFORW94RjZ4YkZtb2tFNld0RVZpam9aS0VqN1U2NF9leHdjekhJQy13ZXFkeU04MHpkS3hBbjNnT1p0cEp3V3pxeXZnanpjUGhYaEtrb0NZbzF4MFJYbzdncnhwSld4SGFOeEZRMXJ5Zl9BQWRiU0NwN3E5d1NvV1R1Y0JPX042Unphb01jczZUc3h4aVhOaEhONzhKODlDV0QxTzR2YzRlME9Ha0tVNS1IaFp1R18wVE81T042ZG4wZm9uTEpLeUVBTnc?oc=5",
    "source": "AEF info",
-   "ts": 1796146066,
+   "ts": 1796146068,
    "theme": "alt"
   },
   {
@@ -105,6 +175,13 @@
    "source": "vu-magazine.com",
    "ts": 1796141434,
    "theme": "fact"
+  },
+  {
+   "title": "PLF 2027 : la CGEM veut un IS par tranches et l’abandon de la surtaxe des pétroliers",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdFVvQlljeXBPNS1KY1JveTd0emJUMlk0cmJtVk1KUjBKRjJyR2hMckt4T1dQdkZEOGx5V2VFZWhTeUU0NXg4TVRlMHBvTW51azVKOE9rcVRtVklWdDdrWlFoSzBTWnVIYjJSbEZULWxfMklYOG10WlZ6SnAyU2FGLTB3TVotTEpkc0JNVThLcHg0djlsVEtUR0JBZnFVRDJ4amJHSjM3al9Ucno5WVljMQ?oc=5",
+   "source": "Le Desk",
+   "ts": 1796140620,
+   "theme": "fisc"
   },
   {
    "title": "France : La loi pérennisant le dispositif « Territoires zéro chômeur de longue durée » promulguée",
@@ -161,13 +238,6 @@
    "source": "Webmanagercenter",
    "ts": 1796131714,
    "theme": "fisc"
-  },
-  {
-   "title": "BTP : une facture sur trois payée après 30 jours",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbW10NjRsYjFIcHk1NXVqbnJRSVJNYVZvcE5KcGltckJkYzBHams3TGw0T2ZHYmlBdjdhOG56ZjBSQ09HVGJTc2YtQUl0ek9UOGM3eXNhQUNzbm9QYlBucl9BdHhkQU1rTWk3SVNQYXREVHFHbnVVdDRwSnBPWmdraEgzUncwY285RkdhazJFNDJVQ1U?oc=5",
-   "source": "Batiweb",
-   "ts": 1796130207,
-   "theme": "fact"
   },
   {
    "title": "Budget 2027 : pourquoi le gouvernement ignore les principales revendications du secteur privé camerounais",
@@ -252,13 +322,6 @@
    "source": "Dijon Actualités",
    "ts": 1796106118,
    "theme": "fisc"
-  },
-  {
-   "title": "le lycée Notre-Dame d’Espérance ouvre ses portes les 4 et 5 décembre",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX28yRE0zTTBnOThhc1JicjJoSTVRRDJoOXFTaDRRaVhMZGFnNlpvd1Frd0FmcE83cEVYSlZaeldwUHFXQjFtQUNzWXpoUi1UOThwQXJOdlEzSzF5TUVZNmRoSERWOGV0Sk5wbWtoUEs3UFpTdTI5VnJkTTNQNGpwTkNobWtxemtFT1U0NmRUUmpUOERBb1JrcnRvRUV1YjZLOEJfYi1lT1NwX2psUzRyMTZmaGtFbFh6a0ZR?oc=5",
-   "source": "SaintNazaireNews.fr",
-   "ts": 1796104500,
-   "theme": "alt"
   },
   {
    "title": "Fini la facture PDF : le Luxembourg prépare la facturation électronique obligatoire",
@@ -885,7 +948,7 @@
   },
   {
    "title": "Après 18 ans dans la gestion de la paie, Jessy Manivel crée à Maizières sa propre entreprise pour travailler autrement",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOTkVVQk9CTUZfNHotVUo0VTdWRzBMYzdReHlna2lNa1BWdnVBUnM2V2pNa01EY3hhWllIVkdIWUx1eFBfNUJZazdhWG5GR2s3V0hUek0wdmhYaWVjaGNNc2l4WC1yV1V1Ui1OMXR6Q0V1eE43Szl6QW92eF81UzNKekJqRGtqLWVoTjI5VEd1dXg4VmwxOVo2Sjhac2JCY0VIR0tDdms0QTJKclhETkhiY01FTERORWJMUTJCOEtydWU0bE5vWWRId1k5M281WGhfbnVVR1Vzc0NqTVZZakFNMkNoZFRCNTZpTzg4cWpCQUhROHAyWU1MUmlZZExKTEJHMzJQSzVMM29lSnRJTDVMRWx3LWN3dUg5bmVHTA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcjdyWE81d0VBNDJxc3FWTkZUeGpQWnlpZlF6NTRHUnhEbldSbzdRVnQ0Y0I1ZmxLWnRDb0RhTlR6WnplT0xHNHFScGw4SEZDZ25ULXhFbGU1QnVzQjVQLUJwcUYwVndQMk81WnFYb05EMU51dC1UYk9PQXphWjFWSFk2YUlZRzdxemJyQ3ROR2xMR0NWSXVfUW9WSVp0bUlCdVBzTF92Tmo4ZG5kMkNsRnZacFRwSWtqdjZsV010cEM0T3hIR2VnWFRjcVJXd2s5WU10ZnhTal9JQXZvSDkycTVSelBTMDJiblBkUWk2Yjl1cHdMcml2MEx3T2hnZW1KMVUzcA?oc=5",
    "source": "maville.com",
    "ts": 1795769400,
    "theme": "alt"
@@ -1050,69 +1113,6 @@
    "source": "Les Echos",
    "ts": 1795711279,
    "theme": "fisc"
-  },
-  {
-   "title": "Carrière des personnels d'inspection",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDdDNyWF9LX1c1RExyOEJKQk1UaG95YWV1eV9rWTJFWjFxRURhRWFYNGVHOTBpMVpxNTJTVTRrdUxkVzlYTHpMcjY4YzIyNVd3WjhJOHFFdXVMa0lCeEJhZGhhMFc1aklsN2tqWHRNLVFkTFUtaldaU0tsVQ?oc=5",
-   "source": "Ministère de l'Éducation nationale",
-   "ts": 1795708800,
-   "theme": "alt"
-  },
-  {
-   "title": "Projet de Loi de finances 2027: Les nouvelles mesures adoptées en commission",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ2JFMTZURExBTnhxSGlNRnRSYUZFdEtOZWwtWVhkU0JRbXZBdTlxaEhNSlR4dnNZQV8xdTc3bmh6X29DTWlhTXE2NGROaUdqUm8yMzFMTEpWUk9EX1gtY0I4ZFFzc2Uwc0pFRFM5eGd5Nkp3X0o5MXFTV0cxRVJCMHVnajZXcjI5WGxCdDVyZFdzaXMwMG1sSVFjTzVpX1FXVlYzV2JXWFJDdUdrcGc?oc=5",
-   "source": "Tunisie Numerique",
-   "ts": 1795707000,
-   "theme": "fisc"
-  },
-  {
-   "title": "Le CMQE Industries de la mer Bretagne obtient 272 k€ d’Erasmus+ pour poursuivre ses actions dans la formation maritime",
-   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNblJpVDRvSjdmTTJkdHpNbko3eFFzYklTbk53VE5XUDdiUk5tMFZnRlU5MnNkVzVUVm5xNHd3WUo3QUFmX1hKTzdjVkY3M2RvUjVDR0pLQV9DQzFLa3Y4cDhOM2RKdWxCbjZLaVhqWWFyUEJGRkczakN6N0dmejR4WHAtVUpaNUh3ZktkY2huM2xNNnh1LXNqT2dDRG02T3o2OFg4TnFhS0RSdHFGZTZMSkwwZy1XOUhiQ2h0aFNrRE1vbWFvNUV6ODBqWDdZQVZmV2gtbUl6VHE2RzA4M255cWQ2ZFI2MTVnYmhhRFZJVl8tUkxpeXk4eHRhXzk4QVBUMDllLWtIbUh2VXhRY0xydXN6WHNJeGZMVFlGS0E2TU1nS3czYTdhVjBha0I5d3B4bEtWWWE3NFNFTGR2T0VBc2xhTGU2cndYVGc?oc=5",
-   "source": "Ouest-France",
-   "ts": 1795702782,
-   "theme": "fisc"
-  },
-  {
-   "title": "Fraude à l'apprentissage : votre CFA est-il vraiment fiable ? Les signaux qui doivent vous alerter",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORDZ3VUI2clhFSTlkUW5xMVoyazBGWGxvUzhmRFBlWU52cGZISW5uaGo2aVczb0hjdHdBaVJrT0ljMzEyYm5ldFRNdURaaUJJNzZ0LW1Xd283dmRBamFtU0lUWEpyWWdwN1Rsc2N2OXJlYUg1NnNkbFJNUWx3Y0xWQWtIeHEwTTdLaTJYb2laUDk1aEZsYktYN2pkREl1Q2F4c2c5Nzl2R3FRTXlRNnBQS2tjdGQySU4ySGhNa2NuZXhSRjY0VVVlbg?oc=5",
-   "source": "Studyrama.com",
-   "ts": 1795702162,
-   "theme": "alt"
-  },
-  {
-   "title": "Apprentis : votre CFA est-il vraiment fiable ? Les signaux qui doivent vous alerter",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORDZ3VUI2clhFSTlkUW5xMVoyazBGWGxvUzhmRFBlWU52cGZISW5uaGo2aVczb0hjdHdBaVJrT0ljMzEyYm5ldFRNdURaaUJJNzZ0LW1Xd283dmRBamFtU0lUWEpyWWdwN1Rsc2N2OXJlYUg1NnNkbFJNUWx3Y0xWQWtIeHEwTTdLaTJYb2laUDk1aEZsYktYN2pkREl1Q2F4c2c5Nzl2R3FRTXlRNnBQS2tjdGQySU4ySGhNa2NuZXhSRjY0VVVlbg?oc=5",
-   "source": "Studyrama.com",
-   "ts": 1795702162,
-   "theme": "alt"
-  },
-  {
-   "title": "Loi de finances 2027 : 14 nouveaux articles adoptés, voici les principales mesures",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fd0lmaDBYMldpTTVVTE1CUS1LS2lTcWNIU3dpRjNlajllUGtqNTRTQlRPSWZ6TGxyNGlwbGJKaEFjem51d1pBRWdUOGNGVnRUa3BzQVRTSFllbFA1WEtJamtIaklTNzZISEJkb3pBMHQta1k4SmRRRko2ekU?oc=5",
-   "source": "Tuniscope",
-   "ts": 1795700933,
-   "theme": "fisc"
-  },
-  {
-   "title": "PLF 2027 : Les députés remanient le projet, quatre articles gouvernementaux rejetés",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUjVYSjNZVThCbUVOVUFEN3NwR2hKM3psTVBvUWFQNlpSa0M3NENjd2RESGZ3aEhRdk1SdlJMQXRhZm5NNXRaN3F6NDFlenZPSlJLWDUzZ0ltTGoxc2xVek85Ny05aVN0UUVzYnVkQUF6aWh2S18zNkZCaHRzWjFOVURNa0NEdWpqdlIzaFBNUVlMdlJ3UVlXbGpGOUJXc2NjWjBVTWhZdlJtWHMzUzVETXlfQXNZcHp4cHdHV1V6T2kweVFQVTdFWWFidw?oc=5",
-   "source": "webdo",
-   "ts": 1795698720,
-   "theme": "fisc"
-  },
-  {
-   "title": "Rémunération des cadres 2026 : la médiane recule à 54 000€",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXWVJBRlk3Z1FYRDZyLUVoRWpXdXZxdzItazFwSHdrZ1Z5MGE5bDdoQVN1cTBqdk9UZnpUcndVbFdUa2tBd2E5d080X2t1VnNEaHFvQ3dyWFctb3FLemcxd2RCTTFrWWFhcTJUNg?oc=5",
-   "source": "Compta Online",
-   "ts": 1795698258,
-   "theme": "alt"
-  },
-  {
-   "title": "Facturation électronique : le grand saut de l'automne 2026, entre flou juridique et urgence opérationnelle",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUVc1VWQyQnU1Wm9BTHc3SDZVb2otSzJGbUxQNXpHcEhuVlBpY2pqUGMyZktmT1diYmdKeTFlR2doUlRhY2QtQ1R1TkNGZU5naEVQaGNHVjRjS3MxYWhzZXRFZ2hRcjc3QjJQdU1IOTVyYVJ4UWdWRTJqZmlLQ25QNjBUNnlhamRQejU5Q3Q3dUFFTVNpSGRVVGgxTk5zMHN3R0ZUWVhFY202UjBrcUN5YjZGMFFyUi1OMmdseExOX19pcFFFVUlwbHhYUmRwckFyYkREaXloYjJSZ3M?oc=5",
-   "source": "La Vie Nouvelle",
-   "ts": 1795698244,
-   "theme": "fact"
   }
  ]
 }
