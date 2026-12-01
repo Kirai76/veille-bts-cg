@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T12:27:08+00:00",
- "last_success": "2026-12-01T12:27:08+00:00",
+ "updated": "2026-12-01T15:27:09+00:00",
+ "last_success": "2026-12-01T15:27:09+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
    "ok": true,
-   "count": 62
+   "count": 100
   },
   {
    "query": "e-reporting facture plateforme agréée",
@@ -15,7 +15,7 @@
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 88
+   "count": 92
   },
   {
    "query": "TVA entreprises réforme",
@@ -25,12 +25,12 @@
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 31
+   "count": 10
   },
   {
    "query": "DSN employeurs paie",
@@ -50,7 +50,7 @@
   {
    "query": "aide embauche apprenti",
    "ok": true,
-   "count": 24
+   "count": 34
   },
   {
    "query": "BTS comptabilité gestion",
@@ -60,10 +60,45 @@
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 40
+   "count": 34
   }
  ],
  "items": [
+  {
+   "title": "Budget 2027 — La Chambre des conseillers s’apprête à voter le projet de loi de finances",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNFUtdFdRVmlHOFpGYnpEbTFBX21tSUtSTzkzSDJ1Y0ZIWXEzTzJMeFh0aVZMenFjZ2xTM0hrcWVhSm5UTW9qU2RLS2dKenJNa2o2U1lxWWE2Z3VLYUpNbFFacGhZdFBjQzdadDRCV3d3d29PMks3a0Z5TlBWRVVYSzVCb2xyTzU1ZXZiaWhibHF3V0hqMnNodWVBVlJOR2pLNV9pbzl5NnRJNlk?oc=5",
+   "source": "Industrie du Maroc",
+   "ts": 1796134990,
+   "theme": "fisc"
+  },
+  {
+   "title": "Facturation électronique : votre entreprise est-elle encore maître de ses données ?",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVHh1Y1ZYZ3dJdUQxMEtCQ2pCYkktQ2ZsN0ZwRFJhWVM3ZXhOdklGQlc3V2RTcUdYMWdZbnVybEFjUDRIejMzWEZ0VERoR21lQXdFem9OVjloYnRhSmZ4NXpEX3QwY190UDNoMzQzcmM3UWNHdmx2MHFNbUppN2lZUXYycVE0NHVBZl96eXJpdmJxVnd5dmpPVjlVcklVd000TW1IS2gtNXc2UGtUeTdienlsekZ1Yld0dHdCOGRfcTdoek9ZMS1hMElJYw?oc=5",
+   "source": "LE MONDE DU CHIFFRE",
+   "ts": 1796134224,
+   "theme": "fact"
+  },
+  {
+   "title": "Les mesures du PLF 2027 contribuent à sauver les entreprises, selon un expert fiscal",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVnl2czdwTnRzckdqWXMzYjFRajRxbDZVcjI4WFZTeEJMd0ZmWUI0TjZnMkZyNXdsc25tRmw1X0hSUzJnQmczNEpCNGFUeVJFS0lKSEhfcFVPMm12aTEtMjRjUVY0X0V2MmJuVGRJZ3A2ZTZ3WFlNZVQySF9yYkhjazMySFpXRUZxa1VBR1IyUWxFaEFqWGI5c0tEcVU0Z2laVFBvVEQyXzRUa0daNW9MbQ?oc=5",
+   "source": "African Manager",
+   "ts": 1796133352,
+   "theme": "fisc"
+  },
+  {
+   "title": "IA et facture électronique : les cabinets doivent changer de modèle",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcnJHZHJpZU1sQjRIR3pTcFlnOEtCbkN6enV3OTZHUXk3STR4aWttX2FKdUpHR1dhT0pwQmM0cEVUYW0xaGlaTDBoS1F0eUl4bEVsSGZhOWVKZWhzeUVUZXYweGtxd0hxOUZlNGIxbEw5WmNfd0F6TmY2b0REUXRqQWRJRk5JZW8xYXZlYg?oc=5",
+   "source": "Compta Online",
+   "ts": 1796132095,
+   "theme": "fact"
+  },
+  {
+   "title": "BTP : une facture sur trois payée après 30 jours",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbW10NjRsYjFIcHk1NXVqbnJRSVJNYVZvcE5KcGltckJkYzBHams3TGw0T2ZHYmlBdjdhOG56ZjBSQ09HVGJTc2YtQUl0ek9UOGM3eXNhQUNzbm9QYlBucl9BdHhkQU1rTWk3SVNQYXREVHFHbnVVdDRwSnBPWmdraEgzUncwY285RkdhazJFNDJVQ1U?oc=5",
+   "source": "Batiweb",
+   "ts": 1796130207,
+   "theme": "fact"
+  },
   {
    "title": "Budget 2027 : pourquoi le gouvernement ignore les principales revendications du secteur privé camerounais",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVmJ2VGo3aWZsM1BvR09zNlV6M3NMQi1NcHlpY0VDUGY4ZUVubU9aeHJFdEdUMVVSUDBEbHlwSDdMMFItam16LTItWllpSGFwV1dlQUt1X2VBZlFLbWxXX29jV0JCN01pZjRPSUNtLWpjWHVQdlJmeU9MUmM3WXA5bVJDUnRTRnV1alZuMUp5WktZRWM4XzV3VWRnTjNpdVB2Y0g4VmhDTk4zXzRVT1RRamZaNDlweXVfMFNGXzh1YXBsUlhpeXV3MzJlMA?oc=5",
@@ -77,6 +112,13 @@
    "source": "Studyrama.com",
    "ts": 1796122862,
    "theme": "alt"
+  },
+  {
+   "title": "Fiscalité : les ETA veulent \"la même ligne de départ \" que les CUMA",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSEVYVlVaMzZrUTU3M2pVSUNOck9yVERMUk1YaG5CYUIyU29fckNpZlhEbWhySTJOSUNUT1FCempJX2Zadl9PUWpvRkM2TWotWl9pSzVvckRXNmZfTEtHUkR3ZWpLMVRUdEpyb095SHpqSl9WWGFUNDRfUlgyT2w5ZHd0d2ZSZFBOSEdUblRESDQ5c3lwQ0FxRm1Hc3czQ0U?oc=5",
+   "source": "l'Agriculteur Normand",
+   "ts": 1796119665,
+   "theme": "fisc"
   },
   {
    "title": "Facturation électronique : 86,5 % d'entreprises engagées, 60 millions de factures",
@@ -112,13 +154,6 @@
    "source": "melty.fr",
    "ts": 1796110248,
    "theme": "fisc"
-  },
-  {
-   "title": "BTP : une facture sur trois payée après 30 jours",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbW10NjRsYjFIcHk1NXVqbnJRSVJNYVZvcE5KcGltckJkYzBHams3TGw0T2ZHYmlBdjdhOG56ZjBSQ09HVGJTc2YtQUl0ek9UOGM3eXNhQUNzbm9QYlBucl9BdHhkQU1rTWk3SVNQYXREVHFHbnVVdDRwSnBPWmdraEgzUncwY285RkdhazJFNDJVQ1U?oc=5",
-   "source": "Batiweb",
-   "ts": 1796109818,
-   "theme": "fact"
   },
   {
    "title": "Les 11 opérateurs de compétences (Opco) en France : rôles, secteurs et périmètres d’intervention",
@@ -373,6 +408,13 @@
    "theme": "fisc"
   },
   {
+   "title": "Études en comptabilité : du BTS au DEC, les clés pour réussir",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lNHhuMmlGQUxEQnZiU01SUEhreXpYM2dJbWRrN0txWFRqSTlCSnJkT2N0NEtPWGp0YjlfdTlXQVprbzdPUGZZc3RtMTRiSFcxSUJfeTRfUllSNHpfMVFZblltamFlQVFJMjI3cXR3?oc=5",
+   "source": "Compta Online",
+   "ts": 1796025600,
+   "theme": "alt"
+  },
+  {
    "title": "Provisions pour créances douteuses sur filiales : la situation financière dégradée suffit...même sans procédure collective",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeTRsb3l5eDRBSWhqUkpheTRKWExiYVpaRTluOWhOdWVvaktwdUZvamttNE5CdlNHSDBPS0xoTVVoVFRaT05uSlRIWjRHY005TWUzdzhHNGphNDBBZUtLOGZfaXpFZVBvQ1VuNGU3WFJFeWdrTkpCTWwwcmt5Y2VlUGxVZmJYTUlCSHdUSkdOR2lCOFV6aFMtWkxLYUhZNVF5V21hVTlTdw?oc=5",
    "source": "Fiscalonline",
@@ -482,6 +524,13 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qcG1YbkNLNWFXRlpqa2Q1eEtLaFhxd1VGSC1rVTc0Q2lmdkxCZEFQOEVGdDVBck5ObFk1WThFYWJJdjlCT0VsQklDdzJQM09GRURWQTZ0dkJrZ3pvU1NSWGdNQXdibnVoX0tLQkNRZUVNdThxa3c?oc=5",
    "source": "African Manager",
    "ts": 1795962570,
+   "theme": "fisc"
+  },
+  {
+   "title": "Les retraités suisses vont percevoir pour la première fois un 13e mois de pension: les électeurs votent contre une hausse de la TVA pour financer la mesure à plus de 4 milliards d'euros par an",
+   "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQQTg5OGVyQ0dwQWdmbXN4aXI1OC1pMkoxOU54Y1FLWnZWUEZtbVNwbDR6UWNNQ29OMjhqUENJQmdZdVFtQ3Z2TERVTEJXTDFoMXVSd0FZVHB5d3Mtb3V4cE5MNTJ0X25uZnRpUGJVV2FOanVMY25zcjJhX3MzcTZ6UG8xd1hJZE1JMFpJcmxYZkZIUWJ2QUE3dUVLc05jZThsMmk1U3JMbnIybmRxcWtVVmtHMTJISC1XaXYxSVJjZ3RuYk0za1RWWXJjWjBucW94SmFiMHBLb3ZvdTVITS02aVkwX1JJbnBib21VN3ZTZEt0Nk9CQkxZOTByUGVZc3VPLVViQXFDVG82enBoV3k2VVdsNTI1VVR1MVZKcC1pdGZjUGlLYVdlb1NnRUJnVWJYZTNJa0tOOUtVWmoydW5Ud2w1cmlxd1RyNjF5RkczQmp2WWZXUzdPY1Z1aGswV1FlRHUyUmllWnFybVZOT2wyU1lMbw?oc=5",
+   "source": "BFM",
+   "ts": 1795958135,
    "theme": "fisc"
   },
   {
@@ -661,7 +710,7 @@
   },
   {
    "title": "La certification relative aux compétences de maître d'apprentissage et de tuteur est renouvelée par arrêté pour cinq ans",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRS3ZhUDZBMWRsQ1JycURRSjdpemR4NmVrd0U2YWFoVFBhS2ptQmEzUDF0NkRGVWJISW9OTHF6c3d6S2Z5cTZVVGltNmllZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPOE5MMkJRYW1KcUtfbncxRzh4RUFVcllEVTF4Nk9NVUNGakZjZVZXR0lEWnROcV9GUkg3ZlZHUmJBSHY1dkRtdjh2TVBPb2dOY3ItMnROaGlndlhCNXo1RTZMV2RzUzM3S20xSzFoaWpqVHpsRjBuRHRzZm1sZTluMEZITWlIVS1vWTJKWWRCQ2hwQ1MwTWljbjlEZ2NvU05DM0pHWWRQZ0k1MGVVUFpfNDNJZEJCTGZSSkJ6cWh6Z3RkV01QMWtWaVFJVnhIaG1tYUhrN2c0Q0dBLURFVUp6M3J0UjNidExkdl9tX0lB?oc=5",
    "source": "AEF info",
    "ts": 1795782480,
    "theme": "alt"
@@ -1064,55 +1113,6 @@
    "source": "La Vie Nouvelle",
    "ts": 1795687138,
    "theme": "compta"
-  },
-  {
-   "title": "Impôt sur les sociétés à 15 % pour les petites entreprises : ce que propose Laurent Jacobelli",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ1Y3U2ZjcUE3QWdJczBYejRhNEt2WnBNVUNWR3hPR19JcmtDWi1HaF9XTktldFhUS09RUDk2dEFlNG4wNW43VUVhYWs2SWJJWThKbjIya2lhbjhiYkI4YnNpQXpaM0tOYkFsYmNUcGlIR2lHaHZnMERQdnhKT1Z4UXNUQWc4VmpkWFJGRFNGZFlrT2h3NWJVT0Q0ZUhVTGs?oc=5",
-   "source": "Economie Matin",
-   "ts": 1795686694,
-   "theme": "fisc"
-  },
-  {
-   "title": "Surtaxe sur les grandes entreprises : le Sénat valide un effort de 5 milliards d'euros dans le budget 2027",
-   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQMnpESTNDWlJnUmQtTlVoSUZPcDF6R0FFM0Q2Ty1nT0toc3lvNnFMUlV4ZHZFOGQ5Uk12bUwtbWsybnB6bmtoN1MzajZGbmt1bFowbXpSR1Z2ckJJT1hVak5yaTdmUEo4U3BRTXY5dG16alVKVWE3WHExSWxEblhoY3dBbUZwUmdlVGFaUy1Ka1Fpc0w2TWt5eFVLX0JkSEdqX3Z6WHRRSlo5Q0JSQ09vUGtxeFZGSk50dXlLQ0xFUmV5ZEhIY3FyX0JaRDdpR2ZiSkhrTmRUeGtBT0N1OE16cnJVTGpXMEZ0MVpabE1YUFpBZHExRERXYXhBZWYwanhEaFAxdTQwbE80TjBzbEpHUmxDdXJ6b1MwT1lLTFZQXzd2NV90YkZ30gGnAkFVX3lxTFAyekRJM0NaUmdSZC1OVWhJRk9wMXpHQUUzRDZPLWdPS2hzeW82cUxSVXhkdkU4ZDlSTXZtTC1tazJucHpua2g3UzNqNkZua3VsWjBtelJHVnZyQklPWFVqTnJpN2ZQSjhTcFFNdjl0bXpqVUpVYTdYcTFJbERuWGhjd0FtRnBSZ2VUYVpTLUprUWlzTDZNa3l4VUtfQmRIR2pfdnpYdFFKWjlDQlJDT29Qa3F4VkZKTnR1eUtDTEVSZXlkSEhjcXJfQlpEN2lHZmJKSGtOZFR4a0FPQ3U4TXpyclVMalcwRnQxWlpsTVhQWkFkcTFERFdheEFlZjBqeERoUDF1NDBsTzROMHNsSkdSbEN1cnpvUzBPWUtMVlBfN3Y1X3RiRnc?oc=5",
-   "source": "Boursorama",
-   "ts": 1795686350,
-   "theme": "fisc"
-  },
-  {
-   "title": "Budget 2027 : le Sénat approuve l’effort de 5 milliards demandé aux grandes entreprises",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaFZIYkd5eUQwY3pWUVpEbFJXUUVkNHAwODNCMVU2WmtiRUZpb1hvSHR0dTMzNDMzU0lValVidGlmYlVzQmx1bHdaYUtTR3RkN3QyNUZOTl9fVUZuYkJnSzkyR25zcmNjWXVLRFk0UzA4VF9QSDdpVTR0d0VZOEFEQ29RRWRWbEl5Ylk0cFRfZlV1Z1d2V1RTQnlFTGJ3TTFrZVFwZHF1UQ?oc=5",
-   "source": "Tarbes7.fr",
-   "ts": 1795685503,
-   "theme": "fisc"
-  },
-  {
-   "title": "Chefs d'entreprise : les échéances fiscales et sociales à retenir en décembre 2026",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUE92MjFPbjNmOVlZZW14cTVuS1c5aFFGa05Nd1pQZXJQSkhHaHFrRmNESUxCZXRQUDhHd25fVGZDT2F2aE9RSUI0T1BUVkt3bjZBSXh6eVYxVDgtdUZ4Yk45aTVvTENhRXVWSXB3VjQxRzB1aUZqUUMwWFpJcTNZRWRGdUJmU3VpemNtdjB5QjlJc3hpX0UwMlhkeW9Hd0RwYVE?oc=5",
-   "source": "Tribuca",
-   "ts": 1795685442,
-   "theme": "fisc"
-  },
-  {
-   "title": "Loi de finances 2027 : des députés proposent un rôle accru de la BCT et des mécanismes de soutien aux entreprises créancières de l'État",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZEhvRmRkNC1zUFgxSWtCZlA5c2tjTEFkZFhlSy04aGNtQ2wtQUFLekVUT0pCLWpEQ3k4VnpDSlVkUjA2V0ltUW02Slp6YS1GTmR1Qy1RWXIwVWpCNmxDM09lcy1Cd0JxRl8yMXd5QTRCc1ctU09VY3ZDQktsRFhOUXFkMTNXLThaWF9QQU1mZFlMNzRlaW9vcGxGX3FMcHFUMTVzd3RrZkRWNGhUcHkwaGZKTGVjX2w3Ty1KWmJxZ004am9TRFFJc3JSOXpueHVvaDZLOFd6QlZyVlNfak0yLXEwQ0dsSEJBbFprS0tyRlZ0a2ZDbU5mWVptWXZMY1AxS1pNTnE5OXVYalQyUVpmRU13?oc=5",
-   "source": "Webmanagercenter",
-   "ts": 1795682155,
-   "theme": "fisc"
-  },
-  {
-   "title": "Budget 2027 : Sébastien Lecornu veut éviter un passage en force",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1h1cmdDTnRRMVB0M3hBNzhPZUZNRXdia0V3Z2NCZFk0NURISXJodGlicFM5NGtNWjJ0MHpaempkR0pzQTBNbVdiaWdtUnExaVhVWHBlNHd6bFJTSi1fby1OSGg2bzBGM0tCUlpsN21OejltS0FXVE5kTXR1QlZhTThRU3F5dVdWUTk4UXlRSHZsR0Q1by1VZ1hMNFBPQVZrM19yS29HTU4?oc=5",
-   "source": "mesinfos",
-   "ts": 1795680180,
-   "theme": "fisc"
-  },
-  {
-   "title": "Facturation électronique : ce qui change pour les bailleurs et les loueurs en meublé",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUGRSU3Npb1N3ZDlMWFlHQnU1NmxPTnFOVEZRRkh3MVI5bnRlSjdCVnR6T3BTZU43S2lObFJjdFZ0ZGlIQ0t5dlg1X3ZoLWNlMElRZm92cm1SQmxsUkpreG9fTnNLUVlPcTU5Q3BvZGd0LTMyRkM2bHFuZjQ0N1FXQlQ3UkRBWmJya0Q1ZFJDMlZtaHdHdWZtQWJuSWJaeUdMcmF4SHVZRXEzeUJQbHh5eDNIRjNBYVFrbm9EZjk5cW9YYi1vN3A0UTFn?oc=5",
-   "source": "PAP",
-   "ts": 1795680000,
-   "theme": "fact"
   }
  ]
 }
