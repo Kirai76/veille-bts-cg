@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T02:00:43+00:00",
- "last_success": "2026-12-01T02:00:43+00:00",
+ "updated": "2026-12-01T04:15:13+00:00",
+ "last_success": "2026-12-01T04:15:13+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
    "ok": true,
-   "count": 53
+   "count": 52
   },
   {
    "query": "e-reporting facture plateforme agréée",
@@ -15,22 +15,22 @@
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 88
+   "count": 34
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 47
+   "count": 33
   },
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 82
+   "count": 33
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "query": "DSN employeurs paie",
@@ -45,7 +45,7 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 54
+   "count": 34
   },
   {
    "query": "aide embauche apprenti",
@@ -55,15 +55,22 @@
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 39
+   "count": 38
   }
  ],
  "items": [
+  {
+   "title": "Exonération des taxes et frais de 50 000 VND ou moins, et suppression de la procédure de soumission des demandes de remboursement des taxes payées en trop pour les ménages à activité commerciale.",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcEtBUUppMEI1aTZIRFVUZEp1VWNIa3NEUzBMYzVTZ3pZeXMxMlh3T2g2d2Jha0ZkaGdnTE9PQlFsTV93bXBFc2pPWTlxdG1wVnVrRDFfaVJjZlo0QWFERGpIWHN2ZjNoNmFrRmM5VF96em1qMWNaQml1YzRzMlRjbnFDY2oyNGNhaENBZVphZ2dYVEpFdHh5bHczdnVvMjh0OXE3dGxzVjVOUXVtNVRKdWxmODVKdnZldUFWWFdPXzJXZWM?oc=5",
+   "source": "Vietnam.vn",
+   "ts": 1796092703,
+   "theme": "fisc"
+  },
   {
    "title": "Réserve spéciale de participation 2026 : cas pratique complet",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTFJWc01EY3RiMHJKUzBYTDRjemh6VjhjZFNSbE5LSWZFZTVzWVctdHdWdktJNl80d1hGRUJUYnpKODVxc3ZBdExfOE04SVM1UG1tRHVKMDN2VXdkbmU4aXg2czBOaE1ZMXV6dlZGcklWc3dWYzZCN0RzSlI3TUQxRDhCdWhyOHNjQ3BBQmtwVHZYaE1ZOWVQeGlNd0YwNk92b05qYnBEWU5tSldsd05UMEh6SkVPMndpSmFaLWFZZERsYUFVa2xMdVBLcFY?oc=5",
@@ -125,6 +132,13 @@
    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQLWpKaEFRdUtPMlJxY0RfUmdXTVlyamFGYk1oZmZ6UDFSb3g2YkdiX1BoMlZsNm1ZSmxOVVdrdzZSLUZHM2R3TndyenM3b3ZNMHd5VkhVM29zYThjaEQxdk04OXREMGVrRktrdFZvUXNXSzAwcTgxSWRVeVdOUW5SanhNTVZrRS11RmVQb2dHOUdadUpaclo4YVdHSHpGNllHc21UbWJva1BQaHJWUXRyekFzTWlRblpjZUoybmdxMW9iQi1UQmxQWVpIb18tLS1FX3dnU1dHMkZyOGlnY0tOdG5QN1hZNENPWXZPRjVyUVJwX200U1lDbXk3eWxxZ05QbDllNHY5MndrUQ?oc=5",
    "source": "Digital Business Africa",
    "ts": 1796061540,
+   "theme": "fisc"
+  },
+  {
+   "title": "La BCE met en garde l’Italie contre les risques d’une hausse des impôts bancaires",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPT2NRZTdWblB3QnlfLUJNV0xKd1NDLTdhSnJSb2dEWDRqX0pfVlFaWFZ1N2lrbldZaUpMTXpSZHI5TDRULThVMkNaR1F4ZFpPOHhSWmJ5WEdQMlQzRGdOQVUwZS1GSm5OUmJLU0ZhYm9LMEFvSVVmOWpNZHNBc3VER2tsamhIS1h5WUJVVFRGLUc4RXc3blFHT0R5SVltNWEyaFRldGg5amNzdWJIN1k2dGR2YnJqNXdTb2VqcUNWT2VBNllFcnp1a1hHY3lwZmwyblFVZndZM3plVGczNHJCVWh3?oc=5",
+   "source": "Zonebourse",
+   "ts": 1796061084,
    "theme": "fisc"
   },
   {
@@ -289,6 +303,13 @@
    "theme": "fisc"
   },
   {
+   "title": "Marine Le Pen propose un impôt sur les sociétés progressif et une réduction fiscale de 20 milliards d’euros",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdUNIVE8tem9BTml4YS1aRUxza0N4OV9tcjVrdzNEX1lVVG55VlR3YnVLOW1zdndrcV9rdDlxYmRPN0JqaWsyT1VvYU9QNTY1YmVLSkkyOVlmU0hOT2w3aFhHYzA1TS1rcU5CaE9DQWJBZ2Z0TjFXaUNhSkcxRFEyQkZyZW5Yb1cwcnlsX2VCSDdUekVVREZQZQ?oc=5",
+   "source": "Traders Union",
+   "ts": 1796004551,
+   "theme": "fisc"
+  },
+  {
    "title": "Les 11 opérateurs de compétences (Opco) en France : rôles, secteurs et périmètres d’intervention",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hQnVDQ1pYTTVzY2tGblo2U09IVUVrWlJ6aEpVMXlRVWhZMzhrbXBmMXRDR1NUWTdNNjFlRGpnMVBSN0VtSU04dndBb2Y5YUg2aFJOVUxVY2hzOF91UzExM2hkWlVBd0xwZ2M4VmprRmM?oc=5",
    "source": "https://horticulture-abadie-pyrenees.com/",
@@ -300,13 +321,6 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMHl0SmdFQks2Y0NVMThmYUZCWXFmSWVpcFpaYW5DMDQtTWljMlFSaXB0YXJyWVBGRGNyX0d3WFB1ZkVMc2lRNVE3VjhYS3pNN1k3RVlsRzNyby1GRXhqc1hPZWFMZVpsaGp6VnVMNkFNZmZhU3h5LUdTQ2k2TEZoNi1EYl95akZpYlYzN2VIU1pXYms?oc=5",
    "source": "LégiFiscal",
    "ts": 1795993780,
-   "theme": "fisc"
-  },
-  {
-   "title": "Marine Le Pen propose un impôt sur les sociétés progressif et une réduction fiscale de 20 milliards d’euros",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdUNIVE8tem9BTml4YS1aRUxza0N4OV9tcjVrdzNEX1lVVG55VlR3YnVLOW1zdndrcV9rdDlxYmRPN0JqaWsyT1VvYU9QNTY1YmVLSkkyOVlmU0hOT2w3aFhHYzA1TS1rcU5CaE9DQWJBZ2Z0TjFXaUNhSkcxRFEyQkZyZW5Yb1cwcnlsX2VCSDdUekVVREZQZQ?oc=5",
-   "source": "Traders Union",
-   "ts": 1795989724,
    "theme": "fisc"
   },
   {
@@ -1099,20 +1113,6 @@
    "source": "Presse Agence",
    "ts": 1795651200,
    "theme": "fact"
-  },
-  {
-   "title": "Actualisation du taux maximum des intérêts déductibles pour les exercices clos au 4ème trimestre 2026",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM3NLVG5VaWdpb2JwT0VIVGU5TUlqTWxGZEk4Qi1qRHMzLXIxaDY3d3FVQlNGREdDNXpDUjJPVUxQN08yWWxGWmtzTXh5ZWQtRFpEaGxmUXI3ZURzdlgzZFJ0WUY5M1NxOTFET3Y1TXExeEVzR1dkTUg4bG9ialotU2Z1b3dsSGZBT3luM20xcUhTSkdESGxoOFdDS2FZbDA4emRzejFjTTdtRWM?oc=5",
-   "source": "Fiscalonline",
-   "ts": 1795650000,
-   "theme": "fisc"
-  },
-  {
-   "title": "Projet de Loi de finances 2027 : quatorze nouvelles mesures adoptées en commission avant leur examen en plénière",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbHNQTkJXX0c2WmdQTlFoREhpTldfeFFLNDZadHlVR3BmaFh0SEdRTjB6RjZEWE1lZWt6Q3JFRFZKc3BCNnREdmFiTS1YcFNGOFFybF80RWVCU3k1X2VXMGlFSnRwSGVrS3dlWEhsa1ZSY1hiaWE1MjNMRXNoOHZ3X3ROWGRTQmIxS0pkM2JlV05DbDBwWlZ5LVdXbGZSR3Z6M3JlamZCNXBkQzNsVGpnbU1OOGdQcXA5aEtOMmdXWXZWWGtDdUNVOW10X2FlTXdfNEtaUUd1X2NRY2FuUjZ3cGxvTmVyVjMybWRsTkRCZ1dmcHB4?oc=5",
-   "source": "Webmanagercenter",
-   "ts": 1795639110,
-   "theme": "fisc"
   }
  ]
 }
