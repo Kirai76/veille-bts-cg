@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T20:16:02+00:00",
- "last_success": "2026-12-01T20:16:02+00:00",
+ "updated": "2026-12-01T22:08:32+00:00",
+ "last_success": "2026-12-01T22:08:32+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
@@ -10,12 +10,12 @@
   {
    "query": "e-reporting facture plateforme agréée",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 100
+   "count": 34
   },
   {
    "query": "TVA entreprises réforme",
@@ -25,7 +25,7 @@
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 34
+   "count": 84
   },
   {
    "query": "paie cotisations sociales Urssaf",
@@ -45,12 +45,12 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 38
+   "count": 54
   },
   {
    "query": "aide embauche apprenti",
    "ok": true,
-   "count": 24
+   "count": 32
   },
   {
    "query": "BTS comptabilité gestion",
@@ -65,10 +65,45 @@
  ],
  "items": [
   {
+   "title": "Projet de loi de finances 2027 : les commissions parlementaires valident une version amendée axée sur le soutien aux entreprises, à l’industrie et à l’investissement",
+   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPeVhiSzlpeU94bFdDVHJiTDZEU1Z5Z3VLM3VHTl9GMEt4cVhXZWpTMGU1V0VwY2Y4T2lWd21KdWJlZDRIdUdGYUJlQ3hJaWxFZmF5a3pHNVNXMFE0bmJvTkg5VHBsTWc3b2ZwRHRoYi1ZX3ZYQVp5aVBsb0VFaVZYYkF6UzdqQTJ0UW5WcGktWmc3UThtZEtKRkdsc0J0Rms5QXlLQW9qS0VJVno2TklTRllOTk04dXRRNzRWTi10X2J1UEs4Z1NLakJZWUM1SWdBZ2FCYzNyczV0a0RHazRzcGFiZ0ZyNkxrUU9aR3lmQlJuV1hLQVI2UXVkaWFuRXlES1pSRzJjOUpMSklSZkpUbUNnamhjRlVRYW5ORm9vN2VBWkJZQVNtem1uVWlxUVUyU1NNcVh4cw?oc=5",
+   "source": "Webmanagercenter",
+   "ts": 1796157631,
+   "theme": "fisc"
+  },
+  {
+   "title": "Le Parlement adopte les articles 51 à 54 du projet de loi de finances 2027",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVzhLSHN3Y2ZLcXh0X1U4RGpucVpuTERXRnhmRGxaeERwSkRPSDJZM2tScUNfWmIxOUx3WklPbXNkRDNzZGxpZ0VwWDBRZ2wtRXNEcFI3ajM4U3hRZkxkZVpUV2YwX3lLNG5VV0FLSXNpM2hwLURCQ3U1cXZUMmthY0xiTGhVQS1hOWJXZWF6aElvcDNzdjNBQ0Q3US1GN0ZDN1FmZ1NSWU5rUVVval9KaTQwejNZSGJxMlFDX19n0gHDAUFVX3lxTE9aVjJZWGxSbUNjdmM3VklxWTQwalhYQXhLUjdTc0p5TF9lSExwbTJLZHZKWVBpYXBNT0dKVXJMNHZRRFVtdzM4dVRzMmJzSXlibzA2anBjZ1E1c09yNEloLXhYMEJoTks4Vjg0STFPRzlhRnc0NmcxcGg5TFp0cF95Z09KN0RTV2hMa0xVaXBaMlRlT0JySWlYdG9tdjRUVmtIQlBkRS14RTN0aHViMHhvNHBmQjVyVW93SlUzSUtLYjJkWQ?oc=5",
+   "source": "Nessma TV",
+   "ts": 1796156220,
+   "theme": "fisc"
+  },
+  {
    "title": "PLF 2027 : 35 MDT pour les startups et les micro-entreprises",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHF5SEJEM2J0YWo5WHJza2FTdlJIN2w3RlVTUGM2dGlOQjRDa2o1b2RyLWtHWXBnYU4zUWZSaUlVLV9sUFBZdkJBeG5CeUhkZlhEY2d6TWRveU42cGo1bHlWbUh5ak5qRC1vQkJKUXNhNzJ1UkpzUV9sWUZBSHI3UWZnOVNiTmQzc3Yzb0hGM2tOakZoMWxQRHRGMmx2SWdwc2VJLXF0N1FUSzg?oc=5",
    "source": "Leconomiste Maghrebin",
    "ts": 1796155771,
+   "theme": "fisc"
+  },
+  {
+   "title": "Adoption de l’allègement de la charge fiscale sur les entreprises",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUU14YVFGdlQ0LVRIVjRPM1NpMkZCZmc1UjRudzZsdDlrWk13ZG9aeG9hTlNIelFWV1BVcTZZLTZjal8wdDRncnpqak1VVmpybjBhSVY5WVdMdU5YSnVFUUJ6TlZfaXY2dGlSNjU2Y1BPSWd6YndPcTRLM2JSSVp4ZUlPTmlUUGZYRlQwTFVKQXh2V0dZTlRJQWhVamNEWVVSVXJ0TGdpWW5RMmpHc1pVa9IBtgFBVV95cUxObXM5c3FNM2JLREJYaWdqakhoVU9YdUJ2V0Z4Y291bEZ4bnptZmkxeGJNd1doT1dQNkVFeUVPQk5zaXkzWGNvMTJlaEQ4VjRIUjdTV3EzbklNVEp1QTNjdlFud3ZCYXFUWnpyUVFNb0pIcm41WWlkSENrVlM0R256anhGMk5pTTRkYUJsYkF5SmxnTzRDekZocDJ2M2pGVUlEcktyMEJ5Vkk5Y3dWYV9SdEZCN2paZw?oc=5",
+   "source": "Nessma TV",
+   "ts": 1796154720,
+   "theme": "fisc"
+  },
+  {
+   "title": "adoption de mesures visant à alléger la charge fiscale des entreprises",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWUJlY1pjNHNoMDZzUWp1a0NqVG96aGptTy1xZndMdzRqZkNieThIR2dpdzY3TEo4bVBCOThTSFFKaXV4cWpqc2NXMm5pTk9zaEJJZVoxdEhHUllUSUJKS0tnTW5lOGpxOEd0eXlOYzdWRUhFQXNnRlZTTkFQOXNldDNmZW10eENvNEZocWwxd1FySU1Ta09LWnZIYy1rdC01YUUzQjA5WmdVNkthM0xCYW1UUno2cmI5UElkOXhmLWY5YzA?oc=5",
+   "source": "Mosaique FM",
+   "ts": 1796154600,
+   "theme": "fisc"
+  },
+  {
+   "title": "Le patronat défend devant les conseillers un impôt sur les sociétés par tranches et conteste la surtaxe de 40 % sur les distributeurs d’hydrocarbures",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOY0ZueHhJa3FTMWpiN0U2ckFQS2t1V3k3NUJqYnpzTVhnc3hDUk4tVENZemw3YUllV0xlaXVDUmVFWmJxb3hyclJRV0VGRFdBS2dpc2k3OUR1eXVLRjJ3SWNYQkk5TUpLd1Z1OFplTktyQWQ3Q2hwMFhESkNGUVd3eEZUT083NWhWaUdEUDF6THdEREhxUUNnaTlHSVBzeVpMaTFiMDBNTzJrZHl3S1Fac1NRU0g3QWllN2h5bGMzcXRzRGdzQ21ITTh3cDRPODBSaVV4WWs1d2xCMVRsS1NOYU05LVVBYy1HaHU2VlMxMFhDTDYyOXFveDFqbWpJSUVUaHc?oc=5",
+   "source": "برلمان.كوم",
+   "ts": 1796153940,
    "theme": "fisc"
   },
   {
@@ -115,7 +150,7 @@
   },
   {
    "title": "Impôt sur les pétroliers : la CGEM veut réserver le taux de 40 % aux bénéfices qui dépassent 100 millions de dirhams",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNU5BWkFQZG5xUkdfcHM0akNRM2xyS1RSU2I1eTlrNVV2dVE1dGNWcHFJaTIxMUxqZlloV1MtbmNuYjd1SkkyeDd2Nkg4dFZkWHRXQVFvQXROdnRRR0JHQWkyczFhQ3dMdG9DM0xUZWl4S1RBbkUwSFIwUmFmMUxYaVVoWnZ5RGpXSjEyOEp4dkZOem8yUVJOR242X3lRMTNUNGhrWWVha1pKQ0ZseENGWEF5YlBoX0dfcjVvOHdIQWtMU3E3WkxRWHQyUHg3c25ES0dXZUd5RU5UazBVLU93M3JNOTJpRnpCc1J1aUhUVWtBWVk?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNzlpbWZQTXZCbC1NcnNrZjRkVzBJdkc5cHRRTERYWkRwd3p0cUd0STZRWDdmWC1lek9wTko0MEJXMVZ1dERGd0RiNmN4ZHlnWk42UDgzbXQwWUFsamNSVnRnX2Jtd0V6aXVUZnVZUUxlWWp4Q3VXdDE2LWVfRV9vMzM5WFRScU4xQVpUZER3Tk5jc0w3bnFBc3NDU0JtTEZYRHV2X2c2bzdOOVBZc3hDNERmQnduR1VvVWF4bWEwS2dtTkhDbWotSEJibWp0N1hpNk9XNnRPTzNQVDdOYTZadExMajFxbmlKajN1LVpwQmJmUk14c1ZkQ3A3UTg?oc=5",
    "source": "Telquel.ma",
    "ts": 1796149853,
    "theme": "fisc"
@@ -192,8 +227,8 @@
   },
   {
    "title": "Facturation électronique : le fisc joue la carte de la proximité pour franchir la dernière marche",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNnlsWXBTMkx6Ql84REl2RnpoY2xaa09BX3ozRUJiWXQzZDEwT2NwV0kyWUlETmVVR3ZvYlFReGh2SlNma2FUMTU0OG9xbE1OT1NOZEZ4WXZQRTItOFJQLUZ5WVVqRjVYLV91SVEtS1dZMVFacjRYSFpNOTNwbDl2RFAzOTBERE51bF80cWVoU3VtcXlydWdxVTk2T0x3NF9YRlA1dE1NdWRSd1RycUVaUWJCNzdCWnpLbW9WWE85cnlWRnYwdnJMbkNZblQxT0VaM2ExV0JVaGlSbjYt?oc=5",
-   "source": "ladepeche.fr",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUlpGY0pCTTdQa19rVXY4ZmlveEMwY3MtbnNoY2lpZk5UY01rZTgwV1Itam5SdnNyeGVvYzBZWVNuZU9oQ3ZReEptT1NFRTZXQlp5bHNDb3dsUGJzYUlEWWJPdlU3YnZlZU01Sko3RFFkSmVnZlJ4c1pSV25QQW9qU2ZQVnQxa28yLWN3UnBJVmlxQlc3SlFJUmtBVllPQm10RTNpWC1xaURMQU5neHdFMmlhSG9lNE9SZUtjZWFfMUlPR0ZmbGk3OEtwRnBySXlUaEphbHc3ZGxnSkto?oc=5",
+   "source": "PetitBleu.fr",
    "ts": 1796135280,
    "theme": "fact"
   },
@@ -548,18 +583,18 @@
    "theme": "fisc"
   },
   {
-   "title": "Études en comptabilité : du BTS au DEC, les clés pour réussir",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lNHhuMmlGQUxEQnZiU01SUEhreXpYM2dJbWRrN0txWFRqSTlCSnJkT2N0NEtPWGp0YjlfdTlXQVprbzdPUGZZc3RtMTRiSFcxSUJfeTRfUllSNHpfMVFZblltamFlQVFJMjI3cXR3?oc=5",
-   "source": "Compta Online",
-   "ts": 1796025600,
-   "theme": "alt"
-  },
-  {
    "title": "Provisions pour créances douteuses sur filiales : la situation financière dégradée suffit...même sans procédure collective",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeTRsb3l5eDRBSWhqUkpheTRKWExiYVpaRTluOWhOdWVvaktwdUZvamttNE5CdlNHSDBPS0xoTVVoVFRaT05uSlRIWjRHY005TWUzdzhHNGphNDBBZUtLOGZfaXpFZVBvQ1VuNGU3WFJFeWdrTkpCTWwwcmt5Y2VlUGxVZmJYTUlCSHdUSkdOR2lCOFV6aFMtWkxLYUhZNVF5V21hVTlTdw?oc=5",
    "source": "Fiscalonline",
    "ts": 1796025600,
    "theme": "fisc"
+  },
+  {
+   "title": "Études en comptabilité : du BTS au DEC, les clés pour réussir",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lNHhuMmlGQUxEQnZiU01SUEhreXpYM2dJbWRrN0txWFRqSTlCSnJkT2N0NEtPWGp0YjlfdTlXQVprbzdPUGZZc3RtMTRiSFcxSUJfeTRfUllSNHpfMVFZblltamFlQVFJMjI3cXR3?oc=5",
+   "source": "Compta Online",
+   "ts": 1796025600,
+   "theme": "alt"
   },
   {
    "title": "Facturation électronique : 200 milliards d’euros de factures émises depuis le 1er septembre 2026",
@@ -968,16 +1003,16 @@
    "theme": "fisc"
   },
   {
-   "title": "VO Impôts : 22 idées reçues à la loupe pour une fiscalité plus juste",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQzVCeHJ6S3RPLW5velpZaWNUY0RJQUpOUnM0NnBCWG0xM2k5VFNfdFJXTUl5OHpFaTl6b044aHFpdkNmMEZEa0dZSGxZUkVLOURjSzNKWTdGUlNnODZBNHdRaU80RmE1bDNtVUluMW1NdV90aDhsdXpBeHp2cWs4eXBZVURqNUs5M3c?oc=5",
-   "source": "NVO",
+   "title": "Voiture de société : combien va vous coûter la hausse des taxes à payer en janvier 2027 ?",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTDRFYm1kNWU1OVZ3WXZaUHY0eU5rRWtaTmdpRUhsNmpOblNOeUItYy16MHUtdGlvZjMweE13amxiQm5XZ1NCZFoyb1FCcnExUU02Z1ZtY01JYWlKNWtTbzVnYUFkVTVzeTlybXRfX2htQVpGN3BPTTFsMUhLZHJpaFlXNjlpVkM2UVE?oc=5",
+   "source": "Gérant de SARL",
    "ts": 1795766400,
    "theme": "fisc"
   },
   {
-   "title": "Voiture de société : combien va vous coûter la hausse des taxes à payer en janvier 2027 ?",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTDRFYm1kNWU1OVZ3WXZaUHY0eU5rRWtaTmdpRUhsNmpOblNOeUItYy16MHUtdGlvZjMweE13amxiQm5XZ1NCZFoyb1FCcnExUU02Z1ZtY01JYWlKNWtTbzVnYUFkVTVzeTlybXRfX2htQVpGN3BPTTFsMUhLZHJpaFlXNjlpVkM2UVE?oc=5",
-   "source": "Gérant de SARL",
+   "title": "VO Impôts : 22 idées reçues à la loupe pour une fiscalité plus juste",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQzVCeHJ6S3RPLW5velpZaWNUY0RJQUpOUnM0NnBCWG0xM2k5VFNfdFJXTUl5OHpFaTl6b044aHFpdkNmMEZEa0dZSGxZUkVLOURjSzNKWTdGUlNnODZBNHdRaU80RmE1bDNtVUluMW1NdV90aDhsdXpBeHp2cWs4eXBZVURqNUs5M3c?oc=5",
+   "source": "NVO",
    "ts": 1795766400,
    "theme": "fisc"
   },
@@ -1078,41 +1113,6 @@
    "source": "AEF info",
    "ts": 1795717560,
    "theme": "alt"
-  },
-  {
-   "title": "Marine Le Pen propose de rendre l'impôt sur les sociétés progressif pour les PME en France",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZjZ2MmdzVkEwcHJ5dDJSTFhDcmQwZHpkYV9IeEhrX0hKYmxlVC1JVkxZYTZGSmVWZW5DWDU2SGZ4VXNuN0gyNDFvbnpGM3lnVlBTZ1JFUHBqSTFscUhXMThucmxnMGwyT2ctS2tNRmNHcWJWNDJlNlM1WmlydnJFN213U2hBb2NQekRMaVNVWTFiZUd2VTMxZlZJd0xZYTQt?oc=5",
-   "source": "Traders Union",
-   "ts": 1795713032,
-   "theme": "fisc"
-  },
-  {
-   "title": "Présidentielle 2027 : Marine Le Pen courtise les PME avec un nouveau projet de réforme fiscale",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTWJnbWVlVV8tVzB0ejEwMVBWS2FnNVhnWG1LVmsyWE96czZ6SXpJLXBKZUlabEFkd2I1U0NIa2ZMWG13VGNLcTNTaUhXOERLVXlrWUhSM09UOElHUzlLaWZsYlA4SlBRN0pIcFBEbTNYLWo1cVBJSmZ3SHF4aTdaLWswbHh5VXBReVowZm9jR1BnbktJUTFMR3JVbjJVaElIZGt1cDhKaEo1NlhRR1lSWjBBcUFXczFDelV2SXNXYWVBV0lYZWpJM0UxRlpMWWZKTmRLRWU3VGJGZjh3Slp3Q3FlbkhoRVRMTXhOLVowc3pIUENETEpV?oc=5",
-   "source": "Le Monde.fr",
-   "ts": 1795712409,
-   "theme": "fisc"
-  },
-  {
-   "title": "Flottes automobiles : l’équation impossible des entreprises face au tour de vis fiscal en 2027",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSl9TZTlZY3BaRVNUdkhjSVJYdENlbkhOMnlGOTM3cW1Jc09PdTJqN3M4UXBVeUdlU0REOF83Q1hmZ1NlZmpRZkFEREZDZEZxZlRuUFp5WW5IaktaemZQeVktZUpsOW54WnduakNlVmJDSG5PVWRmejFhYUpoWVF6ZUYzUmN3Q1RXa01HN3RKNl9wbzY3R3VfLXlEV2QxdllEa2VWaUloZk5KMTQwdzhoanlFNHQxUGszeHJZTGMtdVA?oc=5",
-   "source": "Caradisiac",
-   "ts": 1795712097,
-   "theme": "fisc"
-  },
-  {
-   "title": "Présidentielle 2027 : comment Marine Le Pen veut réformer l'impôt sur les sociétés au profit des PME",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV0dDTjdqN3FqM2JpZC1xamlPM0dqcnIwcVB2aUczN202ZUg3M1NvY2Vtblg4dG1sZ1FtQmZWc0E3QkszUENKbFNIU0g0Y0dvcTdvaC02cy1ONnBNQ3ZLSXJwcVRjRDQzaHFUbjh1Wm05TFN1SUxfM2w5WDVmNVZEMFJWcVZjQTdkTDBDaVRkZjZvVHBDcnVUaTBPV1o5Vkh0SUdROVM4eG5ONVV4TFF5U3lxNlN6R3ZHM1RkRW96OXR4T0czZ3I5c2g0M1FwakpFTW1ESHNBc3duTzdobWJPbUtESURZaV9udDk1U2pHV1VDN0k?oc=5",
-   "source": "Les Echos",
-   "ts": 1795711997,
-   "theme": "fisc"
-  },
-  {
-   "title": "Sans réforme des droits de succession, « vous allez produire une société d'héritiers et de rentiers",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQU3hPVDB6alZfNDZnMWNKOEl1Zkl0eGxQYlQ3Yk41V2lhYUtVUEtCbVZNSXdnaXhOMHdpUlh5THYtWVUtMnl1UENuVlRKc1BQZzdKOFhNdFRlZGdSa3VDTnBuYnZQZzM3Q2ZTUGJvVE9zYzFKNkFRTHRuSEdwbm5zRm83d19PSy1lcEhoUjZRa0lwY1pXRG1oYXBYdlFrOEJzSmFtVWxWTG40UkJTSU4xXy10ZWQteW5UR0FmaEdyd0hpeWxYc25rRENjRmlLMWVaS3hCZ1FZOFNSR1k5RVQyMG56eG1Bbm81dnpLaE85dFRNQQ?oc=5",
-   "source": "Les Echos",
-   "ts": 1795711279,
-   "theme": "fisc"
   }
  ]
 }
