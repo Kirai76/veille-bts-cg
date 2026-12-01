@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T04:15:13+00:00",
- "last_success": "2026-12-01T04:15:13+00:00",
+ "updated": "2026-12-01T06:37:26+00:00",
+ "last_success": "2026-12-01T06:37:26+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
    "ok": true,
-   "count": 52
+   "count": 100
   },
   {
    "query": "e-reporting facture plateforme agréée",
@@ -15,22 +15,22 @@
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 34
+   "count": 86
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 33
+   "count": 47
   },
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 33
+   "count": 10
   },
   {
    "query": "DSN employeurs paie",
@@ -40,12 +40,12 @@
   {
    "query": "plan comptable général ANC",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "query": "aide embauche apprenti",
@@ -55,15 +55,22 @@
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 38
+   "count": 32
   }
  ],
  "items": [
+  {
+   "title": "Or et crypto-actifs : quand la trésorerie des entreprises sort des sentiers battus",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFMyd1hXVTZnbnhvQVE3YnpQV045bEpLZmJjRVVzMnBHWEgxX2ZUVjRXR2hZRkhhYWVnV05lZGVmSmpMVC1BenlQNENWQkhPZGtYZ1AyZm8wVWwzTXp5eXNmVlo4d21laXRxbTRtclo1TXVyYU04TDZUamRBU3dUYTBwTzZJX2Rqbmh1b283LTktLWVOcmFSTkdiZFdLSktyV3AyS1I0THZSU01KdlE?oc=5",
+   "source": "Economie Matin",
+   "ts": 1796098560,
+   "theme": "compta"
+  },
   {
    "title": "Exonération des taxes et frais de 50 000 VND ou moins, et suppression de la procédure de soumission des demandes de remboursement des taxes payées en trop pour les ménages à activité commerciale.",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcEtBUUppMEI1aTZIRFVUZEp1VWNIa3NEUzBMYzVTZ3pZeXMxMlh3T2g2d2Jha0ZkaGdnTE9PQlFsTV93bXBFc2pPWTlxdG1wVnVrRDFfaVJjZlo0QWFERGpIWHN2ZjNoNmFrRmM5VF96em1qMWNaQml1YzRzMlRjbnFDY2oyNGNhaENBZVphZ2dYVEpFdHh5bHczdnVvMjh0OXE3dGxzVjVOUXVtNVRKdWxmODVKdnZldUFWWFdPXzJXZWM?oc=5",
@@ -272,7 +279,7 @@
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUW5EbHhsRWk3WXN6aExWOFJ1VjcxcHZEWDdxRnR2NDVGaF9RN2ktQlJpU3pNWk11U1ViOFhvYVY1THhwb2N2Z3NCVm1KejViUVdneVZPN0UtOU02WEJ6THlyZmlrdklQOWJURS1wWnRrcmV4RDdDdWM4YVh6ME83cWFSTm14bWJsOVUtUGdGZWpMc2IwS3huU1B0RUlCVVZCdllOVk1PaDB5a1BQcDNPTlExLXpxbXd3SGhacVBtblJDNTdiNVEwa05YeDB0WGE3ZE9GOFdERHhaQ0VMLTZPdWVxdUdNb1ZvTTFHMENMaEItd9IB9wFBVV95cUxQSHlUN25ZSGliUWNES3ZFODNNS2FLR3NtUXhoTEEwVmktX1V3eEFTbjU3amlqMjJwWmZfQ09yM1FpNlVKY1F0U09NRnY4V0MyN0VXU2c0Q05IX19wQ0RvSG01UlJwMDE0UElnZjVXV2tOX1lrSjA0dFJIVnYyRzBaWnlVb0M1M1NXbGhocHNfMTVjRkJpWUs1NEUycTlnLTliSmdRbkxUa015aHAwUXBBd2ZySVlpVEw5eGlkbkpNMW1VWTNNOWdhVXRPM3d1X2xoUnNXVG5zbEV4WGNTczg2THNDYU5YYlhwZDFqY2dGdFB3b1M4YndV?oc=5",
    "source": "Daf-Mag.fr",
    "ts": 1796023810,
-   "theme": "fisc"
+   "theme": "fact"
   },
   {
    "title": "Quelle est la fortune de Teddy Riner ?",
@@ -364,6 +371,13 @@
    "source": "Sud Ouest",
    "ts": 1795974328,
    "theme": "fisc"
+  },
+  {
+   "title": "Facturation électronique : VosFactures victime d'un piratage un mois après l'obligation légale",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb0JObzB2VTk4bGxlVm1EdFZVenpzMVhqYm1vSDkxMzBqcjlQOWxUYVF1bWhiaEI3SGtCSnJrMUlNenJOeThUNkVQa016NncyS0xUNEtUbE9OTkM0MXhSdi1nNktqeUlaWlhDUVFvS1lCSkUtS0RtMHM4bmZKQXpCSm9TZmZhb0RSTXo3UHNVMzFEdVlQR3p4c2lDN0lSY0gwcDBzMGJaclFtUC0tOEZLcDZlZjJsdWNwbkgyVlBTOTZ2T2g5dXZzNDdPV0kzUUozdnJJ?oc=5",
+   "source": "Frontières",
+   "ts": 1795969265,
+   "theme": "fact"
   },
   {
    "title": "PLF 2027, le budget des reports en série",
@@ -566,7 +580,7 @@
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kTW1jcldRNTByUndDM1VMOEdMWW1FeUNMSHZ0S19qS3FMZWY2QWIxdXVnaFllUnVfcXZ6OExZeHFUb2FqdWhqNXdQNXpFZ0RGM0hCT0cxWGhUWnhPcS0wSGdLLTJzM0RQUHVuaHVOT0U1Q2s?oc=5",
    "source": "Namirial Corporate",
    "ts": 1795781860,
-   "theme": "fisc"
+   "theme": "fact"
   },
   {
    "title": "Cameroun : le gouvernement prévoit un budget de 9 762 milliards FCFA en 2027, en hausse de 10,7 %",
@@ -1099,20 +1113,6 @@
    "source": "Public Sénat",
    "ts": 1795653229,
    "theme": "fisc"
-  },
-  {
-   "title": "Le bénéficiaire du remboursement d'impôt doit connaître les seuils de 1, 3, 5 ans que l'administration fiscale peut vérifier à nouveau",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZlNvSzhJQ0oweXhfTUdsbWRLM1M0RGgtR1BfTDg5cmUxeVRjZUdMTzM0aC1KSEx3MF9VQlB5YlE1OEl4ZnhRQnB1SGg0dUx1NUNEMjBBcGFMYjh2NGdhVVVBRHF4QklWRy1DVjBLZk5ReUx4VWlWUG9CYno1TnNsOU5MMlNvTE51M0NEeS1kYnVIVy05U3NpYW0zX1Q0ZElXZzVjemtiMXhIOTlQcHdFZENtMUZ1bkZNLXc?oc=5",
-   "source": "Laodong.vn",
-   "ts": 1795651684,
-   "theme": "fisc"
-  },
-  {
-   "title": "Facturation électronique : Techfive lance la caisse Comptoir 2",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTldHSW5oMXhWeHF2WHFyOGlfYnJwQS1hWk5ncWx1U1FjWHpZR3FocGljNjlpTmZsMGRYVnJ1blZDc3Q1Ny1lcFVJMFlCVW54UGwzSWxmdTA4VlYzbkxUMXd1VzBpcHRFM1h1dVY0eWZPVWd2akxhUFlLZldrYWR1eXR3XzgxbFlOUlBRal9zQWVFd01MVmY4X25EOGcwazBwQjJmTERLUl9NNFIwNS1ZWC1JN0lja0pmeEFOM0o4bWdjRG9Fa08xTWZQdjQzZTlJ?oc=5",
-   "source": "Presse Agence",
-   "ts": 1795651200,
-   "theme": "fact"
   }
  ]
 }
