@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T22:08:32+00:00",
- "last_success": "2026-12-01T22:08:32+00:00",
+ "updated": "2026-12-01T23:54:57+00:00",
+ "last_success": "2026-12-01T23:54:57+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
@@ -15,7 +15,7 @@
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 34
+   "count": 36
   },
   {
    "query": "TVA entreprises réforme",
@@ -25,12 +25,12 @@
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 84
+   "count": 82
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 33
+   "count": 9
   },
   {
    "query": "DSN employeurs paie",
@@ -45,25 +45,53 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 54
+   "count": 53
   },
   {
    "query": "aide embauche apprenti",
    "ok": true,
-   "count": 32
+   "count": 28
   },
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 33
+   "count": 38
   }
  ],
  "items": [
+  {
+   "title": "Projet de loi de finances 2027 : adoption des articles 22 et 23 visant à alléger la charge fiscale des entreprises",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQnl4WlVtQnhDTE4wdk5GYW10dFQxbjhHcUlKRm9IWElfT3FtclFPcGVhQW4xQ1NvYTJUVEFxb2U3MWU4Rm00cFRsMWk5cEZXWHZVdVZsdE1WQlItVXBQT054X2ZPQlR1ZXNBSzF4VnlVNmlMZVljdWRQbUdSLXkxcVp4dVNoekgwWUtOOXhWcllHUmJzWlpJMTk4Yk55c1ZyNWxyeDI3XzQtR3czVlg5cGt2Y3Q1WEhSblNDdlhmX1pTRFIyWEgyNmNweVBmclFrTU9wbTE3TERVNGNpX2JV?oc=5",
+   "source": "Tunisie Numerique",
+   "ts": 1796164200,
+   "theme": "fisc"
+  },
+  {
+   "title": "L’ARP adopte des mesures en faveur de plusieurs entreprises publiques",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcHNvSkdrcG5ia0dPSEczNzBVWkhuTlRfOHhJS25pV3gwUlpTSVctaUtrNmQ5WnpTQnM4OGVOS0hyOHBSTWJxd3hyNlJBWmtnZWp0bUVGaHhIV1dfamZHWGZaLTZJbTd0bDRpMC1RVWNYRlVYZnY0ZTVpYmdVaFdUSXRfQVQ1STEyYk9fRUhDRUNDa3E0NmxpM0RBU3hZMXFXSkhFNkw5UjFKalVmYllmZFB6UHllYzNCY29taWtJSTh5UQ?oc=5",
+   "source": "Mosaique FM",
+   "ts": 1796163000,
+   "theme": "fisc"
+  },
+  {
+   "title": "Avantage en nature logement et URSSAF : évaluation forfaitaire, valeur locative et contestation du redressement",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeDVGcTNuV0EteC00dU1JdWFsUlRrVVhyZGhwVnNjeGpUb2Z2dDhSdEZJRm1yS0dRN0dtUlJ4ZGlwdFE5cVpVS0ZZQU9rbk83UFJmankwUktRd0hheFBmUDQxc1d4MWZSUFM0MENkSG5BUHpRRFBoUC10cW5YeGxnbnpoTWp2ZzNsYWtBcWF0VUp4Tk5XdHJtN0tzSzQwZlU1UFRPNFZPTjg2OTNoY24teWVCU00?oc=5",
+   "source": "Hassan KOHEN",
+   "ts": 1796158740,
+   "theme": "soc"
+  },
+  {
+   "title": "L’ARP adopte les articles 55 à 67 du projet de loi de finances 2027",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0JuZTVBOExfVXNRc21EOHFQZUFCT2Fna1ktZS1ZSTE4d2lhSlJtMWhvbzNkQlJmR1pyejgzQ1pNU0twQXZ4blQ5S0JkdU9nSlRUbVVJLTExRENEbUVfeXBJLVdORFdUaC1VNmtMeWszQlpGMGRxN1h1Z0JzUjVLd3BYZ0tKSEoxb1FTRlQxVXQyc0R0YWQtLVVCU0xSWi1xUnRPVWwyb2hobnhFMDdYMFZ0c9IBuAFBVV95cUxQN2N0N1gxSDE5eVZHYjdwWWVfUmtYb0lHXzBfUUVRMEkwSXdmbHZjbnBRUzBFRHFqdVEtZnh4MmtmMi15cF90dnVYaXpzcG01MGZzc1E5c0VfVzJhR0tsaXl0a1d1ejJwQVFBV0FkZER6QmJQNTZ4bnZ1WkNTYTR3SldmOTNjUzJzQnJJdDdrNXVuSlFQWjMtMmtWLUYwNThWSERlcEx5YVVQV0YzUnBKX3JiOWxOVksy?oc=5",
+   "source": "Nessma TV",
+   "ts": 1796158560,
+   "theme": "fisc"
+  },
   {
    "title": "Projet de loi de finances 2027 : les commissions parlementaires valident une version amendée axée sur le soutien aux entreprises, à l’industrie et à l’investissement",
    "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPeVhiSzlpeU94bFdDVHJiTDZEU1Z5Z3VLM3VHTl9GMEt4cVhXZWpTMGU1V0VwY2Y4T2lWd21KdWJlZDRIdUdGYUJlQ3hJaWxFZmF5a3pHNVNXMFE0bmJvTkg5VHBsTWc3b2ZwRHRoYi1ZX3ZYQVp5aVBsb0VFaVZYYkF6UzdqQTJ0UW5WcGktWmc3UThtZEtKRkdsc0J0Rms5QXlLQW9qS0VJVno2TklTRllOTk04dXRRNzRWTi10X2J1UEs4Z1NLakJZWUM1SWdBZ2FCYzNyczV0a0RHazRzcGFiZ0ZyNkxrUU9aR3lmQlJuV1hLQVI2UXVkaWFuRXlES1pSRzJjOUpMSklSZkpUbUNnamhjRlVRYW5ORm9vN2VBWkJZQVNtem1uVWlxUVUyU1NNcVh4cw?oc=5",
@@ -983,7 +1011,7 @@
   },
   {
    "title": "Après 18 ans dans la gestion de la paie, Jessy Manivel crée à Maizières sa propre entreprise pour travailler autrement",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcjdyWE81d0VBNDJxc3FWTkZUeGpQWnlpZlF6NTRHUnhEbldSbzdRVnQ0Y0I1ZmxLWnRDb0RhTlR6WnplT0xHNHFScGw4SEZDZ25ULXhFbGU1QnVzQjVQLUJwcUYwVndQMk81WnFYb05EMU51dC1UYk9PQXphWjFWSFk2YUlZRzdxemJyQ3ROR2xMR0NWSXVfUW9WSVp0bUlCdVBzTF92Tmo4ZG5kMkNsRnZacFRwSWtqdjZsV010cEM0T3hIR2VnWFRjcVJXd2s5WU10ZnhTal9JQXZvSDkycTVSelBTMDJiblBkUWk2Yjl1cHdMcml2MEx3T2hnZW1KMVUzcA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOTkVVQk9CTUZfNHotVUo0VTdWRzBMYzdReHlna2lNa1BWdnVBUnM2V2pNa01EY3hhWllIVkdIWUx1eFBfNUJZazdhWG5GR2s3V0hUek0wdmhYaWVjaGNNc2l4WC1yV1V1Ui1OMXR6Q0V1eE43Szl6QW92eF81UzNKekJqRGtqLWVoTjI5VEd1dXg4VmwxOVo2Sjhac2JCY0VIR0tDdms0QTJKclhETkhiY01FTERORWJMUTJCOEtydWU0bE5vWWRId1k5M281WGhfbnVVR1Vzc0NqTVZZakFNMkNoZFRCNTZpTzg4cWpCQUhROHAyWU1MUmlZZExKTEJHMzJQSzVMM29lSnRJTDVMRWx3LWN3dUg5bmVHTA?oc=5",
    "source": "maville.com",
    "ts": 1795769400,
    "theme": "alt"
@@ -1085,34 +1113,6 @@
    "source": "Dosya Haber",
    "ts": 1795730445,
    "theme": "fisc"
-  },
-  {
-   "title": "Aide à l’embauche d’apprentis 2027 : annoncée, mais pas encore garantie",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPek1zOGFIX19KTE5oLV9xSlZKYy1GVlpJRzc5Wng4VHd1cEZGSXJ6T3NxWnd5SVBvRmxVRG45X0dqZVJWZ2dtM01BSVNYb2VIWlVKZ3RDVi1UTEM3MmdRX3dFd1pnUlNha3lCMDQ5WGpLWndMN1ZEOWFfSHdLTUVHcFN1Vlo0UjNsLTZqZUQ2M2lXWHlHMWc?oc=5",
-   "source": "CPFORMATION",
-   "ts": 1795725389,
-   "theme": "alt"
-  },
-  {
-   "title": "Pour les petites entreprises, la baisse d’impôt promise par Le Pen soulève une question : qui en paiera le coût ?",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNeml4NVFwQ3J4RGNQYU5TQUY3ZTlrbEpocExKVC00M00weDRGQXlmbHZWMll2SnYxMng0UXFjUWotMFJRSURYZm8yUUJuNnF0eG9Oby1oVVNnR0hDWVZpMzJnMFY4NVZpNW9MWmp0cnF0VzNyMWF5ejQzdjZHaEJUa2JWclhXMEF0bHpjMS1ZN0ItNlo0dzJsZ0pzUld4bGY0WWxITWxxTkZYZ3NFcHJaODFRbGVHaEpxaktNVWk5VEpiNWh0VXZUY0J6Q1dVaGV0MTFOQWtVRkRKRlZxTUFZdFBFOERObENmWHRwdHRlQWVlbW10S1o0?oc=5",
-   "source": "https://www.parlons-politique.fr/",
-   "ts": 1795720149,
-   "theme": "fisc"
-  },
-  {
-   "title": "« Opération conviction » : à Reims, Marine Le Pen propose de baisser l’impôt sur les sociétés pour les petites entreprises",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQa2tPdlJKRVF0ZHR6VFBzbDBMVERVdWd2YUNSV3BHdFREWFp1QlJpU3ZucGROUElOZ0FJMFRnb3k3b2hoQWJqUF8yemlSUGhIMlRYNW5qZkVsOGhLWjUwRXhfNnZTNkxPX3VhUnBrclBOV3M4QS1ZNWVja2R6Sno4N2NESEtQeXhHR1p2aV9sUWJ5eW5BblluYUUzRTZjcEk2X29pREdldXE2LTN4cFVQSnp2djNxZGF3Q2RXSTExQUMyaGt1UVFja0RrVWpKTGhFbDktUjU4TWVNbDBSWXI3alNwWkw2ZThoNnlncVVLRDNvOEgxak0tT2V5NVk1b2l5OV9qaQ?oc=5",
-   "source": "Le Figaro",
-   "ts": 1795718681,
-   "theme": "fisc"
-  },
-  {
-   "title": "Le budget 2027 de France compétences va être fixé pour la première fois par le gouvernement par arrêté",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEc3eUdaQTRNdUZ0QXREVmVqVUt4Q3VjMkxCa01QbUN5YWZGWmdCU3hHcThibG5BVGFkMGJnRnByRVRPcm1GN29BQzlIUlR2RldKSlVRSUlOMHh3TURCQmZLSUVfcHE3bUk4dEpJUW9qUndXUUFCUzdUd2JJUzhJVV9HTmRWWEM0cDdqUVpnWHoxb3JzRHNJZTFoalotZWM?oc=5",
-   "source": "AEF info",
-   "ts": 1795717560,
-   "theme": "alt"
   }
  ]
 }
