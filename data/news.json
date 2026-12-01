@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-01T09:55:40+00:00",
- "last_success": "2026-12-01T09:55:40+00:00",
+ "updated": "2026-12-01T12:27:08+00:00",
+ "last_success": "2026-12-01T12:27:08+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
    "ok": true,
-   "count": 100
+   "count": 62
   },
   {
    "query": "e-reporting facture plateforme agréée",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 35
+   "count": 88
   },
   {
    "query": "TVA entreprises réforme",
@@ -25,12 +25,12 @@
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 84
+   "count": 35
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 10
+   "count": 31
   },
   {
    "query": "DSN employeurs paie",
@@ -45,25 +45,39 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "query": "aide embauche apprenti",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 29
+   "count": 10
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 33
+   "count": 40
   }
  ],
  "items": [
+  {
+   "title": "Budget 2027 : pourquoi le gouvernement ignore les principales revendications du secteur privé camerounais",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVmJ2VGo3aWZsM1BvR09zNlV6M3NMQi1NcHlpY0VDUGY4ZUVubU9aeHJFdEdUMVVSUDBEbHlwSDdMMFItam16LTItWllpSGFwV1dlQUt1X2VBZlFLbWxXX29jV0JCN01pZjRPSUNtLWpjWHVQdlJmeU9MUmM3WXA5bVJDUnRTRnV1alZuMUp5WktZRWM4XzV3VWRnTjNpdVB2Y0g4VmhDTk4zXzRVT1RRamZaNDlweXVfMFNGXzh1YXBsUlhpeXV3MzJlMA?oc=5",
+   "source": "Cameroun Actuel",
+   "ts": 1796126280,
+   "theme": "fisc"
+  },
+  {
+   "title": "Seine-Saint-Denis : trois BTS en alternance ouvrent à Pantin en 2027",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbkRmbUJTX1NyTFYzTl8zclhtREVtTW9FZ2ZSZWtYalFIYjIxV01KckNpVW10bEhQblhROGo1ZGFsOThSRkZkaFZpRmdLZWk5RVA0NHVqMUMyRERubHdWLWF5dV80X2R5N2I2VnF6RjhBcG9TLVVvX3J5U09ZZ3V0UjFSUEJsWkJnRlY3MXRrY2JHX1Jja0ExOEg3b0x2RUtUVGR3?oc=5",
+   "source": "Studyrama.com",
+   "ts": 1796122862,
+   "theme": "alt"
+  },
   {
    "title": "Facturation électronique : 86,5 % d'entreprises engagées, 60 millions de factures",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZzd0OC13ZnUxbW40b2JyZVozOGR4b0ZzVV9oSXBPNTg4eDRsTXpqcVdWb2RHT2s1bnp4S1RpVGhqSTBJUi1hS3JtRzlZWTZ4MEgzVndtejVSOEpkU0ZybTlkUl9kbnlxSV9YcV8wVHQxdkQ5b29SVWlVaUJ3UlFjM3Y4alZGUXdvcFk3SXNJYUtSaVl5Y1RjZlNjSTR1OTg2OWpMekY5Ri1ranRLbnFMWEVFTTRHOFZoZm5BcnVRSUlzNE1t?oc=5",
@@ -86,11 +100,39 @@
    "theme": "alt"
   },
   {
+   "title": "Auto-entrepreneurs : le Sénat vient de doucher les espoirs d'un assouplissement de la facturation électronique",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWWdfQU9ubEpCeGkySHNPMEt0NUFOSHdwZ1F0YWMzakRGUTM4Z1lqaGhoak5NSWZzVUJYT3ZVMjhYS2VGWmlMREwtU0p5b3B5N3Bpc3JNUVNDb2Myc3JaXzdqbmtBX1AxZ2xkNl9GaDJxdHJQMlQtMWhFZ0FEdGJwckZaOUVWenpURTBMSmhaZ3VwVUpXVGE0Z2FpWmM5cmMzUU9EMGYyb1N3Vk9zRW44NUVJekdsUUw0QThiOC1mNHMwd2ZqQWg4eHpQRzQ2ZHQ3VnM2cmpoR1paVFpvcUtwNkVlVFZmQUlF?oc=5",
+   "source": "Clubic.com",
+   "ts": 1796112900,
+   "theme": "fact"
+  },
+  {
+   "title": "Il a été contrôleur des impôts, il a accepté de révéler les 5 situations qui déclenchent quasi systématiquement un contrôle fiscal",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMUlDaGh4a1Q5R2ExT29wVG5lZVlvT0hNX2pOejVIOVFCVTBrVDN0T1l4UnhtMU5SRUtBLW5vT1drZGFmaV9VbnZzVU9FWEVSVmFhVmZVa3hUVmhTT0lUdE05UWpFSmZjSkI3M2k1bmVvOEptNXQ2UnVweEJfaDd6bDRsTnR0dndUdDVxMDBRX3FQejNWVURncU01S1h0ZDdMc3ppNTZNd3l4VmctRTVzRld3bGU1MHFSNWVDNmhUdDNkSXQyS3g3ZDJrWGg4dGhxeWpKbjlLRlZ3a1dIWnJqTXo4bng4VDg2TWc5VDVTNS1JemVzOV95dDlIaW9aaVE?oc=5",
+   "source": "melty.fr",
+   "ts": 1796110248,
+   "theme": "fisc"
+  },
+  {
    "title": "BTP : une facture sur trois payée après 30 jours",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbW10NjRsYjFIcHk1NXVqbnJRSVJNYVZvcE5KcGltckJkYzBHams3TGw0T2ZHYmlBdjdhOG56ZjBSQ09HVGJTc2YtQUl0ek9UOGM3eXNhQUNzbm9QYlBucl9BdHhkQU1rTWk3SVNQYXREVHFHbnVVdDRwSnBPWmdraEgzUncwY285RkdhazJFNDJVQ1U?oc=5",
    "source": "Batiweb",
    "ts": 1796109818,
    "theme": "fact"
+  },
+  {
+   "title": "Les 11 opérateurs de compétences (Opco) en France : rôles, secteurs et périmètres d’intervention",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hQnVDQ1pYTTVzY2tGblo2U09IVUVrWlJ6aEpVMXlRVWhZMzhrbXBmMXRDR1NUWTdNNjFlRGpnMVBSN0VtSU04dndBb2Y5YUg2aFJOVUxVY2hzOF91UzExM2hkWlVBd0xwZ2M4VmprRmM?oc=5",
+   "source": "https://horticulture-abadie-pyrenees.com/",
+   "ts": 1796108957,
+   "theme": "alt"
+  },
+  {
+   "title": "Patrick Maurice : « Dougs veut atteindre les 100 millions d'euros de chiffre d’affaires en 2028",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbWZpeGQ4aEtXWDltMFRnVVByQ2JEY0QzWkRSNmE3ZzAwNElmcWJHLV8wUlN4dlVRcnk0b1BILWMtWmxvdTktVFJJMWhtc1Z2RmJIelFGUDltVm9GOFlNX09XZHhFN3JzeVluQ1BfbFlLQ21pMklmek0waHVDcEtmMVdqM0V0X0pTVlVtZFFYUDZyUUhBaDRucTlGRlAtdEhWN3RGYmpHRTdZeEFJSWhubHE4em1VQW92a3BjVw?oc=5",
+   "source": "Bref Eco",
+   "ts": 1796107680,
+   "theme": "compta"
   },
   {
    "title": "Entreprises. Facturation électronique : quel bilan trois mois après l'entrée en vigueur de la réforme ?",
@@ -105,6 +147,20 @@
    "source": "SaintNazaireNews.fr",
    "ts": 1796104500,
    "theme": "alt"
+  },
+  {
+   "title": "Fini la facture PDF : le Luxembourg prépare la facturation électronique obligatoire",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQmZlWWtlYmhiNTZpb0VCM2s5cWtJVXozN1Q1SWc4N2NQWXpEd1JPY1BoeWpuWGlWeW5Uc1pzZ0JMU0Z2ZUhIdjlrXzJrQjN0alZLTzFXTXRZcHpyS0FOVERabFNKV3l4a0RjSGFtdWhTN005ZjZ3UjYyS3NMZ3RpSnBWc2FFZFh1cnZFT0ppSWpCQXB4OGp0QWk0U3o2dUN6T1R3d3g2T21paEw1R29KelZfRXIyeVBXaVYzdy1nWQ?oc=5",
+   "source": "Les Frontaliers",
+   "ts": 1796102460,
+   "theme": "fact"
+  },
+  {
+   "title": "Bon anniversaire à... Benoit Bobis, associé du groupe d’expertise-comptable Lempereur & Associés",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbktpN18tWXZpLUVRSEs5NzBEWFF0OW5WME1zUkRnSEw1UFlfWHRBSFBUS281YjN3ZzA3RVppRkp4aDJnVUN0MlZhMVNhelRXbDlPYWxNZ1Q0TFVMZGxlbFhsSlNvZlgySU9XZ1AwTUZXUEtjSGJoaVBtV2JuV2VIZFN4Sk1JU09Ia0hVUi1UNnBVbkNER0xMT1d0VHZZSncwV1ZDeVdRMWFCR0FJRzFNX044UlBGbi1RMUM3VWJGbw?oc=5",
+   "source": "Dordogne Libre",
+   "ts": 1796101200,
+   "theme": "compta"
   },
   {
    "title": "Benoit Bobis, associé du groupe d’expertise-comptable Lempereur & Associés",
@@ -364,13 +420,6 @@
    "source": "Traders Union",
    "ts": 1796004551,
    "theme": "fisc"
-  },
-  {
-   "title": "Les 11 opérateurs de compétences (Opco) en France : rôles, secteurs et périmètres d’intervention",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hQnVDQ1pYTTVzY2tGblo2U09IVUVrWlJ6aEpVMXlRVWhZMzhrbXBmMXRDR1NUWTdNNjFlRGpnMVBSN0VtSU04dndBb2Y5YUg2aFJOVUxVY2hzOF91UzExM2hkWlVBd0xwZ2M4VmprRmM?oc=5",
-   "source": "https://horticulture-abadie-pyrenees.com/",
-   "ts": 1795999624,
-   "theme": "alt"
   },
   {
    "title": "Les PME paient-elles proportionnellement plus d'IS ?",
@@ -730,16 +779,16 @@
    "theme": "fisc"
   },
   {
-   "title": "Voiture de société : combien va vous coûter la hausse des taxes à payer en janvier 2027 ?",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTDRFYm1kNWU1OVZ3WXZaUHY0eU5rRWtaTmdpRUhsNmpOblNOeUItYy16MHUtdGlvZjMweE13amxiQm5XZ1NCZFoyb1FCcnExUU02Z1ZtY01JYWlKNWtTbzVnYUFkVTVzeTlybXRfX2htQVpGN3BPTTFsMUhLZHJpaFlXNjlpVkM2UVE?oc=5",
-   "source": "Gérant de SARL",
+   "title": "VO Impôts : 22 idées reçues à la loupe pour une fiscalité plus juste",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQzVCeHJ6S3RPLW5velpZaWNUY0RJQUpOUnM0NnBCWG0xM2k5VFNfdFJXTUl5OHpFaTl6b044aHFpdkNmMEZEa0dZSGxZUkVLOURjSzNKWTdGUlNnODZBNHdRaU80RmE1bDNtVUluMW1NdV90aDhsdXpBeHp2cWs4eXBZVURqNUs5M3c?oc=5",
+   "source": "NVO",
    "ts": 1795766400,
    "theme": "fisc"
   },
   {
-   "title": "VO Impôts : 22 idées reçues à la loupe pour une fiscalité plus juste",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQzVCeHJ6S3RPLW5velpZaWNUY0RJQUpOUnM0NnBCWG0xM2k5VFNfdFJXTUl5OHpFaTl6b044aHFpdkNmMEZEa0dZSGxZUkVLOURjSzNKWTdGUlNnODZBNHdRaU80RmE1bDNtVUluMW1NdV90aDhsdXpBeHp2cWs4eXBZVURqNUs5M3c?oc=5",
-   "source": "NVO",
+   "title": "Voiture de société : combien va vous coûter la hausse des taxes à payer en janvier 2027 ?",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTDRFYm1kNWU1OVZ3WXZaUHY0eU5rRWtaTmdpRUhsNmpOblNOeUItYy16MHUtdGlvZjMweE13amxiQm5XZ1NCZFoyb1FCcnExUU02Z1ZtY01JYWlKNWtTbzVnYUFkVTVzeTlybXRfX2htQVpGN3BPTTFsMUhLZHJpaFlXNjlpVkM2UVE?oc=5",
+   "source": "Gérant de SARL",
    "ts": 1795766400,
    "theme": "fisc"
   },
@@ -1064,55 +1113,6 @@
    "source": "PAP",
    "ts": 1795680000,
    "theme": "fact"
-  },
-  {
-   "title": "Projet de loi de financement de la sécurité sociale (PLFSS 2027) : qu'est-il prévu ?",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUThSNU9mdy1mWUV6RDhIazRDeUZ1MFNTUUJFZUllOTE4YjZPeFd2UVJ1THFBXzQtR0pKTU9TSUJQY1ZSUzExMHB1ZkppeWdPSFdUSmJXWXBUS2FzRnNDYTJheFZRX0ZhajRyRTFXTXRBT0tPN29vc2pjb3ItRlV6WjhwOHJuX09yVXg3TUV6XzlDOVVBQW4zV3k4NU5fMjdhN3F3Nm5CeU52TnhuMjZOekFqaVZ2b1ZINlBtZVdPZFFsX2c?oc=5",
-   "source": "Juritravail",
-   "ts": 1795680000,
-   "theme": "fisc"
-  },
-  {
-   "title": "Grille de salaires 2027 dans la branche hôtels, cafés, restaurants (HCR)",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNmY5VXNIeXo5c2tsRDBWTWE4aXEwSzBHeFlfMUhUU21ha3d2cDhPdFpDbFB0WUZoLUJGU2F1VHlwNDhCQnVPUmZvU0NackJicXJQWkRPZ181Q0R0MWhiRHhUbHZpSC1DNUlVd1VLMGtkTTJPaW53NVRidmdLZERqbmM1NERCWEdpN2ZhMUF2UFotOTBhajM0bTRyR0JQWE1OdGZkb0VnbDJOTWdsaTlXNm9B?oc=5",
-   "source": "Juritravail",
-   "ts": 1795680000,
-   "theme": "alt"
-  },
-  {
-   "title": "Budget 2027 : où en est le projet de loi de finances ?",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jVnlLdFZRRFZ1aHpWaDZ1bGtMSGQxUEJrWGUxakZ2MnFINW9YcTc1YWM0VEgwSkhVTHQtZVB5eEZsNkRDam5rZE5aMnZwdHVUU0poREQwMEw3SmxKMm1pNg?oc=5",
-   "source": "Club Patrimoine",
-   "ts": 1795680000,
-   "theme": "fisc"
-  },
-  {
-   "title": "PLF 2027 : amnistie douanière, avantages fiscaux et soutien aux entreprises, les principales mesures adoptées en commission",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxObkVEM0xKd2FLbFNLNHZfb25tdVJwbVoyVkltUjhSZS1teGlQdWxwWUEyelpUR1ZPNUJnR01ZeGpDTC1zTlhWbTVqdzJGbHZVNVZVakdlWVVwSGhnT2VXeklMSGVOSmFzekZLV3doWkZ2RlY5QzJ3Y0sxN05yaHJkSFU5c1BuaS0zenlfSFJVVEhnNVRXemxYU0txZkVUamlNcVFpQmxyRVdGYTdsVXZLNms0QXUtWFRoeVk0cHplNGdDTjNXdzk3QkxxQzhpbWhLM3lTZENlNUV2QlNkLThCZE1CTGVHWGxkNkNnN1Y5a3hBNkpLbi1WUk1Edw?oc=5",
-   "source": "Business News",
-   "ts": 1795679220,
-   "theme": "fisc"
-  },
-  {
-   "title": "Loi de finances 2027 : 14 nouveaux articles acceptés avant le vote en plénière",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ19VcmVjR3BFcUowVmVmb1BKM0xOeXpQakF4MjZiM3FEdnFqMnF6THo5X2ZHR3ZsZmFVRjdxWFgza194MXd6cm10T2dIekY1V21kMnprTEdsSk1RdGlsQzQ5Y05mT1gtc3JfaW1xdFdRRWF6QzlEdkdxMTkyenZUUV8weXVIaWk5UnBZZlRfVWtUTFV5VjZETnJYdEZhRGkxenU3eUZoSklMQ0VQRXRz?oc=5",
-   "source": "Tunisie Numerique",
-   "ts": 1795678740,
-   "theme": "fisc"
-  },
-  {
-   "title": "Présidentielle 2027 : Marine Le Pen propose un barème progressif à cinq tranches pour l’impôt sur les sociétés",
-   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQcnF5LS1YNVFSVTRxZC1zbDdQcEF6R250aFJkT0d0bkY3ZHNEZDBrZWpaZTgxTEYzc2ZkM3RxN0Q0ZVZ4ZnR2QUZTZDhxd2xWU2N4RTEwc1RhOHhjTkg0Q3U1Yy15aG1Na0U0UTVOQ1h2d3VJYms2M2VpZURKb1k2OGhIZG9CYVJkMHdobFBmSUJHeDhoby1EMjJnQlhIS3BQVGR2UjRHSEdaY0VMenB5bUJETUlmTmhSVDRsVndKc1l0UGxyUHhWVWhUV2E2UXdReWNoaXNZMVFTQ1JVc01VbFRCWkU5YkY3UWF6T3ZWRVpHZ28wUnhZQmZOWEhQQXVKRjBQUmVSb09sbE5Ma01FY01QNEVmcDRxWlQyV09QRHNuelIzUEF3?oc=5",
-   "source": "Le Parisien",
-   "ts": 1795678605,
-   "theme": "fisc"
-  },
-  {
-   "title": "Grâce à des politiques structurantes, les entreprises doivent « croître » en s'appuyant sur de véritables compétences.",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdFNQRW9mLU1zZXhlRE8yYmkycV9QNTJWY1NyNDY3OVo1T3R0ZVVua3E2NF91YjdOdl9YYU5kWmlYN2tqTGVZYlVDcEVfeWtRNk9iZmhUc01pQzAyalJhRjhPN25NbmNMTHFuSjUybzhFdDhNcDhrODdmYUZyVVhQYUpZOVVPRXJ4NHZjbHhaaTY3R2NCazRkRmNIaw?oc=5",
-   "source": "Vietnam.vn",
-   "ts": 1795676726,
-   "theme": "fisc"
   }
  ]
 }
