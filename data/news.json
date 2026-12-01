@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T06:37:26+00:00",
- "last_success": "2026-12-01T06:37:26+00:00",
+ "updated": "2026-12-01T09:55:40+00:00",
+ "last_success": "2026-12-01T09:55:40+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
@@ -10,22 +10,22 @@
   {
    "query": "e-reporting facture plateforme agréée",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 86
+   "count": 35
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 47
+   "count": 34
   },
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 34
+   "count": 84
   },
   {
    "query": "paie cotisations sociales Urssaf",
@@ -45,7 +45,7 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 33
+   "count": 38
   },
   {
    "query": "aide embauche apprenti",
@@ -55,15 +55,64 @@
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 9
+   "count": 29
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 32
+   "count": 33
   }
  ],
  "items": [
+  {
+   "title": "Facturation électronique : 86,5 % d'entreprises engagées, 60 millions de factures",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZzd0OC13ZnUxbW40b2JyZVozOGR4b0ZzVV9oSXBPNTg4eDRsTXpqcVdWb2RHT2s1bnp4S1RpVGhqSTBJUi1hS3JtRzlZWTZ4MEgzVndtejVSOEpkU0ZybTlkUl9kbnlxSV9YcV8wVHQxdkQ5b29SVWlVaUJ3UlFjM3Y4alZGUXdvcFk3SXNJYUtSaVl5Y1RjZlNjSTR1OTg2OWpMekY5Ri1ranRLbnFMWEVFTTRHOFZoZm5BcnVRSUlzNE1t?oc=5",
+   "source": "LégiFiscal",
+   "ts": 1796117124,
+   "theme": "fact"
+  },
+  {
+   "title": "Loi de finances 2027 : les députés réclament un bilan des mesures précédentes",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaWFBbVNXaHk5dTA5RFhQUU9UZlFEdU82RG1vamNET0FtRXphWFEwUGJQNWloalVMcnJnbkYycVAxNmpqalpFV2lDSHlMeGlZU2lXMVBObnQ5VWF1SlRGZU12dUFkaS0xcmpaUVNfdlJyVTViZm5lVjhZcm9tWXdBOGZlRWp6S3k0Q2d1QlpkOXBHNFE4ejFMdDcyLWM4dVVlWGpJUC14N3dxemQ2R3pjYkpWdVVUazc2eHJtenptLWlpLXVQX1E?oc=5",
+   "source": "Webmanagercenter",
+   "ts": 1796115772,
+   "theme": "fisc"
+  },
+  {
+   "title": "Au Costa Rica, un projet de réforme de la Constitution interroge sur l’avenir démocratique du pays",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNV1FkclZmWlJoMmg2NWctcmdCdjNCWFlLMnNJcUNlSVlrTFBGWVRnMmMycVRHejhRdmM5dl9vcHBjb0I2Z2FuWVF5QzhYS0Q1aEpMTjU3czJtM1V6a0pEcnhQRThROTJWSnBfZVdhZUFHeFlWSWV4bWtPajdwdUNjZ2NLMFZHSWNHVERNSDc0Q2hiajZDcHRuanRfWWhoekJ3UEJiY0U5ZXpZRTA4SzU5WmozLTk3d05HejNuRzJmNVJzX0U3am1oZWE5VFczRHUxZ045eGRMT3d5T3NSc3Q3azFZbUMwemhmWVQ0RmlMS2Rtdw?oc=5",
+   "source": "Courrier international",
+   "ts": 1796113775,
+   "theme": "alt"
+  },
+  {
+   "title": "BTP : une facture sur trois payée après 30 jours",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbW10NjRsYjFIcHk1NXVqbnJRSVJNYVZvcE5KcGltckJkYzBHams3TGw0T2ZHYmlBdjdhOG56ZjBSQ09HVGJTc2YtQUl0ek9UOGM3eXNhQUNzbm9QYlBucl9BdHhkQU1rTWk3SVNQYXREVHFHbnVVdDRwSnBPWmdraEgzUncwY285RkdhazJFNDJVQ1U?oc=5",
+   "source": "Batiweb",
+   "ts": 1796109818,
+   "theme": "fact"
+  },
+  {
+   "title": "Entreprises. Facturation électronique : quel bilan trois mois après l'entrée en vigueur de la réforme ?",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM0p1dFpzS2d0VTYyNXNlVHYyR2pDUDRNYVE2TmJYd2w0NXVMeDZubmRCemRiM3dELWZuaHpKNm10UlpoZmhlcVdUMDlKTFgyRWpJY3B0Y0p5ZS1kZ3U5Q1p4ZFpJaDNEZF85ZWpaS2RPWTR1clJKa1RUVXBEZTU1YWkwVkU2bjBXOVJVN094dEhXSGxzV2tZbl9Cbi1GZUVUdGFxckxiQnRLQXRPTjhOVWZQNlhsOEEwOFhMR3JkZmFYUDNPMG1kWVU1RTlnUQ?oc=5",
+   "source": "Le Dauphiné Libéré",
+   "ts": 1796107608,
+   "theme": "fact"
+  },
+  {
+   "title": "le lycée Notre-Dame d’Espérance ouvre ses portes les 4 et 5 décembre",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX28yRE0zTTBnOThhc1JicjJoSTVRRDJoOXFTaDRRaVhMZGFnNlpvd1Frd0FmcE83cEVYSlZaeldwUHFXQjFtQUNzWXpoUi1UOThwQXJOdlEzSzF5TUVZNmRoSERWOGV0Sk5wbWtoUEs3UFpTdTI5VnJkTTNQNGpwTkNobWtxemtFT1U0NmRUUmpUOERBb1JrcnRvRUV1YjZLOEJfYi1lT1NwX2psUzRyMTZmaGtFbFh6a0ZR?oc=5",
+   "source": "SaintNazaireNews.fr",
+   "ts": 1796104500,
+   "theme": "alt"
+  },
+  {
+   "title": "Benoit Bobis, associé du groupe d’expertise-comptable Lempereur & Associés",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbktpN18tWXZpLUVRSEs5NzBEWFF0OW5WME1zUkRnSEw1UFlfWHRBSFBUS281YjN3ZzA3RVppRkp4aDJnVUN0MlZhMVNhelRXbDlPYWxNZ1Q0TFVMZGxlbFhsSlNvZlgySU9XZ1AwTUZXUEtjSGJoaVBtV2JuV2VIZFN4Sk1JU09Ia0hVUi1UNnBVbkNER0xMT1d0VHZZSncwV1ZDeVdRMWFCR0FJRzFNX044UlBGbi1RMUM3VWJGbw?oc=5",
+   "source": "Dordogne Libre",
+   "ts": 1796101200,
+   "theme": "compta"
+  },
   {
    "title": "Or et crypto-actifs : quand la trésorerie des entreprises sort des sentiers battus",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFMyd1hXVTZnbnhvQVE3YnpQV045bEpLZmJjRVVzMnBHWEgxX2ZUVjRXR2hZRkhhYWVnV05lZGVmSmpMVC1BenlQNENWQkhPZGtYZ1AyZm8wVWwzTXp5eXNmVlo4d21laXRxbTRtclo1TXVyYU04TDZUamRBU3dUYTBwTzZJX2Rqbmh1b283LTktLWVOcmFSTkdiZFdLSktyV3AyS1I0THZSU01KdlE?oc=5",
@@ -597,6 +646,13 @@
    "theme": "alt"
   },
   {
+   "title": "Auchan, Decathlon, Kiabi : quand la famille Mulliez prend la plume pour dénoncer la hausse du coût du travail prévue dans le budget 2027",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOakRmSGdTekVyOGRsZVFNNndGVkFDT292TVRBUFdiQ2RXSEhDWHMyX29jdEc1UzI0T1FvU2Nuelp4XzBpRGJyWTlXMEVPQzRKUEU5dzBrQ1dyYndWLTBhdGswMG9Xbk5xLVdaRVlvb1VnUW0wX0FGcmdnNi1sS0F5VVBUcER3dTZfWVl5Q2xrNFVpaHJkUEpzM0I2Q1dySXdpUTBPYlNBS3l2QUVZSnk2VmtBMmJKaTg0Uk9obC1DM1ZTbGRxNFlpaEY3Sk5ybldsVThVS04zWllCMDlibEs5NzU3V2tpSmtiSGFabC01VHNtdkRwZURsTG9sbDNmNk1mOFJlNEh0TTl1YkxFNklzeEV3Rm0xa1IyX3l5SzVXTFpTX2s?oc=5",
+   "source": "Les Echos",
+   "ts": 1795781122,
+   "theme": "fisc"
+  },
+  {
    "title": "Guinée : paiements en dollars, crédits de TVA, rapatriement des recettes… Les nouvelles mesures annoncées aux sociétés minières",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUmNlcnhERmpHamtPS0todm1ndWZyajRfdjc3U2kzWFFiZFhUSERfQ1o3Z1FHX0FzWl82dFdxbk53RlphdWxrXzVKMzFFVEJGMnl6RGQyOE91QkVPRE51U09LVWpHaFFBRVJtTnlacVhvX1UtaGlQeGdDZ0Jnckl3ZmlMei1Bc2RvZXE5cDV2U2k4LUZlRnVMWmd0dWQzTzNFYjVPV2dqSENpRVVnT1lQbUthZFM2cldudVNLbUY5eWxTTG9RMmRoMmc5eDJ0M1l2QWFRZmh0R0dIbUlubzl4SnJWczU4QXdocXJj?oc=5",
    "source": "Africaguinee.com",
@@ -849,6 +905,13 @@
    "theme": "alt"
   },
   {
+   "title": "Apprentis : votre CFA est-il vraiment fiable ? Les signaux qui doivent vous alerter",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORDZ3VUI2clhFSTlkUW5xMVoyazBGWGxvUzhmRFBlWU52cGZISW5uaGo2aVczb0hjdHdBaVJrT0ljMzEyYm5ldFRNdURaaUJJNzZ0LW1Xd283dmRBamFtU0lUWEpyWWdwN1Rsc2N2OXJlYUg1NnNkbFJNUWx3Y0xWQWtIeHEwTTdLaTJYb2laUDk1aEZsYktYN2pkREl1Q2F4c2c5Nzl2R3FRTXlRNnBQS2tjdGQySU4ySGhNa2NuZXhSRjY0VVVlbg?oc=5",
+   "source": "Studyrama.com",
+   "ts": 1795702162,
+   "theme": "alt"
+  },
+  {
    "title": "Loi de finances 2027 : 14 nouveaux articles adoptés, voici les principales mesures",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fd0lmaDBYMldpTTVVTE1CUS1LS2lTcWNIU3dpRjNlajllUGtqNTRTQlRPSWZ6TGxyNGlwbGJKaEFjem51d1pBRWdUOGNGVnRUa3BzQVRTSFllbFA1WEtJamtIaklTNzZISEJkb3pBMHQta1k4SmRRRko2ekU?oc=5",
    "source": "Tuniscope",
@@ -1049,69 +1112,6 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdFNQRW9mLU1zZXhlRE8yYmkycV9QNTJWY1NyNDY3OVo1T3R0ZVVua3E2NF91YjdOdl9YYU5kWmlYN2tqTGVZYlVDcEVfeWtRNk9iZmhUc01pQzAyalJhRjhPN25NbmNMTHFuSjUybzhFdDhNcDhrODdmYUZyVVhQYUpZOVVPRXJ4NHZjbHhaaTY3R2NCazRkRmNIaw?oc=5",
    "source": "Vietnam.vn",
    "ts": 1795676726,
-   "theme": "fisc"
-  },
-  {
-   "title": "Les commissions des finances adoptent le projet de loi de finances 2027",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUThnVUcwYTBkN1ZwNWN1U0R2QzlRcTZ1VEEyR0xkWUJLZ1NkbVVZSE1aeGpmVGtxR0VXU0IyeV90enFlZVRwRUtiYVVpaGRkS09waFJoTXBOU2dkbEdQZ002V01NWGs1X3BZQThUQ0QzN1V5dFpheWRUaE1fTlIzYlVoMDBiUmE2V3RPeFBmU1RHZEx2MnNQZm9JdnhJbk1SWWdfSTZndWVTOGVaTGJ1NmNYdGxKSkdoUFHSAb8BQVVfeXFMTmttU1VZZXJKelBPS2pCNlI2U0ZrZTdyN1dfQnJFOUs4Vm80X2xvcWlyaTZzSjJzTlM5cW1xS05uUzRkTC1hZGNJekJJWUpsaEFMbFZhLS1DQjlweDJwNW1UUTU2VFJNRFlPMEpiQzZER2JtTUNLbndwSzhyMEdhZTFYT3hJQUZWSWxaZmU2OXBCVG1xZmpjb2cxV25HYWlSM1hra2V3b0xfc01jYklvMWpnTjB2OG5MYlVTb2xiQUk?oc=5",
-   "source": "Nessma TV",
-   "ts": 1795676340,
-   "theme": "fisc"
-  },
-  {
-   "title": "Loi de finances 2027 : voiture familiale, amnistie douanière, fiscalité… ce que les commissions ont retenu",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR21LcU83c2VRYlZHUHdpeDlpLTdqUlpvam93ZDdWeUg5ZlpYQmdJYVRJQzJNT0F0dzdYRDhITHh2YTRzWjR4ejdzMjhDSTNBcHhFOVBvY0NCeHZuZkNFN3VNUFdURjYwOHAzQkVPdUlMVGdCckVJbGFVNFZNMUVaWHpKUzEwaXpCNHRsU25HM0FXcEhwd0tZMXRNY2p4ZnVWT2pfQU1yNA?oc=5",
-   "source": "Tunisie Numerique",
-   "ts": 1795675740,
-   "theme": "fisc"
-  },
-  {
-   "title": "ARP – CNRD : Le Projet de Loi de finances 2027 adopté en commission",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQzBDemkxWks3OGpTbUdvQXR3YVo3SlV3Sm9NaU5ZbUJNbTRkYlVqMVhQUjZNWXZMbzNHOVozeXVMdHg1ZnN5TW5ZVDk5dURBRml4NUlLQXFDSk5CY2h1N3psUFJXOUJvcWNEUzJHM2VjNUFuX0hsMm1NS08xVkI1S3RYN0VmbEJNZndRMHlpRXpRblZkNGR4Q1JZa1lvSERfWGprNEpFbWN3NWo0OC1LMEN1WHFpOTZNc0w1b3hDOA?oc=5",
-   "source": "Mosaique FM",
-   "ts": 1795674000,
-   "theme": "fisc"
-  },
-  {
-   "title": "L’essentiel de l’actu — 26 novembre 2026",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NRzRaZl9ycG83Y0xuR0xkQk9MNklvNlU0SU9oa2hXVS1va2pObmlsaF82VnpBeF92M3lYRmI1Sk9HeFotLUtmWFZlVnY1ZjNiNWpiejFxSTh0RG1HWS1VV0pCaWlOeDJsNUxDZnF3?oc=5",
-   "source": "Presse Évasion",
-   "ts": 1795673105,
-   "theme": "fisc"
-  },
-  {
-   "title": "Le Pen propose un impôt sur les sociétés progressif à cinq tranches",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaWJqVml1UGhsVGdMRWhwVm1ZamFWNE56MzVrLUVNcGUtbjMzUG9mcWhraTIxbkNBSDZ5aVNfMTVMM0JQZFAtUG1ZZWZQTWNFWmJWTnRZbmVYSW1sRy03WmJMSmtaR2RhV3I3d1RwSUJ3Q0VFQzJTZUR0RlE5VlN6ZFA4UE1RZmpnLWZiTm9uYnpIbGE2LWM0?oc=5",
-   "source": "Le Journal des Français",
-   "ts": 1795673001,
-   "theme": "fisc"
-  },
-  {
-   "title": "Marine Le Pen promet un \"ballon d'oxygène de 6 milliards d'euros\" aux très petites entreprises: la candidate du RN à la présidentielle veut réformer l’impôt sur les sociétés en instaurant un barème progressif",
-   "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQNDF0V2xnMnZMbXRPcVBpcjM0OUxwTTBwNmVuX2pydkhSeGt4UGxScFNCalJtaHFYSjQxck83U1NRMFpLMGZ5UzZpd01Qdk42X2dwMy10VHNMUDlWbDE2T3E3LVBaUTliakdQbV9LenpabGY4LVJEcFNUQmcyUUJLM2ctLVJDWDhWLTZ4Z1MxeDI1NHdZRmlYY2s5akN5R1ZYcU1BSm44QXJ2ZFNZNmVmQTJjaXU1dENab2xwQ2liWWd0YUc2NFhkZm1tLXRBYWNVcDMyakFxbXZKTHhoOEJOaXl0dWw4OTdCZHNQNWFILVkwa0xCb2dQQjlQZ1FQVGtpQ2pLZi00WlpxS2ZSbFEzalROdW9yMXhiRnZtLVZzbEtKeGNMWklvbTJlQmZJZEhhNXVqZmk2RWU5clRCcDlVc2JZbUo5U25wNTczR2FleC10TEg5Yl85dXRjRmpJX3BVMEJwdUN3cWRZQkpDc0o5QVJXX2FmVlZkNWFFcEo5Zkc4cEk?oc=5",
-   "source": "BFM",
-   "ts": 1795671540,
-   "theme": "fisc"
-  },
-  {
-   "title": "PARIS : Facturation électronique - FIDUCIAL lance Facilia pour les TPE et indépendants",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbklTYnVCckNhQ3UyYXM1OHRqc2daaVJ3R2hXNmVIVW9jY3hHRTRPMFhZTzc3U0c1b0RQNU5mblpKRjVlWFJvZ2MxT1NTczVFZFljdWs2dkIxeDhDZjlRSEd4WDVoTTdheWEzLVM4TGk2R1QwajZ0d2NiQ0JjNlc3akRMQThNdU54Y3g5WGM3TVpHLVhqNGdZQVNtMUZBRW45TDQ5Nmt1NlJBZmc?oc=5",
-   "source": "Presse Agence",
-   "ts": 1795669200,
-   "theme": "fact"
-  },
-  {
-   "title": "Trop-perçu de salaire : calcul, délai et remboursement",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TTWM0eVg0d2xwZzlSaEpGNVZxVW9FQ2dlY3Fya0lUeHBtTG04cUxGZmdxY3NFNXkwS3JxYTJ2WXZDZWF4U1lpWGhENDk5bDgtMktqYmpVbEFMZUtHQUxYQ3dsRmVLaG43WHhj?oc=5",
-   "source": "Culture RH",
-   "ts": 1795665663,
-   "theme": "soc"
-  },
-  {
-   "title": "Budget : le Sénat reconduit la surtaxe sur les grandes entreprises, allégée de 2 milliards d’euros",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN1ZzRzNLUVlHX3FLOWdodUxqUG1tdy05MnF3MWJ5V0diLVdiRFVnTlZzUmc2eTNWMHRUQklieEUxX21kSk9sZTFGMk1BN2xFUHhsZklLXzFoZW90U3FEanF1eWdqOWIwa3p3amljZVBSbkFuT1VJMk4wajM3Zy1XbTFSX1hZNC1QX19VaEZRU3FqUmhGZTI0WTQ3S1c0SVVzSEd0d0RoMmMwd2JiRkVYemdvZGN0akhBZGZCd09OY0RzYXV0T094bFk1MVFtY1J3MmdUU1BQeGVmdw?oc=5",
-   "source": "Public Sénat",
-   "ts": 1795653229,
    "theme": "fisc"
   }
  ]
