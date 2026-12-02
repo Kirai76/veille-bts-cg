@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-02T05:20:08+00:00",
- "last_success": "2026-12-02T05:20:08+00:00",
+ "updated": "2026-12-02T08:40:41+00:00",
+ "last_success": "2026-12-02T08:40:41+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
    "ok": true,
-   "count": 100
+   "count": 64
   },
   {
    "query": "e-reporting facture plateforme agréée",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 38
+   "count": 39
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 52
+   "count": 34
   },
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 35
+   "count": 10
   },
   {
    "query": "DSN employeurs paie",
@@ -45,7 +45,7 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 53
+   "count": 36
   },
   {
    "query": "aide embauche apprenti",
@@ -55,15 +55,57 @@
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 9
+   "count": 28
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 41
+   "count": 33
   }
  ],
  "items": [
+  {
+   "title": "Loi de finances 2027 : une remise exceptionnelle sur les pénalités de retard du RNE",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYVdleHVZdElaSG1VRlEtT0UwYTRDMlVlV2dtbUY0NXk2T0g4NHlpWUc0MHh3czR3TVFEd2F5QVBiazRVWlVsZEVTUDN1N3ljNXVZOWR5LVpGZVJMQ3E2RUtTMk9oR0RvemcxZHdGZ294NXVsUHhsT1JlV3FzR1RBUmJQVVFpSkVQOFZ3cklFOXFiYWZlbW1jOW94RTBha0V5UW8yWWt1MF83ckpINXdneGRHbzJNNkhGV1hBdTlYd3M5Z25JaFptRkNB?oc=5",
+   "source": "Leconomiste Maghrebin",
+   "ts": 1796200429,
+   "theme": "fisc"
+  },
+  {
+   "title": "PLF 2027 : quatre ans d’exonération fiscale pour encourager la création d’entreprises",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxON2xKb0tkVmJVazFFRno1aWdZQUdPNVZhalRnMXNSRDJHOU14WkhvZDMyb3BXQUJzSUhRSlpORjBWN0N3Z1k3ZnZoaUozNWctdFdfTHFSUkZzRDBpNEI0ZkJNaFA1VVY0ekZhUFMyTmdLNlZoa1FFc3RZOFR3Zk1KcEpFMUYyN0tmMHhjeXJFWU1FMWZ3N050Wm1TYnYxbUcyajRPWTlwUlpQSEo0Y1QxWXdkc01PaFZKVEVaTm0xUGpVWFAzajdwQWdTMXVsUQ?oc=5",
+   "source": "Webmanagercenter",
+   "ts": 1796200129,
+   "theme": "fisc"
+  },
+  {
+   "title": "L’Etat reprend les dettes de quatre entreprises publiques envers la CNRPS",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc2VwQ1dtbmhfSmtIZXhiUEVUR2tqcHNxUC1KTDBselhQc2tOYTBpQktfem8td2VJdHlHUUpRckduck9pOHdRVWlic1pNUkhJb0ZZVGhEX2VSWVdYNktCR213aU9oYllMM1A4YkRhUkZYSmhrLW1JM3ZFV3lmVUtxNGRmTW1JUnJucEpNb3I3VF9fb3h0UHp6cDBKbWdZdjNzZFE?oc=5",
+   "source": "African Manager",
+   "ts": 1796198895,
+   "theme": "fisc"
+  },
+  {
+   "title": "En 2027, le Cameroun entend offrir jusqu’à 30% de crédit d’impôts aux entreprises formant et recrutant les jeunes filles",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSW1YaWdGeFRvc0Q4bmtzVzg2WThHbGRLdmE2SXlmZE9UOFdUX1BYVlBwYmxMRUFxOVZBYTZ1dlg5RVNDYzVKNFZSSDI3cWY5OWFqaFppMllPR3JMcmQ5MlEwaUlIMExyb2xZQzg2eXlYTHZTUGlURnNKVHRhT2k4QzlXZVlhZ0JWbTMzVGg1MXU0T2xheS1kTGdoOTNSSWJncm9FMVU5T3dqdFlsMW5ZOHpDSERnNFU5VW5QM2pHRGhwVGN0RW9GWndMZlc4akhXUlpZUXU1YV9wdjRmSTAzU043QnlKY2lkVlhhNGQwNmhXQ3F4SmZROWtYNGFmWXRWYlVOZ0JjM3dFbW5tTVE?oc=5",
+   "source": "Investir au Cameroun",
+   "ts": 1796194320,
+   "theme": "fisc"
+  },
+  {
+   "title": "\"La facture électronique, vous n'y couperez pas\" : la déclaration de la directrice des Finances publiques qui pique les agriculteurs du Lot-et-Garonne",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPbTJ0SjJBT01sSkwtQVVUaHlqTUdNWkxNb0hoTlUwcEloSFlmR2ZObUg5UFRkYnB6NHo0VG03Q0pnR2QxS2ZUbWF0NTZ6VDFkSWZ6bWFOMGFvWGNfVEdvbXlpNTdyNTdiTWN0TldwRERNV202bGdrczZZTk1QNzJraXFjWVhWeHlqMVh0RWk3WWhMWnFGNkFvZml3Z0hYa0ZyZGlSR1RVa3JBUVItczVjN0hWdXo4aEg0c0ZkY0pIQTJUdjRHNDE3SUpETHZUQUVwVmNTM3g2bVVHR2Y1aGF5OVRqWGdCZUs3bWc0VTBmcDJVSzYyTXE2U0VUSkpVSTdrVUh4UXg3TUlDTG1ocmhnMjBkUEhiQTBHVjhqelJn?oc=5",
+   "source": "ladepeche.fr",
+   "ts": 1796191260,
+   "theme": "fact"
+  },
+  {
+   "title": "PLF 2027 : les conseillers alourdissent l’IS des cimentiers et réécrivent la partie recettes",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTVdYUUtUU3pwd291cS15OHdWR09SSFIxVTE2T0Y2TWdDcmtqenRvQ0JucWNsQUM3X252cUJWWUQwR2RSczA5cUN2RDJGem9HcnllRjZCT0FFWGxMa3hJY244ODk0RG13TW53QTFSdl9GNzBtY2kwUXpmQ21zLVVwamJCcVM5S05HYkVHeGZZRHktZkpEWFd3TUpJaDJpUHp2blZUenI2d1dBQloxOFVSWFBLZ3J6N3A0c2c4?oc=5",
+   "source": "Le Desk",
+   "ts": 1796177880,
+   "theme": "fisc"
+  },
   {
    "title": "Mali : 141 candidats à l’assaut du diplôme d’expertise comptable de l’UEMOA",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWDdIUlFfd29xOC1XUGpXUkdrellqMFhRQ1lyd2VBUGM0bUpUY2UwR2MzNk50Q0xlUUR4VGFEMlBHamsyTnRXRmVnSnM3WGlMaVVpeTlmbXFYSkJ3a0JlT0JlRXY2OENYb1RQS19SelpoUzFBT01YSUlTMXgxR2FBekdZT2lHbnUySU1iV3JkQmNiYzV5Ri1VUFBfTlNHQ0RISUxnQ1IxeWF5WW14bEtBaDBQbw?oc=5",
@@ -214,7 +256,7 @@
   {
    "title": "Loi de finances 2027 : l’ARP adopte trois mesures en faveur des startups et des petites entreprises",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVVlNN0ZvZmJHVE5MM3BjZi01b1dEOVlWTENFR3VXVVRzcFpjYzdtZFFHR29DMEEtdGNKSEcwNUxfc0pabmNERmRPY1N3YS1Ic0JETElEcnNGaUMtVzFFbGtQMkUxM1FTMUVHVTdBU2tQOUl4d3NpZVZEM1NSbERMX2RrQ0JXcUI5ekNsRDBXTlkzWlpPeGNtcW41V0d6bnB3Y0FUSWg1ZlBVOC14LVZzTHdYM1E2UFRQQzZhYTBMUTJlakxPVHpRLVd3?oc=5",
-   "source": "Tunisie Numérique",
+   "source": "Tunisie Numerique",
    "ts": 1796145300,
    "theme": "fisc"
   },
@@ -263,7 +305,7 @@
   {
    "title": "PLF 2027: la Chambre des conseillers rebat les cartes, voici les principaux amendements adoptés en commission",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPX2ZUaVZVRTd0ZHdCeHhhV0QteXdXRFlpckVkVV81VHRGMUJ1RGdtYUJ1WmVaZjJYR01wbW0wR2cyYnQ1NzYtYnhIS29MZnVaRHlKeURoSVpSUUc5RTdfRm5Ib0pUWkU0aENnTDRDalR3UDNRVFU0cG5sbWQybXg2MDU0SDVJdmFsRFNMSDNnNThwcFZuLVF6X3EtTG90dmRvWUQ5Z0VzM1YxQjUxLXBsY0xJeXlGUmZlWUxqc1lqUFRJc1dfcXI1YXlQRG5qWFJDNGV5WXdKQ05zRG9xN2tBRUVMdTdOM0ZN?oc=5",
-   "source": "Le360 - Le média des actualités du Maroc",
+   "source": "Le360",
    "ts": 1796138040,
    "theme": "fisc"
   },
@@ -1070,48 +1112,6 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQjNsX2pwcERCNVB2emNqOVp1X25yTHlGRHN5YkpLTFA0azJPcXEzRTd1N3AyU2VpaTJNYWRPZU9SSDBpVmRVWkVhNTg3WFVyb080NXRNS01WSG9DeXVJUkhfdEpoY0txNENOcUJabHZ0Ry1Ec1pVLVNCWU9QMHNKRVdjcWdnYnFwd0ZOcEtSVQ?oc=5",
    "source": "Vietnam.vn",
    "ts": 1795766400,
-   "theme": "fisc"
-  },
-  {
-   "title": "Voiture de société : quelle hausse des taxes en 2026",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTDRFYm1kNWU1OVZ3WXZaUHY0eU5rRWtaTmdpRUhsNmpOblNOeUItYy16MHUtdGlvZjMweE13amxiQm5XZ1NCZFoyb1FCcnExUU02Z1ZtY01JYWlKNWtTbzVnYUFkVTVzeTlybXRfX2htQVpGN3BPTTFsMUhLZHJpaFlXNjlpVkM2UVE?oc=5",
-   "source": "Gérant de SARL",
-   "ts": 1795766400,
-   "theme": "fisc"
-  },
-  {
-   "title": "M.Le Pen veut un impôt sur les sociétés progressif",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZTVqMWUycUl1Q0xvZU9IaGtURkVRRjVOdF9QRjNmVTl2S01LajJhZHVDSzRCQ2t6Y1ZrSGZmTkRmODA5S3hCUEl6Q2dkeHF6TFhLbERZeGN0RHVmc0p0MmZvaHU3aHljeFp4ZTVwYmxZY3V2Rk16QXpqZkRBamdod2d6eFpJLWRoS1BzdkVjSWdLWFd4Z2gwRmxBRklBODNyVUNhQ3ZCSnA5OVZqM2h3UVJqekJ0ZW4xTHExazJaTlBESGJ1cGllbThXNXBlWThpejItWTUycW15bFZlMnZjcA?oc=5",
-   "source": "BFM",
-   "ts": 1795764902,
-   "theme": "fisc"
-  },
-  {
-   "title": "Expertise comptable : Tyls conseil accélère avec six acquisitions en un mois",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPeXlSMWtCVUhINk40N3lwNFVKWE1QMS1ndU5GaWhRRkdDeVBJT2JMNDh4MlotemxYTHZFYUJLTENkaDlCMGFxM1VVcjViRmZlNWQ0SXp0V3FzR2JtZ05ZQl9CUktHZ3h1Y0pnWTJ0V3pZVzM1dVkyUHo1UW55UHMzQ29SajRRNmNSMXlYMGJHRmdPV2dSRmx1YjIwY0Z6VEZUb0YybEJFemRzS2RsUjIwZVhfWlVpWUdWOVJPUUpIRDhXUXpEdUkxNzdMeUFnUUphdENfUkhXN2ExVWVqeTBpLWcyY19VX2N3Z0FhR08ydUtTam50d3hueGV0VFhicUhUS2tZSnp0cm5DR0JHbGVHY1Fn?oc=5",
-   "source": "Ouest-France",
-   "ts": 1795757432,
-   "theme": "compta"
-  },
-  {
-   "title": "Le rennais Digital4better veut lever 7 M€ pour internationaliser Fruggr sa solution de gouvernance IA",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPb0Q3Q3BsN0QySzJNMDR2XzdkWW5QZzFuWFF4ZHdqY0dhWHJTYms3c1dHUExkTk5JX0dFQzgyQ2RZNTNZR01Ud2NrT0J0bm9YRG1qWW16aW8xbmprRmVIdWd4d3haYXIwLTVNWUVvdWdOTTdsSGxMUGI2RFhucXJSWVdTRWFOSHJuZ25HeTZuYUlMMHZtbTRpdXUzbF9STFVzNWJZeWswWHRMaTUtQVAteXN3cEpkZVBUQ2dkZWlMTUw3RWNCSlpsWFZvS1paU3dMMXZZSzRVeDdyc2lYNVVmZjRkNGlreGt0WDlyOWM0eDNNNGQwSk1RRldvbmxkODllVGpHU1VQLUEzZ2UxbnN0ZXhDSGJJc1k?oc=5",
-   "source": "Ouest-France",
-   "ts": 1795757423,
-   "theme": "fisc"
-  },
-  {
-   "title": "Budget 2027 : le Sénat maintient la surtaxe sur les grandes entreprises, à 5 milliards d’euros",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQYXExYjY4dVpkbUYtOEJZbFRIRnRzZTBJMUNCODVMaTREMXdqNE1LREVnQlRYaGZ2MXFmTFZxNUVtV0VnOWI4VWtCWVhwU1NDa1JsOVF1TjFHREszUmE4bEd1YzVMR19ST2tOaTZWVDNoRElRZFdCUXZHTVo?oc=5",
-   "source": "business-times.fr",
-   "ts": 1795752900,
-   "theme": "fisc"
-  },
-  {
-   "title": "Proposition du RN : un barème progressif d'IS de 5 tranches favorable aux PME",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYXFGMWl3U3QtcU42TjJmWEhzeHp1SzJ4WGxOZi1yNlpUX2hKZ3ppSzZIT1pxSmxFcWdNN3VBRFMyLXVaeXRMbGFiWUgxNTFjQUVoRU5wSGI4RTlRc041ejVTX2Q3TjIzTDNBbnZxWlQ3T2FDY2hwX1pwazBaYWJ3MDdXcjVjNjctQWhpTTEwS2hxd2Z0RWxBeFBnaC1IcllvU05hVTdidzM3S3Y5ZEpwV1NKR1FNbHc?oc=5",
-   "source": "LégiFiscal",
-   "ts": 1795752140,
    "theme": "fisc"
   }
  ]
