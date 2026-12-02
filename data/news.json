@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T23:54:57+00:00",
- "last_success": "2026-12-01T23:54:57+00:00",
+ "updated": "2026-12-02T02:26:06+00:00",
+ "last_success": "2026-12-02T02:26:06+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
    "ok": true,
-   "count": 63
+   "count": 100
   },
   {
    "query": "e-reporting facture plateforme agréée",
@@ -15,12 +15,12 @@
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 36
+   "count": 100
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 34
+   "count": 54
   },
   {
    "query": "impôt sur les sociétés",
@@ -30,7 +30,7 @@
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 9
+   "count": 35
   },
   {
    "query": "DSN employeurs paie",
@@ -50,24 +50,31 @@
   {
    "query": "aide embauche apprenti",
    "ok": true,
-   "count": 28
+   "count": 31
   },
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 38
+   "count": 33
   }
  ],
  "items": [
   {
+   "title": "Mali : 141 candidats à l’assaut du diplôme d’expertise comptable de l’UEMOA",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWDdIUlFfd29xOC1XUGpXUkdrellqMFhRQ1lyd2VBUGM0bUpUY2UwR2MzNk50Q0xlUUR4VGFEMlBHamsyTnRXRmVnSnM3WGlMaVVpeTlmbXFYSkJ3a0JlT0JlRXY2OENYb1RQS19SelpoUzFBT01YSUlTMXgxR2FBekdZT2lHbnUySU1iV3JkQmNiYzV5Ri1VUFBfTlNHQ0RISUxnQ1IxeWF5WW14bEtBaDBQbw?oc=5",
+   "source": "Maliweb",
+   "ts": 1796176436,
+   "theme": "compta"
+  },
+  {
    "title": "Projet de loi de finances 2027 : adoption des articles 22 et 23 visant à alléger la charge fiscale des entreprises",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQnl4WlVtQnhDTE4wdk5GYW10dFQxbjhHcUlKRm9IWElfT3FtclFPcGVhQW4xQ1NvYTJUVEFxb2U3MWU4Rm00cFRsMWk5cEZXWHZVdVZsdE1WQlItVXBQT054X2ZPQlR1ZXNBSzF4VnlVNmlMZVljdWRQbUdSLXkxcVp4dVNoekgwWUtOOXhWcllHUmJzWlpJMTk4Yk55c1ZyNWxyeDI3XzQtR3czVlg5cGt2Y3Q1WEhSblNDdlhmX1pTRFIyWEgyNmNweVBmclFrTU9wbTE3TERVNGNpX2JV?oc=5",
-   "source": "Tunisie Numerique",
+   "source": "Tunisie Numérique",
    "ts": 1796164200,
    "theme": "fisc"
   },
@@ -76,6 +83,13 @@
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcHNvSkdrcG5ia0dPSEczNzBVWkhuTlRfOHhJS25pV3gwUlpTSVctaUtrNmQ5WnpTQnM4OGVOS0hyOHBSTWJxd3hyNlJBWmtnZWp0bUVGaHhIV1dfamZHWGZaLTZJbTd0bDRpMC1RVWNYRlVYZnY0ZTVpYmdVaFdUSXRfQVQ1STEyYk9fRUhDRUNDa3E0NmxpM0RBU3hZMXFXSkhFNkw5UjFKalVmYllmZFB6UHllYzNCY29taWtJSTh5UQ?oc=5",
    "source": "Mosaique FM",
    "ts": 1796163000,
+   "theme": "fisc"
+  },
+  {
+   "title": "PLF 2027 : 35 MDT pour les startups et les micro-entreprises",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHF5SEJEM2J0YWo5WHJza2FTdlJIN2w3RlVTUGM2dGlOQjRDa2o1b2RyLWtHWXBnYU4zUWZSaUlVLV9sUFBZdkJBeG5CeUhkZlhEY2d6TWRveU42cGo1bHlWbUh5ak5qRC1vQkJKUXNhNzJ1UkpzUV9sWUZBSHI3UWZnOVNiTmQzc3Yzb0hGM2tOakZoMWxQRHRGMmx2SWdwc2VJLXF0N1FUSzg?oc=5",
+   "source": "Leconomiste Maghrebin",
+   "ts": 1796159334,
    "theme": "fisc"
   },
   {
@@ -104,13 +118,6 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVzhLSHN3Y2ZLcXh0X1U4RGpucVpuTERXRnhmRGxaeERwSkRPSDJZM2tScUNfWmIxOUx3WklPbXNkRDNzZGxpZ0VwWDBRZ2wtRXNEcFI3ajM4U3hRZkxkZVpUV2YwX3lLNG5VV0FLSXNpM2hwLURCQ3U1cXZUMmthY0xiTGhVQS1hOWJXZWF6aElvcDNzdjNBQ0Q3US1GN0ZDN1FmZ1NSWU5rUVVval9KaTQwejNZSGJxMlFDX19n0gHDAUFVX3lxTE9aVjJZWGxSbUNjdmM3VklxWTQwalhYQXhLUjdTc0p5TF9lSExwbTJLZHZKWVBpYXBNT0dKVXJMNHZRRFVtdzM4dVRzMmJzSXlibzA2anBjZ1E1c09yNEloLXhYMEJoTks4Vjg0STFPRzlhRnc0NmcxcGg5TFp0cF95Z09KN0RTV2hMa0xVaXBaMlRlT0JySWlYdG9tdjRUVmtIQlBkRS14RTN0aHViMHhvNHBmQjVyVW93SlUzSUtLYjJkWQ?oc=5",
    "source": "Nessma TV",
    "ts": 1796156220,
-   "theme": "fisc"
-  },
-  {
-   "title": "PLF 2027 : 35 MDT pour les startups et les micro-entreprises",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHF5SEJEM2J0YWo5WHJza2FTdlJIN2w3RlVTUGM2dGlOQjRDa2o1b2RyLWtHWXBnYU4zUWZSaUlVLV9sUFBZdkJBeG5CeUhkZlhEY2d6TWRveU42cGo1bHlWbUh5ak5qRC1vQkJKUXNhNzJ1UkpzUV9sWUZBSHI3UWZnOVNiTmQzc3Yzb0hGM2tOakZoMWxQRHRGMmx2SWdwc2VJLXF0N1FUSzg?oc=5",
-   "source": "Leconomiste Maghrebin",
-   "ts": 1796155771,
    "theme": "fisc"
   },
   {
@@ -207,7 +214,7 @@
   {
    "title": "Loi de finances 2027 : l’ARP adopte trois mesures en faveur des startups et des petites entreprises",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVVlNN0ZvZmJHVE5MM3BjZi01b1dEOVlWTENFR3VXVVRzcFpjYzdtZFFHR29DMEEtdGNKSEcwNUxfc0pabmNERmRPY1N3YS1Ic0JETElEcnNGaUMtVzFFbGtQMkUxM1FTMUVHVTdBU2tQOUl4d3NpZVZEM1NSbERMX2RrQ0JXcUI5ekNsRDBXTlkzWlpPeGNtcW41V0d6bnB3Y0FUSWg1ZlBVOC14LVZzTHdYM1E2UFRQQzZhYTBMUTJlakxPVHpRLVd3?oc=5",
-   "source": "Tunisie Numerique",
+   "source": "Tunisie Numérique",
    "ts": 1796145300,
    "theme": "fisc"
   },
@@ -629,7 +636,7 @@
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUW5EbHhsRWk3WXN6aExWOFJ1VjcxcHZEWDdxRnR2NDVGaF9RN2ktQlJpU3pNWk11U1ViOFhvYVY1THhwb2N2Z3NCVm1KejViUVdneVZPN0UtOU02WEJ6THlyZmlrdklQOWJURS1wWnRrcmV4RDdDdWM4YVh6ME83cWFSTm14bWJsOVUtUGdGZWpMc2IwS3huU1B0RUlCVVZCdllOVk1PaDB5a1BQcDNPTlExLXpxbXd3SGhacVBtblJDNTdiNVEwa05YeDB0WGE3ZE9GOFdERHhaQ0VMLTZPdWVxdUdNb1ZvTTFHMENMaEItd9IB9wFBVV95cUxQSHlUN25ZSGliUWNES3ZFODNNS2FLR3NtUXhoTEEwVmktX1V3eEFTbjU3amlqMjJwWmZfQ09yM1FpNlVKY1F0U09NRnY4V0MyN0VXU2c0Q05IX19wQ0RvSG01UlJwMDE0UElnZjVXV2tOX1lrSjA0dFJIVnYyRzBaWnlVb0M1M1NXbGhocHNfMTVjRkJpWUs1NEUycTlnLTliSmdRbkxUa015aHAwUXBBd2ZySVlpVEw5eGlkbkpNMW1VWTNNOWdhVXRPM3d1X2xoUnNXVG5zbEV4WGNTczg2THNDYU5YYlhwZDFqY2dGdFB3b1M4YndV?oc=5",
    "source": "Daf-Mag.fr",
    "ts": 1796023810,
-   "theme": "fisc"
+   "theme": "fact"
   },
   {
    "title": "Quelle est la fortune de Teddy Riner ?",
@@ -870,6 +877,13 @@
    "theme": "fisc"
   },
   {
+   "title": "Quel candidat à la présidentielle 2027 veut baisser les impôts ?",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQkxUWEVPZTJla2E2U0xVTDhFSmVnWG5fWEhyNGF4RW8xT25FZXAwR21WQ09CM3ZzR0RwV1llZlN0d1hZYmdHTE9maTZOMm9yeGY4Q0lBaUstdUdHaGh6U1hIQnZjVzVQXzRhRkdrZ0ZwOWZ4N01NN3NvNUh5OEZsbFJBSUpjeER1LVE?oc=5",
+   "source": "Nouvelle Énergie",
+   "ts": 1795805103,
+   "theme": "fisc"
+  },
+  {
    "title": "Pour alléger l’impôt sur les sociétés des PME, Marine Le Pen veut alourdir celui des grandes entreprises",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLU5fQXlwZV9PUDN1X0JaaVBtYWR5VUlzbEpZZnNMdGdTdVZ5VkZfb0xYcE8zMnRjbWREdzhrcTVDM0UtTldZVml5aWJNT1kyem1WQk5oNEktajI1Y1g2Q2xjZ0plZ3c2WnduNHlndDlHZE5QTEk5QXdEaEFJbnVtOVV4cnlpel9KSVU0YTBvZ3VLRHV6NlJTOW5QX2pVQno0XzdFVkowM3JpNWtVbUVUV216RlNxQ25pVkNwLXpoU3Z4YVZpVk9JYllJRXk5aEIyZmV3VTZjYlNIX2FSZFE?oc=5",
    "source": "Le Figaro",
@@ -930,7 +944,7 @@
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kTW1jcldRNTByUndDM1VMOEdMWW1FeUNMSHZ0S19qS3FMZWY2QWIxdXVnaFllUnVfcXZ6OExZeHFUb2FqdWhqNXdQNXpFZ0RGM0hCT0cxWGhUWnhPcS0wSGdLLTJzM0RQUHVuaHVOT0U1Q2s?oc=5",
    "source": "Namirial Corporate",
    "ts": 1795781860,
-   "theme": "fisc"
+   "theme": "fact"
   },
   {
    "title": "Cameroun : le gouvernement prévoit un budget de 9 762 milliards FCFA en 2027, en hausse de 10,7 %",
@@ -1011,7 +1025,7 @@
   },
   {
    "title": "Après 18 ans dans la gestion de la paie, Jessy Manivel crée à Maizières sa propre entreprise pour travailler autrement",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOTkVVQk9CTUZfNHotVUo0VTdWRzBMYzdReHlna2lNa1BWdnVBUnM2V2pNa01EY3hhWllIVkdIWUx1eFBfNUJZazdhWG5GR2s3V0hUek0wdmhYaWVjaGNNc2l4WC1yV1V1Ui1OMXR6Q0V1eE43Szl6QW92eF81UzNKekJqRGtqLWVoTjI5VEd1dXg4VmwxOVo2Sjhac2JCY0VIR0tDdms0QTJKclhETkhiY01FTERORWJMUTJCOEtydWU0bE5vWWRId1k5M281WGhfbnVVR1Vzc0NqTVZZakFNMkNoZFRCNTZpTzg4cWpCQUhROHAyWU1MUmlZZExKTEJHMzJQSzVMM29lSnRJTDVMRWx3LWN3dUg5bmVHTA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcjdyWE81d0VBNDJxc3FWTkZUeGpQWnlpZlF6NTRHUnhEbldSbzdRVnQ0Y0I1ZmxLWnRDb0RhTlR6WnplT0xHNHFScGw4SEZDZ25ULXhFbGU1QnVzQjVQLUJwcUYwVndQMk81WnFYb05EMU51dC1UYk9PQXphWjFWSFk2YUlZRzdxemJyQ3ROR2xMR0NWSXVfUW9WSVp0bUlCdVBzTF92Tmo4ZG5kMkNsRnZacFRwSWtqdjZsV010cEM0T3hIR2VnWFRjcVJXd2s5WU10ZnhTal9JQXZvSDkycTVSelBTMDJiblBkUWk2Yjl1cHdMcml2MEx3T2hnZW1KMVUzcA?oc=5",
    "source": "maville.com",
    "ts": 1795769400,
    "theme": "alt"
@@ -1098,20 +1112,6 @@
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ3RSV2hxQThHYnE0cHljc3QxOVZjWndWbXo3SHE3SDVHSGV2ZGRfNkduVGpQVzFuVUgzOUYtU1lhMDZvaTA4N1B1dHlMN3I1ejdRVzViMUFrR25PRHgxcnktTjlsbjR4Zzc5REpPZ0RyWnVYNDUzYVVpcnRpTllEUEw1djBlaE42TlZSdkxBSEpPMFlTME1pZlZHY3BUSmsyRTAxeXhHbjNZYXRBLVl1QmcyVV9PMThDY3Q1bkZEdHBidmx5bmVRWFFad1A?oc=5",
    "source": "Vietnam.vn",
    "ts": 1795749256,
-   "theme": "fisc"
-  },
-  {
-   "title": "La réforme de l'AVS 2030 risque d'avoir beaucoup de retard",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNmtSMkQ1ZjZLY3NXZS1ROEIyV0k5RlFYWFhvYVZ2Q2YwTDNLckZndTZqMkpNQmxWMzNpRkw4NUV2eTh6TkJoU3JMOW5JaC12Z2hmVVJfWWwwTWczS3BRYWlwcGxZOGxuZlFnU1RVbk1lRU9QTkJIWWJSS1FVdVBYQlhoZVBrUWg0ODVXZlpR?oc=5",
-   "source": "Blick",
-   "ts": 1795744550,
-   "theme": "fisc"
-  },
-  {
-   "title": "À Reims, Marine Le Pen veut réduire l'impôt des petites entreprises",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOUwyRVU1U3FUTEUwRXhiUTRZS1B3bXFMWlNxM3ROci1PNDBKNElhRjh6TEJTZElvUm9jajBteDJ5RHhHYWNVcVF6ejVpbkJYRkFzSVM1a0hmcjVTWVk5cE5sRTRDWURHcFdqMS1sQTRQTVItaVlrdXBtRXZvSm54Q08xdnZTeXhXM09kLWNOV3BSMmVzTFFPX3JjSHM0WTBDekQ3VGhjR2xBa2VMLUE?oc=5",
-   "source": "Dosya Haber",
-   "ts": 1795730445,
    "theme": "fisc"
   }
  ]
