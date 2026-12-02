@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-02T08:40:41+00:00",
- "last_success": "2026-12-02T08:40:41+00:00",
+ "updated": "2026-12-02T11:26:54+00:00",
+ "last_success": "2026-12-02T11:26:54+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
    "ok": true,
-   "count": 64
+   "count": 100
   },
   {
    "query": "e-reporting facture plateforme agréée",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 39
+   "count": 100
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 34
+   "count": 50
   },
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "query": "paie cotisations sociales Urssaf",
@@ -35,7 +35,7 @@
   {
    "query": "DSN employeurs paie",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "query": "plan comptable général ANC",
@@ -45,7 +45,7 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 36
+   "count": 55
   },
   {
    "query": "aide embauche apprenti",
@@ -55,7 +55,7 @@
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "query": "apprentissage alternance réforme",
@@ -64,6 +64,76 @@
   }
  ],
  "items": [
+  {
+   "title": "Les régions réintègrent France compétences pour peser sur le pilotage de l'alternance",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LWi13Rlp5Ul9PS2VDUTdKdU05STVrYzE4b1ZxbXlFRmNjX1RjNVZWTm51STYwdzFyN3o4T3N0cG1QVC1nZkViNnZ5U3h6dw?oc=5",
+   "source": "AEF info",
+   "ts": 1796210340,
+   "theme": "alt"
+  },
+  {
+   "title": "Loi de finances 2027 : l’État reprend les dettes de quatre entreprises publiques envers la CNRPS",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeXM3Nmx4dHRmOVpaS0t3b3ZCT2JRYnVQWUNPTmhRMjlfR0JPVWJKV1Q3YzNFYnJadGxKbkZXbi1qazA4TGh3bGRVMGd6bXE1LXVRVDN5ejRmR2c3WnlNNjhMLUVVeHZ3VWhRWFotVDk4bU05TS1qRmI0TWdYeGVBZUlvTmpUUGNoR3pWVXFURTlPS2pORUdSX0U3UGx0S3VwTWthanNhRFk0VlYwSzlzQ2pscDlnQUNieFppOWdZUkxFdGlDVzZLbGhGUDUtY0txOGRZOEdFbzB3UQ?oc=5",
+   "source": "Leconomiste Maghrebin",
+   "ts": 1796209120,
+   "theme": "fisc"
+  },
+  {
+   "title": "PLF 2027 : les cimentiers concernés par le relèvement à 40 % du taux de l’impôt sur les sociétés",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNzRPS1Q2U1BnYl9sdjNXbHRJRm55bmJiSy1ZM1FTQk5iQkZndVNzSWtXY285UW56eGdzYU5VTTdXWGt0TVNGRFljanpZSjl6bnUzcFUzdklCVS1hczZ4cVRtT3lIT2ZzSkxGLTZhaXExMEtJRzN0Q1V4a1l3ekl4cS1PSzk1UFZQUmtrYS1rTnlZc252Wk9Cd3BqWWNVdV82SXdsbnZyNVp5dXd4dEJBMklieEtGNHdXOHZxOHBUcGQ?oc=5",
+   "source": "Maroc Diplomatique",
+   "ts": 1796208980,
+   "theme": "fisc"
+  },
+  {
+   "title": "Tunisie – Loi de Finances 2027 : L’ARP vote 3 mesures de financement en faveur des startups et des micro-entreprises",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZFBrNGVzcWhpZEFud0dTMk1Na0dUdFNFclE5UlF4TWVITW9vV3ZudGRSTnBQR1hQUTlaM3pPVDRMTDVOTlYtWDZObnIySUhaVTU4MmgxMGRLWGl4R3drbHY5UmlNZkh6VG1Na1NrV0pTdXhaNjduVlI2VzdJNU9lZFhHT005cFJYODd4dDNfdnpCZlZyLTBsZDU1c1cyeGxmV2N4NFBMQm42WXI2Qm9sSnh5bmRRUXhKNGVpV3YtaTFiNzkxY2IxcTA0RDlvRktvd3Z3RXJQYlhRTWFVUTJZRzdUWQ?oc=5",
+   "source": "Entreprises Magazine",
+   "ts": 1796206973,
+   "theme": "fisc"
+  },
+  {
+   "title": "PLF 2027 : 40 millions de dinars pour soutenir les startups et micro-entreprises",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONmJzdVh2WTRhVjREM29wWHlxSFhNWmNGMUN2Qm1iV3lILVYzNUtUT3FTQWdkNHYzVV9VZWpDM0pjUU96NFI1eU43Vm8wY09mWjdUR04ybXhlUmdDNG5TWXBnTkZoOTBha29MR18zTkdJeHFldlZiS1hnZUNFRkROeTRINWcwMFVZdnMzeC0tZzdMS1Utc3A5M18xTGtWazdZQ1NHOGFkMmZaWEFvUjFKVTM2cTFYeThyZlZuRXU4MjdBNmd4SWh5QTdR?oc=5",
+   "source": "Webmanagercenter",
+   "ts": 1796203955,
+   "theme": "fisc"
+  },
+  {
+   "title": "Taxe bancaire en Italie : la BCE avertit Rome du prix caché de l’impôt sur les banques",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYXYwYmZVMFVPdnRrdzc4dG9ZejVpRWplY2RBY3lLUmNwbkYtYnI3Q3NvQXh2MlpEZ2Rjd0phNzV0bHhlWE14LVZ6djZTZnhDMHNDWFQ2VUhiYzNPZW9UdVhYT3dMdVIwWEg4QjU0bWwxQ3BCNjhwenMzaXFleWVLUU50cWo2NnIycFI1QmhycmlTN2lVemFvS3RLUkFtb0hHT1FtOUI3Y2dlRXBlQWJXc1JYNFJMT1FiakdDVlZ2RW4zd2VNd2J0cnNIc1g2THVHbU5R?oc=5",
+   "source": "Le nouvel Économiste",
+   "ts": 1796203946,
+   "theme": "fisc"
+  },
+  {
+   "title": "PLF 2027 : 40 millions de dinars supplémentaires pour les sociétés communautaires",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbnFKanpPVjZTbS1LaFowM1h0ZjFsQlBRazlyaksyX05TRjQ3eFlQMHl3WDhBWDh3X2JQaHFkNllxQ00zUjVCdXluR3NUOF9odjBpTzJiWjNRRXoxRVY1ak8xQkhLajctZmtudUFaN2lUZG0wR0RmaWlNWXk4ZE8td2FGNm83dUxVZlFrc0k0Q3hhOEJvODlFSFFrQlJpcmFFT29YWGl1S3V6bWd3SDhOWi0tVmJkZG5YcF9jQ3dTU0VzZy1JVHU1R3ptTQ?oc=5",
+   "source": "Webmanagercenter",
+   "ts": 1796203511,
+   "theme": "fisc"
+  },
+  {
+   "title": "BTP : une facture sur trois payée après 30 jours",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbW10NjRsYjFIcHk1NXVqbnJRSVJNYVZvcE5KcGltckJkYzBHams3TGw0T2ZHYmlBdjdhOG56ZjBSQ09HVGJTc2YtQUl0ek9UOGM3eXNhQUNzbm9QYlBucl9BdHhkQU1rTWk3SVNQYXREVHFHbnVVdDRwSnBPWmdraEgzUncwY285RkdhazJFNDJVQ1U?oc=5",
+   "source": "Batiweb",
+   "ts": 1796202910,
+   "theme": "fact"
+  },
+  {
+   "title": "Loi de finances 2027 : l’ARP vote deux allègements fiscaux pour les entrepreneurs",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSUZaZHUxbjNXdGEya1laTzhVWmtIQTVKN2c1Q0Z6MGR2OGJwOXdEdk1yc1laLXVLQ1J3Sk1KcjdyZFFMWXpHMmVxOW13VUp4U28taGotZ05ianZ1amVDcmdqaG5xcDVKNlAxaEVvZ2NHRjRjYXlna2hxNkIwcVpLNTVselhhWlBxV3FINHFJd3NXRVBNZDBhTTlsWEludC1VeEE?oc=5",
+   "source": "Gnet news",
+   "ts": 1796201385,
+   "theme": "fisc"
+  },
+  {
+   "title": "PLF 2027 : Les TPE et les auto-entrepreneurs restent sur leur faim",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdmQzVFZlWUV4dVJSZlNkYlNleE52dlNTcG95Wk96eS1wa2FGZ1Z3YUpheHhNWTEybnJWMTNJaHpObTdta21TRW5WaFgtZXdZV0hUc0lMVEFIaEx4NmZzZjdJaU1WcHh5Y08tNTdHZzl4RTFWYUNHN1ZCbkxhSjhBVDFrdldSZVozU3BaaXhhREYzR3piRGRvUW1EV2VPQ0JwUHc?oc=5",
+   "source": "Hespress Français - Actualités du Maroc",
+   "ts": 1796201100,
+   "theme": "fisc"
+  },
   {
    "title": "Loi de finances 2027 : une remise exceptionnelle sur les pénalités de retard du RNE",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYVdleHVZdElaSG1VRlEtT0UwYTRDMlVlV2dtbUY0NXk2T0g4NHlpWUc0MHh3czR3TVFEd2F5QVBiazRVWlVsZEVTUDN1N3ljNXVZOWR5LVpGZVJMQ3E2RUtTMk9oR0RvemcxZHdGZ294NXVsUHhsT1JlV3FzR1RBUmJQVVFpSkVQOFZ3cklFOXFiYWZlbW1jOW94RTBha0V5UW8yWWt1MF83ckpINXdneGRHbzJNNkhGV1hBdTlYd3M5Z25JaFptRkNB?oc=5",
@@ -143,7 +213,7 @@
   },
   {
    "title": "L’ARP adopte les articles 55 à 67 du projet de loi de finances 2027",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0JuZTVBOExfVXNRc21EOHFQZUFCT2Fna1ktZS1ZSTE4d2lhSlJtMWhvbzNkQlJmR1pyejgzQ1pNU0twQXZ4blQ5S0JkdU9nSlRUbVVJLTExRENEbUVfeXBJLVdORFdUaC1VNmtMeWszQlpGMGRxN1h1Z0JzUjVLd3BYZ0tKSEoxb1FTRlQxVXQyc0R0YWQtLVVCU0xSWi1xUnRPVWwyb2hobnhFMDdYMFZ0c9IBuAFBVV95cUxQN2N0N1gxSDE5eVZHYjdwWWVfUmtYb0lHXzBfUUVRMEkwSXdmbHZjbnBRUzBFRHFqdVEtZnh4MmtmMi15cF90dnVYaXpzcG01MGZzc1E5c0VfVzJhR0tsaXl0a1d1ejJwQVFBV0FkZER6QmJQNTZ4bnZ1WkNTYTR3SldmOTNjUzJzQnJJdDdrNXVuSlFQWjMtMmtWLUYwNThWSERlcEx5YVVQV0YzUnBKX3JiOWxOVksy?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN2N0N1gxSDE5eVZHYjdwWWVfUmtYb0lHXzBfUUVRMEkwSXdmbHZjbnBRUzBFRHFqdVEtZnh4MmtmMi15cF90dnVYaXpzcG01MGZzc1E5c0VfVzJhR0tsaXl0a1d1ejJwQVFBV0FkZER6QmJQNTZ4bnZ1WkNTYTR3SldmOTNjUzJzQnJJdDdrNXVuSlFQWjMtMmtWLUYwNThWSERlcEx5YVVQV0YzUnBKX3JiOWxOVksy0gG4AUFVX3lxTFA3Y3Q3WDFIMTl5VkdiN3BZZV9Sa1hvSUdfMF9RRVEwSTBJd2ZsdmNucFFTMEVEcWp1US1meHgya2YyLXlwX3R2dVhpenNwbTUwZnNzUTlzRV9XMmFHS2xpeXRrV3V6MnBBUUFXQWRkRHpCYlA1NnhudnVaQ1NhNHdKV2Y5M2NTMnNCckl0N2s1dW5KUVBaMy0ya1YtRjA1OFZIRGVwTHlhVVBXRjNScEpfcmI5bE5WSzI?oc=5",
    "source": "Nessma TV",
    "ts": 1796158560,
    "theme": "fisc"
@@ -157,7 +227,7 @@
   },
   {
    "title": "Le Parlement adopte les articles 51 à 54 du projet de loi de finances 2027",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVzhLSHN3Y2ZLcXh0X1U4RGpucVpuTERXRnhmRGxaeERwSkRPSDJZM2tScUNfWmIxOUx3WklPbXNkRDNzZGxpZ0VwWDBRZ2wtRXNEcFI3ajM4U3hRZkxkZVpUV2YwX3lLNG5VV0FLSXNpM2hwLURCQ3U1cXZUMmthY0xiTGhVQS1hOWJXZWF6aElvcDNzdjNBQ0Q3US1GN0ZDN1FmZ1NSWU5rUVVval9KaTQwejNZSGJxMlFDX19n0gHDAUFVX3lxTE9aVjJZWGxSbUNjdmM3VklxWTQwalhYQXhLUjdTc0p5TF9lSExwbTJLZHZKWVBpYXBNT0dKVXJMNHZRRFVtdzM4dVRzMmJzSXlibzA2anBjZ1E1c09yNEloLXhYMEJoTks4Vjg0STFPRzlhRnc0NmcxcGg5TFp0cF95Z09KN0RTV2hMa0xVaXBaMlRlT0JySWlYdG9tdjRUVmtIQlBkRS14RTN0aHViMHhvNHBmQjVyVW93SlUzSUtLYjJkWQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWlYyWVhsUm1DY3ZjN1ZJcVk0MGpYWEF4S1I3U3NKeUxfZUhMcG0yS2R2SllQaWFwTU9HSlVyTDR2UURVbXczOHVUczJic0l5Ym8wNmpwY2dRNXNPcjRJaC14WDBCaE5LOFY4NEkxT0c5YUZ3NDZnMXBoOUxadHBfeWdPSjdEU1doTGtMVWlwWjJUZU9CcklpWHRvbXY0VFZrSEJQZEUteEUzdGh1YjB4bzRwZkI1clVvd0pVM0lLS2IyZFnSAcMBQVVfeXFMT1pWMllYbFJtQ2N2YzdWSXFZNDBqWFhBeEtSN1NzSnlMX2VITHBtMktkdkpZUGlhcE1PR0pVckw0dlFEVW13Mzh1VHMyYnNJeWJvMDZqcGNnUTVzT3I0SWgteFgwQmhOSzhWODRJMU9HOWFGdzQ2ZzFwaDlMWnRwX3lnT0o3RFNXaExrTFVpcFoyVGVPQnJJaVh0b212NFRWa0hCUGRFLXhFM3RodWIweG80cGZCNXJVb3dKVTNJS0tiMmRZ?oc=5",
    "source": "Nessma TV",
    "ts": 1796156220,
    "theme": "fisc"
@@ -182,13 +252,6 @@
    "source": "برلمان.كوم",
    "ts": 1796153940,
    "theme": "fisc"
-  },
-  {
-   "title": "BTP : une facture sur trois payée après 30 jours",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbW10NjRsYjFIcHk1NXVqbnJRSVJNYVZvcE5KcGltckJkYzBHams3TGw0T2ZHYmlBdjdhOG56ZjBSQ09HVGJTc2YtQUl0ek9UOGM3eXNhQUNzbm9QYlBucl9BdHhkQU1rTWk3SVNQYXREVHFHbnVVdDRwSnBPWmdraEgzUncwY285RkdhazJFNDJVQ1U?oc=5",
-   "source": "Batiweb",
-   "ts": 1796151809,
-   "theme": "fact"
   },
   {
    "title": "Ordonnances, 49.3, loi spéciale… Lecornu prêt à tous les scénarios sur le budget et à quelques gestes pour les lycéens et les entreprises",
@@ -240,6 +303,13 @@
    "theme": "fisc"
   },
   {
+   "title": "Atelier ENADA : Le budget 2027 au cœur des débats : « Mesures nécessaires pour protéger les entreprises",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUTJLVVBrNlF5X2ZXeDR6MkdrM3dVdVVDN05fbTh1emc1eHhOY3doRUJOcFVOSUN5TVlUcFNuLTR5dFEySERycElqTjV0LWhVU0t2NjUtcGp1WkhlXzlGUGpNRG9taUljOHhhUUx3MzNOWDJIMHNtcmFlRjFWMkNjb1RkaGYyWmR3M2N6eFQ1aUJkU0ZZUFdLQ2JDTi1kcjRIN3hQTGVnUDd2Y3pLVUlJcUtZc3E2QkppdmRUYjFNTXM4emh1WkVaRWs0dHFpQ3M2?oc=5",
+   "source": "PressGiochi",
+   "ts": 1796149000,
+   "theme": "fisc"
+  },
+  {
    "title": "le lycée Notre-Dame d’Espérance ouvre ses portes les 4 et 5 décembre",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX28yRE0zTTBnOThhc1JicjJoSTVRRDJoOXFTaDRRaVhMZGFnNlpvd1Frd0FmcE83cEVYSlZaeldwUHFXQjFtQUNzWXpoUi1UOThwQXJOdlEzSzF5TUVZNmRoSERWOGV0Sk5wbWtoUEs3UFpTdTI5VnJkTTNQNGpwTkNobWtxemtFT1U0NmRUUmpUOERBb1JrcnRvRUV1YjZLOEJfYi1lT1NwX2psUzRyMTZmaGtFbFh6a0ZR?oc=5",
    "source": "SaintNazaireNews.fr",
@@ -258,6 +328,13 @@
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVVlNN0ZvZmJHVE5MM3BjZi01b1dEOVlWTENFR3VXVVRzcFpjYzdtZFFHR29DMEEtdGNKSEcwNUxfc0pabmNERmRPY1N3YS1Ic0JETElEcnNGaUMtVzFFbGtQMkUxM1FTMUVHVTdBU2tQOUl4d3NpZVZEM1NSbERMX2RrQ0JXcUI5ekNsRDBXTlkzWlpPeGNtcW41V0d6bnB3Y0FUSWg1ZlBVOC14LVZzTHdYM1E2UFRQQzZhYTBMUTJlakxPVHpRLVd3?oc=5",
    "source": "Tunisie Numerique",
    "ts": 1796145300,
+   "theme": "fisc"
+  },
+  {
+   "title": "Budget 2027, associations de jeux : « La viabilité des entreprises est menacée, des corrections sont nécessaires. »",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVEhTelFqdVhyNVp6Si1mb3dfSndSYm5VVWxKSllKZkh1aGQtNl9Vcmkxem5fMThTVWJkTXZUUG5oeThfZXhhVXhHTGdsampCMTdwSVhpaTJickR4T0h4aks2WU9meTdGUTZrbTNYZE1OcW9tYXRIb3N4SFFmcXl3UXh2VTFsQkhwODZkQWo3cTdkVUN3RzRmeS1zOHRjZl9sRjNVN19OaDNTd3RFVndsdEdONndSOXFGX0cwYURtQl9WemNjaHkzcnNlSzhWeXNY?oc=5",
+   "source": "PressGiochi",
+   "ts": 1796144220,
    "theme": "fisc"
   },
   {
@@ -671,7 +748,7 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lNHhuMmlGQUxEQnZiU01SUEhreXpYM2dJbWRrN0txWFRqSTlCSnJkT2N0NEtPWGp0YjlfdTlXQVprbzdPUGZZc3RtMTRiSFcxSUJfeTRfUllSNHpfMVFZblltamFlQVFJMjI3cXR3?oc=5",
    "source": "Compta Online",
    "ts": 1796025600,
-   "theme": "alt"
+   "theme": "compta"
   },
   {
    "title": "Provisions pour créances douteuses sur filiales : la situation financière dégradée suffit...même sans procédure collective",
@@ -940,6 +1017,13 @@
    "theme": "fisc"
   },
   {
+   "title": "Fraude à l'apprentissage : le ministère du Travail entend mettre en oeuvre les recommandations de la Cour des comptes",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPT0pEYlpiU1NLNHJMeUI4TVR3eTVkUkoyQnBudS1ieTA3Rk9XMEtvdDd6Vjg2NlJfSGZaYkF3RjluZ25XeloyV0VfN2U3ZWEyck9JVktnZy1UVG5IdjF3QnNnemtfckJVN2d1QWhJUk9fcldJRXZPOTdLdUtqV1pzZ0VrbXZTTlRuaWRYYjA2ZHppbkFEVERpUnNrckdZZnBsRnU3UTJaU3N5Z2M2Y0hzME1OX05lYTZPSDloQ24tOWlBRHJQLU1iVnVnd1Rmcll0LWZhYjZvZ2Z4NWlwTTIwX0NVbG5XT0U?oc=5",
+   "source": "AEF info",
+   "ts": 1795798860,
+   "theme": "alt"
+  },
+  {
    "title": "Donation enfant ou petit-enfant : jusqu’à 50 000 euros sans droits",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR2VEcktpcHAwUzBjM2RQVno5eWQzdW5BSjBqMHItUy1LcDJaZjdKU2k0VjNLTXpQYXRxZUlFVXZDRXdONGJMUFU4TU9HX2hJeFBReEdyUU5YN3RnTWp4d2RsUnYyU0tsY3N4ZE5SVVJRbWtRNWRidE1EVWgyOURTXzZtRGxDcWRaYV90ZEFwRGJzQU1GQUlEeGl1MS0?oc=5",
    "source": "mesinfos",
@@ -1029,90 +1113,6 @@
    "source": "Nice-Matin",
    "ts": 1795776592,
    "theme": "alt"
-  },
-  {
-   "title": "Supprimer les obstacles pour garantir des remboursements d'impôt en temps opportun.",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaUkVvTFk1TFV6YWVrQ25lV3ZJc3ZQMi1EY1ppUU51Tk9PMW5QSG5kZExyaFhVVU5xZ0tLdmptdGtQdl9ZUndCWXVsVzhlQlg0amFyS3VvNXN5LTJfTktWbEEtMjllZHM?oc=5",
-   "source": "Vietnam.vn",
-   "ts": 1795775248,
-   "theme": "fisc"
-  },
-  {
-   "title": "Le gouvernement charge l'Igas de préfigurer un GIP qui réalisera certains contrôles de l'apprentissage",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZTJldWpIaHp6V09ITlNSSUd2b0UwWXE5TW9tRjhDb0RkempZUTVfWmJKdi1teU9UeXdZWG84cmRRWEt5YXNUTjY0X1lMcE13eHlOZkhYN2Q2TGlpbmZMNFFuV1ZsQ2NRXzF3STFBSGplZE40WlZIUVA0Z243WWh4Sm5WOGFwWF9ReVlMWlhreE1feGFrZE5SenRyZTU2dE05dXhiZ2w5eXdGVG5EbWhLcF82ZzRNY25xeHd6ZTVXQUpwQV9GQk1INHFqM3JyZ0FtaU04ZQ?oc=5",
-   "source": "AEF info",
-   "ts": 1795775040,
-   "theme": "alt"
-  },
-  {
-   "title": "France. Fausse contribution handicap : quand les escrocs se déguisent en Urssaf",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTb2VHb190bUlud2dxOWpCcHhkWnMwYUhucVlSM3lwYzRITTJ3SWJTVVJHZDNGd2pzTS1CMmpuVXdfbUljaUg3eVV5MmhSeVZxcnNsM3Q3cWt0aHNvdzZJeW14QzZpbTYxbkhha2xKaWphVEtvOVFqbXUwUQ?oc=5",
-   "source": "Unidivers",
-   "ts": 1795774318,
-   "theme": "soc"
-  },
-  {
-   "title": "Contribution exceptionnelle sur l’IS en 2026 : seuils et nouvelles règles de calcul",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcnZCRFFYd01lV3piOHc1elZoa3lweWt2R1FZOGhXR2dLanMySUNEY3RyZkhnQnJ2a0lUTG9HWnQ3bklhUFFvMUxnVXlUUm40TlhMNUFQRHVFMXlIcE41cFlvSWZLNGJWUmFvaWotdjhEY1VrS1I1eTRydzhUWDhXSkxsamdWSVdsQngwMmNZVnRpUkZ4bEZ5RWs1bGJxa2Z3LXNfaDdwR29rNzNhQzZiWmRwNEdoU0cySmw2QzU3WGhQUUFZN1E?oc=5",
-   "source": "Lefebvre Dalloz Compétences",
-   "ts": 1795770910,
-   "theme": "fisc"
-  },
-  {
-   "title": "Fiscalité : le rapport Juvin met en lumière l’écart entre prévisions et rendements",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNekJlSUFEM1ZfUFk4RXRSLW1IR01qWXZmN09oNTJzVmFueHR2MGxLeDFSY0J2RjQ1Z0JkbE5aNHZfQkZqMVFad3JZSlhHcThkVVIwS2ZMQTBweXZjS00wWU5aanJYb25la19EZjludzJ2dmppMG10amlXeVR2c0tsbXhWRTd6eUFhZ0N3U1hpVnRDTXJObndsSVpqQm1uLWx0RUkwOXkyTnFhWTcwSll6RVppdE43d0ZwRVlsbUdQNG4tMHMxenFDcTRSZ0xsVmNYWVE?oc=5",
-   "source": "Actu-Juridique",
-   "ts": 1795770317,
-   "theme": "fisc"
-  },
-  {
-   "title": "Projet de Loi de finances 2027 : nouvelles mesures adoptées en commission (Par United Advisers)",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLUd4YjlIck1ER250TnJWQmNUb2VhQ1VZMXI5UHBoZkd2Z0tUTWV3b2o0VVlTYTZldHBqa1g0M2w2R3hTREdGclFkeTNUTDUxRHdsVXJ4N1lTTjBNQ3JjQjF1T01kd3hBUUQ2aThNNFM1b3ppWHZLajk3WEVoX09VVXdkcmNhTkZkZUJlY29LbEx0azMyX1czRzJReThaVlJCQUphZncxNHh2d0xqSVFUNUI0b0F0MXR2QUZZYXZNMlF1WUNhM3JyWlQ0ZDV2OTZhVHozYkFmLXlPZV8xYU9F?oc=5",
-   "source": "Tustex",
-   "ts": 1795770180,
-   "theme": "fisc"
-  },
-  {
-   "title": "Après 18 ans dans la gestion de la paie, Jessy Manivel crée à Maizières sa propre entreprise pour travailler autrement",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcjdyWE81d0VBNDJxc3FWTkZUeGpQWnlpZlF6NTRHUnhEbldSbzdRVnQ0Y0I1ZmxLWnRDb0RhTlR6WnplT0xHNHFScGw4SEZDZ25ULXhFbGU1QnVzQjVQLUJwcUYwVndQMk81WnFYb05EMU51dC1UYk9PQXphWjFWSFk2YUlZRzdxemJyQ3ROR2xMR0NWSXVfUW9WSVp0bUlCdVBzTF92Tmo4ZG5kMkNsRnZacFRwSWtqdjZsV010cEM0T3hIR2VnWFRjcVJXd2s5WU10ZnhTal9JQXZvSDkycTVSelBTMDJiblBkUWk2Yjl1cHdMcml2MEx3T2hnZW1KMVUzcA?oc=5",
-   "source": "maville.com",
-   "ts": 1795769400,
-   "theme": "alt"
-  },
-  {
-   "title": "Conjoint collaborateur déclaré avant 2022 : sans démarche avant le 31 décembre, il devient salarié par défaut",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT0hXbTgtbFlNQXZIa3Z6NHlKYU95bUZpMUZkb250YmhWUTNUbHNTUjFidncydVMzLXZqSVBwMlpGRWJ4aVdwTnF4STNNeTFDZ3BydW5IS3dHVTBVaXVYSjdka1dLX2xzUHdVOUk0dlp1QzMyaWdyclFjNTE2T2t1N1Rvbi1yRWVSZEVGTDc3WmE0WFMya3lVZA?oc=5",
-   "source": "Selectra",
-   "ts": 1795767732,
-   "theme": "soc"
-  },
-  {
-   "title": "Carry-back : quelles conséquences en cas de fermeture d’un établissement stable en France",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZ09VUzFxVDFrMnlQOXdiQVExc3RESEZMc0JvdlBqbHlsS0w2VHhnTFc4blRMLTJ2VWUwV1YyTjc0NkF0bktoNzR0dDZTelY2U3VvLXBHU2xtZTZ4eFoxVnM4REgxS3BLZWhmelVpWnJGY0Q0VE1aLXRkTkgwNm9VUkFpSnR3bnBxWWhpU09MSjJXYldydFEwWXExeGdFa1plbUc2ZHlqb0pXXzdMdUk5OWo5d0ppaThYN29kVWVaZ1lWbVB4X0hRb3RQTXF3Zw?oc=5",
-   "source": "Lefebvre Dalloz Compétences",
-   "ts": 1795766589,
-   "theme": "fisc"
-  },
-  {
-   "title": "VO Impôts : 22 idées reçues à la loupe pour une fiscalité plus juste",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQzVCeHJ6S3RPLW5velpZaWNUY0RJQUpOUnM0NnBCWG0xM2k5VFNfdFJXTUl5OHpFaTl6b044aHFpdkNmMEZEa0dZSGxZUkVLOURjSzNKWTdGUlNnODZBNHdRaU80RmE1bDNtVUluMW1NdV90aDhsdXpBeHp2cWs4eXBZVURqNUs5M3c?oc=5",
-   "source": "NVO",
-   "ts": 1795766400,
-   "theme": "fisc"
-  },
-  {
-   "title": "Voiture de société : combien va vous coûter la hausse des taxes à payer en janvier 2027 ?",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTDRFYm1kNWU1OVZ3WXZaUHY0eU5rRWtaTmdpRUhsNmpOblNOeUItYy16MHUtdGlvZjMweE13amxiQm5XZ1NCZFoyb1FCcnExUU02Z1ZtY01JYWlKNWtTbzVnYUFkVTVzeTlybXRfX2htQVpGN3BPTTFsMUhLZHJpaFlXNjlpVkM2UVE?oc=5",
-   "source": "Gérant de SARL",
-   "ts": 1795766400,
-   "theme": "fisc"
-  },
-  {
-   "title": "Une réduction d'impôt de 30 % dynamisera le développement de l'économie privée à Ha Tinh.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQjNsX2pwcERCNVB2emNqOVp1X25yTHlGRHN5YkpLTFA0azJPcXEzRTd1N3AyU2VpaTJNYWRPZU9SSDBpVmRVWkVhNTg3WFVyb080NXRNS01WSG9DeXVJUkhfdEpoY0txNENOcUJabHZ0Ry1Ec1pVLVNCWU9QMHNKRVdjcWdnYnFwd0ZOcEtSVQ?oc=5",
-   "source": "Vietnam.vn",
-   "ts": 1795766400,
-   "theme": "fisc"
   }
  ]
 }
