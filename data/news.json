@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T19:13:46+00:00",
- "last_success": "2026-12-02T19:13:46+00:00",
+ "updated": "2026-12-02T21:18:31+00:00",
+ "last_success": "2026-12-02T21:18:31+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
@@ -20,12 +20,12 @@
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 50
+   "count": 34
   },
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 81
+   "count": 80
   },
   {
    "query": "paie cotisations sociales Urssaf",
@@ -35,7 +35,7 @@
   {
    "query": "DSN employeurs paie",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "query": "plan comptable général ANC",
@@ -45,7 +45,7 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 57
+   "count": 34
   },
   {
    "query": "aide embauche apprenti",
@@ -55,12 +55,12 @@
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 28
+   "count": 9
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 33
+   "count": 41
   }
  ],
  "items": [
@@ -69,6 +69,13 @@
    "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNSHJRZE11MnhOVlhPQWFfdWtBc1VJQnRFZG4tNVJsZndmd0w1RktrV18ySzNPM2ROS2xTdXRTWlNyLV9PLVUtZDBiemVFM0JNVnMyNkw4T3ZfSEoyb0U3bEhRUER1ODFxaEZIZlRYc0JEeE1PTTlqYUhWTmpwcTJ0eE5wZjEtOFpyWTZRNmJVZmFaMFNsS2hqU0psdUk1SHZOaUljUU9fbTJlaFpySGFQR2pHSUt6OVE1dVNoWGNKaXVJVGZvaXBMUmpvZ0dJV3ZjaEc5ajFtXzBiT21sZjU3dEdCbHVraERmUVNLRGZVRUo1LWdqRHRZd0h1ZEZLR0FiQ1NianYzM3Q0bEI0R2p5XzI2Mng1MGJVNHdMTjU2SE81dF9zUHRUN1luVEpseXdFVjhPbGU2ZjBTZWN0dzVNVVo3ZEVvbW93MDdKZXkyYzNEUQ?oc=5",
    "source": "وكالة الأنباء الجزائرية",
    "ts": 1796238420,
+   "theme": "fisc"
+  },
+  {
+   "title": "La région Bretagne et la CCI Bretagne vont mettre fin aux activités de Bretagne commerce international en 2027",
+   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOQ0VfU0JKTWp6ZVMtN1cyRkdLTTdYaG5rdnREM1FlNVdlVGJERktCcHpZUTFmSzFENFVPT3paNU1YLWtDSm1wdmFIaFItZklQZ1pMYldFQnBuWnlxRlF3dEM5bkduWlhZV094RTlxUDdNTU1VUkJZMTNueXlLdjY2OThfRkJYNWY0cEdYb1ZSMmJqa1hHUnRacW9SWjZwN0RjRk43eVpNYlFLbGZzWFRzSXUzbkVIT3RveTFjQm10c1hyRXN3TlJ0Tm9XX1R5NUlZUFZ4RFl0YjBudS1neU9sU3JpUVBzME92VlNMei1haUtMVUlJbFJSM0FaQU1kUVBrSnBLRGFOQVdxTmlRTFNCTm1ad1FlSDB3SU9MNmtic2hHMm9SODlUZjRZUmtnTXJZcUxlMA?oc=5",
+   "source": "Ouest-France",
+   "ts": 1796235489,
    "theme": "fisc"
   },
   {
@@ -563,8 +570,8 @@
   },
   {
    "title": "Facturation électronique : le fisc joue la carte de la proximité pour franchir la dernière marche",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNnlsWXBTMkx6Ql84REl2RnpoY2xaa09BX3ozRUJiWXQzZDEwT2NwV0kyWUlETmVVR3ZvYlFReGh2SlNma2FUMTU0OG9xbE1OT1NOZEZ4WXZQRTItOFJQLUZ5WVVqRjVYLV91SVEtS1dZMVFacjRYSFpNOTNwbDl2RFAzOTBERE51bF80cWVoU3VtcXlydWdxVTk2T0x3NF9YRlA1dE1NdWRSd1RycUVaUWJCNzdCWnpLbW9WWE85cnlWRnYwdnJMbkNZblQxT0VaM2ExV0JVaGlSbjYt?oc=5",
-   "source": "ladepeche.fr",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUlpGY0pCTTdQa19rVXY4ZmlveEMwY3MtbnNoY2lpZk5UY01rZTgwV1Itam5SdnNyeGVvYzBZWVNuZU9oQ3ZReEptT1NFRTZXQlp5bHNDb3dsUGJzYUlEWWJPdlU3YnZlZU01Sko3RFFkSmVnZlJ4c1pSV25QQW9qU2ZQVnQxa28yLWN3UnBJVmlxQlc3SlFJUmtBVllPQm10RTNpWC1xaURMQU5neHdFMmlhSG9lNE9SZUtjZWFfMUlPR0ZmbGk3OEtwRnBySXlUaEphbHc3ZGxnSkto?oc=5",
+   "source": "PetitBleu.fr",
    "ts": 1796135280,
    "theme": "fact"
   },
@@ -919,6 +926,13 @@
    "theme": "fisc"
   },
   {
+   "title": "Seuils micro-entreprise 2026 : plafonds de CA et seuils de TVA | CMA NA",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lcXJfX0ZIdWJVSmg5cUFuSENkUktIdWpLM3NyNC13YnllTzFmdGdSZldiSF9qU1dQVWYzQmwweXRfVzRzTUEzY2VJc29MbVlTWVdZQzZBNEZFWFh5MG1ZSTZ2c3E4UkVjWjMxclJmY0pxRUlk?oc=5",
+   "source": "CMA Nouvelle-Aquitaine",
+   "ts": 1796025600,
+   "theme": "fisc"
+  },
+  {
    "title": "Provisions pour créances douteuses sur filiales : la situation financière dégradée suffit...même sans procédure collective",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeTRsb3l5eDRBSWhqUkpheTRKWExiYVpaRTluOWhOdWVvaktwdUZvamttNE5CdlNHSDBPS0xoTVVoVFRaT05uSlRIWjRHY005TWUzdzhHNGphNDBBZUtLOGZfaXpFZVBvQ1VuNGU3WFJFeWdrTkpCTWwwcmt5Y2VlUGxVZmJYTUlCSHdUSkdOR2lCOFV6aFMtWkxLYUhZNVF5V21hVTlTdw?oc=5",
    "source": "Fiscalonline",
@@ -930,7 +944,7 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lNHhuMmlGQUxEQnZiU01SUEhreXpYM2dJbWRrN0txWFRqSTlCSnJkT2N0NEtPWGp0YjlfdTlXQVprbzdPUGZZc3RtMTRiSFcxSUJfeTRfUllSNHpfMVFZblltamFlQVFJMjI3cXR3?oc=5",
    "source": "Compta Online",
    "ts": 1796025600,
-   "theme": "compta"
+   "theme": "alt"
   },
   {
    "title": "Facturation électronique : 200 milliards d’euros de factures émises depuis le 1er septembre 2026",
@@ -1098,20 +1112,6 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU1pJRjNtU0pYN003Zzk1YmhfUnVJWll3NmdUNWZPbmNVVEtfTGYyMmVuUU1JQ3JJR2paSXVTVlRibmYzbUVxSk9kSE9wandqVWxIeXNSc1B6YWRtQzVQNDl0eXMzbEI2bm5XOWJVaDVHMFpsdEplOGFVaHFuY2l0aHdyM3lReFdsZWFlYlpaUFVLMXRMZHRiUG5jc2VacnFrVEo3YVFEU2stSEhpZ0dlTVlfSGVqcEdkMWtsZmE1LWVsTERndVRuWlBscw?oc=5",
    "source": "webdo",
    "ts": 1795867440,
-   "theme": "fisc"
-  },
-  {
-   "title": "Notaires : nouvelles règles sur les élections et la comptabilité",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeTVDY2lxQWJHYW9TYWx3SWQ5cDlJWGRyV1VFYUJkRlpWQXQ3V0JZdHlraDlpQS1rbG52UEJGb0ctTGhBbTV5aWIzNkVxUDhqd0lmNXpLM2Nrd3QzdWxiTW0tVHBQLWdsdmJZdFZZM3pKNnVfbW1rQ1JCMXZtcFQ4d0hPU1BTRGo4SzI0V2tkMXFvOVdJeTBTU0hHaXptWlhsOE1V?oc=5",
-   "source": "L'officiel des métiers",
-   "ts": 1795864540,
-   "theme": "compta"
-  },
-  {
-   "title": "Quand la croissance des bénéfices détruit de la valeur",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQczBBMWpYU0QwcHJwS19qZURTX1BwNkNqbDNzUFRMUjRzRWsyRTBpTjdNUDhET1BhWUxPX0toc3h6VGhtcXVpSjVlX29FWG82Y1g4Zk1tTUtQbXJ5QXNFWk01Mm1aNXBtc0N1dndxVTRrTkdQdkJVekRSTjVSQlRPdHZrTk5KaW1rRGJadVAwSFBoWU1Xdko5YVRLN0tQdkxubG9EZUtwdVo0eTdaTllXTWJxTzJ0MWIzVmRkUTBMMA?oc=5",
-   "source": "JDN",
-   "ts": 1795849220,
    "theme": "fisc"
   }
  ]
