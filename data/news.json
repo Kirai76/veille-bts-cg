@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T11:26:54+00:00",
- "last_success": "2026-12-02T11:26:54+00:00",
+ "updated": "2026-12-02T14:25:39+00:00",
+ "last_success": "2026-12-02T14:25:39+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
@@ -10,27 +10,27 @@
   {
    "query": "e-reporting facture plateforme agréée",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 100
+   "count": 38
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 50
+   "count": 48
   },
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 10
+   "count": 36
   },
   {
    "query": "DSN employeurs paie",
@@ -45,30 +45,51 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 55
+   "count": 35
   },
   {
    "query": "aide embauche apprenti",
    "ok": true,
-   "count": 25
+   "count": 30
   },
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 29
+   "count": 10
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 33
+   "count": 42
   }
  ],
  "items": [
+  {
+   "title": "La Cour des comptes alerte sur la fraude aux aides à l’apprentissage",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HLXY5RzUxWlNrNmNvMmIxRXhhNmJYMFQzZ2hvUGVhZ003SjRuazFqbUxvWlR3cVBvVi1WUHpNajJjZTRTRmxiWkxpSUloSmw2RUJzV2VqTGo1V05oeGJ2QS1kLW5FQlV1Mm9SNVdLTi1ZVFFYM09CRjkwS3MxQQ?oc=5",
+   "source": "Site Internet du PCF",
+   "ts": 1796219796,
+   "theme": "alt"
+  },
+  {
+   "title": "Abandon de créance à une société sœur : l'aide financière",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVUxKVG5YSHFFaFVERmZqSFUtVzRuTTl3am5tQUc5MC03YVBLbzZxN3N5anRyeTZIdVpuWEVMbk02Zkp4azhMYVVoNGpGd1RncjhwQXY5SG55VGN5Wm1qS0FES1BaUV96QWVlRDV1TnoyX0lmMkRfX1U5bnlZeVM2WW1qXzE3bmE4OXp2TjlOZ1hBelpwNW1hc09zWURoSlk3VkdYWllWNEY?oc=5",
+   "source": "Fiscalonline",
+   "ts": 1796214293,
+   "theme": "fisc"
+  },
   {
    "title": "Les régions réintègrent France compétences pour peser sur le pilotage de l'alternance",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LWi13Rlp5Ul9PS2VDUTdKdU05STVrYzE4b1ZxbXlFRmNjX1RjNVZWTm51STYwdzFyN3o4T3N0cG1QVC1nZkViNnZ5U3h6dw?oc=5",
    "source": "AEF info",
    "ts": 1796210340,
+   "theme": "alt"
+  },
+  {
+   "title": "Azubiwerk Berlin : une aide pour trouver un logement abordable pour les apprentis",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb05XZDQyMTNhUHVtcWpNX0VrRjZ3RUpLeWJuekVURVM5ZjZadXRjTFVfTVpLOG53dTVxbzdOLUdENjNSOUN3U2lMM2l6aUY4eWVHZVdRdzhreGs1OHdJTEtldjE3RV9TRm9HUTZkV0dRS2tCb00wNUtONUFqYzZGb1dNOA?oc=5",
+   "source": "Secret Berlin",
+   "ts": 1796209805,
    "theme": "alt"
   },
   {
@@ -93,6 +114,13 @@
    "theme": "fisc"
   },
   {
+   "title": "PLF 2027 : les premiers votes privilégient la restructuration des entreprises publiques, le solaire reste en suspens",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMW4wWGJEaE8yemhPMEF3cmQxOTlHS3RlOGRKREd6TW5BVnlIRmVLU1E2T1FoNUtzMFE3a2psQnEtcHNQaGdxSm4xeHBCTW9OQzczWnU2eW0xWUJCTmtQN3JOYTFRX3E2Ulp4dUpTbWw4RDVhTE1tZmdwMDJRZVJ6em9YY3JPOGJvNzVtMEltdFpsOG96TWtBS1dxakNuVFpCc1JZUXBJU0NCVEM5Q192cmE0RF83WmpUQlBrUE5hTWtDVS1SQTZhTkpBMHNUNjd1T2hLaFBwdW05X3pGOV90Tk9WMlVtSHp2UVRicUdHMm1vbmctTDBFYQ?oc=5",
+   "source": "Webmanagercenter",
+   "ts": 1796206588,
+   "theme": "fisc"
+  },
+  {
    "title": "PLF 2027 : 40 millions de dinars pour soutenir les startups et micro-entreprises",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONmJzdVh2WTRhVjREM29wWHlxSFhNWmNGMUN2Qm1iV3lILVYzNUtUT3FTQWdkNHYzVV9VZWpDM0pjUU96NFI1eU43Vm8wY09mWjdUR04ybXhlUmdDNG5TWXBnTkZoOTBha29MR18zTkdJeHFldlZiS1hnZUNFRkROeTRINWcwMFVZdnMzeC0tZzdMS1Utc3A5M18xTGtWazdZQ1NHOGFkMmZaWEFvUjFKVTM2cTFYeThyZlZuRXU4MjdBNmd4SWh5QTdR?oc=5",
    "source": "Webmanagercenter",
@@ -105,6 +133,13 @@
    "source": "Le nouvel Économiste",
    "ts": 1796203946,
    "theme": "fisc"
+  },
+  {
+   "title": "Examen de la pétition intitulée « Facturation électronique obligatoire, c’est non ! »",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaFlrVWdlN2dDM1l6S0Z1UW5ESXU0WWplTFZJSEZnaEk1dzdBak1vMzhaZU00alRueGl6TjhjMWV2NVdXTUxXZG5jaTBZV3VjQ3BMM2hLSC10Y09JMU5lclpLaXdzLUh1MjdJMXUtcU5IMU1rN0Zhb081RkZQckczRmNrQ245cFhDS3N3V3Bjd2htVmhud3dna2gtMlE5N3pJbzJkUmVleVYwc01QY0ZreE5PLVc5Q1FJZ21WU2FsdVU4THNZZ2lSVXNMY254QnJqdlZQcVdpbHpIUQ?oc=5",
+   "source": "Assemblée nationale",
+   "ts": 1796203818,
+   "theme": "fact"
   },
   {
    "title": "PLF 2027 : 40 millions de dinars supplémentaires pour les sociétés communautaires",
@@ -121,6 +156,13 @@
    "theme": "fact"
   },
   {
+   "title": "Loi de finances 2027 : une remise exceptionnelle sur les pénalités de retard du RNE",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYVdleHVZdElaSG1VRlEtT0UwYTRDMlVlV2dtbUY0NXk2T0g4NHlpWUc0MHh3czR3TVFEd2F5QVBiazRVWlVsZEVTUDN1N3ljNXVZOWR5LVpGZVJMQ3E2RUtTMk9oR0RvemcxZHdGZ294NXVsUHhsT1JlV3FzR1RBUmJQVVFpSkVQOFZ3cklFOXFiYWZlbW1jOW94RTBha0V5UW8yWWt1MF83ckpINXdneGRHbzJNNkhGV1hBdTlYd3M5Z25JaFptRkNB?oc=5",
+   "source": "Leconomiste Maghrebin",
+   "ts": 1796202850,
+   "theme": "fisc"
+  },
+  {
    "title": "Loi de finances 2027 : l’ARP vote deux allègements fiscaux pour les entrepreneurs",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSUZaZHUxbjNXdGEya1laTzhVWmtIQTVKN2c1Q0Z6MGR2OGJwOXdEdk1yc1laLXVLQ1J3Sk1KcjdyZFFMWXpHMmVxOW13VUp4U28taGotZ05ianZ1amVDcmdqaG5xcDVKNlAxaEVvZ2NHRjRjYXlna2hxNkIwcVpLNTVselhhWlBxV3FINHFJd3NXRVBNZDBhTTlsWEludC1VeEE?oc=5",
    "source": "Gnet news",
@@ -132,13 +174,6 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdmQzVFZlWUV4dVJSZlNkYlNleE52dlNTcG95Wk96eS1wa2FGZ1Z3YUpheHhNWTEybnJWMTNJaHpObTdta21TRW5WaFgtZXdZV0hUc0lMVEFIaEx4NmZzZjdJaU1WcHh5Y08tNTdHZzl4RTFWYUNHN1ZCbkxhSjhBVDFrdldSZVozU3BaaXhhREYzR3piRGRvUW1EV2VPQ0JwUHc?oc=5",
    "source": "Hespress Français - Actualités du Maroc",
    "ts": 1796201100,
-   "theme": "fisc"
-  },
-  {
-   "title": "Loi de finances 2027 : une remise exceptionnelle sur les pénalités de retard du RNE",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYVdleHVZdElaSG1VRlEtT0UwYTRDMlVlV2dtbUY0NXk2T0g4NHlpWUc0MHh3czR3TVFEd2F5QVBiazRVWlVsZEVTUDN1N3ljNXVZOWR5LVpGZVJMQ3E2RUtTMk9oR0RvemcxZHdGZ294NXVsUHhsT1JlV3FzR1RBUmJQVVFpSkVQOFZ3cklFOXFiYWZlbW1jOW94RTBha0V5UW8yWWt1MF83ckpINXdneGRHbzJNNkhGV1hBdTlYd3M5Z25JaFptRkNB?oc=5",
-   "source": "Leconomiste Maghrebin",
-   "ts": 1796200429,
    "theme": "fisc"
   },
   {
@@ -170,10 +205,24 @@
    "theme": "fact"
   },
   {
+   "title": "Les 11 opérateurs de compétences (Opco) en France : rôles, secteurs et périmètres d’intervention",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hQnVDQ1pYTTVzY2tGblo2U09IVUVrWlJ6aEpVMXlRVWhZMzhrbXBmMXRDR1NUWTdNNjFlRGpnMVBSN0VtSU04dndBb2Y5YUg2aFJOVUxVY2hzOF91UzExM2hkWlVBd0xwZ2M4VmprRmM?oc=5",
+   "source": "https://horticulture-abadie-pyrenees.com/",
+   "ts": 1796191232,
+   "theme": "alt"
+  },
+  {
    "title": "PLF 2027 : les conseillers alourdissent l’IS des cimentiers et réécrivent la partie recettes",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTVdYUUtUU3pwd291cS15OHdWR09SSFIxVTE2T0Y2TWdDcmtqenRvQ0JucWNsQUM3X252cUJWWUQwR2RSczA5cUN2RDJGem9HcnllRjZCT0FFWGxMa3hJY244ODk0RG13TW53QTFSdl9GNzBtY2kwUXpmQ21zLVVwamJCcVM5S05HYkVHeGZZRHktZkpEWFd3TUpJaDJpUHp2blZUenI2d1dBQloxOFVSWFBLZ3J6N3A0c2c4?oc=5",
    "source": "Le Desk",
    "ts": 1796177880,
+   "theme": "fisc"
+  },
+  {
+   "title": "IS par tranches : la mesure à 3,6 milliards que Lekjaa promet de réexaminer",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUTFkQm1pQ2VnNjVSOTJlZVdMangtdnJ4cjYzd2xyQTFGNmdzQkRMUHdhNGpqX2VOV2FhTnB5MU9jQllrSDg2Wlk1SEE0UFNWSVBrUEdXNVExejFhMjU4eUJYZzVCSFpwRXlFWVdCRldzTXE3TkhCc1FBSmRGYjFYZFBPS2p6LUJqUk9nMjdTcU1TYmlYMGZ5QlJHM0JqN19YVFE?oc=5",
+   "source": "Le Desk",
+   "ts": 1796176500,
    "theme": "fisc"
   },
   {
@@ -402,7 +451,7 @@
   },
   {
    "title": "Facturation électronique : votre entreprise est-elle encore maître de ses données ?",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVHh1Y1ZYZ3dJdUQxMEtCQ2pCYkktQ2ZsN0ZwRFJhWVM3ZXhOdklGQlc3V2RTcUdYMWdZbnVybEFjUDRIejMzWEZ0VERoR21lQXdFem9OVjloYnRhSmZ4NXpEX3QwY190UDNoMzQzcmM3UWNHdmx2MHFNbUppN2lZUXYycVE0NHVBZl96eXJpdmJxVnd5dmpPVjlVcklVd000TW1IS2gtNXc2UGtUeTdienlsekZ1Yld0dHdCOGRfcTdoek9ZMS1hMElJYw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd1N4b1RqeTNxeFh4NWFCRmxBQkh1QUVwS2NYcUlDZnU4TTJwU18tUkpJekx2eE1kTWtuQ0Q4cGpVMF9UN2FrZnZpbWlLNC1pOVRkMzhvS0hCbFFHTVZldjU2T1lQS2FNcVBEOWViWDBSM0VoWWhxNGtzSWVTNk5fcURqXzdJNGdMcFlISndJWEpxNWlpdzRGaUduMGplVnpPQ2htN1BxUmZSMEd5eEEwWTcxWldFZzlOVFoxZF8zTWRnOTFQTXZ5NmZBS2RBVTQ?oc=5",
    "source": "LE MONDE DU CHIFFRE",
    "ts": 1796134224,
    "theme": "fact"
@@ -471,6 +520,13 @@
    "theme": "fisc"
   },
   {
+   "title": "Fermer sa micro-entreprise, radiation, Urssaf et dernier impôt",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHFkREwyS1BQcjF3dUZkWjU5NkJRdlBxbGoyOFZGcC16WHZIbDMzYWg2VW5MSm5yWGcyZGZQeEpDRVp4YTloNkNVQTJ5bUU5RThzaG5jdlJVNDJxWjF5dlpLNEh5Y2x0R19QQU0xMjRGMmlEZWpONkg5OHZOTmhfOFBtVlRaVWRXOWVMclFNYTdXc0dJNHQxdHAxckxTNDNqanhYdnppMmtDaXNwN1RaMmxSb1VXLUEzbUNUYmNjMFV6NmJhZnc?oc=5",
+   "source": "BFM",
+   "ts": 1796115360,
+   "theme": "fisc"
+  },
+  {
    "title": "Au Costa Rica, un projet de réforme de la Constitution interroge sur l’avenir démocratique du pays",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNV1FkclZmWlJoMmg2NWctcmdCdjNCWFlLMnNJcUNlSVlrTFBGWVRnMmMycVRHejhRdmM5dl9vcHBjb0I2Z2FuWVF5QzhYS0Q1aEpMTjU3czJtM1V6a0pEcnhQRThROTJWSnBfZVdhZUFHeFlWSWV4bWtPajdwdUNjZ2NLMFZHSWNHVERNSDc0Q2hiajZDcHRuanRfWWhoekJ3UEJiY0U5ZXpZRTA4SzU5WmozLTk3d05HejNuRzJmNVJzX0U3am1oZWE5VFczRHUxZ045eGRMT3d5T3NSc3Q3azFZbUMwemhmWVQ0RmlMS2Rtdw?oc=5",
    "source": "Courrier international",
@@ -490,13 +546,6 @@
    "source": "melty.fr",
    "ts": 1796110248,
    "theme": "fisc"
-  },
-  {
-   "title": "Les 11 opérateurs de compétences (Opco) en France : rôles, secteurs et périmètres d’intervention",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hQnVDQ1pYTTVzY2tGblo2U09IVUVrWlJ6aEpVMXlRVWhZMzhrbXBmMXRDR1NUWTdNNjFlRGpnMVBSN0VtSU04dndBb2Y5YUg2aFJOVUxVY2hzOF91UzExM2hkWlVBd0xwZ2M4VmprRmM?oc=5",
-   "source": "https://horticulture-abadie-pyrenees.com/",
-   "ts": 1796108957,
-   "theme": "alt"
   },
   {
    "title": "Patrick Maurice : « Dougs veut atteindre les 100 millions d'euros de chiffre d’affaires en 2028",
@@ -748,7 +797,7 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lNHhuMmlGQUxEQnZiU01SUEhreXpYM2dJbWRrN0txWFRqSTlCSnJkT2N0NEtPWGp0YjlfdTlXQVprbzdPUGZZc3RtMTRiSFcxSUJfeTRfUllSNHpfMVFZblltamFlQVFJMjI3cXR3?oc=5",
    "source": "Compta Online",
    "ts": 1796025600,
-   "theme": "compta"
+   "theme": "alt"
   },
   {
    "title": "Provisions pour créances douteuses sur filiales : la situation financière dégradée suffit...même sans procédure collective",
@@ -961,13 +1010,6 @@
    "theme": "fact"
   },
   {
-   "title": "La Cour des comptes alerte sur la fraude aux aides à l’apprentissage",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzMm5oYi05dWUxQnRhUUFjZjZYbVRNUFc2OF9EOGRJVkVjUUtqTGlXdm9ENEdyNHV1ZUNNLVN2bmZUU1RRVnJ2VGFROWRLMXpTOFQwUWduZU1STzBEWG9tNUxGbFEwdURPUG5qLVVtamFNdWFO?oc=5",
-   "source": "l'Avant-Garde.fr",
-   "ts": 1795828056,
-   "theme": "alt"
-  },
-  {
    "title": "Cameroun : les exploitants de bars saisissent Paul Biya pour empêcher une hausse des taxes sur la bière",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQXVnVXBvb25EUkRPWG45ZDlqQjdwdy1lWGJCRkl0a19jdkhDaUJWM19ZVEZNMVY4V25QaGRqT0JocEd3VEpJSVZ0bGVvZDJHWG9JalQ5S2NJY0VqRm0yN291blNMVWplNWtWdDFKdHgyT1dQempqTF9OR3NKajRPUFplWUJhOF9NUkFMU1RvQjhVeThNcld2UW5MVkN6MDlkSjYzOEtxTzVaTHZ1dzVuYjdUV05UUTFzWDFLbFJjSQ?oc=5",
    "source": "EcoMatin",
@@ -1070,48 +1112,6 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN3pyRGNqbU9HZ1kwVHpzV0xLcEt6amozVzVpVEhZNk5oNkw1MUJ4MG5YM1NrUGt6LTRWdkljbEJVa0VMMndhcVl1R3BRdFRYcXJZV1VOWXRpZTBBMHZZV2RHYUZIZ2JaWmJSNnVkR0Joa3ZYd19mTWEzTjZEZUtjQVhxZGVkOVI1czlzejk3VUlRYW9uMjdBbVVRVk9ZMXBKa1R1T2FB?oc=5",
    "source": "Académie d'Aix-Marseille",
    "ts": 1795782051,
-   "theme": "alt"
-  },
-  {
-   "title": "La facturation électronique en France : guide complet pour la conformité",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kTW1jcldRNTByUndDM1VMOEdMWW1FeUNMSHZ0S19qS3FMZWY2QWIxdXVnaFllUnVfcXZ6OExZeHFUb2FqdWhqNXdQNXpFZ0RGM0hCT0cxWGhUWnhPcS0wSGdLLTJzM0RQUHVuaHVOT0U1Q2s?oc=5",
-   "source": "Namirial Corporate",
-   "ts": 1795781860,
-   "theme": "fact"
-  },
-  {
-   "title": "Cameroun : le gouvernement prévoit un budget de 9 762 milliards FCFA en 2027, en hausse de 10,7 %",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGpnalBzNUE0aVd0bm5ESmwway13OWFyODhwQUtFNGdwLWZUSFlhMnlFbXp6aXV4VWhMS0hMSFNOQ0NJR2luM2owZ01NZHBzaEhJYkF5bW45U0hiR0dOTkktVHBWdXBYblA5RUlKV2RHUno0WHp6MFVNajI0NHNvSFl0dGRUZWhjb2dqWHFsMmtrdUtrekFxTkZKVXRad05BdExheGtqS0VoRXdqNG9xcnZB?oc=5",
-   "source": "EcoMatin",
-   "ts": 1795781620,
-   "theme": "fisc"
-  },
-  {
-   "title": "PLF 2027 : les sénateurs confirment en séance publique le durcissement du régime fiscal des apprentis",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOTNOTEwtQ2xwVFp6Unl4ZXhIQ2d4WGFDcDQ0RXpvWEJDa2FKMkFLcVNQS1dXLVlTUDlxUkJiY2VzZEZna0tLTFBlVnFoM24tZjIwUHZNNDJWRlNua0NLMFg2M0lnOU1IYVlsbTVYVmtIOHNnTlZVUDk1ZUFqRktKdUc2ZDFtODdjQ1NIVG1uNlFhb3RMQ21uanJGU1NqSzdEN3R3d2FlMVBTNGhDYm90ZFRval9iSUZTaDU3cUp0eFlIaTVUYktHSGJnVEJ4YkFYMjdR?oc=5",
-   "source": "AEF info",
-   "ts": 1795781160,
-   "theme": "alt"
-  },
-  {
-   "title": "Auchan, Decathlon, Kiabi : quand la famille Mulliez prend la plume pour dénoncer la hausse du coût du travail prévue dans le budget 2027",
-   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOakRmSGdTekVyOGRsZVFNNndGVkFDT292TVRBUFdiQ2RXSEhDWHMyX29jdEc1UzI0T1FvU2Nuelp4XzBpRGJyWTlXMEVPQzRKUEU5dzBrQ1dyYndWLTBhdGswMG9Xbk5xLVdaRVlvb1VnUW0wX0FGcmdnNi1sS0F5VVBUcER3dTZfWVl5Q2xrNFVpaHJkUEpzM0I2Q1dySXdpUTBPYlNBS3l2QUVZSnk2VmtBMmJKaTg0Uk9obC1DM1ZTbGRxNFlpaEY3Sk5ybldsVThVS04zWllCMDlibEs5NzU3V2tpSmtiSGFabC01VHNtdkRwZURsTG9sbDNmNk1mOFJlNEh0TTl1YkxFNklzeEV3Rm0xa1IyX3l5SzVXTFpTX2s?oc=5",
-   "source": "Les Echos",
-   "ts": 1795781122,
-   "theme": "fisc"
-  },
-  {
-   "title": "Guinée : paiements en dollars, crédits de TVA, rapatriement des recettes… Les nouvelles mesures annoncées aux sociétés minières",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUmNlcnhERmpHamtPS0todm1ndWZyajRfdjc3U2kzWFFiZFhUSERfQ1o3Z1FHX0FzWl82dFdxbk53RlphdWxrXzVKMzFFVEJGMnl6RGQyOE91QkVPRE51U09LVWpHaFFBRVJtTnlacVhvX1UtaGlQeGdDZ0Jnckl3ZmlMei1Bc2RvZXE5cDV2U2k4LUZlRnVMWmd0dWQzTzNFYjVPV2dqSENpRVVnT1lQbUthZFM2cldudVNLbUY5eWxTTG9RMmRoMmc5eDJ0M1l2QWFRZmh0R0dIbUlubzl4SnJWczU4QXdocXJj?oc=5",
-   "source": "Africaguinee.com",
-   "ts": 1795779900,
-   "theme": "fisc"
-  },
-  {
-   "title": "300 étudiants en marketing, commerce ou ressources humaines attendus : l’école Pigier de retour à Toulon",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWGlBQUljX21vNTJjTFdvNDRXd1VDeU1CQVBiU09nZmFwaTZ2MXlMVjBuNHBpQUo4TFdrSzNjVmFBQTdMMV93aS0xYWZUdW5Jck9XM2liME1XVW12cXl5YjFRS0NNOWJQenRRS1hDVU1XNkRKTWVvMFNRRmhmb2VuZlRGdFVHa25fY01mblNIVHhJX2ZxS1lYRjNrc2gxNy1lVDZBTTNfVmZuZUIyVUZaNFQ1VGdaTF9KV3hRekswWW9Qc2szLUpHM05xY0ttZmdkeEpVdVhxTVVxWVg3TEE?oc=5",
-   "source": "Nice-Matin",
-   "ts": 1795776592,
    "theme": "alt"
   }
  ]
