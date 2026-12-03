@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T02:37:15+00:00",
- "last_success": "2026-12-03T02:37:15+00:00",
+ "updated": "2026-12-03T05:24:24+00:00",
+ "last_success": "2026-12-03T05:24:24+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
@@ -10,32 +10,32 @@
   {
    "query": "e-reporting facture plateforme agréée",
    "ok": true,
-   "count": 9
+   "count": 11
   },
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 38
+   "count": 100
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 53
+   "count": 34
   },
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 79
+   "count": 34
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "query": "DSN employeurs paie",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "query": "plan comptable général ANC",
@@ -45,25 +45,32 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 57
+   "count": 56
   },
   {
    "query": "aide embauche apprenti",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 39
+   "count": 33
   }
  ],
  "items": [
+  {
+   "title": "Apprentissage en Polynésie : le dispositif pérennisé dès 2027 avec des aides simplifiées",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX0o3QUR1Uk9sbmZabWVPN2otWjBPLTNvelduTTNXdTlzU0JTYllBc09sNjJQWWM2ZFVCZXhPWGhjR21RMTlxNG82X0V2V3NsM2JGT01jV3VHeVBieW1JNjI2RnVBRmxjdUtGc05jU25pc2hQYy1hZVcxTlJ3VC1EMlNhR2RXcU1HSFFuZ01SMGp3azBON0phZDQ4bHlLcjJnMVhLWW03THhvTlc5Z0tkaF8xMVFZN0oxS19raVRQamItU1J4TkQxUw?oc=5",
+   "source": "TNTV News",
+   "ts": 1796267094,
+   "theme": "alt"
+  },
   {
    "title": "Les présidents des groupes parlementaires saluent les dispositions de la LF 2027 relatives à la protection du pouvoir d'achat et à la diversification de l'économie nationale",
    "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNSHJRZE11MnhOVlhPQWFfdWtBc1VJQnRFZG4tNVJsZndmd0w1RktrV18ySzNPM2ROS2xTdXRTWlNyLV9PLVUtZDBiemVFM0JNVnMyNkw4T3ZfSEoyb0U3bEhRUER1ODFxaEZIZlRYc0JEeE1PTTlqYUhWTmpwcTJ0eE5wZjEtOFpyWTZRNmJVZmFaMFNsS2hqU0psdUk1SHZOaUljUU9fbTJlaFpySGFQR2pHSUt6OVE1dVNoWGNKaXVJVGZvaXBMUmpvZ0dJV3ZjaEc5ajFtXzBiT21sZjU3dEdCbHVraERmUVNLRGZVRUo1LWdqRHRZd0h1ZEZLR0FiQ1NianYzM3Q0bEI0R2p5XzI2Mng1MGJVNHdMTjU2SE81dF9zUHRUN1luVEpseXdFVjhPbGU2ZjBTZWN0dzVNVVo3ZEVvbW93MDdKZXkyYzNEUQ?oc=5",
@@ -238,6 +245,13 @@
    "source": "Medias24",
    "ts": 1796208300,
    "theme": "fact"
+  },
+  {
+   "title": "Lettre de l’Urssaf sur la DOETH 2027 : ne faites pas ce virement de 2 376 € avant Noël",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxdzQ5RjhJTGZnbldSV3FqTV9OZWFQWmpjMkRfcmJadVdSYlVncnpIUE9pNTNrbWlqelJBbnNaRFcwQUdpMHV4NjlIV1pNUEIzZjhWVzdldll5QTliQUh3TzFB?oc=5",
+   "source": "NGC France",
+   "ts": 1796206971,
+   "theme": "soc"
   },
   {
    "title": "PLF 2027 : les premiers votes privilégient la restructuration des entreprises publiques, le solaire reste en suspens",
@@ -940,18 +954,18 @@
    "theme": "fisc"
   },
   {
-   "title": "Provisions pour créances douteuses sur filiales : la situation financière dégradée suffit...même sans procédure collective",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeTRsb3l5eDRBSWhqUkpheTRKWExiYVpaRTluOWhOdWVvaktwdUZvamttNE5CdlNHSDBPS0xoTVVoVFRaT05uSlRIWjRHY005TWUzdzhHNGphNDBBZUtLOGZfaXpFZVBvQ1VuNGU3WFJFeWdrTkpCTWwwcmt5Y2VlUGxVZmJYTUlCSHdUSkdOR2lCOFV6aFMtWkxLYUhZNVF5V21hVTlTdw?oc=5",
-   "source": "Fiscalonline",
-   "ts": 1796025600,
-   "theme": "fisc"
-  },
-  {
    "title": "Études en comptabilité : du BTS au DEC, les clés pour réussir",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lNHhuMmlGQUxEQnZiU01SUEhreXpYM2dJbWRrN0txWFRqSTlCSnJkT2N0NEtPWGp0YjlfdTlXQVprbzdPUGZZc3RtMTRiSFcxSUJfeTRfUllSNHpfMVFZblltamFlQVFJMjI3cXR3?oc=5",
    "source": "Compta Online",
    "ts": 1796025600,
    "theme": "compta"
+  },
+  {
+   "title": "Provisions pour créances douteuses sur filiales : la situation financière dégradée suffit...même sans procédure collective",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeTRsb3l5eDRBSWhqUkpheTRKWExiYVpaRTluOWhOdWVvaktwdUZvamttNE5CdlNHSDBPS0xoTVVoVFRaT05uSlRIWjRHY005TWUzdzhHNGphNDBBZUtLOGZfaXpFZVBvQ1VuNGU3WFJFeWdrTkpCTWwwcmt5Y2VlUGxVZmJYTUlCSHdUSkdOR2lCOFV6aFMtWkxLYUhZNVF5V21hVTlTdw?oc=5",
+   "source": "Fiscalonline",
+   "ts": 1796025600,
+   "theme": "fisc"
   },
   {
    "title": "Facturation électronique : 200 milliards d’euros de factures émises depuis le 1er septembre 2026",
@@ -1099,20 +1113,6 @@
    "source": "La Tribune",
    "ts": 1795930201,
    "theme": "fisc"
-  },
-  {
-   "title": "Les hôpitaux publics doivent déclarer l'impôt sur les sociétés pour la période antérieure à 2025, calculé à un taux de 2 % des recettes médicales.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcTQwQmhObWtQQTR0RFBGMmFyQ0ZueUZTbzNYZjVDMEVTQk1va1IxS0FRakxldldnZjFuaGw5eHJZSThxb2NBdUo0ZGdjdmFVUlBrdUlJZ3oydlVOVEx5azRRZnhwa3I5S1c1N05yNzl6UkF2WUN5MUpLUXExU2ZWUVdna281YUJBQUIyVzRDNHNoU2FKSjJjYm5SeTlhZ2dYYmdLM2Nuc2hWNk51RlJDdzVSY2pSMUpjVWRPOF83eUtHcVoyWWF1TnBB?oc=5",
-   "source": "Vietnam.vn",
-   "ts": 1795919697,
-   "theme": "fisc"
-  },
-  {
-   "title": "La facturation électronique",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuTVZia0ZMSTFGNlV2X0EwR3JtYUZCOE1yNXg0TmpUZnV5RHBOaFBlVU84cGtIc1ZVSkJ4WFN6dzktNTZvNU03cG42Y0hLTGdmaDlTUnVxSDdMWWpXUFZ6dktRUWVHdmNiRUFXbXFXVC1xS2VZcVE?oc=5",
-   "source": "SNCF Connect",
-   "ts": 1795902970,
-   "theme": "fact"
   }
  ]
 }
