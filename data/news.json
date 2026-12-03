@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T21:18:31+00:00",
- "last_success": "2026-12-02T21:18:31+00:00",
+ "updated": "2026-12-03T00:06:26+00:00",
+ "last_success": "2026-12-03T00:06:26+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
@@ -10,22 +10,22 @@
   {
    "query": "e-reporting facture plateforme agréée",
    "ok": true,
-   "count": 9
+   "count": 11
   },
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 100
+   "count": 37
   },
   {
    "query": "TVA entreprises réforme",
    "ok": true,
-   "count": 34
+   "count": 53
   },
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 80
+   "count": 34
   },
   {
    "query": "paie cotisations sociales Urssaf",
@@ -45,22 +45,22 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 34
+   "count": 57
   },
   {
    "query": "aide embauche apprenti",
    "ok": true,
-   "count": 23
+   "count": 29
   },
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 9
+   "count": 28
   },
   {
    "query": "apprentissage alternance réforme",
    "ok": true,
-   "count": 41
+   "count": 39
   }
  ],
  "items": [
@@ -68,7 +68,7 @@
    "title": "Les présidents des groupes parlementaires saluent les dispositions de la LF 2027 relatives à la protection du pouvoir d'achat et à la diversification de l'économie nationale",
    "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNSHJRZE11MnhOVlhPQWFfdWtBc1VJQnRFZG4tNVJsZndmd0w1RktrV18ySzNPM2ROS2xTdXRTWlNyLV9PLVUtZDBiemVFM0JNVnMyNkw4T3ZfSEoyb0U3bEhRUER1ODFxaEZIZlRYc0JEeE1PTTlqYUhWTmpwcTJ0eE5wZjEtOFpyWTZRNmJVZmFaMFNsS2hqU0psdUk1SHZOaUljUU9fbTJlaFpySGFQR2pHSUt6OVE1dVNoWGNKaXVJVGZvaXBMUmpvZ0dJV3ZjaEc5ajFtXzBiT21sZjU3dEdCbHVraERmUVNLRGZVRUo1LWdqRHRZd0h1ZEZLR0FiQ1NianYzM3Q0bEI0R2p5XzI2Mng1MGJVNHdMTjU2SE81dF9zUHRUN1luVEpseXdFVjhPbGU2ZjBTZWN0dzVNVVo3ZEVvbW93MDdKZXkyYzNEUQ?oc=5",
    "source": "وكالة الأنباء الجزائرية",
-   "ts": 1796238420,
+   "ts": 1796243460,
    "theme": "fisc"
   },
   {
@@ -76,6 +76,13 @@
    "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOQ0VfU0JKTWp6ZVMtN1cyRkdLTTdYaG5rdnREM1FlNVdlVGJERktCcHpZUTFmSzFENFVPT3paNU1YLWtDSm1wdmFIaFItZklQZ1pMYldFQnBuWnlxRlF3dEM5bkduWlhZV094RTlxUDdNTU1VUkJZMTNueXlLdjY2OThfRkJYNWY0cEdYb1ZSMmJqa1hHUnRacW9SWjZwN0RjRk43eVpNYlFLbGZzWFRzSXUzbkVIT3RveTFjQm10c1hyRXN3TlJ0Tm9XX1R5NUlZUFZ4RFl0YjBudS1neU9sU3JpUVBzME92VlNMei1haUtMVUlJbFJSM0FaQU1kUVBrSnBLRGFOQVdxTmlRTFNCTm1ad1FlSDB3SU9MNmtic2hHMm9SODlUZjRZUmtnTXJZcUxlMA?oc=5",
    "source": "Ouest-France",
    "ts": 1796235489,
+   "theme": "fisc"
+  },
+  {
+   "title": "Face aux industriels, les candidats à la présidentielle promettent de s’attaquer aux impôts de production et aux normes",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPWlh2N3JlSHF3Q1hZWThkVUpuMFlwYjZfcGJWOGMxOVk2UVpoWmJ6SjZEWlh5OGdEX2VWZVhjcWVocGgza2Jfa2w0WWlWVjEtMU9kWC1TVlY5YkktbXRwSGNweTE5TkNoa2dSZFprczBwZTViejFIbnE3UEtXREh5TTV4RGdtblBCU1dBVVJWRG5MT2FwUEd4MTh1ZGlubmVrZUJYa0tncW1WQV9QRWdTb3hQLWxjRVR2WHNxc2RGbWNPUjNPRGdLbTNwTmdBcm1ocjVfeUc4RlhPNXdPVklwUmE0Z3Q1T2tSTy1fTWxuMzk0bGZERVctMFZGV1NNaDYzenh2dmxLOGdaX2pGTm1vcmxmdjdKamQzdzQ5TlNPZDJTV3JEUWc?oc=5",
+   "source": "L'Usine Nouvelle",
+   "ts": 1796233500,
    "theme": "fisc"
   },
   {
@@ -130,7 +137,7 @@
   {
    "title": "Quand la facturation électronique devient-elle obligatoire",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZGlhbl9Ub3Z1VzFLeWRPbnc3QlhzR2Y1ZDVaUHI3Mm1ZbmlhaTVLTk5seUt5aVdEQ0Z4NDdhSkJVa2poX2liNjk3Nnp3eVd3OFIya2h3enpaa2NWM2NVVllIOW5NNURDSWUzaWNJZENia0tDTGFXaERVdUY5TlFVWlFMalVUamhWLVFfOTRLR3F1bFU?oc=5",
-   "source": "www.linformatique.org",
+   "source": "Linformatique.org",
    "ts": 1796229900,
    "theme": "fact"
   },
@@ -144,7 +151,7 @@
   {
    "title": "Comment vérifier le XML intégré à une facture au format Factur-X",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pamp0S2FMWkJSV2JTc21URzQ4STRnODMxd0xnaDM2RWt4b2FJWHF5T19ZTDAxWlZISXZzMERCYkYwOGxoWkJrRURiNDFMZ2tzR0xHM1U5MDZTTzNZVXJWaGxzdmlXNm1iTkFXdFFzZEc4aVRfLW41ajJKZnZCZw?oc=5",
-   "source": "www.linformatique.org",
+   "source": "Linformatique.org",
    "ts": 1796227200,
    "theme": "fact"
   },
@@ -570,8 +577,8 @@
   },
   {
    "title": "Facturation électronique : le fisc joue la carte de la proximité pour franchir la dernière marche",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUlpGY0pCTTdQa19rVXY4ZmlveEMwY3MtbnNoY2lpZk5UY01rZTgwV1Itam5SdnNyeGVvYzBZWVNuZU9oQ3ZReEptT1NFRTZXQlp5bHNDb3dsUGJzYUlEWWJPdlU3YnZlZU01Sko3RFFkSmVnZlJ4c1pSV25QQW9qU2ZQVnQxa28yLWN3UnBJVmlxQlc3SlFJUmtBVllPQm10RTNpWC1xaURMQU5neHdFMmlhSG9lNE9SZUtjZWFfMUlPR0ZmbGk3OEtwRnBySXlUaEphbHc3ZGxnSkto?oc=5",
-   "source": "PetitBleu.fr",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNnlsWXBTMkx6Ql84REl2RnpoY2xaa09BX3ozRUJiWXQzZDEwT2NwV0kyWUlETmVVR3ZvYlFReGh2SlNma2FUMTU0OG9xbE1OT1NOZEZ4WXZQRTItOFJQLUZ5WVVqRjVYLV91SVEtS1dZMVFacjRYSFpNOTNwbDl2RFAzOTBERE51bF80cWVoU3VtcXlydWdxVTk2T0x3NF9YRlA1dE1NdWRSd1RycUVaUWJCNzdCWnpLbW9WWE85cnlWRnYwdnJMbkNZblQxT0VaM2ExV0JVaGlSbjYt?oc=5",
+   "source": "ladepeche.fr",
    "ts": 1796135280,
    "theme": "fact"
   },
@@ -933,18 +940,18 @@
    "theme": "fisc"
   },
   {
+   "title": "Études en comptabilité : du BTS au DEC, les clés pour réussir",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lNHhuMmlGQUxEQnZiU01SUEhreXpYM2dJbWRrN0txWFRqSTlCSnJkT2N0NEtPWGp0YjlfdTlXQVprbzdPUGZZc3RtMTRiSFcxSUJfeTRfUllSNHpfMVFZblltamFlQVFJMjI3cXR3?oc=5",
+   "source": "Compta Online",
+   "ts": 1796025600,
+   "theme": "compta"
+  },
+  {
    "title": "Provisions pour créances douteuses sur filiales : la situation financière dégradée suffit...même sans procédure collective",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeTRsb3l5eDRBSWhqUkpheTRKWExiYVpaRTluOWhOdWVvaktwdUZvamttNE5CdlNHSDBPS0xoTVVoVFRaT05uSlRIWjRHY005TWUzdzhHNGphNDBBZUtLOGZfaXpFZVBvQ1VuNGU3WFJFeWdrTkpCTWwwcmt5Y2VlUGxVZmJYTUlCSHdUSkdOR2lCOFV6aFMtWkxLYUhZNVF5V21hVTlTdw?oc=5",
    "source": "Fiscalonline",
    "ts": 1796025600,
    "theme": "fisc"
-  },
-  {
-   "title": "Études en comptabilité : du BTS au DEC, les clés pour réussir",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lNHhuMmlGQUxEQnZiU01SUEhreXpYM2dJbWRrN0txWFRqSTlCSnJkT2N0NEtPWGp0YjlfdTlXQVprbzdPUGZZc3RtMTRiSFcxSUJfeTRfUllSNHpfMVFZblltamFlQVFJMjI3cXR3?oc=5",
-   "source": "Compta Online",
-   "ts": 1796025600,
-   "theme": "alt"
   },
   {
    "title": "Facturation électronique : 200 milliards d’euros de factures émises depuis le 1er septembre 2026",
@@ -1106,13 +1113,6 @@
    "source": "SNCF Connect",
    "ts": 1795902970,
    "theme": "fact"
-  },
-  {
-   "title": "Cuir et chaussure : Les professionnels alertent sur la disparition des entreprises",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU1pJRjNtU0pYN003Zzk1YmhfUnVJWll3NmdUNWZPbmNVVEtfTGYyMmVuUU1JQ3JJR2paSXVTVlRibmYzbUVxSk9kSE9wandqVWxIeXNSc1B6YWRtQzVQNDl0eXMzbEI2bm5XOWJVaDVHMFpsdEplOGFVaHFuY2l0aHdyM3lReFdsZWFlYlpaUFVLMXRMZHRiUG5jc2VacnFrVEo3YVFEU2stSEhpZ0dlTVlfSGVqcEdkMWtsZmE1LWVsTERndVRuWlBscw?oc=5",
-   "source": "webdo",
-   "ts": 1795867440,
-   "theme": "fisc"
   }
  ]
 }
