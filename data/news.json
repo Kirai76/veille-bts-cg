@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-03T00:06:26+00:00",
- "last_success": "2026-12-03T00:06:26+00:00",
+ "updated": "2026-12-03T02:37:15+00:00",
+ "last_success": "2026-12-03T02:37:15+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
    "ok": true,
-   "count": 72
+   "count": 100
   },
   {
    "query": "e-reporting facture plateforme agréée",
    "ok": true,
-   "count": 11
+   "count": 9
   },
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "query": "TVA entreprises réforme",
@@ -25,12 +25,12 @@
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 34
+   "count": 79
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 32
+   "count": 9
   },
   {
    "query": "DSN employeurs paie",
@@ -50,12 +50,12 @@
   {
    "query": "aide embauche apprenti",
    "ok": true,
-   "count": 29
+   "count": 22
   },
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 28
+   "count": 10
   },
   {
    "query": "apprentissage alternance réforme",
@@ -118,7 +118,7 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVjdJclQ1OHN6ZEY1R1hQNHU0MXZKeFpWYkJIRDJfOGtHZTA3MHJ0eVptaEFPQmxWZzFvS3NYUVlmb3NoVzJieUlRYTdCdnhCbGtlQmE2LVgwUXJOcTFfNkxxTWxMXzZfVGgzbUdYSGZQc1JwUjl2OTBma3JISXVLN1VUUGYxeXViZ3U5MGczMA?oc=5",
    "source": "Linformatique.org",
    "ts": 1796230800,
-   "theme": "fact"
+   "theme": "fisc"
   },
   {
    "title": "Projet de loi de finances 2027 : report de la sanction pour non-conformité à la facturation électronique",
@@ -195,7 +195,7 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16T3BlSjlrSzVQSGV4X0xSdXdheWRfVlV4MFgtREZqZHlxWVBZalpSVlB1UkJyRGpkdkdwTEY3d0dnbFRjenNUVDVDM1RfMlBETDd0RHRGdmZYYWVxN0ZmX01WaHFfLUx1?oc=5",
    "source": "Compta Online",
    "ts": 1796211798,
-   "theme": "fact"
+   "theme": "fisc"
   },
   {
    "title": "Tunisie – Loi de Finances 2027 : L’ARP vote 3 mesures de financement en faveur des startups et des micro-entreprises",
@@ -571,7 +571,7 @@
   {
    "title": "PLF 2027: la Chambre des conseillers rebat les cartes, voici les principaux amendements adoptés en commission",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPX2ZUaVZVRTd0ZHdCeHhhV0QteXdXRFlpckVkVV81VHRGMUJ1RGdtYUJ1WmVaZjJYR01wbW0wR2cyYnQ1NzYtYnhIS29MZnVaRHlKeURoSVpSUUc5RTdfRm5Ib0pUWkU0aENnTDRDalR3UDNRVFU0cG5sbWQybXg2MDU0SDVJdmFsRFNMSDNnNThwcFZuLVF6X3EtTG90dmRvWUQ5Z0VzM1YxQjUxLXBsY0xJeXlGUmZlWUxqc1lqUFRJc1dfcXI1YXlQRG5qWFJDNGV5WXdKQ05zRG9xN2tBRUVMdTdOM0ZN?oc=5",
-   "source": "Le360",
+   "source": "Le360 - Le média des actualités du Maroc",
    "ts": 1796138040,
    "theme": "fisc"
   },
@@ -940,13 +940,6 @@
    "theme": "fisc"
   },
   {
-   "title": "Études en comptabilité : du BTS au DEC, les clés pour réussir",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lNHhuMmlGQUxEQnZiU01SUEhreXpYM2dJbWRrN0txWFRqSTlCSnJkT2N0NEtPWGp0YjlfdTlXQVprbzdPUGZZc3RtMTRiSFcxSUJfeTRfUllSNHpfMVFZblltamFlQVFJMjI3cXR3?oc=5",
-   "source": "Compta Online",
-   "ts": 1796025600,
-   "theme": "compta"
-  },
-  {
    "title": "Provisions pour créances douteuses sur filiales : la situation financière dégradée suffit...même sans procédure collective",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeTRsb3l5eDRBSWhqUkpheTRKWExiYVpaRTluOWhOdWVvaktwdUZvamttNE5CdlNHSDBPS0xoTVVoVFRaT05uSlRIWjRHY005TWUzdzhHNGphNDBBZUtLOGZfaXpFZVBvQ1VuNGU3WFJFeWdrTkpCTWwwcmt5Y2VlUGxVZmJYTUlCSHdUSkdOR2lCOFV6aFMtWkxLYUhZNVF5V21hVTlTdw?oc=5",
    "source": "Fiscalonline",
@@ -954,11 +947,18 @@
    "theme": "fisc"
   },
   {
+   "title": "Études en comptabilité : du BTS au DEC, les clés pour réussir",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lNHhuMmlGQUxEQnZiU01SUEhreXpYM2dJbWRrN0txWFRqSTlCSnJkT2N0NEtPWGp0YjlfdTlXQVprbzdPUGZZc3RtMTRiSFcxSUJfeTRfUllSNHpfMVFZblltamFlQVFJMjI3cXR3?oc=5",
+   "source": "Compta Online",
+   "ts": 1796025600,
+   "theme": "compta"
+  },
+  {
    "title": "Facturation électronique : 200 milliards d’euros de factures émises depuis le 1er septembre 2026",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUW5EbHhsRWk3WXN6aExWOFJ1VjcxcHZEWDdxRnR2NDVGaF9RN2ktQlJpU3pNWk11U1ViOFhvYVY1THhwb2N2Z3NCVm1KejViUVdneVZPN0UtOU02WEJ6THlyZmlrdklQOWJURS1wWnRrcmV4RDdDdWM4YVh6ME83cWFSTm14bWJsOVUtUGdGZWpMc2IwS3huU1B0RUlCVVZCdllOVk1PaDB5a1BQcDNPTlExLXpxbXd3SGhacVBtblJDNTdiNVEwa05YeDB0WGE3ZE9GOFdERHhaQ0VMLTZPdWVxdUdNb1ZvTTFHMENMaEItd9IB9wFBVV95cUxQSHlUN25ZSGliUWNES3ZFODNNS2FLR3NtUXhoTEEwVmktX1V3eEFTbjU3amlqMjJwWmZfQ09yM1FpNlVKY1F0U09NRnY4V0MyN0VXU2c0Q05IX19wQ0RvSG01UlJwMDE0UElnZjVXV2tOX1lrSjA0dFJIVnYyRzBaWnlVb0M1M1NXbGhocHNfMTVjRkJpWUs1NEUycTlnLTliSmdRbkxUa015aHAwUXBBd2ZySVlpVEw5eGlkbkpNMW1VWTNNOWdhVXRPM3d1X2xoUnNXVG5zbEV4WGNTczg2THNDYU5YYlhwZDFqY2dGdFB3b1M4YndV?oc=5",
    "source": "Daf-Mag.fr",
    "ts": 1796023810,
-   "theme": "fisc"
+   "theme": "fact"
   },
   {
    "title": "Quelle est la fortune de Teddy Riner ?",
