@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T05:24:24+00:00",
- "last_success": "2026-12-03T05:24:24+00:00",
+ "updated": "2026-12-03T08:46:10+00:00",
+ "last_success": "2026-12-03T08:46:10+00:00",
  "feeds": [
   {
    "query": "facturation électronique",
@@ -15,7 +15,7 @@
   {
    "query": "loi de finances 2027 entreprises",
    "ok": true,
-   "count": 100
+   "count": 36
   },
   {
    "query": "TVA entreprises réforme",
@@ -25,12 +25,12 @@
   {
    "query": "impôt sur les sociétés",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "query": "paie cotisations sociales Urssaf",
    "ok": true,
-   "count": 10
+   "count": 29
   },
   {
    "query": "DSN employeurs paie",
@@ -45,17 +45,17 @@
   {
    "query": "expert-comptable profession comptable",
    "ok": true,
-   "count": 56
+   "count": 31
   },
   {
    "query": "aide embauche apprenti",
    "ok": true,
-   "count": 23
+   "count": 30
   },
   {
    "query": "BTS comptabilité gestion",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "query": "apprentissage alternance réforme",
@@ -64,6 +64,34 @@
   }
  ],
  "items": [
+  {
+   "title": "Budget 2027 : ce que les entreprises attendent encore",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PSGc2Sl9PTDFjdnRiZ0o5T2Zfc1BZM3l4UnA4ZVdfWUp4RDlGaE9pZU1FTFFFQXBZME9DMVFNT0ZhODRVUnotdUtCN2xFdUxnMjUwSExFdlFRYzdEVTFSanQzekthT1BkNDZHM0p5Mi14MzEtcEE?oc=5",
+   "source": "business-times.fr",
+   "ts": 1796285760,
+   "theme": "fisc"
+  },
+  {
+   "title": "Alternance : quand le premier emploi devient la première sélection",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uZzFGYmk2bi1XdlNrTWhzLWN5aTdQRENhTWFhbWI4VlhJSkNhY1g0Ymo1M29rR3Y4bFVvbHVnVE5BdHpZWE9fNHVUXzZHZW9yTmQ0UlotM09IaEVjREZXQ1doTzBDZHQ0RzlPOExVa2M?oc=5",
+   "source": "Unidivers",
+   "ts": 1796281140,
+   "theme": "alt"
+  },
+  {
+   "title": "Portrait. Nicolas Férand, l’expert-comptable qui avait un grain de folie",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbG0wbnBCcFJkSERKaTVHSGVtdFRaRjhBdXVuV2FIeGZNMmItWndiR0xZLWtLWkh1YXpyblYwVjQ4eXAybks1V180VnVFYTZRTUZEVC1SNGU1UUN0M0h5QWJjd0JyekE3YnBxaVd0R1h1UldKNTVzNzJyWE5yQ1pHT29NOEJNLXpkbldTYnlWTU54bVNxSHdDRUR3?oc=5",
+   "source": "Destimed",
+   "ts": 1796279443,
+   "theme": "compta"
+  },
+  {
+   "title": "Crédit d’impôt innovation : l’adaptation d’un logiciel existant ouvre-t-elle droit au CII ?",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOUpabkRuZko4YXk2UUZfaWFDZUdFX194cWlMN1p1Mi1pTGtBUHZ1dUp3Mkl2bGZETE45RHljS3VxZ2ZrNkNsbXRIOHF5VE8zQ0RiWWpYbUhZRG45cHMzZ2Zob0RFVnk2OEJ2NUZ4dmZWSVV5MFF5a2twdmN2V3BaOFpGQ184clp3eFZnS0pwLV9PNW9qQkE?oc=5",
+   "source": "Hassan KOHEN",
+   "ts": 1796270340,
+   "theme": "fisc"
+  },
   {
    "title": "Apprentissage en Polynésie : le dispositif pérennisé dès 2027 avec des aides simplifiées",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX0o3QUR1Uk9sbmZabWVPN2otWjBPLTNvelduTTNXdTlzU0JTYllBc09sNjJQWWM2ZFVCZXhPWGhjR21RMTlxNG82X0V2V3NsM2JGT01jV3VHeVBieW1JNjI2RnVBRmxjdUtGc05jU25pc2hQYy1hZVcxTlJ3VC1EMlNhR2RXcU1HSFFuZ01SMGp3azBON0phZDQ4bHlLcjJnMVhLWW03THhvTlc5Z0tkaF8xMVFZN0oxS19raVRQamItU1J4TkQxUw?oc=5",
@@ -98,6 +126,13 @@
    "source": "Lequotidien",
    "ts": 1796233040,
    "theme": "compta"
+  },
+  {
+   "title": "Le décret sur la commission CEP de France compétences redéfinit les responsabilités en matière de pilotage du dispositif",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdDF4VXJNeHlDNTl3bFA2WjdIYVVET0YweEU2cS10SFdBMjhWQXdZSEpXU3UwVnhtMVl6U2x2dTNTQ2lVdE03Xy1qWWxWNnBPU0xDSjhnWk41VHZBOF9wR20zMkJaMGJzRmVRNHNFZEUwY3U3MFhYQ3BXaWlmNjFHNjZndVpPLXF3al9fR2VrX3ljVlBxWk5GV3FuOEh3aUc4RlJycjdsUE9yUW9fbkZlSDV0bEx3cGgxenp5UHNndTNHLUtvTGRwR2dSWTV1OWIwTGpiMnc2aVhvQ01oOHZtYWxieklQbDJIZVNQV3pOcw?oc=5",
+   "source": "AEF info",
+   "ts": 1796232780,
+   "theme": "alt"
   },
   {
    "title": "Quelle plateforme agréée choisir pour la facture électronique",
@@ -210,6 +245,13 @@
    "source": "Entreprises Magazine",
    "ts": 1796210463,
    "theme": "fisc"
+  },
+  {
+   "title": "Nouvel Azubiwerk à Berlin : aide à la recherche d’un logement, conseils, soutien scolaire et activités de loisirs – avec 200 places d’hébergement supplémentaires d’ici 2027",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb05XZDQyMTNhUHVtcWpNX0VrRjZ3RUpLeWJuekVURVM5ZjZadXRjTFVfTVpLOG53dTVxbzdOLUdENjNSOUN3U2lMM2l6aUY4eWVHZVdRdzhreGs1OHdJTEtldjE3RV9TRm9HUTZkV0dRS2tCb00wNUtONUFqYzZGb1dNOA?oc=5",
+   "source": "Secret Berlin",
+   "ts": 1796209805,
+   "theme": "alt"
   },
   {
    "title": "Azubiwerk Berlin : une aide pour trouver un logement abordable pour les apprentis",
@@ -585,7 +627,7 @@
   {
    "title": "PLF 2027: la Chambre des conseillers rebat les cartes, voici les principaux amendements adoptés en commission",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPX2ZUaVZVRTd0ZHdCeHhhV0QteXdXRFlpckVkVV81VHRGMUJ1RGdtYUJ1WmVaZjJYR01wbW0wR2cyYnQ1NzYtYnhIS29MZnVaRHlKeURoSVpSUUc5RTdfRm5Ib0pUWkU0aENnTDRDalR3UDNRVFU0cG5sbWQybXg2MDU0SDVJdmFsRFNMSDNnNThwcFZuLVF6X3EtTG90dmRvWUQ5Z0VzM1YxQjUxLXBsY0xJeXlGUmZlWUxqc1lqUFRJc1dfcXI1YXlQRG5qWFJDNGV5WXdKQ05zRG9xN2tBRUVMdTdOM0ZN?oc=5",
-   "source": "Le360 - Le média des actualités du Maroc",
+   "source": "Le360",
    "ts": 1796138040,
    "theme": "fisc"
   },
@@ -908,7 +950,7 @@
    "title": "Facturation électronique : une transition contrastée en France",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR2tsaW9kMXc0Z0NscTAxWWg1eUZCRm1lajllODZIQkwwdkZjbUsyeE5Ca054TTZMbEtHQW5WVGNVSlBBQzktYXFWZkZTU3JNWUdneVpMQkM5dEpiZXRZNTVLMmRJdzFYRFkzeENzbUpxVHF4Sy13d0FWVFBoRGVhb1h1UHlNQ3FPdjhCaHU1dVdkNWQzRk5fSGxEWWJiNC13Uk9hNXlscC1kZUpiZnBnV0JqSHBwUQ?oc=5",
    "source": "Presse Agence",
-   "ts": 1796036400,
+   "ts": 1796036751,
    "theme": "fact"
   },
   {
@@ -958,7 +1000,7 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lNHhuMmlGQUxEQnZiU01SUEhreXpYM2dJbWRrN0txWFRqSTlCSnJkT2N0NEtPWGp0YjlfdTlXQVprbzdPUGZZc3RtMTRiSFcxSUJfeTRfUllSNHpfMVFZblltamFlQVFJMjI3cXR3?oc=5",
    "source": "Compta Online",
    "ts": 1796025600,
-   "theme": "compta"
+   "theme": "alt"
   },
   {
    "title": "Provisions pour créances douteuses sur filiales : la situation financière dégradée suffit...même sans procédure collective",
@@ -1017,6 +1059,13 @@
    "theme": "fisc"
   },
   {
+   "title": "Fraude à l’apprentissage : ce que disent vraiment les 3 milliards de la Cour des comptes",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiR1RTWWxmZXRxemptVW4xVEtjdXVDZkZNcWlmZi0zT19McXA5WTVDcUs1ZjB2ZW5BMWhjUkhrS0FhWG11WGNOTkg4cFZqZVhZa0RxcExvRG1DUHNKNUdzUG5oa0xhclJXYklVUzFqR29sVndMWlBQeTZUNlhVd28?oc=5",
+   "source": "CPFORMATION",
+   "ts": 1795985127,
+   "theme": "alt"
+  },
+  {
    "title": "Budget : que contient la partie recettes adoptée par le Sénat ?",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUVItbHJGN1JIaHZJcl9LR1B3NjR4NUY1d1QzbWc0cy1WZ3RnMTY3TW1UaWdFcDliOVlfbUhFSld4RWZ6RG0tbjZxVU5wV0FyYkg3MXJiWHhXVmUybVFXTU9WZ0VEdlk4WXlqcWpodmRRMktpVnZJR2ljWTRWOE1TSzFONDBvUGhjZmhoZkpUNUJpNE1TdWVZdndtUzdpWmROVTVZQTJ4M2FZb3c?oc=5",
    "source": "Public Sénat",
@@ -1055,7 +1104,7 @@
    "title": "Budget 2027 : premier feu vert au Sénat, avant une longue semaine de négociation",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSEZuekpoTGJZcGFsY2JqbnVORnRHMmJyVjlkekNFa1dHNk4yVFBsTDRXX3F1VnhuN3BmWTQ2bGNKNUZQZ0lSU2t0emFhUUhvQ0ZmOHR6c3FyYVV1SEJZbVE2eWR0VWxfRjktamZSZkJ0NzFFYTQ2andFbk5ReUE4NTRDUVdkRDFXQ3ZGVW9lcjZMTnBTdUpsczdsZXlHaEo3bEV2R2U2T3BwbklnSmhZVWxPa1cxRFZMV0k4Y3lISk4?oc=5",
    "source": "Sud Ouest",
-   "ts": 1795974328,
+   "ts": 1795974453,
    "theme": "fisc"
   },
   {
@@ -1064,55 +1113,6 @@
    "source": "Frontières",
    "ts": 1795969265,
    "theme": "fact"
-  },
-  {
-   "title": "PLF 2027, le budget des reports en série",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qcG1YbkNLNWFXRlpqa2Q1eEtLaFhxd1VGSC1rVTc0Q2lmdkxCZEFQOEVGdDVBck5ObFk1WThFYWJJdjlCT0VsQklDdzJQM09GRURWQTZ0dkJrZ3pvU1NSWGdNQXdibnVoX0tLQkNRZUVNdThxa3c?oc=5",
-   "source": "African Manager",
-   "ts": 1795962570,
-   "theme": "fisc"
-  },
-  {
-   "title": "Les retraités suisses vont percevoir pour la première fois un 13e mois de pension: les électeurs votent contre une hausse de la TVA pour financer la mesure à plus de 4 milliards d'euros par an",
-   "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQQTg5OGVyQ0dwQWdmbXN4aXI1OC1pMkoxOU54Y1FLWnZWUEZtbVNwbDR6UWNNQ29OMjhqUENJQmdZdVFtQ3Z2TERVTEJXTDFoMXVSd0FZVHB5d3Mtb3V4cE5MNTJ0X25uZnRpUGJVV2FOanVMY25zcjJhX3MzcTZ6UG8xd1hJZE1JMFpJcmxYZkZIUWJ2QUE3dUVLc05jZThsMmk1U3JMbnIybmRxcWtVVmtHMTJISC1XaXYxSVJjZ3RuYk0za1RWWXJjWjBucW94SmFiMHBLb3ZvdTVITS02aVkwX1JJbnBib21VN3ZTZEt0Nk9CQkxZOTByUGVZc3VPLVViQXFDVG82enBoV3k2VVdsNTI1VVR1MVZKcC1pdGZjUGlLYVdlb1NnRUJnVWJYZTNJa0tOOUtVWmoydW5Ud2w1cmlxd1RyNjF5RkczQmp2WWZXUzdPY1Z1aGswV1FlRHUyUmllWnFybVZOT2wyU1lMbw?oc=5",
-   "source": "BFM",
-   "ts": 1795958135,
-   "theme": "fisc"
-  },
-  {
-   "title": "Plafond Sécurité sociale 2027 : 4 075 €, tranches et net",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yeFVLdkNJTFdpMGJxRnFlMkFFeVdsUVAweWRYQW9mcWRUWl9qR19uWGk3Ym4zRTlHc3M1TW92cmN6eFpfWVNMSUxmVU9HTElPZS03YllHY2gzU19FanQ0N2hVcFF1ZUU?oc=5",
-   "source": "Comptanoo",
-   "ts": 1795954508,
-   "theme": "soc"
-  },
-  {
-   "title": "Tunisie : les principales mesures sociales et économiques du projet de loi de finances 2027",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51MjV6ZEgtRDlRRXJXV2hNaHJQVVNWVE1OSk1GTVEzaWVoU3NuZXRKZHNueU5FSUhCSjNudTlUNnE1bmZtZDJNRjEwOFk3c0U0NG8tNmQtOXZFUkZULUd2bjdubG5XWkZsS3pvVFNlMDJybjhyUEh6bEEzWVZOZw?oc=5",
-   "source": "Tuniscope",
-   "ts": 1795950277,
-   "theme": "fisc"
-  },
-  {
-   "title": "Cotisation syndicale et impôt : quelle case, crédit d’impôt de 66 % et cas des frais réels",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQclk1Y3gyMGI3TFVsU3Jad0FpV2FzeGNSZGY4dzM2VXdsd0dRQmp3by1KYWxfUWVQY1ZsU3BZc08tNXBPVlc2b1FNYV9sZHRKUW4ySTRjV1ctNDUzMlBBTW02Y080VVZZZlkwNk5lOTNma0Yya29mV1d1T25DOXVoZ0NqdEJ3Vk51US1fT3MxM3pjeDlIODI3UWhPZHh5a1hCYkJjVQ?oc=5",
-   "source": "Reda KOHEN",
-   "ts": 1795946220,
-   "theme": "fisc"
-  },
-  {
-   "title": "Loi de finances 2027 : relance économique et État social en ligne de mire",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlpnUnFXN3puSFJhMWU2dnMydkYzUk5GNVdiV3FndldiYzl5ck95MHI3N2QxdWtFaGhSSExHYVA0TXJZNEk5RXBhSzlVdHc2Z1lZTFZSRXNEekV0V0FodFR6YXRuTWZodkJKVFgtYnFJNy1hZ0tDbDhsOC0yMFIzY0k3TXpmak5mWEU1SVZsdGFOSU95STIwcEhtMXVVOFkweWdoU2I2TlVPaERNVjJfcEtDWmFMeHJGOW5kbQ?oc=5",
-   "source": "Leconomiste Maghrebin",
-   "ts": 1795945596,
-   "theme": "fisc"
-  },
-  {
-   "title": "Impôts, retraite, dépense publique... le RN et son programme économique fragile",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb2oweEZXLWhQOGhMbWtrdHRiTVZyNXF3ODMySXliVzdxRm04N0JXVm9RWXpKTFp0YjhhZl9nZ2s4MEVYMThFQnktSWNLLVdHajE2UDN6Nkc2Q2lzMTBCcmVvXzU0aUlxaGNoZ21qXzZieElPVmRuc0hKand3eTB0VjMwR29aalY1N1hZcV9MWUtLRE5fOGUxSWNnSnlfWldONFc2Wlh0NVR2NTFXVjRXZEowaDYxYXhCUTY3ajhGbzlNU0lETVAzenZCQ2ZNN0dVc0l4N2M5WVdEdHNiREhkUDFVMFZCd0NhbmVN?oc=5",
-   "source": "La Tribune",
-   "ts": 1795930201,
-   "theme": "fisc"
   }
  ]
 }
