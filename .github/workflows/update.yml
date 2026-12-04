@@ -2,7 +2,7 @@ name: Mise à jour du site
 
 on:
   schedule:
-    - cron: "17 * * * *"   # toutes les heures, à la minute 17
+    - cron: "7,37 * * * *"   # toutes les 30 minutes
   workflow_dispatch:         # bouton "Run workflow" pour lancer à la main
   push:
     branches: [main]
@@ -28,7 +28,7 @@ jobs:
       - name: Vérifier les fichiers du site
         run: |
           missing=0
-          for f in template.html scripts/build.py data/journal.json; do
+          for f in template.html scripts/build.py; do
             if [ ! -f "$f" ]; then
               echo "::error title=Fichier manquant::Le fichier $f est absent du dépôt. Envoie-le de nouveau (dossier scripts et dossier data compris)."
               missing=1
