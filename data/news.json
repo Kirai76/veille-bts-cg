@@ -1,3 +1,2204 @@
 {
- "items": []
+ "items": [
+  {
+   "title": "Dispositif Jeanbrun : les assouplissements promis aux investisseurs repoussés à 2027",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN0RHb1VWOWZXN0kzRG1VUnFIU2JNT3NjUHNGOVpldDZUTEdVUlVhZjNGVG5tMm91WUhPNzlpQ2ZJSXFXallOQlk0M1I5akRQendwc1ppQ2hyaVF1ampUOUUyRVdnOVF1R1hlYUx3YnlYZkxVU21KMWFjUE04QTNYcmFPU0RNd1QzeVhyUy1vNTFjbTVFeVRTVXhDRk9WWDVxZHUwWHhMRnNkTUg3OFBzYnB4NVp3eGZCS19FaXptc3A4QQ?oc=5",
+   "host": "capital.fr",
+   "site": "https://www.capital.fr",
+   "source": "Capital.fr",
+   "tier": "presse",
+   "ts": 1796317200,
+   "theme": "budget"
+  },
+  {
+   "title": "À la une",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBIRWE2VmNSV2xtOTBGNmNhZEJyeUdDQ2I3NXZnSnFyS2hXeWU4TEVQNHdtUlpkWkh2c0hyQ2plbnFva05h?oc=5",
+   "host": "data.economie.gouv.fr",
+   "site": "https://data.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1796299825,
+   "theme": "fisc"
+  },
+  {
+   "title": "Enquête sur les contrats d’abonnement internet et téléphonique pour les particuliers et les entreprises",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQcjRZZWF2MzJ5YUZ4Y2VkQkRpaE90MmFkUG83eTlmZ3NtOGxpSnFKZjV6RmZqNzFpWFpQazNaNERGSF9UWE1QYlBwVlRYUkVCbmhzMEtiNUtLMkVDVmV4cWV4QzBHclZCOFZVaDR3aXVHY0FQaHNIS1lhNGdIVkFMRGRnTy0yQ0dIa3dtNTRDNlJZOXJCZkFSSXZjM0dLa09fQ3htLVBwTVQ5NmlTMTgtOFZGdW16ZkRMeHpDVjRTaWJFejQyQk5JY3RMbXZ2N0ZjdmxDUC1EN2txd3NidEtxZFN4Y1dqNVVhWXE5cmVhWmE2RnE2a2NwbmNGWnF6U0I2X19RTUM5eFQ?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1796233518,
+   "theme": "fisc"
+  },
+  {
+   "title": "Immobilier : loi logement, budget 2027, ce que les propriétaires bailleurs peuvent craindre… ou espérer",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb202YkFJcmE3cWZqR05NdDNDWnNfWXR3MmJ2NENjZTlhQnQ1Qm1WMjhEbVZFWGFSWl83UHc5dW5DRjRUc3FrbjNmb1dyaUI5eDZ1UjVMY0hpRHkwRDZjQml0dm5QaVVraTdQbWRzTWdHTGZKbjd1dkx4Qko0VWx5RHJZQlBHbl9hNU9ralhrd09tRWxtZzlXZVB3NHJGVDZJYmJqUE5YYzN4TW11ZDV0Y1puUmNacEt0WXFUd1hCWkZmZ3JXNE9mcU5mVWYzRmxuVDVYc3pCaFhhTVVFMkhZUmpKT2Q4RFU?oc=5",
+   "host": "lesechos.fr",
+   "site": "https://www.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1796190008,
+   "theme": "budget"
+  },
+  {
+   "title": "2025 Activité et impact – Tome 1",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZUlBTk5xcWJycVVpM1BnM0tYd3hjMTNiVGVnWUVlQkFmYzFuOWlrbXMycndyaFJldTMweDBzZDlpOFVzZm1JVkdEQ0RVNlVRNHRDeEFQZjBzM3lDV2hLN0lpNFZrSEhNTjhUdGV6ckJHUXllYm9oc1ROTll5aTZYMHpGbVBrMWpZRXNDeTBlOU01THgxZXN0UzQyTjNBMVpqTG5ZaE1ZdFlOWWdSSDRYQlRiOEhzZlFzemt4RG1ScTU0emF0?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1796151269,
+   "theme": "fisc"
+  },
+  {
+   "title": "Séance publique du 1 décembre 2026 (après-midi)",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSWwzWTM2NUlTelFQYVdyRnhfamlYalBpTkhGemhMbjFPZE5iZFFHM2hnYjJneldySUVrRlVyYkpYLTAwOTU4YmJERTh2V1d4cDV5Y1JNNExWRF9lYWZVZGk4LVZzYm9VcHgxaWZaWVNCblI2cDVCZnYzTEMteXh0UnA5bjdYcm5hZkpmY09CWUQ4MEo4X01RRC1YeE1IZw?oc=5",
+   "host": "videos.senat.fr",
+   "site": "https://videos.senat.fr",
+   "source": "Direct Sénat",
+   "tier": "officiel",
+   "ts": 1796129336,
+   "theme": "budget"
+  },
+  {
+   "title": "Pension alimentaire - Texte n° 204",
+   "link": "http://www.senat.fr/leg/ppl26-204.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1796079600,
+   "theme": "budget"
+  },
+  {
+   "title": "LMNP, PTZ, plus-values : ce que le Sénat a voté pour l'immobilier",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdU5aNWllNGo4VmJCbmVQWkNFS0E0eEhwYTRtT2dNSW5nWHlKOWNDY2xYdUZ6N25lTGhOZmhMeXIxT0pTc1A0OHpPRV9jeGEwR0dwYnpBY0dkU1BmMW5uOUlWdUdqLTN6WkVudjd2a3VIVXdqNlQ2ZDl5VUxaakpqZzZSdUFsSFJ5VU9INmllb19xVHlONmMxc0p4TUFEdkFMajhRRExn?oc=5",
+   "host": "capital.fr",
+   "site": "https://www.capital.fr",
+   "source": "Capital.fr",
+   "tier": "presse",
+   "ts": 1796037336,
+   "theme": "budget"
+  },
+  {
+   "title": "Impôt sur le revenu : corrigez votre déclaration en ligne jusqu'au 30 novembre 2026",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdk5BNDMyQjZDb1lKY1pjWDdkTm1zeTVJbDl1bGY1d3phLTQtWkJaUEM0Q2hDR2ZlVFNNN0Q1UC1ZVS1IbmZ6WFRWZFgxUTcyUzBwQ2FZb253d2x5dVdnNFdSdmJFQkU3cmk5b281dDNnTzFXY25JcEdGS2NWRS1INFZCeWxBazlqMmNMRTVpbnRYTE9sb2hEVG1aLURFbHVDTjlER0hHdy1nREZJYlNZSFFYc2lwZEtmd1BqQW9ld1pZNmZzZWxuTnVQX0VwbWJlcFdnVjVQekZTZ0R2QzlBR05YamRDNEpRdmJzZzJJeGQ4bjlaT2hFOUIzYWF3WTNaMmc?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1796025600,
+   "theme": "fisc"
+  },
+  {
+   "title": "Budget : que contient la partie recettes adoptée par le Sénat ?",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUVItbHJGN1JIaHZJcl9LR1B3NjR4NUY1d1QzbWc0cy1WZ3RnMTY3TW1UaWdFcDliOVlfbUhFSld4RWZ6RG0tbjZxVU5wV0FyYkg3MXJiWHhXVmUybVFXTU9WZ0VEdlk4WXlqcWpodmRRMktpVnZJR2ljWTRWOE1TSzFONDBvUGhjZmhoZkpUNUJpNE1TdWVZdndtUzdpWmROVTVZQTJ4M2FZb3c?oc=5",
+   "host": "publicsenat.fr",
+   "site": "https://www.publicsenat.fr",
+   "source": "Public Sénat",
+   "tier": "presse",
+   "ts": 1795978954,
+   "theme": "budget"
+  },
+  {
+   "title": "Règlements de l’ANC",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xbTVheTc1OGd0MmRoV0ZvVFB0U0FmbTg1b1dvYk5nSlRaWEpubzRYS0xKbnpPbTM4Y0ZRWUhaTjZ2S0czUGhYRWR5TnJaRlhKd0JCUTA4anFxUDhpWkhPY3Z6QVp3MHdZWWVsVk5tekE3NlFJNGN3bGhOMA?oc=5",
+   "host": "anc.gouv.fr",
+   "site": "https://www.anc.gouv.fr",
+   "source": "anc.gouv.fr",
+   "tier": "officiel",
+   "ts": 1795680000,
+   "theme": "compta"
+  },
+  {
+   "title": "BOFiP BOI-RES-TVA-000249 - 25/11/2026",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTDB2bWc3aXB4ZVRublNWdnRZVjFuOE1yUHdaSFJEOVZFM1E0d1EwZVNJQ3BuMTBFRmh0Ym5YcFBqalBha3NNU3lGYTV4MzQ1VEY0VWhqS242el9weTFiak5tLTBSeDR2ZEdIbTQ2Wjg3dTJucHJNRkVGQW5hN2psS093SjZxeFY5STk3WjhjTE5zd28?oc=5",
+   "host": "bofip.impots.gouv.fr",
+   "site": "https://bofip.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1795653541,
+   "theme": "fisc"
+  },
+  {
+   "title": "Financement de la sécurité sociale pour 2027 - Texte n° 195",
+   "link": "http://www.senat.fr/leg/pjl26-195.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1795647600,
+   "theme": "budget"
+  },
+  {
+   "title": "Financement de la sécurité sociale pour 2027 - Rapport n° 194",
+   "link": "http://www.senat.fr/rap/l26-194/l26-194.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1795647600,
+   "theme": "budget"
+  },
+  {
+   "title": "BOFiP BOI-BIC-CHG-50-50-30 - 25/11/2026",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRjVNaHJ2c2I0V3RKZDZ4bWFDaFpfV3I3bWNVSkFfQU5CU01BbXlLYWU2OFNYekljc1dLWEFqNk43bVF0SnFfM3F4NUlRMXBRLUszSnRNSW1temc3QmY3akI3cm5XTkw0d2RfUzRza0F0TjIzYW5yaTZXZGI5WmtHTF9MYndFVVhfTFVYNFFoX1ZFbjIy?oc=5",
+   "host": "bofip.impots.gouv.fr",
+   "site": "https://bofip.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1795593600,
+   "theme": "fisc"
+  },
+  {
+   "title": "Budget 2027 : Administration générale et territoriale de l'État - Rapport spécial n° 156 annexe 2 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-32/l26-156-32.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1795561200,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : le coup de pouce fiscal pour les donations familiales se précise",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSEdxOTlYbmlVU2tDVUlJcmFUckJReDZDZUdmMWFEN1kwOENwQ1gxX2I3VXlreUtGbTVVdkVTck1fRUlUSHdGSXdpZjhCNENZemdFc0ZOdFFqanpmd0ZEeTN2dTVpa2s1N1A3M2d0VU5HQjhkSzNabVJJeG04bHd0WHFaekFfeGdWQ2ZvMU9FcnVqeWF1dU80V3BIZWNCcXBxRnZrUzM4d1VkRlpqZkNEV0lFcG51YUxqYkItLU5hazJvSXljemVvUFFPTkVLRFk?oc=5",
+   "host": "lesechos.fr",
+   "site": "https://www.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1795507200,
+   "theme": "budget"
+  },
+  {
+   "title": "Projet de loi de finances de fin de gestion pour 2026 - Rapport n° 186",
+   "link": "http://www.senat.fr/rap/l26-186/l26-186.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1795474800,
+   "theme": "budget"
+  },
+  {
+   "title": "Davantage d'efforts en dépenses et plus de justice fiscale et sociale : le Sénat s'empare du budget 2027",
+   "link": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/23-11-2026/davantage-defforts-en-depenses-et-plus-de-justice-fiscale-et-sociale-le-senat-sempare-du-budget-2027.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1795423217,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Cohésion des territoires - Logement et ville - Rapport spécial n° 156 annexe 5 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-35-1/l26-156-35-1.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1795388400,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Cohésion des territoires - Aménagement des territoires - Rapport spécial n° 156 annexe 5 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-35-2/l26-156-35-2.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1795388400,
+   "theme": "budget"
+  },
+  {
+   "title": "ATTESTATION DU SERVICE DES IMPÔTS DES ENTREPRISES (SIE) OU DE LA DIRECTION DES GRANDES ENTREPRISES DEMANDÉE AU TITRE DE L’AN",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMzJTdDEzTWVpYXBxRHFkVWNYUEg4VzBvUzVtbTVRZFV3U2lYNW9Xc0JLc0w5S2xXd2dfeDg1cUtZeHBTOVI1djVYUTkxOUZGNHpuU3dfbjg1V3JyTmpybnJkQXRJcnVCam1aRVVKRzVFNmhmSW8zb2dYa0RXc3V2RXNDMmJOZGhzQ2F6LU5uYmFRZw?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1795184529,
+   "theme": "fisc"
+  },
+  {
+   "title": "Financement de la sécurité sociale pour 2027 - Texte n° 33",
+   "link": "http://www.senat.fr/leg/tas26-033.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1795129200,
+   "theme": "budget"
+  },
+  {
+   "title": "Projet de loi de finances de fin de gestion pour 2026 - Texte de la commission n° 187",
+   "link": "http://www.senat.fr/leg/pjl26-187.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1795129200,
+   "theme": "budget"
+  },
+  {
+   "title": "Page 1 sur 98",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNzBkLThKXzlUTTJqNWxzbEFWYmlLS255VzhSVm5fbHF0d1JNbFlFRlVYYTVzZFd0LU40VTFtOGloZVpMcWl0UG1VSGVJVGVFWmwzRFFZeXZ3bW8yeUdtSHhhVXM3MlVVLXI5SnEtVmh6UzdnOHc1cHV1WWNCT2JMajRSVDhnZTVxbThkUlhGNmZZMFR1UG1CMVctYmtyTWRqQl8xSHdvUUx5UQ?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1795110312,
+   "theme": "fisc"
+  },
+  {
+   "title": "Numéros surtaxés et pièges sur internet : attention aux mauvaises surprises !",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOGl3eldlT0xaLVQxMm1HeWFhUS1Ic0dieHVmaFF3MWpWY1IxenVPc2dvWHRjSVBiY2RPaTBwNGxLTEk4enFIYTdENDdndDhHUGRQSHF0VFRPRU5fSDNOaWIxV1dCVlVMVzZ6VDZGZlF3YXpYMGJIVmVoTGZITl9aX2FHaWlFSF9iVDBZck1FM0ZtUmxoRmhLWTJVUnByMjhDeU03NFozSmg4WXBCYzAyT18tc1ppZk1mVnRBVWlRVWN2NnBaNWV2UVZB?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1795075200,
+   "theme": "fisc"
+  },
+  {
+   "title": "Projet de loi de finances pour 2027 : Le budget de 2027 et son contexte économique et financier",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sWXRyd25rTWtyUjVtM2NtMWF0dkItbDRBdDl1LWdfYzhrVkw4SFFTUUxWODY2SzU1S2Z0SHM4Tm9Td3BpSmZHZW5QZTFXSHR6Nm9IY2ZBSlliVFo0ZU9Jaw?oc=5",
+   "host": "senat.fr",
+   "site": "https://www.senat.fr",
+   "source": "Sénat",
+   "tier": "officiel",
+   "ts": 1795075200,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 - Texte n° 155",
+   "link": "http://www.senat.fr/leg/pjl26-155.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1795042800,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Le budget de 2027 et son contexte économique et financier - Rapport général n° 156 tome I",
+   "link": "http://www.senat.fr/rap/l26-156-1/l26-156-1.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1795042800,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Les conditions générales de l'équilibre financier (article liminaire et première partie de la loi de finances) - Rapport général n° 156 tome II",
+   "link": "http://www.senat.fr/rap/l26-156-21/l26-156-21.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1795042800,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Affaires européennes - Rapport général n° 156 tome II",
+   "link": "http://www.senat.fr/rap/l26-156-22/l26-156-22.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1795042800,
+   "theme": "budget"
+  },
+  {
+   "title": "Projet de loi de finances de fin de gestion pour 2026 - Texte n° 34",
+   "link": "http://www.senat.fr/leg/tas26-034.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1795042800,
+   "theme": "budget"
+  },
+  {
+   "title": "« Toutes les cessions sont interrompues » : la réforme de l'apport-cession continue d'affoler les chefs d'entreprise",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSkI3dFMzZ01lNTB0cWU5UmR0VVdPUXdxVllDS0JycjYzVE5RdDJndEctN25yMVdEdGluQUV1bmREYzREUXVpQUFxQl8tVHNPRWVERklxSkUydGxsUTdoR21nVy1NT1hidlJqaEhueEVVcHJSdHNhaDJFb0JsUC1wMDE2amZ4VTBPU0VOZm1pci0yMXFDTHNCVURsN0w0QmlpRUZ1Q2pmZXlxN2FIYU55cUs1NF93X2hQRDF0anZkamh0T093WWNHYWZHXzZVNFVjeVRMRW9Qak85QWd6NXBGMnVuODA5OGFBRmc2S0FobFd1dmJlMUU2enFZSnQzWUhUR1E?oc=5",
+   "host": "lesechos.fr",
+   "site": "https://www.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1794988800,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Sécurité routière et CAS contrôle de la circulation et du stationnement routiers - Avis n° 162 tome XV",
+   "link": "http://www.senat.fr/rap/a26-162-15/a26-162-15.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794956400,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Monde combattant, mémoire et liens avec la Nation - Avis n° 158 tome XI",
+   "link": "http://www.senat.fr/rap/a26-158-11/a26-158-11.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794956400,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Transformation publique - Avis n° 162 tome XIV",
+   "link": "http://www.senat.fr/rap/a26-162-14/a26-162-14.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794956400,
+   "theme": "budget"
+  },
+  {
+   "title": "PLF 2027 : les principaux articles adoptés par la commission des finances du Sénat",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWE5TRW16c1NPQ2hFRGxQRXZGYWhLcDJfRmhlU1lneW5Kd3dpVm1nTVc2dzhqWXlTdlVUbDA0SjFOajhBTGowQ3ZuUEpQX2VZWVAxcFpod3dfVXJXcVRCWHdKbDBNMjdEcTc3VmkwdGlmN010QU9RTU1Td1ptV21OUGZtYzZxSk1PM25FQ2pmR2NEWDVySUxtVXRBLUVCNUhucE5ySmk1Z255eWstRVBoZ0J6MmJXYVlyN0E?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1794902400,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Crédits non répartis - Rapport spécial n° 156 annexe 7 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-37/l26-156-37.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794870000,
+   "theme": "budget"
+  },
+  {
+   "title": "Projet de loi de finances de fin de gestion pour 2026 - Rapport n° 176",
+   "link": "http://www.senat.fr/rap/l26-176/l26-176.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794870000,
+   "theme": "budget"
+  },
+  {
+   "title": "FOCUS Les téléprocédures",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR1BjbWNlMTlGZ1p6Sk1qSUwtbkJ4blg1NEVINFAyZ290bnZ5SVdQcWE5V3FXR0dWcUswNms2eFhYbG9sei1sYUdua1VSTUVLYjhpSmw1RkxLWk15NXFMRTcyMThnaWJFcW5QOVVkX1pyX0pxdlZRSU9BTXJXaGNxNldrRHN3djZPMUlFX1c4NzhUNnJ0QzROdFN4RkJZbGtLX3hUdnozNUNRTVZxdVJTU1dLaTE?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1794816000,
+   "theme": "fisc"
+  },
+  {
+   "title": "A NOTER La France et le Cambodge ont signé le 16 novembre 2026 à Phnom Penh un accord pour l’élimination de la double impos",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVDNtc0xPajBwWi1qU1NhTU5ZWGJlMGVESHVtYnU2bFpOclhZWTFBSWJLYU1wdGlaM2x1Yy11MXR0c2xMMUxOTzlBekZOTDJDV1NicmJocmQ0QTZDSGxFaElZbFZBY0JVR0dVN0xDaWZtUWhWNUVhWWZHVXVUNEpYcGw2Rm1XMHFOazZtcDZsb2dlVV93NmpJTDJEWHhzeV9hMnZFSEttVGVyVnA5MGI5X2VBczYzMVFKNTVZNGRVMlJ1dFBHaHpUMmp1Vlo4c0pQ?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1794816000,
+   "theme": "fisc"
+  },
+  {
+   "title": "Brèves économiques d'Espagne Nº03/2026",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcHU1MVJwMm1Halh1YWx4V3FKdFZnT2JEQlVJdjAySHlYVmJyaTJZME95aEZ4bFdGTXF6a1lBSmlfQ2JWanpYb3RMZTB5MUtoVk5zLVNLbjJpQ2h6X215dlN6ZHBOejhpNk1PY2Vtb2RkZ0x5SzR3YVYxR3lBa2tEbGdiM0NSUkExMzczaUlzdTJCanlfZngydUZuUmpJdnY0?oc=5",
+   "host": "tresor.economie.gouv.fr",
+   "site": "https://www.tresor.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1794816000,
+   "theme": "fisc"
+  },
+  {
+   "title": "Participation du public sur la demande de permis exclusif de recherches de stockage souterrain d’hydrogène de HyLandes à la société Stock H2 SO",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQLVh6cExMZzhkaDJZS1NSVzZmWUhEMTk3b3pjcEt0b0ZJUHhlZm1zQ0FPRTZhd0J4YVdaejZhbTd2NWZWTm5iaFVUNkhsT2xVZllQUHgzNW5EYnh1eGlkOWc1YkRpV0lvaDZITk5HNzlZdHRGQ0hDYWZTRWRuTmlMRVF1MDVyNGxOeENkc2RfeEE4dXNodWR4dnYxRUhScnVaWTlUXzZPTmhXdHNsaFpoYmFhZENPUVpheTNKVktjclIwb25iWXF3dTNzUnZHakdza3p1MGxwb1ozN2g5T1pLOEdGR3FmeV8yS0hlT0VOZTlIOTBuaXJ1WGZiUzhfbmRnMG9WbmxPdVE?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1794816000,
+   "theme": "fisc"
+  },
+  {
+   "title": "SCI et location meublée, 4 semaines de location saisonnière suffisent pour être à l'IS",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNmV2eEtSRGdpQVhUbG9DZ25WelNNbk5rWEYzMzB6XzgwcHRQYktOZnllRjdwWXlNcFBVNTVsMHZyMTAwSDFyN2Y1bEdrQ2JSUlZPY3JUdTRGR2xlRkdTekFYbVR2WVZlSmFNUnMxQ1NjNFdiY1RDWjR1bzQ5SXJoQk9GN0ZYR3FKRlRlQWpGNXY1TWtPWmdaODgyOVpPUEVuLXhPV3p6RFBMeFVqeUpkV2dmZ0t3VVBKTGRfQ1FDbm10WWc?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1794816000,
+   "theme": "fisc"
+  },
+  {
+   "title": "Actualités économiques et sectorielles d'Asie du Sud - semaine du 9 novembre",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNclpYb1JzT1cxb1JpUk1HMHJwbEFwQXdhX3NfSDgzNU5ZcThqcXFWb25TVkJqeWhHUjVRMFFIWmk0ZDFRM1NQclJPUUhrMW92NlVhWGxZNVAtb2I4ZnJFaUtxUkp3dkZUV0tWZ21LVVdyM1VwbFgyVk92RzE4LVFvcllrU1dwQjB0OFRSREpOR05iZG9za0c2Wk5MYlNkTmdXVVJ4NzI0MDduVmo3d1RMSzZNNnUxb25BbjZiTUlMb2QxLVJES3pJSVVR?oc=5",
+   "host": "tresor.economie.gouv.fr",
+   "site": "https://www.tresor.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1794556800,
+   "theme": "fisc"
+  },
+  {
+   "title": "FAQ Aide-mémoire du consommateur d’énergie",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPXzQxa1BYLTZ3TmtGYmhEYkFYdllDN3hlSWlaeGg4NGJnbFFuSjJWTWRzcDBSLTUyMUpKOFlxNW5HMlN2VVlCSjFCTWhJWnZKX3NYOUE4Tk9rLXNXMFVySzVWZ3VoX3l1VXFaM1o1Q0s5bXY0c2s2ZGU2T0MtcXp1M1NhaWZQY0wzMnhYeG90cUgtc0QwbnFkSjdabzRqUDQ?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1794556800,
+   "theme": "fisc"
+  },
+  {
+   "title": "Immobilier locatif : ce qui pourrait encore changer pour les propriétaires bailleurs dans le budget 2027",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQT2lVaC12MS1zcVlQOS01V2hVQ2RsUGJ6bzF3M1RZLWxCd1VnUFJPOFVzaFRMUnp2ZWhRaU1nRmR4NXBHUmRqTlFWODJ6ZERQSkpudEQxektadkNWa3VyUHM1aHFFaFpoYXE1bmJ5NUNfZmFhNHl5NDRCZXhvSjlwSEJiQXBpT1VWWmhEelNhanhGSThsNEljUTdwQTZQM0hEd0MydjAwVVNNSUJPVklIdEwxUTFSOXExY05NTjRzNjVWRzNod0pxRFFWYTRTYmxJYjkzbDlhdkZfUXhHYWdpM0xXSzVPOWtTUTBBVw?oc=5",
+   "host": "lesechos.fr",
+   "site": "https://www.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1794556800,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : comment le Sénat a réécrit la réforme de l'apport-cession",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUDM3WjJoYnRZRkd0QlZrWXZLbW9KZzY1RThRelhqMVIzNWpQVEZJd1FEcDhFSktlUWVab1NYdkNwSXhpQ3dnb2VncXozaEhwdzY5RVpXNjNJNGxNUndQV2JNMHd4TmlmbEJ0YWZqNHR6OGQ1SmhYZUlvdjJna3NuRDBhVmtBR3RrOVZKRjV2dVRMcXJwcUZLbkp1cG1ZdWVadzVUZTlWQ3FwVFFrX2RveU81S1NCempNOWc?oc=5",
+   "host": "lesechos.fr",
+   "site": "https://www.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1794556800,
+   "theme": "budget"
+  },
+  {
+   "title": "Donations : la recette pour profiter des super-abattements prévus en 2027",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3k2TUZ1UDdnb0pEOGZXN3VjTjNoSTh3OWVRUzZ6V0JoRFo3RkY5SEx1VklMOE1LbFhDS2FBdXVaYV9uQWZPTFh5WkRabHI4b3oteFU2a3RfY2ZIT3AwUDJtbzVudmhOU2FxQ0ZGQ1BkWkgzTmVVaTlQQVFXd2pIa3N4eUR0NmJnS0lzdVpaMEcxelZIVWw5MWNPbUFvUl92WkpreHRldDl4SFpUTEEtOVBvRkRGTktzZ1F3?oc=5",
+   "host": "lefigaro.fr",
+   "site": "https://www.lefigaro.fr",
+   "source": "Le Figaro",
+   "tier": "presse",
+   "ts": 1794556800,
+   "theme": "budget"
+  },
+  {
+   "title": "Facturation électronique : les propriétaires qui louent un logement meublé sont-ils concernés par la réforme",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPUTl2VnJ1eV9RMXFQSllySy1mTXVOYkF1a1pnaU9ncXVwNG9XRmNBV1F0Y2lwT01Wd3dEQ2hwdlI1LVUwVExEV21OQVpzMGlYdUZmUkp4LXZXMzNISko3djNWOUNNRVdDNzNmcFhyWnZHNURpSlRmWTVfWkU0VDVpbmlaZVhlalZ0UXpyRE5mbXhwVExYYU55cEx4QVRrZHZteWxHSVp3U2NNcV81djZySV9hUy04dEhxZUxlU3J0a1Q2RWF3eHJvZ3RsTUduYjd3MWNEemo4MENtLWIyVTQ2c0VoX3lvMzFSUGdTWHZJdUUzSWh4S2dWUTNGYnFfci1KZ1R4YWRwYV9ybEhucG1GemJLU1pIZDg?oc=5",
+   "host": "boursorama.com",
+   "site": "https://www.boursorama.com",
+   "source": "Boursorama",
+   "tier": "presse",
+   "ts": 1794556800,
+   "theme": "fact"
+  },
+  {
+   "title": "Projet de loi de finances de fin de gestion pour 2026 - Texte n° 172",
+   "link": "http://www.senat.fr/leg/pjl26-172.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794524400,
+   "theme": "budget"
+  },
+  {
+   "title": "Non-conformité de produits en acier : les clients doivent être informés",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX3BqeDVRbWxPdTdPWl9xX3Y2b05UZExOSU9LVHpaRXRGWmkyYWZyblY2ZWNBVGx4UkJDazdobHIxemZoeEJrZkhPZHh3VGpEQWtVMmFsSjBiYXZtc3p3WE9mNkZjNG9MZG01bU05ZUZ3NFpLTk1MajhlR1k0Q2FUX2YwQ19kQ0VFb0JiT2wya2k0TkVZZFVzWFhRa0dUYkY5VmlqX1BWV3UtYjRSZTFJczhIVGFKNnVsd3VmaGh5aXh4WDBiYTM5blVCVHhYLWRSLXN6RVlISGlzLVgzczdLUFNSUGROQQ?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1794474109,
+   "theme": "fisc"
+  },
+  {
+   "title": "Commission des normes comptables internationales",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa2J6S0lzNV9aTWs5WS00NEVGeUlwMTFDY1J6NzBCOHAySGdXekZTZUtWUjQwOG45T1pWbENFaUtjZ0pydEowV2JuUGQzUUdOa2REVkc1LXAxRENfLUZWYlBBOTcyWGNXeWpWSjIydmVSQ1Rkd1J0dy1PVnNPMU4zZXpWa2ZOTlR0X09xSld4NUhONmtPdHFrckdsVlp0U245Yk5pTl80WWJMdw?oc=5",
+   "host": "anc.gouv.fr",
+   "site": "https://www.anc.gouv.fr",
+   "source": "anc.gouv.fr",
+   "tier": "officiel",
+   "ts": 1794470400,
+   "theme": "compta"
+  },
+  {
+   "title": "Budget 2027 : LMNP, PTZ parentalité, ce que la commission des finances du Sénat propose de changer",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT210UUJHWER4b1BVNjc4dHNfWmxyYjlQbjY2VlZVaUlwVmZPMGFwamh0SEY4T2NUV2ZIMFZxMTVzRWtneVNSekJqTzJrbnFibnZ6SjFzREFTNEFiT2NjNDRSa01tVDB2Z3VsQUpPaHVVOGlaQXRWT0daMy1odTV6UFhySEpZOC04c3NoLXBBaERyTDhiNVJPMUx1b01nZklDM0RuSEhSQmxIMzhNajVlV0xFWmZMUEtsVkFDV2wzaF9XZ0V5dVlqZ3VHWVl3bVNhbUE?oc=5",
+   "host": "capital.fr",
+   "site": "https://www.capital.fr",
+   "source": "Capital.fr",
+   "tier": "presse",
+   "ts": 1794470400,
+   "theme": "budget"
+  },
+  {
+   "title": "Fin de l’abattement pour les retraités, non-remplacement d’un fonctionnaire sur deux : le Sénat veut renforcer l’effort budgétaire « de l’ordre de 6 milliards d’euros »",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNNmphcDBtWWtTOUVsTm9MOG9tanN3TFB3cHBuSXFXTjFkUWJ6SEwydmNQQjdSQkN6N1VrUUtmUnVkUlFGeG5zNFF3QXpQV1l1Ym5WY3F0M0p0MjV1cVd6dVBpR2hQUlpvVWdvSkROdDBiTm9nbThMMGtreFNhcUlJejViT0VIcDZaZXlzaTdJc05NQ1VoN1NEOWRkX3pDWmR5NWVPQzJTMy0tTUdWVDFLaHk0SGctT1F6ZUMtaGMteFdkYlkwcktwSDVMMHBfNjIyZUE3OUwxWkYyVGZoMlp1YklHMGsyZ3JmVUY5WkN4dlBnLTRUMmRMaHF3V3JhRWFVWnJoNDlSd2NEeTVJMlp5RkFENzlDZlhfczZV?oc=5",
+   "host": "publicsenat.fr",
+   "site": "https://www.publicsenat.fr",
+   "source": "Public Sénat",
+   "tier": "presse",
+   "ts": 1794470400,
+   "theme": "budget"
+  },
+  {
+   "title": "Facturation électronique : les particuliers producteurs photovoltaïques jusqu'à 9 kWc hors du champ",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeWFhcG1BSEE2SEZINmZHNTQxWExuRXhIaG9fTlVxQU5mQmVCVVdaUkhmd3BrNlhOREJVVTdKUnk3aHBReEp5clhtYkE1MU8yMlhLdzFZMDdJSVg2eEpFelBIUTFkNmpDX0hDU1JZSllPZzZFekxqXzdoSGpMWFdIZ0JNc0xSbENXVXdLVVFUSmUzM3p6ajhuSmsta25FR05vTGhXaUR0bW1vZE42TUJDU2JPX1V0RXVSTXJWM2lFNlFhRkN4YnFnNXVCeS1tdw?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1794470400,
+   "theme": "fact"
+  },
+  {
+   "title": "Budget 2027 : Pouvoirs publics - Avis n° 162 tome X",
+   "link": "http://www.senat.fr/rap/a26-162-10/a26-162-10.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Direction de l'action du Gouvernement - Publications officielles et information administrative - Avis n° 162 tome IX",
+   "link": "http://www.senat.fr/rap/a26-162-9/a26-162-9.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Administration générale et territoriale de l'État - Avis n° 162 tome I",
+   "link": "http://www.senat.fr/rap/a26-162-1/a26-162-1.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Livre et industries culturelles - Avis n° 161 tome IV",
+   "link": "http://www.senat.fr/rap/a26-161-44/a26-161-44.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Presse - Avis n° 161 tome IV",
+   "link": "http://www.senat.fr/rap/a26-161-42/a26-161-42.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Diplomatie culturelle et d'influence - Avis n° 161 tome I",
+   "link": "http://www.senat.fr/rap/a26-161-1/a26-161-1.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Participations financières de l'État - Avis n° 157 tome VIII",
+   "link": "http://www.senat.fr/rap/a26-157-8/a26-157-8.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Cohésion des territoires - Hébergement, parcours vers le logement et insertion des personnes vulnérables - Avis n° 159 tome II",
+   "link": "http://www.senat.fr/rap/a26-159-2/a26-159-2.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Monde combattant, mémoire et liens avec la Nation - Avis n° 159 tome I",
+   "link": "http://www.senat.fr/rap/a26-159-1/a26-159-1.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Aide publique au développement : Aide économique et financière au développement - Solidarité à l'égard des pays en développement - Renforcement des fonds propres de l'Agence française de développement - Restitution des « biens mal acquis » - Avis n° 158 tome III",
+   "link": "http://www.senat.fr/rap/a26-158-3/a26-158-3.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Sécurité civile - Avis n° 162 tome XIII",
+   "link": "http://www.senat.fr/rap/a26-162-13/a26-162-13.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Protection judiciaire de la jeunesse - Avis n° 162 tome VIII",
+   "link": "http://www.senat.fr/rap/a26-162-8/a26-162-8.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Justice judiciaire et accès au droit - Avis n° 162 tome VII",
+   "link": "http://www.senat.fr/rap/a26-162-7/a26-162-7.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Administration pénitentiaire - Avis n° 162 tome VI",
+   "link": "http://www.senat.fr/rap/a26-162-6/a26-162-6.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Juridictions administratives et juridictions financières - Avis n° 162 tome IV",
+   "link": "http://www.senat.fr/rap/a26-162-4/a26-162-4.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Outre-mer - Avis n° 162 tome III",
+   "link": "http://www.senat.fr/rap/a26-162-3/a26-162-3.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Immigration, asile et intégration - Avis n° 162 tome II",
+   "link": "http://www.senat.fr/rap/a26-162-2/a26-162-2.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Recherche - Avis n° 161 tome V",
+   "link": "http://www.senat.fr/rap/a26-161-51/a26-161-51.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Audiovisuel et avances à l'audiovisuel public - Avis n° 161 tome IV",
+   "link": "http://www.senat.fr/rap/a26-161-41/a26-161-41.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Patrimoines - Avis n° 161 tome II",
+   "link": "http://www.senat.fr/rap/a26-161-21/a26-161-21.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Création et Transmission des savoirs et démocratisation de la culture - Avis n° 161 tome II",
+   "link": "http://www.senat.fr/rap/a26-161-22/a26-161-22.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Solidarité, insertion et égalité des chances - Avis n° 159 tome V",
+   "link": "http://www.senat.fr/rap/a26-159-5/a26-159-5.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Santé - Avis n° 159 tome IV",
+   "link": "http://www.senat.fr/rap/a26-159-4/a26-159-4.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Cohésion des territoires (Politique de la ville) - Avis n° 157 tome VII",
+   "link": "http://www.senat.fr/rap/a26-157-7/a26-157-7.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Cohésion des territoires (Logement) - Avis n° 157 tome VI",
+   "link": "http://www.senat.fr/rap/a26-157-6/a26-157-6.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Recherche et enseignement supérieur - Avis n° 157 tome V",
+   "link": "http://www.senat.fr/rap/a26-157-5/a26-157-5.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Forêt - Avis n° 157 tome IV",
+   "link": "http://www.senat.fr/rap/a26-157-4/a26-157-4.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Économie - Avis n° 157 tome III",
+   "link": "http://www.senat.fr/rap/a26-157-3/a26-157-3.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Écologie, développement et mobilité durables (Énergie) - Avis n° 157 tome II",
+   "link": "http://www.senat.fr/rap/a26-157-2/a26-157-2.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Pouvoirs publics - Rapport spécial n° 156 annexe 23 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-323/l26-156-323.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Direction de l'action du Gouvernement - Rapport spécial n° 156 annexe 10 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-310/l26-156-310.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Relations avec les collectivités territoriales - Rapport spécial n° 156 annexe 26 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-326/l26-156-326.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Conseil et contrôle de l'État - Rapport spécial n° 156 annexe 6 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-36/l26-156-36.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Transports - Avis n° 160 tome II",
+   "link": "http://www.senat.fr/rap/a26-160-2/a26-160-2.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Cohésion des territoires - Avis n° 160 tome I",
+   "link": "http://www.senat.fr/rap/a26-160-1/a26-160-1.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Enseignement scolaire - Rapport spécial n° 156 annexe 14 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-314/l26-156-314.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Agriculture et alimentation - Rapport spécial n° 156 annexe 3 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-33/l26-156-33.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Justice - Rapport spécial n° 156 annexe 18 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-318/l26-156-318.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Cinéma - Avis n° 161 tome IV",
+   "link": "http://www.senat.fr/rap/a26-161-43/a26-161-43.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Les moyens des politiques publiques et dispositions spéciales (seconde partie de la loi de finances) - Rapport général n° 156 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-3/l26-156-3.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Sport - Avis n° 161 tome VI",
+   "link": "http://www.senat.fr/rap/a26-161-61/a26-161-61.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Jeunesse et vie associative - Avis n° 161 tome VI",
+   "link": "http://www.senat.fr/rap/a26-161-62/a26-161-62.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Enseignement technique agricole - Avis n° 161 tome III",
+   "link": "http://www.senat.fr/rap/a26-161-32/a26-161-32.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Travail, emploi et administration des ministères sociaux - Avis n° 159 tome VI",
+   "link": "http://www.senat.fr/rap/a26-159-6/a26-159-6.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Action extérieure de l'État : Diplomatie culturelle et d'influence - Français à l'étranger et affaires consulaires - Avis n° 158 tome II",
+   "link": "http://www.senat.fr/rap/a26-158-2/a26-158-2.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Sécurités (Gendarmerie nationale - Police nationale - Sécurité et éducation routières) - Rapport spécial n° 156 annexe 29 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-329-1/l26-156-329-1.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Sécurités (Sécurité civile) - Rapport spécial n° 156 annexe 29 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-329-2/l26-156-329-2.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Santé - Rapport spécial n° 156 annexe 28 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-328/l26-156-328.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Aide publique au développement - Rapport spécial n° 156 annexe 4 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-34/l26-156-34.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Action extérieure de l'État - Rapport spécial n° 156 annexe 1 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-31/l26-156-31.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Avances à l'audiovisuel public : France Médias Monde - TV5 Monde - Avis n° 158 tome IX",
+   "link": "http://www.senat.fr/rap/a26-158-9/a26-158-9.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Direction de l'action du Gouvernement : Coordination du travail gouvernemental - Avis n° 158 tome VIII",
+   "link": "http://www.senat.fr/rap/a26-158-8/a26-158-8.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Sport, jeunesse et vie associative - Rapport spécial n° 156 annexe 31 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-331/l26-156-331.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Investir pour la France de 2030 - Rapport spécial n° 156 annexe 17 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-317/l26-156-317.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Économie - Rapport spécial n° 156 annexe 12 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-312/l26-156-312.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Défense - Rapport spécial n° 156 annexe 9 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-39/l26-156-39.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Culture - Rapport spécial n° 156 annexe 8 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-38/l26-156-38.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Immigration, asile et intégration - Rapport spécial n° 156 annexe 16 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-316/l26-156-316.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Solidarité, insertion et égalité des chances - Rapport spécial n° 156 annexe 30 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-330/l26-156-330.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Outre-mer - Rapport spécial n° 156 annexe 21 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-321/l26-156-321.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Relations avec les collectivités territoriales - Avis n° 162 tome XI",
+   "link": "http://www.senat.fr/rap/a26-162-11/a26-162-11.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Gendarmerie nationale et police nationale - Avis n° 162 tome XII",
+   "link": "http://www.senat.fr/rap/a26-162-12/a26-162-12.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Enseignement supérieur - Avis n° 161 tome V",
+   "link": "http://www.senat.fr/rap/a26-161-52/a26-161-52.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Enseignement scolaire - Avis n° 161 tome III",
+   "link": "http://www.senat.fr/rap/a26-161-31/a26-161-31.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Défense : Équipement des forces - Avis n° 158 tome VII",
+   "link": "http://www.senat.fr/rap/a26-158-7/a26-158-7.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Agriculture et alimentation - Avis n° 157 tome I",
+   "link": "http://www.senat.fr/rap/a26-157-1/a26-157-1.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Régimes sociaux et de retraite et compte d'affectation spéciale « Pensions » - Avis n° 159 tome III",
+   "link": "http://www.senat.fr/rap/a26-159-3/a26-159-3.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Écologie, développement et mobilité durables - Rapport spécial n° 156 annexe 11 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-311-2/l26-156-311-2.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Travail, emploi et administration des ministères sociaux - Rapport spécial n° 156 annexe 32 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-332/l26-156-332.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Sécurités : Gendarmerie nationale - Avis n° 158 tome X",
+   "link": "http://www.senat.fr/rap/a26-158-10/a26-158-10.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Défense : Préparation et emploi des forces - Avis n° 158 tome V",
+   "link": "http://www.senat.fr/rap/a26-158-5/a26-158-5.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Action extérieure de l'État : Action de la France en Europe et dans le monde - Avis n° 158 tome I",
+   "link": "http://www.senat.fr/rap/a26-158-1/a26-158-1.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Recherche et enseignement supérieur - Rapport spécial n° 156 annexe 24 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-324/l26-156-324.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Médias, livre et industries culturelles - Rapport spécial n° 156 annexe 19 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-319/l26-156-319.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Monde combattant, mémoire et liens avec la Nation - Rapport spécial n° 156 annexe 20 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-320/l26-156-320.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Fonction publique - Avis n° 162 tome V",
+   "link": "http://www.senat.fr/rap/a26-162-5/a26-162-5.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Gestion des finances publiques et lutte contre les fraudes - Transformation et fonction publiques - Rapport spécial n° 156 annexe 15 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-315/l26-156-315.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Régimes sociaux et de retraite - Rapport spécial n° 156 annexe 25 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-325/l26-156-325.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Compte d'affectation spéciale : participations financières de l'État - Rapport spécial n° 156 annexe 22 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-322/l26-156-322.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Engagements financiers de l'État - Rapport spécial n° 156 annexe 13 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-313/l26-156-313.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Remboursements et dégrèvements - Rapport spécial n° 156 annexe 27 tome III",
+   "link": "http://www.senat.fr/rap/l26-156-327/l26-156-327.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Environnement - Avis n° 160 tome III",
+   "link": "http://www.senat.fr/rap/a26-160-3/a26-160-3.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Résoudre le fléau des désordres fonciers outre-mer - Texte n° 25",
+   "link": "http://www.senat.fr/leg/tas26-025.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "fisc"
+  },
+  {
+   "title": "41,9 %",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObjJDd0xCWk9lVzhzcmo2c25VZThma1doTnRhb093dkJQZHc1WGV6MWpKal9USXFDN0lMSEU4TmlzWlhPekpyNGt1U0ZjRWRTS2t0ejVOd1p5V2UteGI4M0U3blVvY0ZPVXRhVlFObHBNckVCZjBiZC1ubWdYS1ZxbGZQTk9VemZlaG9XTmVwdTFaUzJPU3J1SG41bllfenEzeF9abU1LM2oyTFFJTWE4TF9MaFVDNV9jd1RESFE5M3M4QQ?oc=5",
+   "host": "tresor.economie.gouv.fr",
+   "site": "https://www.tresor.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1794422048,
+   "theme": "fisc"
+  },
+  {
+   "title": "Lutte contre le blanchiment de capitaux",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRjBsTFlQWkdiXzFBZUV6d1k1WjM2bmVTTUhScXFWem9mWXhTcXZFekpMbllwdHl5YXAxSnA2Vml0dHowclpFdUs0RXJaOE1qYi0yUUtqeUxocF9VVTNtQ2FLX2VEbFRjaV9aZW02MkxLTi1lYTBVS1g3WC1JSURqX183MldwMURIOGdONlN6a3FvU182ZURDZUI0SDRzejY4RUE4dkFFcHc5T2NsX2RlOW1HRTdjMk1YVzVKSnhkem41UnVBTTg1WVd4UGNjWi1M?oc=5",
+   "host": "tresor.economie.gouv.fr",
+   "site": "https://www.tresor.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1794297600,
+   "theme": "fisc"
+  },
+  {
+   "title": "IDIV CN/AP – Adjoint(e) au responsable du Pôle de recouvrement spécialisé du Rhône H/F",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVk9QT1Jvb3ZaMUZwcmYwdzFTZEpXZzFFcjdKckpOS1N4ZzRTOE9rUVRfVWgtRy11Z1pqbkNnXzZiNk0zeUJGLXY0TTlCMHFZY0JsXzFQU3g2UVpkeXhSUTJfZXpQanNRS0tyRVNLMFhFeVR2U0pPUUVubnlBakVIamNVTWRaQ2V3bkZselR4T181V2FObE1kdUJycTgwUkhwNGF4NUxjUnMxZFBVQjZrMTVsZFNvbEM1b25vdTZ5N09yVlFHRXY4aWUyUFVDdGVWM3dDU214cjhQbWltaXZ2ZkNpTUFqS2J1RGc?oc=5",
+   "host": "passerelles.economie.gouv.fr",
+   "site": "https://passerelles.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1794238176,
+   "theme": "fisc"
+  },
+  {
+   "title": "Le propriétaire d’un studio loué en meublé doit lui aussi recevoir ses factures électroniques depuis septembre",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaHlzQXdFZXB2a0lBNHJuMVUtR2xBamZnOGlpQXczU3UySjFBR19uSkRWN0t1LTFrVkRVRGZyLXY3N1JlYnFsRUxTMG5XMTY4MmtxTy1HQWJoUWs5RnNRSGVnMGY1WG5xdzg2RWFYeXFmWXJxOVh5bE5UR0RyOGExMWZ0UzFJbm83OUVKbWJrenNwU2M4NHdwOVlpSEF3RTJXRzZFa1kxOE9teUk3N2ZhbXZIaUVWdk9WUnNaWUhxbFpydXZvV2EzWmJoRQ?oc=5",
+   "host": "capital.fr",
+   "site": "https://www.capital.fr",
+   "source": "Capital.fr",
+   "tier": "presse",
+   "ts": 1794211200,
+   "theme": "fact"
+  },
+  {
+   "title": "Accompagnement individualisé en cas de difficultés économiques et financières",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOGl4NTFUcWN3eHU1empUaWs1eVJycXhRWm4zYVhLWDN3ZS0wV0hSNXdZWEF6UHlUNnZZUkhZcHhISTl0bWRsRk9lYVVOR0Y4eXlRN2gzbWJrUXFnMEc4alNCZlZFOUZhcGJfZ1d4QVZoWmZkaVBPUGUxLWQtN2k3VHhland3UnNOZ0M5dFUwUGxxWVdTYThSTXVCSmZEVHFXVE5tZWM4ZlViX25yYjN0NF9FdW9BemRyUHc?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1793952000,
+   "theme": "fisc"
+  },
+  {
+   "title": "Actualités économiques et sectorielles d'Asie du Sud du 2 novembre au 8 novembre",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUWdCYlRnczNOdklKdXNrUlBwRk10QUZHMXBIdmk4TFBsbUxMRTd5b3p4TUt4X1ZaeHNKX2FjUkhsbHYzNVdsckRNOE1tb244aVYtUGg2R1BKejI3LTlxMTJkQVlxdE9HN2RTdkFMY3l0WXc2Y09pYk9vVWQ3U2NuU2tNSGlLc1NYQWk2UExjZEJrZFd3Sy1ibm00amg4RUJJRzFRQjludXdXTFc0N1BERmNCMkk0cmdXSVNMZzVsM3hIcU1Ja25qMHhQa3pXZWhrM0hSQw?oc=5",
+   "host": "tresor.economie.gouv.fr",
+   "site": "https://www.tresor.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1793952000,
+   "theme": "fisc"
+  },
+  {
+   "title": "Financement de la sécurité sociale pour 2027 : Exposé général - Rapport n° 144 tome I",
+   "link": "http://www.senat.fr/rap/l26-144-1/l26-144-1.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1793919600,
+   "theme": "budget"
+  },
+  {
+   "title": "Financement de la sécurité sociale pour 2027 : Examen des articles - Rapport n° 144 tome II",
+   "link": "http://www.senat.fr/rap/l26-144-2/l26-144-2.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1793919600,
+   "theme": "budget"
+  },
+  {
+   "title": "Avis d'impôt 2026 de Cotisation Foncière des Entreprises (CFE) et d'Imposition Forfaitaire sur les Entreprises de Réseaux (IFER)",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JRDBPSTFaWVA4RVA5aF9OTjlXRWZEZGV3alhMdU9YcVNlT2ZBRzdzNFJHVFk1YW1mendENDlwazNxcGRvUFJhNVRwNk95R2RPMzlj?oc=5",
+   "host": "presse.economie.gouv.fr",
+   "site": "https://presse.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1793865600,
+   "theme": "fisc"
+  },
+  {
+   "title": "PLF 2027 rejeté à l'Assemblée : ces amendements qui pourraient revenir au Sénat",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWFxNU5sbGt4RVppZXhQeDFPZW9PeGVVX2pKQUh4eVg4Q2g1dDJvZXctY2xuODIxZXBDNWdCVkVMM3YxTXZDd1ZGTy1ZLTNVbjUxWnN4b3RPdzVPOG1tQTNoZGhudFlHTkxwUXpnLWZmakxiVEhwdEpYVjRmaHJzV2pZMmw1Y1RLTHZwWU9nb1k5ZXh1dGhSdW4xM1pRWV9FQjAtc05WWXJ0S051c2NKcjRwMzB6S0xEWkE?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1793865600,
+   "theme": "budget"
+  },
+  {
+   "title": "PLF 2027 : un amendement supprimerait l'obligation de facturation électronique pour les micro-entrepreneurs et autres non-assujettis",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdlF2V2I5a1FzMFlBT0RfZ2UwVzI5R1hkMWlYSlJySGtIeUNDWS05bE54NUdpTXg2NVNNakY3WGg1YURYcUs3b2lhWmR3dkwyV2VUdmV3eUhQY0FJbDBHQVhLUlItdTZEQk5TLUFscUlHQWJJbDhmRXhFLS1oY1ppMzN1emo1bXRSWExMYlRwZ2x4LTZ6ZTB5cXFZZW54NFRxdWdsSlpqcTY0THI4SWFuanQ2eUpfNUE2dWFUanlna0t6b2RYYzhuNzY5RlRlY2xNZFl2S1dFOTBubmpjcFdfbVdfQURQUndyNGpB?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1793865600,
+   "theme": "fact"
+  },
+  {
+   "title": "PLF 2027 : TVA, impôts locaux, facturation électronique… les amendements adoptés début novembre",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaEJjMExWVDNWYk84aEF3SGktR00zTzFhVGN0RkJVbVAxRkxvRUU2QUo5NElxcXR3dXAwY0N5TTRSZ1kwbkdzZEVGaG1rSWdUS0VZd3Ric2Q1anl6WWxFMlg3UzU3U2wzNFE1OGFucVVHcFNCdkYxWVQ2ZTJhTmhrY0VxRm9vanp6VkhaLVl0Sm1FLXFtTGw2dTlCVmlHNmIwVVZ0OV9GVngtaGV2TGkxY3ZiNTQtc2NvWUxaaUZCNndHdEtqOXMzZ09xaGdXb29CU1E?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1793865600,
+   "theme": "fact"
+  },
+  {
+   "title": "Financement de la sécurité sociale pour 2027 - Avis n° 139",
+   "link": "http://www.senat.fr/rap/a26-139/a26-139.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1793833200,
+   "theme": "budget"
+  },
+  {
+   "title": "Cybersécurité : des dispositifs publics gratuits pour vous accompagner",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZDluVmdwX3RmNFRQOG1fYW1tb1R6SzhKQUhJMFJLRnBkRXQyTXNwVjc4NmEzWElyOXJnTXJSVmJPVGhkMjZsaVo2bW45QlFxeFZ4NmE2V0NCZ2xlV3ZBSXA2cEtMbGxTay1na1dhWHRfTnRHOHpoME5oRTM1cmtYWHkxc2twQVIySUFhOVFFc2Zid2xmUGMyS1IxWmlXdVNJdHdXNXpweHFKNzNWNE1HX0hkd1ZsMEFPVUFfSEUtalZFTVNwYnRreGtlTlNXbk9IZkRFejNJSjVXS2tKc3NVRl9KS2l4RDB4a0RDYlQ4TUVPMXJ3cmpWUnZLbFowMVlQenVJN1FMZERVZw?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1793810136,
+   "theme": "fisc"
+  },
+  {
+   "title": "Commission des normes d’information en matière de durabilité",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUlFZdmx6ZVFwY0dqRXBlbm9vaUVEMkw0Y3RtVjJnaWtzQkpTdkM0ZERaS1lNTFdZZUJLZHZ1M3hCaXRiQXdzdExLOU00SnFZdjd5QnE3RVZoM3FQSU9qQ0hqcDZXd3p4M2RTRy1NdkNqbTNCQ0NxUUpEV0VPR09OWDlPS2xuMm9oRTc3LW9IT2dTNXBsMWdrMTYyUkFTVmVPbWxkXzg1NElDNkg3U2NNaFl2Zzh5ZjJB?oc=5",
+   "host": "anc.gouv.fr",
+   "site": "https://www.anc.gouv.fr",
+   "source": "anc.gouv.fr",
+   "tier": "officiel",
+   "ts": 1793692800,
+   "theme": "compta"
+  },
+  {
+   "title": "MINISTERE DE L'ECONOMIE ET DES FINANCES - IFIP/ATT – Rédacteur au sein du bureau B1 – Cellule Pilier 2 H/F",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaUdtS1BjRmFjZWtSdVN4MUZlZ0pHRGs5Y3F3WTJOMU9aVk4yRmdZUTVOaXJqOThSeU5VRVUxTTJLdUdibGEyeXc1TmdKWmJJd1FiVXdXSDJvRGpCMGdfZmFfcmxEbGNMSDZtdWpDMUtIUXpmVmdxM2h2SjNpUHU0dkQxMVM5dGRvSEZVbjVoN2FVcWY1ZFJwemlIVWZmZlIxS05aYVpGbG9PQjV3TXZ4dVMxZW9wMk00VGVWZjRTdDM3a2N6N29XOEZGSQ?oc=5",
+   "host": "passerelles.economie.gouv.fr",
+   "site": "https://passerelles.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1793634361,
+   "theme": "fisc"
+  },
+  {
+   "title": "CONTRIBUTION ÉCONOMIQUE TERRITORIALE 2026",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWRaREdfRnk4NDc3ak9xdVdad3A4c2F4SDdCTjFCT2xsME9icTQ2SFdPMUd4Zk5uQVI1ck4yZUZhT3VoRmVkZW9ZS1NDM0VKeFZBM3M4LUg1c0ktUERUM2ZSZW05ZkFNbmd5d2pxM2N5bFVFaWlDN1pkZ2NjTFkzU1FzUFBjR2kwOW5WRlVkcjNqc1RnOE9xMi1pZWI?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1793609971,
+   "theme": "fisc"
+  },
+  {
+   "title": "Financement de la sécurité sociale pour 2027 - Texte n° 138",
+   "link": "http://www.senat.fr/leg/pjl26-138.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1793574000,
+   "theme": "budget"
+  },
+  {
+   "title": "BOFIP-GCP-26-0016 du 30/10/2026",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS2dGUGFNeVBPOUtPNERpakstNnFPejV3YWNwdHg0LV8xUkVjVlhVS1ZFOURRWllhX05kZWswcjh1TW1jd1ViWGt3WS1QLUhXVC1oVUZZb2g4NFBVYlUwd2JuVkFXRnNFdThLd3MwOHFZdnpUM1pVeEpzYWc3SVVzTXd0MGRFYk5KTHlGbFhMemNjdmptRFlnWlJ0aw?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1793343600,
+   "theme": "fisc"
+  },
+  {
+   "title": "Flash Conjoncture Pays avancés – Budget d'automne 2026 du Royaume-Uni",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbU5KbXNIbEhBV2dvNHBFeFN2Y0ZUeXNIckRBcFNTNC1kNFhkbldiSm5MMWhtQ2lSWWRwSTF0ZzBpV2NYQ0RYMzdxdXlWM3NGOUlVV3I2TzNMQ0FGcU1vaUV4bWhtVlg1eXlWUS1NRm5wR3hxRmFOekxiWGdEemdNVjltaV94ZGx0bUliOW4wRWgweEtsWWVxVkFrWkhwUGlrcVBEeVE1ZHp4TEowcGI3RWxXVFUzLTk5bFFDY3I3U2Q?oc=5",
+   "host": "tresor.economie.gouv.fr",
+   "site": "https://www.tresor.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1793343600,
+   "theme": "fisc"
+  },
+  {
+   "title": "PLF 2027 et taxe sur les holdings : les députés veulent y faire entrer la trésorerie dormante",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUTVGcHdycFFicjZ3bXRNOUtyb09aeUc5VTRLeFV2VUFyWVFuNHE3SGh3Sm5aZGdOMXhNOTZ5cTUtM0Q5eUlnWmNHUzVqZUdpUVRiYTNKUVNkUDRRcWxUQVlnSHNEem9YMFI5SDNPaU1rYXM5NlNMUjZsSlhSNDNZVGVXVkFScGY0bWhFSFkwNmhPRGxSZGdIcmJvZ0JBM3BMcXctREtLcWRXMU1McXhNWXlpMlhsWGR3OE82VU5n?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1793343600,
+   "theme": "assoc"
+  },
+  {
+   "title": "Budget 2027 : les amendements et articles adoptés par les députés",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTWdGQV9LQWJiQ0xLNURqMVMwS24tRTNKcFZOTmVDWTJtWFlCN0hkX2RQTE5QcFhFdXByOTdySmRjckRvMkdlbVF5Zm5hMkJkWHlfem5lVHIwT3R3ZjZxTzdhaE9oalNEM1o3M3d1RWt1X1lyTk5Fb1YtU3JRNjl2ZjllamJuOEZiR19VTU9LeHd4aDQwcGRFM3VoeTkyZGxFSjBrTUo3djFxbmU0bDdRamJoeFJGRHozSkE?oc=5",
+   "host": "investir.lesechos.fr",
+   "site": "https://investir.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1793343600,
+   "theme": "budget"
+  },
+  {
+   "title": "Résoudre le fléau des désordres fonciers outre-mer - Rapport n° 115",
+   "link": "http://www.senat.fr/rap/l26-115/l26-115.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1793314800,
+   "theme": "fisc"
+  },
+  {
+   "title": "Fiscalité des entreprises",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbnVSNFM5ODA1UUNHSjItZkl1QnJmUS1zZ0kyVEdwYnBJbDRtclU0NGZVbHRfdnJqZVo3ZFBqZy02Y2pHclE3ZS1WSHBUdzY3Rmo4di04ZXBGTWdxZHpJaHFQLU5xWnBURXZjRWlzX3V0UEZKcDZ4NC1VZHIwSEVQTmF3MVMtaXc?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1793257200,
+   "theme": "fisc"
+  },
+  {
+   "title": "Résiliation d’un accord-cadre : l’absence de bons de commande ne fait pas obstacle à l’indemnisation des frais engagés",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOGtUUUpIU0JLcmpYay1DVjhrTldlLXk0bHFTdkZtUEZLVDZMZm95YXVTdmhuUXg2dXl1di1kYjZlYVRndF9oUVdJaWw3cHF6bmZxVktXYkNwNXR5bEZVcWN6ejFJelFtaGtiT21pYzg3N3VWZG5mRDJPajZzT0hmenhmeXZpX2NYb3JUNlFmSV9Tc29NcjdVUXl6dTdQVFdtdFVpdm93Nlc5cGMtVkVzRkNCUE1kWmxXWEVRMkdPVUVZZk45TlJXeUlxdUZoMDhKMV9KaWp4V1E0NlQw?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1793257200,
+   "theme": "fisc"
+  },
+  {
+   "title": "Budget 2027 : les députés rejettent la surtaxe sur les grandes entreprises",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcVRyMXpsazlPbW9PdTlZZW9jRGFqekNZdmZhOU9QR1JZRDFCenFnWkRlS0E0ZTJ6eUpVN2FYRGNGM3VvWUxCb3NxUzBzM3p2akt2dFczX3JFNl8wOWVSVkxDYXBIRVRUY2NmSEFvTkYxUW1QLVRzSDVEQ3UzZzdyRGozaF9kb1NVTTM2akxfQXpSYlVwc3JMdnRVVXNIX1lfZkZENHpJMHdQVDE3NFdlakhEemVHNVYxQld2eU1hQ1k3ZXcwUEU0eTVUR3RPa1NwS3VTMnMxVjcwTDg2?oc=5",
+   "host": "lemonde.fr",
+   "site": "https://www.lemonde.fr",
+   "source": "Le Monde.fr",
+   "tier": "presse",
+   "ts": 1793170800,
+   "theme": "budget"
+  },
+  {
+   "title": "Résoudre le fléau des désordres fonciers outre-mer - Texte de la commission n° 116",
+   "link": "http://www.senat.fr/leg/ppl26-116.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1793142000,
+   "theme": "fisc"
+  },
+  {
+   "title": "Les téléprocédures Modifier les coordonnées de votre espace professionnel",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSjZsZUJlTi1EcmZxZnJVYlRGdTA1YUY3ZTdiNzB6WGVQNVpzY0F1RE1fSmxST0MwSEdfa3hGZW42dEpJdnc2dFdLZG1CQ2xNZi1qT0lteWZ3UWtFbWFHZUJCY1h0dG55eWdVazhkMlFZWWJucmdfSUtsd1R0Skw0ZDVMbUk1U0ZoS3h5dXByeDdxTHFwb19XeQ?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1793084400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Moyens de paiement : quelle est la réglementation en vigueur ?",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQT0pHQ0tVd0FLYVNpb2pjRnZwdnBNYXpJazUxRFJ0TmlUQXdXSXpxTHRmQUMwTVdPb0duMEpqRmVqRjhheW95Y09sTTRLU1M5SHgzVS1IV2ZqQkV3VzJsYlFOZGZ0eEQzNGM1TGoyOTRTR2RCckd1bk9GMHBaeUlyeVVFdlhEQm9pMmR1OTNGTnBOTi1nenlKM21sTkpIYWQycUdZbXJjWjVZSFpQcGpvb3VUT0NBZw?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1793084400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Cessions de titres à prépondérance immobilière : nouveau formalisme et enregistrement",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVmNhUlJKd0thbU5UOW1IelZPZ1VuRDVENk80SVNacEt0ekpjbllUR3h6Znl3ZFdmV1hyNHdLaGF5UXdqdDhwVGRDX0JnMHpEM2hwQUxSS0JkaEhwVWFOX3lCQjBUOUROUnlYaml4STAyYWFSbjRuS3ZocUZGS04tTl9teGQtdWxSckxXWGR2UjQ2YnUzc1pMUWdlcjBGZl84QlktT2ZHdHlaOEhpc1JxWC16d25rQlUx0gG4AUFVX3lxTE1WY2FSUkp3S2FtTlQ5bUh6Vk9nVW5ENUQ2TzRJU1pwS3R6SmNuWVRHeHpmeXdkV2ZXWHI0d0toYXlRd2p0OHBUZENfQmcwekQzaHBBTFJLQmRoSHBVYU5feUJCMFQ5RE5SeVhqaXhJMDJhYVJuNG5LdmhxRkZLTi1OX214ZC11bFJyTFdYZHZSNDZidTNzWkxRZ2VyMEZmXzhCWS1PZkd0eVo4SGlzUnFYLXp3bmtCVTE?oc=5",
+   "host": "blog.avocats.deloitte.fr",
+   "site": "https://blog.avocats.deloitte.fr",
+   "source": "Deloitte",
+   "tier": "presse",
+   "ts": 1793084400,
+   "theme": "cess"
+  },
+  {
+   "title": "Mesures de soutien aux commerces touchés par les dégradations du samedi 17 et dimanche 18 octobre 2026",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWkIwd1k2Q1FMeldsc1FwRzJJZGJZaEhBbzRKY2xzYjVoVTVHX2lfcVhIYlJON1IyaEVUNVc2a3ZxSHVjcnhnYklxREZFQ1RZbmhsVFlCNUlIc2lORlJaU1lsS0RZQUE1dVRUNlo5TUEzYjRhczBNZFI0MzNDZGMzSXQyWkdHUFZxb1NUR184blZZZWdoNThmOE9YYlVyRFFnQ3NvaGVRMTFaeXJRTFlEQ1RVeG1PSjFaOFB1R0FQNjgzc2RS?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792998000,
+   "theme": "fisc"
+  },
+  {
+   "title": "BOFiP BOI-RPPM-RCM-40-55 - 26/10/2026",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWmJ2b3dFRzFpRHJSRXYzTFlQWUs3cXFjMXJTMkRidm8xak1BTzFxbWY1RHdZVE94RlRWck84aWtKUk5YZVlXdlNRT1dJak4xaHZwbExhRV9ocXM2WmR1TmR0SnNDNGd0c1IwemxQWmozS1Rzd3JQUERjcmlQTDdCV3N0NThfU290US1pUmVyLVNSd3ZY?oc=5",
+   "host": "bofip.impots.gouv.fr",
+   "site": "https://bofip.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792998000,
+   "theme": "fisc"
+  },
+  {
+   "title": "BOFiP BOI-RPPM-RCM-40-50-20-20 - 26/10/2026",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbkM5djI3MENXN1FmZGE0TFZ5NmxaQlo3M0pNUGUwTmhrampyRXhkMDRLYTJMTkxGOFNjWXRzS29vVC1DYnZ4eS1BamNLSFlBbFhJemZGSGNIU1hTUmd4a0V0cmUyd0gyWkh2NHhLMXhwUkl1M0hGalJ5ZlE3QUdpQmcyMFU3eUNaWHpYMDAtZjVnX3AtZlFjN3RwSXE?oc=5",
+   "host": "bofip.impots.gouv.fr",
+   "site": "https://bofip.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792998000,
+   "theme": "fisc"
+  },
+  {
+   "title": "BOFiP BOI-RPPM-RCM-40-50-50 - 26/10/2026",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX2phSm5ERk1vMk9nS1RWQS1fNGZJUDlvWEk0c292MTY4dGhJblBHbmRfbF9YN3d5OWdCb3RSVmZHVGIyMk82OVYyTjFVY3V0MzVnX09mNlJGU0doWkM1c0ZmbUdfRTJvMGMxRVhWbVJmZTZTZWN5dGpKWHZDMkcxdE15V09ZMFNvZGp6ZkY0R1g1RHJtY2RDMQ?oc=5",
+   "host": "bofip.impots.gouv.fr",
+   "site": "https://bofip.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792998000,
+   "theme": "fisc"
+  },
+  {
+   "title": "BOFiP BOI-RPPM-RCM-40-50-30 - 26/10/2026",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPamVTOU54cEY4UGdybDNzTGwtZTFpMlo0R3NwZkZDY0gzeXl6UEhKcy1TN1djTm1hMzI1Wm9vZFJTZFlBUmdjc2NPNFZ6WC1xOERFTk9OU3lVVHpndkdzZ3Q3c242S09ETlVQM0t4SDJOQTB1V05fT0p0MDFkbkFmcUJ2U0RyNC0wSDBseU9qVnhNZk0yXzBDcw?oc=5",
+   "host": "bofip.impots.gouv.fr",
+   "site": "https://bofip.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792998000,
+   "theme": "fisc"
+  },
+  {
+   "title": "Fiche pays",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02bDZGY0x2NnB5dU50QnB0REJsMkRqeWxlV1lfMkxQVE51Q0pIN2hzZFVWd1dwaHNEeXN4SThNdUUwVEJjVFU0WU5oTXVicG0wUlg2UlBSY3l2XzUwQnMzMnVlOWs?oc=5",
+   "host": "tresor.economie.gouv.fr",
+   "site": "https://www.tresor.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792998000,
+   "theme": "fisc"
+  },
+  {
+   "title": "La pratique de la dépense fiscale : étude de cas européens - Rapport d'information n° 80",
+   "link": "http://www.senat.fr/notice-rapport/2026/r26-080-notice.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1792969200,
+   "theme": "fisc"
+  },
+  {
+   "title": "Déclarer et payer l’impôt sur les sociétés",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQWdiZThRVkp3NDd1VHhldkhyUTRQM0llN285ZGs4RWZfS0NibmROalJaUlFEeHVab1RHYmVlSVJmVXNOQW5EaEZkYXVxZmhQbmdSZ1AwbkRGekctWTNNRVprNGJWY0xmYXYwU0JncnNqR0xEQmdFUjhweklOSzd6YWJhaEhSRms?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792652400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Déclarer les Revenus Fonciers (RF)",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsZGhyS3NLZ196RDBNcDhBR2pyY0lkeHpQYy1YVHJadHBaVXppTnhuUExNWE9BTlNIX003c1V3eHhUbzFVX3dKamV0aTBWR2d4S2NkdG9aN2N0S3d6TnFqZk8zUXpKUFJzd25ERUNYQ2NLSWtCd2p5WnFtdGc0QQ?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792652400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Déclarer le résultat BNC",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JREpnVnlaSHBydnNHbmxuZ0I2ZDExQXRVX25HUFlZTENEWUlNMjRWMWxiYlNKQ2xjeEFhSEFob2RHVlZRWlA4VWl6X0NUQ28zSl9kRzl2alhVZVpqeTRlNUFBR1ozRDVhSXByUk10ekNnaUVQSVAtWTVCSmZDTzg?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792652400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Déclarer et payer la TVA",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQmJZdjNGYUFyeEZINTNFXzlIeXlPamtJaWJhOFVlUUlxWm1uMGY2Zzc2MUdzdUJLX0hBYXJZSnZ6Z3ZuMTVZUXAyV2wzTExaMUlGT0hHS2lrc0lQMjlKTlQ3VnVvajYzWl84ejRoamdkTGdXUlJ2UzZORjZqRkJTaHRVb2prTTFaSGFhSS0yN3NXZjc0YjRJY2FrZm1XOWlCajNUT05wSQ?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792652400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Déclarer et payer ses Revenus de Capitaux Mobiliers",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYW0yODVpc2JPdEFxQjd3MTM4VTQ4bXB4dTVFLVlta3drNVNRNGdsc2M3ck11cHN1YzhhcTBVODhpaF9qNmxud0h2OTdRX2thZTIwUl9TWXMtSlBBN1ZkOXo4dG85cFpjUHpWS1NVZTFNZzhPZkRPdHliZEhVLWFNdEFlTmd4UEk5LXBQSEJRaTNMeFNT?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792652400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Régime Simplifié d’imposition",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN2RtcFViQnRucEc4RlRyQ2gyLWd0SWdiVHJPWGJ6N0FMR3R1ZVdIOVA3R1RIdWVmM0NZbHFQOHZLUDBtREdRYVdKeVRCajI4WU5TTG9aVFBRM3Vtd0dJa1BWWFBqVjhZTHJtUUVLYzhHZGtvaEwxSEhrZmVab3hVVHBqRHBzVlhVMlpDN01ZR003ZldLUHc?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792652400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Rénovation énergétique : nos conseils pour éviter les arnaques",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMldkSW12eTNYWTc5NHhHV2lrVnNkeGNDLUdDTzZUc3JhcDNJVmQwSDV2OWpXOE10cmdRZVFqREViM2JZOVRjS2I0SURBOW4wNGVFMHBNSmw2RUFTZUNJVmxTQ0diY1JuNDRZczNBVUNPQjlTdEY3TlVkQnlvUkdkTHYtLUl6NnRvZ2IxaXRwN25UN09Tcm83QUUwbTl4TDdMMW9vYlN0VmVhc0VRNEk4bWxtZmVlUmYyOVdiT1JRT2lfdnFmRVBuMWVPbw?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792652400,
+   "theme": "fisc"
+  },
+  {
+   "title": "BOFiP BOI-LETTRE-000088 - 21/10/2026",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa0ZrMWk0V19NY0drQUR0a0RhQUlEb1I1cTVTOTBGSDA5V1RGQl9qSEc1YlRmSjRCNXV0NnpWcUtDdUw0amNFUTkwWTBWTV85R1hRMzJuSDY5enhUeV9HdkFhV0drWFhkcHdrYVNvdUV1bExjX1ZSSXhCVmF3V1RnME1JcFJYb1BZMU5tU2RLRlpDLUE?oc=5",
+   "host": "bofip.impots.gouv.fr",
+   "site": "https://bofip.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792566000,
+   "theme": "fisc"
+  },
+  {
+   "title": "Bulletin \"DGFiP Analyses\" n°11 - Manque à gagner en matière d'impôt sur les sociétés : à partir des données de contrôle fiscal 2015-2019, une première estimation à 6 Md",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ05YcWtuRTFfNjdXSkZwaXhIb21OXzdsVjBxTUdRTWYzXzF1bHNJNUdaZXdqN01oSUxlUnlzWERWQmFNVGpIMjFzQ3U3cy1sUjdYXzZyTlRLdTk3TkF4U0hiYS1HbHlQaGhmaFd0VUNvWnozbzhDOFphT3BRdVdUUnBlMVl1NDBudnZLNGNBZTBxV0U2emMyVVBxTldpYmRSb0o5UklrRWsxOHhUdTJwazV5V0JWRHNKLTRvRDlhUkk?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792502666,
+   "theme": "fisc"
+  },
+  {
+   "title": "Taux réduit de TVA sur les matériaux réutilisables de chantiers - Texte n° 40",
+   "link": "http://www.senat.fr/leg/ppl26-040.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1792447200,
+   "theme": "fisc"
+  },
+  {
+   "title": "Facturation électronique : les bailleurs en LMNP, LMP, à ce jour concernés ou pas ?",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS1p3YzhwQkFYV1p4dHZIcVlfcXI2M0ZBMi1MQ3ZLdFE5dk9yUlNYbWMwSXc1V1dMcW85NHRnQi1uYTF4QktMbGpoQ2JTOVBDVU53a1ctc0tZMmV0NXN0RTZzZzlxY0RTeVMtc24tMERJNzhKOWtoczgtOHdPLVA4OEFOQmNlZVI4aDZuUU5wWC1nbHk2S2x5MXVtQTVzX1dhVUswNWI5dmJWeVZvOThESkgwMlg?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1792393200,
+   "theme": "fact"
+  },
+  {
+   "title": "[Vidéo] Les dernières mesures d’aide et de soutien face à la hausse des prix des carburants",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYjRhUUF5U0d3dVp3cU44UzhVOFRRZnNIUDVyS0E4bjBkcmMxX2tTVXQtXzctazR0SXhOQXVLd04tUDJzc0JJbXBCQXh0dm1Ta2xqcWpLWDE0VGV5dUMzMmppQW5jU1pmcWhZVEVpbmZTWXBLN0RxUHRHUmVVZjNyQVVLUU5sbkl4d0hzaVdBRklEaWNQNHh3WU1xWjZMZ3U2bFFNWG1jVDhIMmdIQkpZQjFqXzcyNjd1VGF1Vm9mVkR4SFRr?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792134000,
+   "theme": "fisc"
+  },
+  {
+   "title": "Brèves de l'ASEAN semaine 42 (2026)",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVkRLRWN1NDRReWZfN19jSlI3YVA0cDhqcEZ3MGgzcVI1SGIxTmQxelZnMTQ5bXBvbUlyeV9ZM3dySmNNU29KOWpWRVE5UHp5em5LZXN1NUJJMTdmMFNDcEY2VUNIN1pXeU1mc0hhaW5Rei04akRaVHpoMXZxVWcyc1h0Y3cwZkhEWE0ydFZHWmxvcDg?oc=5",
+   "host": "tresor.economie.gouv.fr",
+   "site": "https://www.tresor.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792134000,
+   "theme": "fisc"
+  },
+  {
+   "title": "[DOSSIER SPECIAL] Projet de loi de finances pour 2027",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZmFISUp5akhJeDVqd19FWXdSaGdkd2FyOFRvYTd1ekdSTHhzZDk1UURhTnJ4dzRnWDRpQWRPbTlnM2kzNEs4eUxYa21TcFAtUUpCNTJndmxyeE55QUxkdmJRVFA5ZXRlYnRzWFh0S0sxdElVdGtpQWY2dnZ6aDlmREwxUWdvaUEwUXNvQVNqaUpidGlZN0tDc3U0RW15M3pIeDZEUkxrUmtITVE?oc=5",
+   "host": "efl.fr",
+   "site": "https://www.efl.fr",
+   "source": "Éditions Francis Lefebvre",
+   "tier": "presse",
+   "ts": 1792134000,
+   "theme": "budget"
+  },
+  {
+   "title": "Facturation électronique : cas d'usage n°33 - TVA sur la marge",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcktwakEzbkFOM2J2ZjhoekFXSG5sVFRNR0pkR2h6RnhEcXM1OVRqa1FBelVrdFhOYmRSSUY0SmJfcVc4cW9sZTBKUG9Kdmg4S3RrOEs3b2w3RjE3VklIOVQzb3NQdU9EOGRtektqT2VNTDhockRBVkFYYkNUUHd2R0VhWVFDNVVPR1A1eU5yVVVxZ28xUy1YTUt6aHhGeDIzSmZrSDMyMXNDUkdkaDJiRWszNGcxRGNnUGYtS2VZTXM?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1792134000,
+   "theme": "fact"
+  },
+  {
+   "title": "FOIRE AUX QUESTIONS",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNN3Y2OTdvQ2RkT2ZYMl92UlQ2elBYVjV5bThPQXRvR1pibXNHdlUwSjQzaF9PaVlRN2VIOExJYWZmOEk5RmZNWHpTTngzcDBuS2lLV2tibE1pdDNxZWZzWGFIa0Fmc0dkcnBmMVA0el9MZmxSbnBTX3NZQWxxeFAzTURtaHBnZ2dhM0tGVlNHeDlCTzBlN1lRUWF1d2lRQzRmcmhuWWZaT0JTeF94ZHBTRm9uc1pERzR3MkdTb0tSQkFwQmNENU1FQjNYU1BFV2ZjYjZNN0I1RTdyTUM0M0lQeDNkakdsUm5xdUM5RTNvT2xodzRZdnc?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792133515,
+   "theme": "fisc"
+  },
+  {
+   "title": "Si j’utilise la filière EDI pour mes déclarations et mes paiements, dois-je tout de même créer un espace professionnel",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUDhhMS1EZGxYTnJ3dkEwb2VzTElEU3AtRzlJTG8yV0Q2TWFlWUw0N2tKOEpUXzF5Mkp0REwwZzVNczVnSG9FRExFaXI4WEJpdmhmUzROUlJQY0NxSzBZR3FSTVNXZ0hUSXRXSUp6NXR0RXBmTWdpdlVHTVQ3Y3Bpc3NNV29aVklOb1N3M1c2T3hhOUZ5eFVlSXRLOE5nMnFIci1Mek1WcjlZQ21LUGFHd0F3aDB6YlpTTnRsTVJTWW9MZw?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792047600,
+   "theme": "fisc"
+  },
+  {
+   "title": "Dans quel délai puis-je faire une réclamation ?",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNNdUFVY1dfN2diS3d3WVpCOUVOcWo5aGNUWmVNUndjdnhtOE43bGw4c1NfNWUtSHAzaTFQVXVnazBhYnNobmlHNTZuak9CUEU3alNBazhSMEx4cGlZYWpmYldXeWNGcFM4MlM4dUZkWmJRX09kcllvYzFWOUdybFEtOHlCd0RNcGlmT0d4VGdiTDBpRTFhN0lac00?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792047600,
+   "theme": "fisc"
+  },
+  {
+   "title": "Comment puis-je contester mon impôt professionnel et à qui dois-je adresser ma demande ?",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeEFtaXljZGc5M0t6QlpJZ1ZDOGx5Wi1QMGZrV01iWG1lVzd6MTZNbW8xNThocHlLT0VqN1hSd3ZKTEp5OUMtdHZVbXlMOG9FSGxDcXpUaHFWd21USDZCY1ZIZ2p2X1A5Z3RIbUpjbi03cjlDZzBENTg1QTRmZWJDNzVZWXNSb1NWYnNubW9LRGpENVlOSWs1aUxTQkFkVy0yblRmRnZNY3JJalppQzk5eURGdU55QVcyaXM2ODRtLXRfZw?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792047600,
+   "theme": "fisc"
+  },
+  {
+   "title": "Quelles sont les suites d'une demande de remboursement de crédit de TVA ?",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONW4tWTFHaldRdGlGNVhsRHVCNXN5aHNsUUtrRTAxUGFzdU01SFczdVN1QVdyRlc5M3lzQXBvc0hqcGdKdHZrYVZLaWZXSU9OaEd6ekYxXy1yUFFhVXBORVBWTW9xbU00UHFmTTVGMFQxaG1IVWZOd0lScS1vSTEwQ1JnclBIeHMwdDZCTWY3bVpUMjlsN3QtZGVrWDBDaVZlZWJMeGwzSFlCQUwza0RWSUV2TWpjcWtjbzBYMnBvZTdqMmxG?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792047600,
+   "theme": "fisc"
+  },
+  {
+   "title": "Dois-je faire une réclamation lorsque je corrige ma déclaration de TVA en ligne ?",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTE5zbzR4Q3BuMmdtd1pFTzkybGptYW9jSkVIN21ueUhQTFNHYi1DaWpRUnBJVlM1WTZxei1Lekh6aDlFS2tCaGJhQlNBTGdrTGQwMmJFNjVMVkNFMmoxUG9aNEZEZEVrVGZpRVl2TXhaa1BFUmhxaExYb3lDWnBVbWFjaTdOVk8ybDJqWi1NZ1YyYkFlMkd0eVF2WTlXM2daYnA5eHRGS1QxQTdpRHZpS0FrUkRlNXF3VHFCNXRUVTk3Zw?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792047600,
+   "theme": "fisc"
+  },
+  {
+   "title": "BOI-RSA-ES-20-60 - RSA - Épargne salariale et actionnariat salarié - Actionnariat salarié - Management packages",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON21IRGFaZjI1WjhTZDVvbVFnTnY4SXh5YTBpUzhCc0NzakU0QjhuZVZSTXdqdEJnbG1scHE1OHNoeWIzN0xNNlRpbzk0ZklERFpmM2dELXQ1VS1ualhKY3ZkV2E1NHh3ek0xNThNbzM5Zkdpd0JBUGdzUnotSWdieGd5UXpiaUZubkd1cG1nU0JkMzg?oc=5",
+   "host": "bofip.impots.gouv.fr",
+   "site": "https://bofip.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1792047600,
+   "theme": "fisc"
+  },
+  {
+   "title": "Puis-je modifier mes acomptes d’impôt sur les sociétés ?",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeHYyVzNWZ1cwSUhhdlYzUnQ2ZjJQUXJYTXA1LU1fWWRDQmpFcUtlTXM2WFFocXp3ODlKYVBaVGh2dUVhT1pNeTJSeFlSU25GZDQ3MGZhQWc4R1VXZFhSTEFpUi04cGswVmtnWERnaW94RFU0azhPMkJ2ZHNJSTFZQVA4cWFvZGM4S1Y5N2cxSXM5am5qR3MwYjRwa0dRdFowMC1RT1drRQ?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1791961200,
+   "theme": "fisc"
+  },
+  {
+   "title": "Je suis micro-entrepreneur, puis-je déduire des charges ?",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTDBWTG1RUXNVRmlCSlpHWkc5eW1iNndDeEFpSkFWRVh5dnU1WWhLMjhadk9IN2JLTFV0bzFNUE80V2swand2ZlhmQWF2cXFSazdpRUR1S0xBRGp5bG1NcmlXRWdGVWFHbUZvTHBPRGNZZkN0R2c3UVVPLTBhQnYtX3pQa25PYWpnNkJYTk5PTHNJNjRjUjFpamFPQ3dldkswUzFMdWFwa2g?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1791961200,
+   "theme": "fisc"
+  },
+  {
+   "title": "J'ai un contrat de prélèvement mensuel ou à l'échéance pour payer ma CFE, et le compte bancaire associé n'est plus valide. Comment le modifier",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZHVkZkZleUJFblV1MHMwVW1wM1ZEendLek9Fa3h3ZkxIMm05NHNhekp2NEswQUlaaEhYdzFMUWJXbVJsdmd0dlJqVEpGUVJPR3JHczlTNFp5Y0lMSTZxUm5SWTdacHJfRUI0akRsZTk5TnVxdURmbElGVG9DdC1XcXJfcGF2QlFaUG9mYzQyZnljWG9DRnlOR1ZlbTc5dS1SOFNTdHBrQWkyZ3I0S2ZmbGllMTQzaDRuR0RJSW5Tczk2OGc?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1791961200,
+   "theme": "fisc"
+  },
+  {
+   "title": "Quelles sont les conséquences si je ne respecte pas l'obligation d'enregistrer un acte sous signature privée",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNE9hZVZvLTB0NWw0NEM0RlhhQVY5MENLa1BTQjd5Rjl0UTI1WkJEcnNvMDlJVThiRGJmMnNXdFRlcFBwWjB3Wk1RdHRiRExjaGdJdUxfYmVkS2ExTnAtMTY1anp3SU5BNzZycnpjY2VHOGQzd3NMZk45c2RQQWVxcGtMYkF4RkVFd2F2dGQtdGIybHJzMnVSS0NqMjZnS1F5aEtqbmZFLVdodnJweHJJZWw3V2tjUW1aWHc?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1791961200,
+   "theme": "fisc"
+  },
+  {
+   "title": "Brèves économiques d'Irlande - 3e trimestre 2026",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1RFaE4zY2N6QnRfeE5Rd0JpLWFhZEJIdThEQkZzOWhsOVo4bWlLUHZGMUtscTRPblNZU3Z6TU9lV012Z0tqN0N6cmFkdEdSajhxbzdmaXROMEticXlHWnlHSGw4YmlLV2d6Szh6ZEtXbzkzVXJSOHVxT3Z3MHVSTElmTjdaSXVsdVZSUGQ3bndWblRYSEVmeEN5eFRZWG0xVWFXTw?oc=5",
+   "host": "tresor.economie.gouv.fr",
+   "site": "https://www.tresor.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1791961200,
+   "theme": "fisc"
+  },
+  {
+   "title": "#PLF2027",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQW5tdVUzYWFLazhrbl9YRlRlVy0tanB0MU13Z0hLdVdPTFN6WUZUdFZfQkg2YWlGalNMM0VyYTBaak5tVXhId2dONWZvRXdnVk02cndkTHRTbmVCUEhBaHRhNER2bzA0TURYSjBQeE9YRDgxOWF1M25zWFVuVlJ1b1hjbkRzSzRLdmc?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1791901778,
+   "theme": "fisc"
+  },
+  {
+   "title": "Frais de transport des salariés : quelles sont vos obligations ?",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUktSUDVLNG9qYW5Ib0t6bm1sWldBUzdmRmdvR0JGYW9CTlBONUMxY0o0dVNmQ0ZTei1ERTh6cGV3NnlBMzh2OHRORnNXNjZ1QVR0MDgxT2YyaEd4ZmNTSVlGSm5qZmRIOXhTYlN1ZUZjUmZLWTJwWmNEWnNvTFh5NVZuWUxlUndLLVM4WkxmZGlFQ0xlRG1aZkRjNlJEaVpkaEs2TEZ5RHRGWHA1d2lwUkJvSXNYU1ZaMVVpa01BdGtXd3pWMEV2enZuVDBfR0xrVUE0VG1nbmVTcmFZVkVPNg?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1791890070,
+   "theme": "fisc"
+  },
+  {
+   "title": "Je cesse mon activité, ai-je droit à une exonération en cas de plus-value professionnelle ?",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVnE2TXR3MXZuSE0wTnZWN2xKODlleW56Tnl5OUgySDBkdjJfSXZYQUk3Yllsa0RqQ2djRkZMNzRoWXdfMmpPdXVOX3l4ZVVDSFQ3YTBaSG9yVk4tZHc0alp1bldGWFVZZUtjd2lSRHZaZXhHejBEODdzUEdFM2JEVXlucjhUS1g0cXg5TW9mYXpvb3BKenBpZGVCb3Uzc2g5?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1791874800,
+   "theme": "fisc"
+  },
+  {
+   "title": "DGFiP Analyses | Manque à gagner en matière d'impôt sur les sociétés : à partir des données de contrôle fiscal 2015-2019, une première estimation à 6 Md",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQemc4UGxpNHp5VFdMZHFBSlhTMkhtbGFqZDFxTG1xMzJxQUdRckRGcG9Fa05iSFpLV2wxUkZFa0ZDVlJreEZxMzFJYVotMG1EeFdTb0Z2OWEwbW9WV01SQ0V2d2JZNVh1LV9MdzFWQzh3VGlIMWJWeG1kOU5wZWJDOFk4OEdOVzFXMGh0dmVDNUl4WHZRRU8zOVdMYlBLTTRwcncyODBROFFCbU5xU3pwUWtUQmJDQ0lwVVhNeFhn?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1791874800,
+   "theme": "fisc"
+  },
+  {
+   "title": "Les téléprocédures Créer un espace professionnel simplifié et adhérer aux services",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZU9sOUtYWVF0TXN4STZRXzFZczJJRGZSWVRlZktScGZldTlDZTY5VXJWOG1RRjVGanBqR3piajVJXzBxZEczQ0ZiaUtmTGNhUGM4QzNmNjhBUFRWLUxiZ1JWa3BkMVMta0dKSFdLZllfRlpua3Rrb0VwNUF0bXF6TFhkTXhrd3NjS1A3cXlSTmZGZS14ckJ3WlhnaEtzNU9kWU1OWQ?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1791788400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Les téléprocédures Demander une adhésion aux services en ligne (mode expert)",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX1c1aDZQdnBDdTh5VDBMT2k1bEFVV082TG5WOXJBUlgwVGRnNzVuUVhlMzFpUlhEQTdwUkFLNkpHTEFQaWFiUmE0MFlXTkdicHljRmpITnRreF8wV3ZaS1haN0JnVVlIZzJjeVVpYjlNOWNoeGwxTGdjV1lheW5FcWs4ODB4Z2pRWHlCX2FSeUZhZG14ZTFmWDhB?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1791788400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Les téléprocédures Cabinets comptables et professionnels de la comptabilité- gestion",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZXZRVWtReG5MY0RPak41UzdzNWsyZEN6Q2xLeUZId0QtRi1PLUNWM3R5V1NYQTVEc3pmU1JEYTRVTXR5a0NTSllEbF9rZG95MUczaXJuYjFNTVFYZkoxMTk0ZktzOTNhbk1wSHB1b3VvN0ktWlF1V0RFZzljb3dCbEVXWWozSlIxa0R6QUVoaWRLZHJjN21ERjFB?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1791788400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Demander à remplacer le titulaire d’un service (substitution)",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMS1mMkhSaTZyWnJmSkRnLTN1VUxMTWlFd3llUzZ3dUZ2TXQybWJfT0Q3ZUNZVmVJd2JaVkVRWFRxUnplX2ZHd2oxZk1XMjJabi1HcFJsSnNwTmJobFFrYmF1UFNZSFNuN3VUWE5STUlNR0laTXB4eHdCbDQtWVU1dmNraTZJcDFWa0ZULW1rUFo4OTVCbE5Wa01pVQ?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1791788400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Les services en ligne de l’espace professionnel",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DUWhFSHFLYm4weTEyd3pGNnNRdnE4STZobWJBYi03RGw0TXpOWmNWY1l3czh3RlEwbU5zSjB2M1E4aThROFR6MlRVSlNCU25Rd2VTX3d3?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1791788400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Gérer les comptes bancaires de l'entreprise",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbXJoaUN6ZXpvTlhUY04xbzU4bkFJazZ2LVJBcWlpRERoZS1taFREdFk1blR5X1lIV00xSDlYekpjX0dwRU91eGhGNGo4NXkzZzNHb2U4alJtXy1paWl6MDRjUWVtZFFnNDM4UWg5emh2dVpMWUhER0pWQTlsZUNYQmdFRHF0b18ycFRoNS1EbW5Id0ZkUVlQRFVqTnVuVlE2aGJjbHpZNzdHT1M3eEE?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1791788400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Les téléprocédures Désigner des délégataires (Acteur Délégant ou Acteur) et consulter les délégations",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaVFkbVExSEkzOWw5TF84NVdzTUdtNFRmVEJiOFh1UmNBRTJvZjdtejcxOE0wVVBSMVFUUVhRRG5vNldzby02OXRERWVkLUp3S1czeTdxNHJXajF0WVpycGlxdm5IT3ZpMXFQVVp5bVlscVQxOVFyenFIeHZfdzJ4dk5NbTZMZjNWTW1tdWNIdDBQR1BPMDQ2WA?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1791788400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Les téléprocédures Créer un espace professionnel expert",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0RLMVlqbXBFNUFfdkhKa0dvSjlNMXl0WTM4bzN2Sk5tR1ZPWWpjZzd6V3BxQzV6LUhrNXlxVmtMOWRzSk5Tbml3blJSRDUwVmZocjNUMHJFZ2RTU3VXcjVNZEIwa01KSWVMREJCU25rWnAxWTdwamhONDYxWWptTE4tT09rdms5ZzlsczRySFo4dmJzamY1emlCWGdOaVJGS3d4cWYtTENuZnlSVUE?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1791788400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Les téléprocédures Désigner un Administrateur Suppléant",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHlDNjE4SUFtal9kVTZYVE9oT1JlOWowS2ZQYUZqRzNCbjRhNFRjTW5JVFlLVDhYczZQVlhMTHk5WTFLeEZvLVE2c21kS2E2ZXZJOU0wbldYbEtBcVBtSm1zTTVyRFI0bXJmNzVaeE1XYlBCc1VvNFlyNFdKcFF3Sw?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1791788400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Les téléprocédures Consulter et supprimer vos services (habilitations)",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNUJ5djVyekxOZ0xrMlM3cVB3VTI5VERhYzhNZ0xmMzYwcmdKT3NxX1RsbXYtelJPbVRJeVk2cGJVeExNMDdzVnBIaGFrU2ZYNDZuZ2lMVzdoT25KSnRPTnVYbENZamZUZVhHeFlmcnNlX2Qzc3M3VzRoNXZsS2ZDRQ?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1791788400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Quand une SCI passe à l'impôt sur les sociétés par les associés",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSlJNRm01ZTkzemkyQmEzVm1WUEF2eDdnbUl4N3VWejhVSG80QlVTVWFSOUYwb09Rcjk0OXpVYTJXQnhrWmpZbjRKZUJQVDR6eGMyLTNvTnp1VzZRR2xjTlZrUktfaHhPOWZYTlgyRTdVUnVrdTc4bVQydHRXSHhvbkNXNEpQTXBLU2NsSHV5VnQtWkI1T1dtaA?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1791788400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Cessions de titres de sociétés à prépondérance immobilière : un guide pour sécuriser la pratique des avocats",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWDJLaE9HdWN1RmFzOUQtaFo1ME91dnVnbzRuNHVlazR2bzNrdXZ1Wk1WT3FSa2VxQ3hvWFNuX0t0NG94dmpfNW8zN296Zmd3QlJtaTN4UDBRMDAzZzE3MzVNSmF1aGZYY0xPZ1V4NHhITkVWOHI5b1JKLWl4NjJ2bDNqRjBMcWdFX2xNZkx3bEtzWEtXWXJLa1lTTmEyNTVuRVZTNWxWYk5uTVY4WWREdXFwd2l6U2xyWG8xLVV6by1QeUx0OEJ4bHB3czlWc3ZUZFNwSg?oc=5",
+   "host": "cnb.avocat.fr",
+   "site": "https://cnb.avocat.fr",
+   "source": "Conseil national des barreaux - CNB",
+   "tier": "presse",
+   "ts": 1791788400,
+   "theme": "cess"
+  },
+  {
+   "title": "PLF 2027 : la Commission des Finances de l’Assemblée nationale rejette le texte",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNE1wa0h0aklCMmlKSl96NmV6Y1I5bDJvWE9wQ3NlSmpoMTZQdklRLWhreDRfN1lmamJWYlo5WTRMRHJpSlNyUHBodHlBY1NrUjFyZVd4NVM2MzI1dGVobzlGYjVaYnMxLVdlU1I0OUFaR2hWSW9hNElOQ295M2RiZEZzTUE3QXVNWHNfSW12WDFRWEliQmpxQTRtRHo0czJsLWo1aHZmdnVWTy0waDJpRTVCdWROM2l5YlBTOGxqaF8?oc=5",
+   "host": "kpmg.com",
+   "site": "https://kpmg.com",
+   "source": "kpmg.com",
+   "tier": "presse",
+   "ts": 1791788400,
+   "theme": "budget"
+  }
+ ]
 }
