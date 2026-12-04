@@ -66,6 +66,8 @@ h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.1
 /* bandeau */
 header.top{background:var(--hero);color:var(--hero-ink);padding-block:44px 30px}
 .brand{display:flex;align-items:center;gap:14px}
+.logo-link{display:block;flex:none;line-height:0;border-radius:8px}
+.logo-link:focus-visible{outline:2px solid var(--hero-ink);outline-offset:3px}
 .brand img{width:68px;height:68px;border-radius:8px;border:1px solid color-mix(in srgb,var(--hero-ink) 30%,transparent);flex:none}
 .kicker{font-family:var(--f-mono);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--hero-muted)}
 h1{font-size:clamp(2.2rem,6.5vw,3.8rem);font-weight:700;letter-spacing:-.01em;margin-block:12px 14px}
@@ -180,7 +182,7 @@ footer{margin-top:56px;padding-top:18px;border-top:2px solid var(--ink);color:va
 <body>
 
 <header class="top"><div class="wrap">
-  <div class="brand"><img src="logo-512.png" width="68" height="68" alt="Logo : un K en pinceau avec une flèche montante"><div class="kicker">Société civile immobilière · Impôt sur les sociétés</div></div>
+  <div class="brand"><a class="logo-link" href="#une" aria-label="Aller à la une"><img src="logo-512.png" width="68" height="68" alt="Logo : un K en pinceau avec une flèche montante"></a><div class="kicker">Société civile immobilière · Impôt sur les sociétés</div></div>
   <h1>Veille SCI à l'IS</h1>
   <p class="lede">Les publications officielles et la presse spécialisée qui touchent une SCI soumise à l'impôt sur les sociétés et ses associés. Chaque ligne renvoie au site d'origine.</p>
   <dl class="stats">
