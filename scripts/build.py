@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Collecte les actualités, puis construit le site statique dans _site/.
+"""Collecte les actualités sur les SCI à l'IS, puis construit le site statique dans _site/.
 
 Utilise uniquement la bibliothèque standard de Python.
 Lancé toutes les heures par .github/workflows/update.yml.
@@ -28,34 +28,37 @@ TEMPLATE = ROOT / "template.html"
 SITE_URL = "https://kirai76.github.io/veille-bts-cg/"
 
 THEMES = {
-    "fact": "Facturation",
     "fisc": "Fiscalité",
-    "soc": "Social",
     "compta": "Comptabilité",
-    "alt": "Alternance",
+    "assoc": "Associés",
+    "cess": "Cessions",
+    "budget": "Budget 2027",
+    "fact": "Facturation",
 }
 
-# (thème, recherche). Modifie cette liste pour suivre d'autres sujets.
+# (thème, recherche Google Actualités). Modifie cette liste pour suivre d'autres sujets.
 QUERIES = [
-    ("fact", "facturation électronique"),
-    ("fact", "e-reporting facture plateforme agréée"),
-    ("fisc", "loi de finances 2027 entreprises"),
-    ("fisc", "TVA entreprises réforme"),
-    ("fisc", "impôt sur les sociétés"),
-    ("soc", "paie cotisations sociales Urssaf"),
-    ("soc", "DSN employeurs paie"),
-    ("compta", "plan comptable général ANC"),
-    ("compta", "expert-comptable profession comptable"),
-    ("alt", "aide embauche apprenti"),
-    ("alt", "BTS comptabilité gestion"),
-    ("alt", "apprentissage alternance réforme"),
+    ("fisc", '"SCI à l\'IS"'),
+    ("fisc", '"SCI" "impôt sur les sociétés" fiscalité'),
+    ("fisc", '"SCI à l\'IS" option IR ou IS'),
+    ("compta", '"SCI à l\'IS" comptabilité amortissement'),
+    ("compta", 'liasse fiscale 2065 société civile immobilière'),
+    ("assoc", '"SCI" dividendes associés flat tax'),
+    ("assoc", 'taxe 20 % holdings patrimoniales SCI'),
+    ("assoc", 'bénéficiaires effectifs registre SCI'),
+    ("cess", '"SCI à l\'IS" plus-value cession'),
+    ("cess", 'cession de parts SCI prépondérance immobilière acte'),
+    ("budget", 'projet de loi de finances 2027 immobilier'),
+    ("budget", 'projet de loi de finances 2027 impôt sur les sociétés'),
+    ("fact", 'facturation électronique SCI TVA'),
 ]
 
-WHEN = "30d"          # fenêtre de recherche demandée à Google Actualités
-KEEP_DAYS = 60        # on garde les articles pendant 60 jours
+WHEN = "60d"          # fenêtre de recherche demandée à Google Actualités
+KEEP_DAYS = 90        # on garde les articles pendant 90 jours
 MAX_STORED = 150
 MAX_SHOWN = 60
-UA = "Mozilla/5.0 (compatible; veille-bts-cg/1.0)"
+DEADLINE_S = 300      # temps maximum alloué à toute la collecte
+UA = "Mozilla/5.0 (compatible; veille-sci-is/1.0)"
 
 MOIS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
 MOIS_LONG = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
@@ -72,14 +75,14 @@ def fetch(url):
     if test:
         return Path(test).read_bytes()
     last = None
-    for attempt in range(3):
+    for attempt in range(2):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=25) as r:
+            with urllib.request.urlopen(req, timeout=20) as r:
                 return r.read()
         except Exception as e:  # noqa: BLE001
             last = e
-            time.sleep(2 * (attempt + 1))
+            time.sleep(2)
     raise last
 
 
@@ -116,34 +119,45 @@ def parse(data, theme):
 
 
 def norm(title):
-    return re.sub(r"[^a-z0-9]+", "", title.lower().replace("é", "e").replace("è", "e").replace("à", "a"))
+    t = title.lower()
+    for a, b in (("é", "e"), ("è", "e"), ("ê", "e"), ("à", "a"), ("ç", "c"), ("ô", "o"), ("î", "i")):
+        t = t.replace(a, b)
+    return re.sub(r"[^a-z0-9]+", "", t)
 
 
 def load_previous():
     try:
-        return json.loads(NEWS_FILE.read_text(encoding="utf-8"))
+        d = json.loads(NEWS_FILE.read_text(encoding="utf-8"))
+        return d if isinstance(d, dict) and isinstance(d.get("items"), list) else {"items": []}
     except (OSError, ValueError):
-        return {"items": [], "last_success": None}
+        return {"items": []}
 
 
 def collect():
+    """Renvoie (items, état de la collecte). N'écrit news.json que si la liste change."""
     prev = load_previous()
     now = datetime.now(timezone.utc)
+    started = time.monotonic()
     new_items, status = [], []
     for theme, query in QUERIES:
+        if time.monotonic() - started > DEADLINE_S:
+            status.append({"query": query, "ok": False, "error": "temps dépassé"})
+            continue
         try:
             items = parse(fetch(feed_url(query)), theme)
             status.append({"query": query, "ok": True, "count": len(items)})
             new_items.extend(items)
         except Exception as e:  # noqa: BLE001
             status.append({"query": query, "ok": False, "error": str(e)[:120]})
-            print(f"[avertissement] flux en échec ({query}) : {e}", file=sys.stderr)
+            print(f"[avertissement] recherche en échec ({query}) : {e}", file=sys.stderr)
+        if not os.environ.get("VEILLE_TEST_FEED"):
+            time.sleep(1)
     ok = sum(1 for s in status if s["ok"])
-    print(f"{ok}/{len(status)} flux ont répondu, {len(new_items)} articles lus.")
+    print(f"{ok}/{len(status)} recherches ont répondu, {len(new_items)} articles lus.")
 
     limit = int((now - timedelta(days=KEEP_DAYS)).timestamp())
     seen, merged = set(), []
-    for it in sorted(new_items + prev.get("items", []), key=lambda x: -x["ts"]):
+    for it in sorted(new_items + prev["items"], key=lambda x: -x["ts"]):
         k = norm(it["title"])
         if not k or k in seen or it["ts"] < limit or it["ts"] > int(now.timestamp()) + 86400:
             continue
@@ -151,14 +165,12 @@ def collect():
         merged.append(it)
     merged = merged[:MAX_STORED]
 
-    data = {
-        "updated": now.isoformat(timespec="seconds"),
-        "last_success": now.isoformat(timespec="seconds") if ok else prev.get("last_success"),
-        "feeds": status,
-        "items": merged,
-    }
-    NEWS_FILE.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-    return data
+    if merged != prev["items"]:
+        NEWS_FILE.write_text(json.dumps({"items": merged}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print("data/news.json mis à jour.")
+    else:
+        print("Aucun nouvel article.")
+    return merged, status
 
 
 def esc(s):
@@ -169,8 +181,8 @@ def fr_date(dt):
     return f"{dt.day} {MOIS[dt.month - 1]} {dt.year}"
 
 
-def render_news(data):
-    items = data["items"][:MAX_SHOWN]
+def render_news(items):
+    items = items[:MAX_SHOWN]
     if not items:
         return '<div class="empty">Aucune actualité récente n\'a pu être récupérée. Le prochain essai a lieu dans l\'heure.</div>'
     out = []
@@ -209,7 +221,7 @@ def render_journal(today):
     return "\n".join(out)
 
 
-def build(data):
+def build(items, status):
     try:
         from zoneinfo import ZoneInfo
         local = datetime.now(ZoneInfo("Europe/Paris"))
@@ -219,18 +231,17 @@ def build(data):
     updated_long = f"{local.day} {MOIS_LONG[local.month - 1]} {local.year}"
     updated_hour = local.strftime("%H h %M")
 
-    ls = data.get("last_success")
-    if ls:
-        d = datetime.fromisoformat(ls).astimezone(local.tzinfo)
-        collect_line = f"Dernière collecte réussie le {d.day} {MOIS_LONG[d.month - 1]} {d.year} à {d.strftime('%H h %M')} (heure de Paris)."
-    else:
-        collect_line = "Aucune collecte réussie pour le moment."
-    ok = sum(1 for s in data["feeds"] if s["ok"])
-    collect_line += f" {ok} recherches sur {len(data['feeds'])} ont répondu."
+    ok = sum(1 for s in status if s["ok"])
+    collect_line = f"{ok} recherches sur {len(status)} ont répondu à cette mise à jour."
+    if items:
+        newest = datetime.fromtimestamp(items[0]["ts"], timezone.utc)
+        collect_line += f" Article le plus récent : {fr_date(newest)}."
+    if ok == 0:
+        collect_line += " La collecte a échoué cette fois : les articles affichés datent de la dernière réussite."
 
     page = TEMPLATE.read_text(encoding="utf-8")
     repl = {
-        "<!--NEWS-->": render_news(data),
+        "<!--NEWS-->": render_news(items),
         "<!--JOURNAL-->": render_journal(today),
         "{{UPDATED_LONG}}": updated_long,
         "{{UPDATED_HOUR}}": updated_hour,
@@ -245,7 +256,10 @@ def build(data):
         shutil.rmtree(OUT)
     (OUT / "data").mkdir(parents=True)
     (OUT / "index.html").write_text(page, encoding="utf-8")
-    shutil.copy(NEWS_FILE, OUT / "data" / "news.json")
+    (OUT / "data" / "status.json").write_text(
+        json.dumps({"built": local.isoformat(timespec="seconds"), "feeds": status}, ensure_ascii=False, indent=1),
+        encoding="utf-8",
+    )
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n", encoding="utf-8")
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -259,4 +273,4 @@ def build(data):
 
 
 if __name__ == "__main__":
-    build(collect())
+    build(*collect())

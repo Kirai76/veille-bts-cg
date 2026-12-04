@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Journal de veille BTS CG : comptabilité, fiscalité, paie, alternance</title>
-<meta name="description" content="Veille quotidienne pour alternant BTS Comptabilité Gestion : facturation électronique, loi de finances 2027, TVA, paie, aides à l'apprentissage, échéances et sources officielles.">
+<title>Veille SCI à l'IS : fiscalité, comptabilité, associés, cessions</title>
+<meta name="description" content="Veille quotidienne sur les SCI soumises à l'impôt sur les sociétés : fiscalité, comptabilité, dividendes, cession de parts, taxe de 20 %, budget 2027, échéances et simulateurs.">
 <link rel="canonical" href="{{SITE_URL}}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="Journal de veille BTS CG">
-<meta property="og:description" content="Actualités comptables, fiscales et sociales pour alternant BTS CG, mises à jour toutes les heures.">
+<meta property="og:title" content="Veille SCI à l'IS">
+<meta property="og:description" content="Actualités fiscales et comptables des SCI à l'impôt sur les sociétés, mises à jour toutes les heures.">
 <meta property="og:url" content="{{SITE_URL}}">
 <meta name="theme-color" content="#1E6B57">
 <!-- GOOGLE-VERIFICATION : colle ici la balise meta donnée par Google Search Console (voir le README) -->
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"Journal de veille BTS CG","url":"{{SITE_URL}}","inLanguage":"fr","description":"Veille comptabilité, fiscalité, paie et alternance pour les étudiants en BTS Comptabilité Gestion."}
+{"@context":"https://schema.org","@type":"WebSite","name":"Veille SCI à l'IS","url":"{{SITE_URL}}","inLanguage":"fr","description":"Veille fiscale et comptable sur les sociétés civiles immobilières soumises à l'impôt sur les sociétés."}
 </script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600&display=swap">
 <style>
@@ -103,8 +103,12 @@ td.d{font-family:var(--f-mono);font-variant-numeric:tabular-nums;white-space:now
 .panel h3{font-size:1.15rem;margin-bottom:10px}
 .panel p{margin:0 0 10px}
 .big{font-family:var(--f-mono);font-size:clamp(1.8rem,5vw,2.4rem);font-weight:500;font-variant-numeric:tabular-nums;margin:6px 0}
+dl.res{margin:12px 0 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;font-size:16px}
+dl.res dt{color:var(--muted)}
+dl.res dd{margin:0;text-align:right;font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+dl.res .tot{border-top:3px double var(--ink);padding-top:8px;color:var(--ink);font-weight:600}
 label{display:block;font-size:14px;color:var(--muted);margin-bottom:4px}
-select,input[type=text],input[type=url],textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:6px;padding:9px 10px}
+select,input[type=text],input[type=url],input[type=number],textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:6px;padding:9px 10px}
 .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:12px}
 button.btn{font-family:var(--f-body);font-weight:600;font-size:15px;background:var(--accent);color:var(--accent-ink);border:0;border-radius:6px;padding:10px 16px;cursor:pointer}
 button.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
@@ -139,19 +143,19 @@ footer{margin-top:56px;padding-top:18px;border-top:3px double var(--ink);color:v
 <body>
 
 <header class="top"><div class="wrap">
-  <div class="kicker">Comptabilité · Fiscalité · Social · Alternance</div>
-  <h1>Journal de veille BTS CG</h1>
-  <p class="lede">Ce qui change pour une entreprise et pour un alternant en comptabilité et gestion : facturation électronique, loi de finances, paie, aides à l'apprentissage. Actualités mises à jour toutes les heures.</p>
+  <div class="kicker">Société civile immobilière · Impôt sur les sociétés</div>
+  <h1>Veille SCI à l'IS</h1>
+  <p class="lede">Les changements de fiscalité, de comptabilité et de droit qui touchent une SCI soumise à l'impôt sur les sociétés et ses associés. Actualités mises à jour toutes les heures.</p>
 </div></header>
 
 <nav class="bar" aria-label="Sections"><div class="wrap">
-  <a href="#actus">Actualités</a><a href="#journal">Repères</a><a href="#echeances">Échéances</a><a href="#alternance">Alternance</a><a href="#sources">Sources</a><a href="#carnet">Mon carnet</a>
+  <a href="#actus">Actualités</a><a href="#journal">Repères</a><a href="#echeances">Échéances</a><a href="#bases">Notions</a><a href="#outils">Simulateurs</a><a href="#sources">Sources</a><a href="#carnet">Mon carnet</a>
 </div></nav>
 
 <main class="wrap">
 
 <section id="actus">
-  <div class="sec-head"><h2>Dernières actualités</h2><p class="sec-note">Articles de presse et sites spécialisés des 30 derniers jours, collectés automatiquement.</p></div>
+  <div class="sec-head"><h2>Dernières actualités</h2><p class="sec-note">Articles de presse et sites spécialisés des 60 derniers jours, collectés automatiquement.</p></div>
   <div class="chips" data-target="news-list" role="group" aria-label="Filtrer les actualités par thème"></div>
   <div class="ledger" id="news-list">
 <!--NEWS-->
@@ -168,44 +172,91 @@ footer{margin-top:56px;padding-top:18px;border-top:3px double var(--ink);color:v
 </section>
 
 <section id="echeances">
-  <div class="sec-head"><h2>Échéances</h2><p class="sec-note">Dates uniques et repères du mois, avec le temps restant.</p></div>
+  <div class="sec-head"><h2>Échéances</h2><p class="sec-note">Les prochaines dates pour une SCI à l'IS avec exercice sur l'année civile.</p></div>
   <div class="table-scroll"><table>
     <thead><tr><th>Date</th><th>Échéance</th><th>Reste</th></tr></thead>
     <tbody id="deadlines"></tbody>
   </table></div>
-  <h3 style="margin:28px 0 10px;font-size:1.1rem">Repères qui reviennent chaque mois</h3>
+  <p class="fine">Les dates sont celles d'une clôture au 31 décembre. Pour une autre clôture, elles se calculent à partir de la date de clôture. La date de la liasse 2027 est calculée d'après la règle appliquée en 2026 : confirme-la à l'ouverture de la campagne sur impots.gouv.fr.</p>
+
+  <h3 style="margin:28px 0 10px;font-size:1.1rem">Le rythme d'une année</h3>
   <div class="table-scroll"><table>
     <thead><tr><th>Quand</th><th>Quoi</th><th>À vérifier</th></tr></thead>
     <tbody>
-      <tr><td class="d">5 ou 15</td><td>Dépôt de la DSN du mois précédent</td><td>Le 5 pour les employeurs de 50 salariés et plus, le 15 en dessous.</td></tr>
-      <tr><td class="d">15 au 24</td><td>Déclaration et paiement de la TVA (CA3, régime mensuel)</td><td>Le jour exact figure dans l'espace professionnel du dossier.</td></tr>
-      <tr><td class="d">15 mars, 15 juin, 15 sept., 15 déc.</td><td>Acomptes d'impôt sur les sociétés (exercice égal à l'année civile)</td><td>Le solde se paie le 15 mai suivant la clôture.</td></tr>
+      <tr><td class="d">15 mars, 15 juin, 15 sept., 15 déc.</td><td>Les quatre acomptes d'impôt sur les sociétés, avec le relevé d'acompte n° 2571</td><td>Le 15 décembre, le solde de CFE est aussi à régler.</td></tr>
+      <tr><td class="d">5 au 20 mai</td><td>Dépôt de la liasse fiscale 2065 et de ses annexes</td><td>Le 5 mai est la date légale, avec 15 jours de plus en téléprocédure.</td></tr>
+      <tr><td class="d">Selon le régime</td><td>TVA, si la SCI a opté pour la TVA sur des locaux professionnels</td><td>Périodicité mensuelle, trimestrielle ou annuelle selon le régime.</td></tr>
     </tbody>
   </table></div>
-  <p class="fine">Repères généraux issus du droit commun. Les dates changent selon l'effectif, le régime d'imposition et la clôture : confirme-les sur le dossier de ton entreprise.</p>
+  <p class="fine">Un dépôt tardif coûte une majoration de 10 % à 80 %, 0,20 % d'intérêt par mois et 150 € d'amende par déclaration non déposée (SWIM Legal).</p>
 </section>
 
-<section id="alternance">
-  <div class="sec-head"><h2>Alternance</h2><p class="sec-note">Ta rémunération et ce que l'employeur touche.</p></div>
+<section id="bases">
+  <div class="sec-head"><h2>Notions clés</h2><p class="sec-note">Les règles de base à avoir en tête pour lire l'actualité.</p></div>
   <div class="grid2">
     <div class="panel">
-      <h3>Ma rémunération brute</h3>
-      <div class="row">
-        <div><label for="age">Âge</label>
-          <select id="age"><option value="a">18 à 20 ans</option><option value="b">21 à 25 ans</option><option value="c">26 ans et plus</option></select></div>
-        <div><label for="annee">Année de BTS</label>
-          <select id="annee"><option value="1">1re année</option><option value="2">2e année</option></select></div>
-      </div>
-      <div class="big" id="brut">783,90 €</div>
-      <p class="fine" id="brut-detail" style="margin:0 0 8px">43 % du Smic, soit 1 823,03 € brut par mois pour 35 h.</p>
-      <p class="fine">Grille relevée dans la plaquette BTS CG 2026-2027 d'un établissement, avec le Smic au 1er janvier 2026 (12,02 € de l'heure). Le Smic peut être revalorisé : vérifie sur service-public.gouv.fr.</p>
+      <h3>L'option pour l'IS</h3>
+      <p>Une SCI relève par défaut de l'impôt sur le revenu. Elle opte pour l'IS avant la fin du troisième mois de l'exercice concerné, par notification au service des impôts ou en cochant la case du formulaire d'immatriculation. Une mention dans les statuts ne suffit pas.</p>
+      <p>Depuis la loi de finances pour 2019, l'option est révocable jusqu'au cinquième exercice suivant celui de l'option. Après, elle devient irrévocable.</p>
+      <p class="src" style="margin:0"><a href="https://bofip.impots.gouv.fr/bofip/822-PGP.html" target="_blank" rel="noopener noreferrer">BOFiP</a></p>
     </div>
     <div class="panel">
-      <h3>L'aide à l'embauche en 2026</h3>
-      <p>Le décret n° 2026-168 du 6 mars 2026 a rétabli l'aide pour les contrats d'apprentissage conclus à partir du 8 mars 2026. Le montant va de 750 à 6 000 € selon la taille de l'entreprise et le niveau préparé.</p>
-      <p>Exemple publié pour une PME de 30 salariés qui embauche un apprenti en BTS : <span class="mono">4 500 €</span> maximum, sur la première année.</p>
-      <p class="fine">Pour la suite en 2027, tout dépend du budget en cours de discussion.</p>
-      <p class="src" style="margin:0"><a href="https://www.sage.com/fr-fr/blog/aide-embauche-apprentis-2026/" target="_blank" rel="noopener noreferrer">Sage</a><a href="https://www.economie.gouv.fr/entreprises/aides-embauche-apprenti" target="_blank" rel="noopener noreferrer">economie.gouv.fr</a></p>
+      <h3>Le taux de l'IS</h3>
+      <p><span class="mono">15 %</span> sur les 42 500 premiers euros de bénéfice, puis <span class="mono">25 %</span>. Le taux réduit demande un chiffre d'affaires inférieur à 10 M€, un capital entièrement libéré et détenu à 75 % au moins par des personnes physiques. Sinon, tout le bénéfice est à 25 %.</p>
+      <p class="src" style="margin:0"><a href="https://www.investissement-locatif.com/imposition-sci-is.html" target="_blank" rel="noopener noreferrer">Investissement-locatif.com</a><a href="https://hayot-expertise.fr/blog/loi-finances-2026-immobilier-sci-plus-values" target="_blank" rel="noopener noreferrer">Hayot Expertise</a></p>
+    </div>
+    <div class="panel">
+      <h3>Amortissement et plus-value</h3>
+      <p>La SCI à l'IS amortit la construction, par composants, sur 20 à 40 ans selon les biens. Le terrain ne s'amortit pas. À la vente, la plus-value est professionnelle : prix de cession moins valeur nette comptable, sans abattement pour durée de détention.</p>
+      <p>Pour les parts, la cession relève du régime des valeurs mobilières.</p>
+      <p class="src" style="margin:0"><a href="https://www.investissement-locatif.com/imposition-sci-is.html" target="_blank" rel="noopener noreferrer">Investissement-locatif.com</a></p>
+    </div>
+    <div class="panel">
+      <h3>Distribuer aux associés</h3>
+      <p>Les dividendes subissent le prélèvement forfaitaire de <span class="mono">31,4 %</span> depuis 2026, ou le barème de l'impôt sur le revenu sur option. Les associés peuvent aussi avancer des fonds en compte courant : les intérêts versés sont déductibles dans la limite d'un taux de référence.</p>
+      <p class="fine" style="margin:0">Confirme le périmètre exact du taux de 31,4 % pour ta situation.</p>
+    </div>
+  </div>
+</section>
+
+<section id="outils">
+  <div class="sec-head"><h2>Simulateurs</h2><p class="sec-note">Des ordres de grandeur pour comprendre, pas une déclaration.</p></div>
+  <div class="grid2">
+    <div class="panel">
+      <h3>IS et dividendes</h3>
+      <div class="row">
+        <div><label for="s1-res">Résultat fiscal avant IS (€)</label>
+          <input type="number" id="s1-res" inputmode="decimal" min="0" step="1000" value="30000"></div>
+      </div>
+      <div class="check" style="border:0;padding-top:0">
+        <input type="checkbox" id="s1-red" checked>
+        <label for="s1-red">Taux réduit de 15 % applicable</label>
+      </div>
+      <dl class="res" aria-live="polite">
+        <dt>Impôt sur les sociétés</dt><dd id="s1-is">0 €</dd>
+        <dt>Résultat après IS</dt><dd id="s1-net">0 €</dd>
+        <dt>Prélèvement de 31,4 % si tout est distribué</dt><dd id="s1-pfu">0 €</dd>
+        <dt class="tot">Reçu par les associés</dt><dd class="tot" id="s1-recu">0 €</dd>
+      </dl>
+      <p class="fine">Hypothèse : tout le résultat après IS est distribué en dividendes et soumis au prélèvement forfaitaire. Les réserves, la réserve légale et l'option pour le barème ne sont pas modélisées.</p>
+    </div>
+    <div class="panel">
+      <h3>Vente d'un immeuble</h3>
+      <div class="row">
+        <div><label for="s2-acq">Valeur d'acquisition (€)</label>
+          <input type="number" id="s2-acq" inputmode="decimal" min="0" step="1000" value="300000"></div>
+        <div><label for="s2-amo">Amortissements cumulés (€)</label>
+          <input type="number" id="s2-amo" inputmode="decimal" min="0" step="1000" value="60000"></div>
+        <div><label for="s2-prix">Prix de cession (€)</label>
+          <input type="number" id="s2-prix" inputmode="decimal" min="0" step="1000" value="380000"></div>
+      </div>
+      <dl class="res" aria-live="polite">
+        <dt>Valeur nette comptable</dt><dd id="s2-vnc">0 €</dd>
+        <dt>Plus-value professionnelle</dt><dd id="s2-pv">0 €</dd>
+        <dt>IS estimé à 25 %</dt><dd id="s2-is">0 €</dd>
+        <dt class="tot">Reste après IS</dt><dd class="tot" id="s2-reste">0 €</dd>
+      </dl>
+      <p class="fine">Les amortissements réduisent la valeur nette comptable : plus la SCI a amorti, plus la plus-value est élevée. Frais d'acquisition, travaux et répartition terrain et construction ne sont pas détaillés, et le taux est simplifié à 25 %.</p>
     </div>
   </div>
 </section>
@@ -213,22 +264,23 @@ footer{margin-top:56px;padding-top:18px;border-top:3px double var(--ink);color:v
 <section id="sources">
   <div class="sec-head"><h2>Sources à suivre</h2><p class="sec-note">Les sites officiels d'abord. Mets-les en favoris ou active leurs alertes e-mail.</p></div>
   <div class="src-group"><h3>Fiscalité</h3><ul class="src-list">
-    <li><a href="https://www.impots.gouv.fr" target="_blank" rel="noopener noreferrer">impots.gouv.fr</a><span>Espace professionnel, TVA, IS, facturation électronique.</span></li>
+    <li><a href="https://www.impots.gouv.fr" target="_blank" rel="noopener noreferrer">impots.gouv.fr</a><span>Espace professionnel, IS, TVA, taxes.</span></li>
+    <li><a href="https://impots.gouv.fr/professionnel/questions/comment-declarer-les-resultats-de-ma-sci" target="_blank" rel="noopener noreferrer">Déclarer les résultats d'une SCI</a><span>La page de l'administration fiscale sur les déclarations des SCI.</span></li>
     <li><a href="https://bofip.impots.gouv.fr" target="_blank" rel="noopener noreferrer">BOFiP-Impôts</a><span>La doctrine de l'administration fiscale, mise à jour en continu.</span></li>
-    <li><a href="https://www.legifrance.gouv.fr" target="_blank" rel="noopener noreferrer">Légifrance</a><span>Lois, décrets et Code général des impôts.</span></li>
+    <li><a href="https://www.legifrance.gouv.fr" target="_blank" rel="noopener noreferrer">Légifrance</a><span>Lois, décrets, Code général des impôts et Code civil.</span></li>
   </ul></div>
-  <div class="src-group"><h3>Comptabilité</h3><ul class="src-list">
-    <li><a href="https://www.anc.gouv.fr" target="_blank" rel="noopener noreferrer">ANC</a><span>Autorité des normes comptables : plan comptable général et règlements.</span></li>
-    <li><a href="https://www.cnoec.fr" target="_blank" rel="noopener noreferrer">CNOEC</a><span>Ordre des experts-comptables : actualités et publications de la profession.</span></li>
-  </ul></div>
-  <div class="src-group"><h3>Social et paie</h3><ul class="src-list">
-    <li><a href="https://www.urssaf.fr" target="_blank" rel="noopener noreferrer">Urssaf</a><span>Cotisations, taux et dates de déclaration.</span></li>
-    <li><a href="https://entreprendre.service-public.gouv.fr" target="_blank" rel="noopener noreferrer">entreprendre.service-public.gouv.fr</a><span>Fiches pratiques pour les employeurs.</span></li>
-  </ul></div>
-  <div class="src-group"><h3>Alternance et budget</h3><ul class="src-list">
-    <li><a href="https://www.economie.gouv.fr/entreprises/aides-embauche-apprenti" target="_blank" rel="noopener noreferrer">economie.gouv.fr</a><span>Aides à l'embauche d'un apprenti.</span></li>
+  <div class="src-group"><h3>Budget</h3><ul class="src-list">
     <li><a href="https://www.assemblee-nationale.fr/dyn/opendata/PRJLANR5L17B3210.html" target="_blank" rel="noopener noreferrer">Projet de loi de finances 2027</a><span>Texte déposé le 1er octobre 2026 à l'Assemblée nationale.</span></li>
-    <li><a href="https://www.senat.fr" target="_blank" rel="noopener noreferrer">Sénat</a><span>Suivi des amendements et du calendrier budgétaire.</span></li>
+    <li><a href="https://www.senat.fr" target="_blank" rel="noopener noreferrer">Sénat</a><span>Textes adoptés, amendements et calendrier.</span></li>
+    <li><a href="https://www.legifiscal.fr" target="_blank" rel="noopener noreferrer">Legifiscal</a><span>Actualités fiscales détaillées.</span></li>
+  </ul></div>
+  <div class="src-group"><h3>Comptabilité et profession</h3><ul class="src-list">
+    <li><a href="https://www.anc.gouv.fr" target="_blank" rel="noopener noreferrer">ANC</a><span>Autorité des normes comptables : plan comptable général et règlements.</span></li>
+    <li><a href="https://www.cnoec.fr" target="_blank" rel="noopener noreferrer">CNOEC</a><span>Ordre des experts-comptables : actualités et publications.</span></li>
+  </ul></div>
+  <div class="src-group"><h3>Droit des sociétés et cessions</h3><ul class="src-list">
+    <li><a href="https://www.notaires.fr" target="_blank" rel="noopener noreferrer">notaires.fr</a><span>Cession de parts, actes et formalités.</span></li>
+    <li><a href="https://cnb.avocat.fr/medias/vademecumarticle-1865-1-ccivvdef-6afeb84397a2b3.05320443.pdf" target="_blank" rel="noopener noreferrer">Vademecum de l'article 1865-1</a><span>Guide du Conseil national des barreaux sur la forme des cessions de parts.</span></li>
   </ul></div>
 </section>
 
@@ -245,9 +297,9 @@ footer{margin-top:56px;padding-top:18px;border-top:3px double var(--ink);color:v
     <form class="panel" id="note-form">
       <h3>Ajouter une note</h3>
       <div class="row">
-        <div><label for="n-title">Sujet</label><input type="text" id="n-title" required placeholder="Ex. TVA sur les services de télévision"></div>
+        <div><label for="n-title">Sujet</label><input type="text" id="n-title" required placeholder="Ex. Taxe de 20 % : ma SCI est-elle visée ?"></div>
         <div><label for="n-theme">Thème</label>
-          <select id="n-theme"><option>Facturation</option><option>Fiscalité</option><option>Social</option><option>Alternance</option><option>Comptabilité</option></select></div>
+          <select id="n-theme"><option>Fiscalité</option><option>Comptabilité</option><option>Associés</option><option>Cessions</option><option>Budget 2027</option><option>Facturation</option></select></div>
       </div>
       <label for="n-src">Source (lien)</label><input type="url" id="n-src" placeholder="https://" style="margin-bottom:12px">
       <label for="n-text">Ce que j'en retiens</label><textarea id="n-text" rows="3" required style="margin-bottom:12px"></textarea>
@@ -262,26 +314,34 @@ footer{margin-top:56px;padding-top:18px;border-top:3px double var(--ink);color:v
 </section>
 
 <footer>
-  Les actualités sont des liens vers des articles publiés par leurs éditeurs, repérés via Google Actualités. Les repères sont résumés à partir de sources publiques. Pour un devoir, un dossier ou une décision, reviens au texte officiel.
+  Les actualités sont des liens vers des articles publiés par leurs éditeurs, repérés via Google Actualités. Les repères résument des sources publiques et ne constituent pas un conseil juridique ou fiscal. Pour une décision, consulte un expert-comptable ou un avocat fiscaliste et reviens au texte officiel.
 </footer>
 </main>
 
 <script>
 (function(){
-  var THEMES={fact:"Facturation",fisc:"Fiscalité",soc:"Social",compta:"Comptabilité",alt:"Alternance"};
+  var THEMES={fisc:"Fiscalité",compta:"Comptabilité",assoc:"Associés",cess:"Cessions",budget:"Budget 2027",fact:"Facturation"};
   var DEADLINES=[
-    ["2026-12-15","Dernier acompte d'IS de l'année (exercice égal à l'année civile)"],
-    ["2026-12-31","Dernier jour pour débuter un contrat d'apprentissage couvert par l'aide exceptionnelle 2026"],
+    ["2026-12-09","Fin prévue de l'examen du budget 2027 au Sénat, puis commission mixte paritaire"],
+    ["2026-12-15","Quatrième acompte d'IS et solde de CFE"],
+    ["2026-12-31","Clôture de l'exercice : première application de la taxe de 20 % sur les actifs non professionnels, pour les sociétés visées"],
     ["2027-03-15","Premier acompte d'IS de 2027"],
-    ["2027-09-01","Émission obligatoire des factures électroniques pour PME, TPE et micro-entreprises"]
+    ["2027-05-19","Liasse fiscale 2065 de l'exercice 2026 (date calculée, à confirmer)"],
+    ["2027-06-15","Deuxième acompte d'IS"],
+    ["2027-09-01","Émission des factures électroniques pour les SCI assujetties à la TVA"],
+    ["2027-09-15","Troisième acompte d'IS"],
+    ["2027-12-15","Quatrième acompte d'IS et solde de CFE"]
   ];
-  var ROUTINE=["Lire les actualités ci-dessus (10 min)","Parcourir le BOFiP et l'Urssaf pour les nouveautés","Noter un sujet dans mon carnet","Relier un sujet à mon entreprise d'accueil"];
+  var ROUTINE=["Lire les actualités ci-dessus (10 min)","Parcourir le BOFiP et les actualités de Legifiscal","Noter un sujet dans mon carnet","Relier un sujet à un dossier de SCI"];
   var today=new Date(); today.setHours(0,0,0,0);
 
   function pd(s){var p=s.split("-");return new Date(+p[0],+p[1]-1,+p[2]);}
   function fd(s){return pd(s).toLocaleDateString("fr-FR",{day:"numeric",month:"short",year:"numeric"});}
   function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
   function store(k,v){try{if(v===undefined){var r=localStorage.getItem(k);return r?JSON.parse(r):null;}localStorage.setItem(k,JSON.stringify(v));}catch(e){return null;}}
+  function eur(n){return Math.round(n).toLocaleString("fr-FR")+" €";}
+  function num(id){var v=parseFloat(document.getElementById(id).value);return isFinite(v)?v:0;}
+  function put(id,v){document.getElementById(id).textContent=eur(v);}
 
   /* Filtres par thème (les listes sont déjà écrites dans la page) */
   document.querySelectorAll(".chips").forEach(function(box){
@@ -307,37 +367,45 @@ footer{margin-top:56px;padding-top:18px;border-top:3px double var(--ink);color:v
   (function(){
     var tb=document.getElementById("deadlines");tb.innerHTML="";
     DEADLINES.forEach(function(d){
-      var tr=document.createElement("tr"),days=Math.round((pd(d[0])-today)/86400000);
+      var days=Math.round((pd(d[0])-today)/86400000);
+      if(days<-7)return;
+      var tr=document.createElement("tr");
       tr.appendChild(el("td","d",fd(d[0])));tr.appendChild(el("td",null,d[1]));
       tr.appendChild(el("td","left",days<0?"passée":days===0?"aujourd'hui":"dans "+days+" j"));tb.appendChild(tr);
     });
   })();
 
-  /* Rémunération */
-  var PCT={a:{1:43,2:51},b:{1:53,2:61},c:{1:100,2:100}},SMIC=1823.03;
-  function calc(){
-    var a=document.getElementById("age").value,y=document.getElementById("annee").value,p=PCT[a][y];
-    var v=SMIC*p/100;
-    document.getElementById("brut").textContent=v.toLocaleString("fr-FR",{minimumFractionDigits:2,maximumFractionDigits:2})+" €";
-    document.getElementById("brut-detail").textContent=p+" % du Smic, soit 1 823,03 € brut par mois pour 35 h.";
+  /* Simulateur 1 : IS et dividendes */
+  function sim1(){
+    var r=Math.max(num("s1-res"),0),red=document.getElementById("s1-red").checked;
+    var is=red?Math.min(r,42500)*0.15+Math.max(r-42500,0)*0.25:r*0.25;
+    var net=r-is,pfu=net*0.314;
+    put("s1-is",is);put("s1-net",net);put("s1-pfu",pfu);put("s1-recu",net-pfu);
   }
-  document.getElementById("age").onchange=calc;document.getElementById("annee").onchange=calc;
+  /* Simulateur 2 : vente d'un immeuble */
+  function sim2(){
+    var acq=Math.max(num("s2-acq"),0),amo=Math.min(Math.max(num("s2-amo"),0),acq),prix=Math.max(num("s2-prix"),0);
+    var vnc=acq-amo,pv=prix-vnc,is=pv>0?pv*0.25:0;
+    put("s2-vnc",vnc);put("s2-pv",pv);put("s2-is",is);put("s2-reste",prix-is);
+  }
+  ["s1-res","s1-red"].forEach(function(id){var e=document.getElementById(id);e.addEventListener("input",sim1);e.addEventListener("change",sim1);});
+  ["s2-acq","s2-amo","s2-prix"].forEach(function(id){document.getElementById(id).addEventListener("input",sim2);});
 
   /* Routine */
   function renderRoutine(){
     var box=document.getElementById("routine");box.innerHTML="";
-    var st=store("veille-routine")||{};
+    var st=store("veille-sci-routine")||{};
     ROUTINE.forEach(function(t,i){
       var w=el("div","check"),c=document.createElement("input");c.type="checkbox";c.id="r"+i;c.checked=!!st[i];
-      c.onchange=function(){var s=store("veille-routine")||{};s[i]=c.checked;store("veille-routine",s);};
+      c.onchange=function(){var s=store("veille-sci-routine")||{};s[i]=c.checked;store("veille-sci-routine",s);};
       var l=el("label",null,t);l.setAttribute("for","r"+i);w.appendChild(c);w.appendChild(l);box.appendChild(w);
     });
   }
-  document.getElementById("reset-routine").onclick=function(){store("veille-routine",{});renderRoutine();};
+  document.getElementById("reset-routine").onclick=function(){store("veille-sci-routine",{});renderRoutine();};
 
   /* Carnet */
-  var EXAMPLE=[{ex:true,title:"Facturation électronique : mes dates",theme:"Facturation",src:"https://www.sage.com/fr-fr/blog/calendrier-facture-electronique/",text:"Réception obligatoire pour tous depuis septembre 2026. Émission pour mon entreprise d'accueil à vérifier : septembre 2027 si c'est une PME."}];
-  var notes=store("veille-notes");if(!Array.isArray(notes))notes=EXAMPLE.slice();
+  var EXAMPLE=[{ex:true,title:"Taxe de 20 % : ma SCI est-elle visée ?",theme:"Associés",src:"https://placement.meilleurtaux.com/placement-financier/actualites/2026-novembre/taxe-20-holdings-patrimoniales-sci-familiale-est-elle-concernee.html",text:"Trois conditions cumulatives à la clôture : patrimoine d'au moins 5 M€, contrôle familial, plus de la moitié de revenus passifs. À vérifier sur chaque dossier avant le 31 décembre 2026."}];
+  var notes=store("veille-sci-notes");if(!Array.isArray(notes))notes=EXAMPLE.slice();
   function safeUrl(u){return /^https?:\/\//i.test(u||"");}
   function renderNotes(){
     var ul=document.getElementById("notes");ul.innerHTML="";
@@ -345,7 +413,7 @@ footer{margin-top:56px;padding-top:18px;border-top:3px double var(--ink);color:v
       var li=el("li","note"),m=el("div","meta");
       if(n.ex)m.appendChild(el("span","tag-ex","EXEMPLE"));
       m.appendChild(el("span",null,n.theme));
-      var rm=el("button","link","Supprimer");rm.type="button";rm.onclick=function(){notes.splice(i,1);store("veille-notes",notes);renderNotes();};
+      var rm=el("button","link","Supprimer");rm.type="button";rm.onclick=function(){notes.splice(i,1);store("veille-sci-notes",notes);renderNotes();};
       m.appendChild(rm);li.appendChild(m);
       var h=el("h3",null,n.title);h.style.fontSize="1.05rem";li.appendChild(h);
       li.appendChild(el("p",null,n.text));
@@ -361,7 +429,7 @@ footer{margin-top:56px;padding-top:18px;border-top:3px double var(--ink);color:v
     var src=document.getElementById("n-src").value.trim();
     notes=notes.filter(function(n){return !n.ex;});
     notes.unshift({title:t,theme:document.getElementById("n-theme").value,src:src,text:x});
-    store("veille-notes",notes);this.reset();renderNotes();
+    store("veille-sci-notes",notes);this.reset();renderNotes();
   });
   document.getElementById("copy-notes").onclick=function(){
     var txt=notes.map(function(n){return "["+n.theme+"] "+n.title+"\n"+n.text+(n.src?"\n"+n.src:"");}).join("\n\n");
@@ -377,7 +445,7 @@ footer{margin-top:56px;padding-top:18px;border-top:3px double var(--ink);color:v
     }else fallback();
   };
 
-  calc();renderRoutine();renderNotes();
+  sim1();sim2();renderRoutine();renderNotes();
 })();
 </script>
 </body>
