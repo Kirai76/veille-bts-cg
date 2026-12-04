@@ -91,6 +91,16 @@
    "theme": "fisc"
   },
   {
+   "title": "Résidence secondaire : votre taxe d'habitation pourrait être majorée jusqu'à 80% au lieu de 60%, vote le Sénat",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc2RCQmw1YV9IZEhnVkZsVGsxNFBlU0tyalZXREtKd01JZEpub1FHUlByd1UxQ1Q2X200X09aS0c0N0ZVMWhjZ0NCWEZ5WEFnR3FmQlBUcG1pQWdFbk1jcDJqQnd0a1RBOWhUU0VoWVZDRHQ1SHRPbHZvWUJrbFFWRFNWVkhrZ1hjdmZ2dks3WEJ4aUJVX3N6SDhETml0dUpXd1VJZWxOdE1oUzB2d0NoLTNqc01NSnlfTDY0c2ZtMGpnWjliRVBNWDFSd0tNS0NpLXVLVXdvVnFORWRCV3h3bQ?oc=5",
+   "host": "capital.fr",
+   "site": "https://www.capital.fr",
+   "source": "Capital.fr",
+   "tier": "presse",
+   "ts": 1795987327,
+   "theme": "budget"
+  },
+  {
    "title": "Budget : que contient la partie recettes adoptée par le Sénat ?",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUVItbHJGN1JIaHZJcl9LR1B3NjR4NUY1d1QzbWc0cy1WZ3RnMTY3TW1UaWdFcDliOVlfbUhFSld4RWZ6RG0tbjZxVU5wV0FyYkg3MXJiWHhXVmUybVFXTU9WZ0VEdlk4WXlqcWpodmRRMktpVnZJR2ljWTRWOE1TSzFONDBvUGhjZmhoZkpUNUJpNE1TdWVZdndtUzdpWmROVTVZQTJ4M2FZb3c?oc=5",
    "host": "publicsenat.fr",
@@ -98,6 +108,56 @@
    "source": "Public Sénat",
    "tier": "presse",
    "ts": 1795978954,
+   "theme": "budget"
+  },
+  {
+   "title": "Logement neuf : le Sénat vote une TVA à 5,5% pour les investisseurs",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2lUTDV0OHUtRngtNldkckF3QXFYVlVucGNsS2ZVRjRkREVDYS1CVjFTSFBrNUNGNmRPenRxYzB0Yno5Z01RU1I0UFZzNTdQcGlMaExjUEtMeDNwWjVqWUlGa2gzN0h5S0hVNm9taHZHS1I3OWNlblQyQjg2TG9OYkpFSTlWZU92MHhmZjE0SUFKY1dGa2x2R1ZtaHBsei0zcVRaNTBmekc?oc=5",
+   "host": "capital.fr",
+   "site": "https://www.capital.fr",
+   "source": "Capital.fr",
+   "tier": "presse",
+   "ts": 1795784674,
+   "theme": "budget"
+  },
+  {
+   "title": "Le Sénat sauve l'abattement sur les retraites mais durcit le texte en contrepartie",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRVZlS2hyTXhlT09NemZfRFVPQkE1YUdBcXM2MWJ4MWlPc3R2WGtQcHA2WGYzNzh6YkNPd281UTkwZTBIS3YycXdBaExxRjUyX1lSMHdWTWJlSzhfQU1WYlNvNDc4T1BMTmE0OTdfQ3V1TUNlUEpBWG5XQm8wTTNDUjFqR0ZTckNHQmEtRlhQSHlvQzVkQUJqZmpoTlZKZFFiQjlkOGVOWDJ1a2Q4eFl1MzYtWGUxc0dzYmNjNA?oc=5",
+   "host": "investir.lesechos.fr",
+   "site": "https://investir.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1795770817,
+   "theme": "budget"
+  },
+  {
+   "title": "Fiscalité : le rapport Juvin met en lumière l’écart entre prévisions et rendements",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNekJlSUFEM1ZfUFk4RXRSLW1IR01qWXZmN09oNTJzVmFueHR2MGxLeDFSY0J2RjQ1Z0JkbE5aNHZfQkZqMVFad3JZSlhHcThkVVIwS2ZMQTBweXZjS00wWU5aanJYb25la19EZjludzJ2dmppMG10amlXeVR2c0tsbXhWRTd6eUFhZ0N3U1hpVnRDTXJObndsSVpqQm1uLWx0RUkwOXkyTnFhWTcwSll6RVppdE43d0ZwRVlsbUdQNG4tMHMxenFDcTRSZ0xsVmNYWVE?oc=5",
+   "host": "actu-juridique.fr",
+   "site": "https://www.actu-juridique.fr",
+   "source": "Actu-Juridique",
+   "tier": "presse",
+   "ts": 1795770317,
+   "theme": "budget"
+  },
+  {
+   "title": "PLF 2027 et plus-values immobilières : un taux de 20 % après 2 ans de détention dès 2028 ?",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQS1LdHB3T3ByQllfN3lzd2UyMG1jbG9mVkI5YUFfT20xekZ0SjBCU1lxV2hrMW01dHg1U1hyRVR3bTllSFg1MWhfMnJlWmxWLVdFV010N0kwYUh1MXVzYkpuLUhvNTUyUkVnWmExTGdjblB3VE5iTmlNSmFKV0xvN3M5VjVUbXlZd2lpV1FuQzJ1TW5NTGsxdGxUelh3UU9PQ1J6UkVFOEZvZzZJbUR6WU91cw?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1795734157,
+   "theme": "budget"
+  },
+  {
+   "title": "Loc'Avantages, Denormandie : ce que le Sénat a voté pour les bailleurs",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT2J2eVpQaDdWLUMyQUFfMnlRZUJFZTlfNTBNWVh6alFjSUxacHJpckcwTEhqaGt4MVA1TFBaaWlyaUpxVXA4cmkyY2NTd3p2cFFtMkdxZDBhQUxraU9EVkxiUHhNSEhxOV9KS1VBSi03a01HTlllT0lpd1djUzVKWGg4ejZhckVJM1BYN3oydHBEQ1BiN3hxWUxNVEVUbk1laDRxZTgyV3B6NnNHa0E?oc=5",
+   "host": "capital.fr",
+   "site": "https://www.capital.fr",
+   "source": "Capital.fr",
+   "tier": "presse",
+   "ts": 1795699906,
    "theme": "budget"
   },
   {
@@ -141,6 +201,16 @@
    "theme": "budget"
   },
   {
+   "title": "Consulter votre calendrier fiscal",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qeVphTlRER0lPRzN4cE01UVdXdndyQTkzOHM3UHkwOTliWWZrWmpmY002RXhISnlmSFh0N3JGVzZ4SXZLSUptd29yclBHQXJva3pqRVgzb0Y1SjVHQUllb0Zn?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1795623429,
+   "theme": "fisc"
+  },
+  {
    "title": "BOFiP BOI-BIC-CHG-50-50-30 - 25/11/2026",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRjVNaHJ2c2I0V3RKZDZ4bWFDaFpfV3I3bWNVSkFfQU5CU01BbXlLYWU2OFNYekljc1dLWEFqNk43bVF0SnFfM3F4NUlRMXBRLUszSnRNSW1temc3QmY3akI3cm5XTkw0d2RfUzRza0F0TjIzYW5yaTZXZGI5WmtHTF9MYndFVVhfTFVYNFFoX1ZFbjIy?oc=5",
    "host": "bofip.impots.gouv.fr",
@@ -149,6 +219,36 @@
    "tier": "officiel",
    "ts": 1795593600,
    "theme": "fisc"
+  },
+  {
+   "title": "Vous louez en meublé ? Vincent Jeanbrun lâche du lest et veut épargner tous les investissements réalisés avant 2027",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWEFSczd3dFdLSEQ0bzNyc0NqamhzN0pDbDdwRkFTYmhtOW0tVF9tN3FqRGhZN1NhbkpOaGM3eGVNV0k2cjJrNm0walY2dkg0Q3FGMXY4UUhZSWhETFY4TG9CcnBSNkZEdC1aOWxialFVN2xpS2ZLTk4yb1loNFJ1X2c2TXNQU3ZTU1R5TWNweUhYVC05MXhLWFUxNm9SdkdrWGpUVjQxSXFCMVc0WGllM0Y3Y2ZhVWpJczlUVFhKbWFON0VvT2hiS2JQb1M5ckMwblJVenJPZUdkcUhtQUZ1czNSVUxaZw?oc=5",
+   "host": "capital.fr",
+   "site": "https://www.capital.fr",
+   "source": "Capital.fr",
+   "tier": "presse",
+   "ts": 1795593600,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : les plus de 80 ans sont pour l'instant exclus du projet de baisse temporaire de la fiscalité des dons de sommes d'argent",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPZVpvQUJ4WG1LZnluNHNYalhTUjNXUUJWb3d5NWhvUDdHNFkxZUNYaEJMMGtJNlhGZ3pjMFNqczIxbGpxMEp1a25odHNGTXY1SHZLZ2VvTE9mYVRlR2xNdGo1MldfN0tUUE56cHhZeWZqcXdRclhLTktGVzNmREtMaVJwNzQ4U3gza1JSM2QtOVNpY3NlSWdreEFwSmlaLTJOalpzZmJ5NXZSYXZMUThROXZyU2xPNW9ZTXFidDNlMGEteWQwUEhodURiMUJfczFod1ZDRVNWc2FBQS1qSC1odWtZcWhGRTZlaFJZZXFvMVdjQllfODNOby1fQVBOaTZhRUR1WTNIWEczUkFHakxzYmtoaw?oc=5",
+   "host": "investir.lesechos.fr",
+   "site": "https://investir.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1795593600,
+   "theme": "budget"
+  },
+  {
+   "title": "Prêt à taux zéro : le Sénat le prolonge jusqu'en 2030 et l'ouvre à chaque bébé, ce que ça change pour votre achat",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUFdwWTJRd0xzc1UzZER6YnVBRDB0ZWluS21TbXJmRWtPaDAxc1ZJZzlfeXZfT3BjMWVhNHlLanQ0OGtkekwwN1dsb0lNZkZiNUI4VTc4TkZBMl93WEpmWl9DQ25uQnZKR0JEeWlJcEV2aHhrWUhXRkNTRlotWnpSc1ZuMG51dWk1SnljaG1EbVBFRFdBRFdMTGNoMEpwVU5FcFVTUmN2SjQ4ejBNZUYtR0hvMXZSbmFUc0I2WjlJdHdLSkMzQUc4UHFnbnRZdVprVkhUS0dvdmZYV3RXQWlfQllTVlBQLUU?oc=5",
+   "host": "capital.fr",
+   "site": "https://www.capital.fr",
+   "source": "Capital.fr",
+   "tier": "presse",
+   "ts": 1795593600,
+   "theme": "budget"
   },
   {
    "title": "Budget 2027 : Administration générale et territoriale de l'État - Rapport spécial n° 156 annexe 2 tome III",
@@ -191,6 +291,16 @@
    "theme": "budget"
   },
   {
+   "title": "LMNP 2027 : 18 amendements au Sénat pour supprimer le plafonnement de l'amortissement",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSFdvNmFBSXd2N1lLcmVlQzUzQmNKc2c3Wk5ET1VBTjhtSFFRZFJBT3lMVE5aWV92c1ZrTlprTnVBOGRUWVVOR1V6dENQTUdicUtfdzFwVVdYSTlsZEp5YVNrZ01KQXlBUjd3d1EtV2VXUWxGUWxNd0xFVFZaWkdpUk1Wd3d2WElxRmdkOVVzcmtwdnU4RFN0cTRrODd4aVlmUFZkSjc0b3hpXzFESzNPMEVqNVhQOXhqTi1IaHZvUXl4WkE?oc=5",
+   "host": "capital.fr",
+   "site": "https://www.capital.fr",
+   "source": "Capital.fr",
+   "tier": "presse",
+   "ts": 1795420800,
+   "theme": "budget"
+  },
+  {
    "title": "Budget 2027 : Cohésion des territoires - Logement et ville - Rapport spécial n° 156 annexe 5 tome III",
    "link": "http://www.senat.fr/rap/l26-156-35-1/l26-156-35-1.html",
    "host": "senat.fr",
@@ -219,6 +329,16 @@
    "tier": "officiel",
    "ts": 1795184529,
    "theme": "fisc"
+  },
+  {
+   "title": "Surtaxe sur les bénéfices, retraites, prime d'activité… les grands enjeux du débat sur le budget au Sénat",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTUc4M0x2ZWc4dzEtZEI5X3N6amY3bkcwQ2JMNFJrX2JTa01aUDd1eVRVeGdWdWQ5ZWRfZ1BCMktuZktIWmtPa3dlRmpNR1ZDdUtXelJJQi1wdUVfeUliVUJqTkhfTHIxZC1ydFlRU2czaTl4NkF3cy1ScGg5ZEJkSXhiV28tSjE5ZXpPVVNsNHVtZGVReUF4WmVkeVpqQ09DUm4xdDZEeHNhdzdCZlpMTHZRRk9WcUxGZFpjQTdVU3BwbGU1WmYwN2stUXpMOU5YZzBnNWY2b3E0Ti05dndfTV9EekhCWlp3NTI0STZKd25sc1BwRS1ZNVlB?oc=5",
+   "host": "lesechos.fr",
+   "site": "https://www.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1795161600,
+   "theme": "budget"
   },
   {
    "title": "Financement de la sécurité sociale pour 2027 - Texte n° 33",
@@ -267,6 +387,16 @@
    "site": "https://www.senat.fr",
    "source": "Sénat",
    "tier": "officiel",
+   "ts": 1795075200,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : « La droite veut amplifier les injustices fiscales et sociales », accusent les sénateurs communistes",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaUNIUENZaHdIUXVyNEVUa091OEZkR3dmTDBzQ3lNcUNIRExMT3Bra1VwN3F1clJWamtGTmJGWDBmTWY0QXI2R1hhdWNoYlFwY19MTXRmWE9fRnBhbll1bkpObmRmMXdiSDVUZlk0Zi0xSmtQNVM1VnRfQ2x0aW5ITmplTXNOY3VralRScmJIWjVxdlNGRGt3RTQ2MVdXaldncmVXRGNjVk5DR3lUdkhPN1FvQ3dXTTVkUU9iWVdCYkNHcjhlbG0xOUJJWHJnSnRBOVNRYTZXNm03N2cwNUV5Mi0yUHlZblJFUjZF?oc=5",
+   "host": "publicsenat.fr",
+   "site": "https://www.publicsenat.fr",
+   "source": "Public Sénat",
+   "tier": "presse",
    "ts": 1795075200,
    "theme": "budget"
   },
@@ -326,6 +456,36 @@
    "host": "lesechos.fr",
    "site": "https://www.lesechos.fr",
    "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1794988800,
+   "theme": "budget"
+  },
+  {
+   "title": "Impôt sur les sociétés progressif, « pack natalité », ISF climatique… la recette des sénateurs écologistes pour le budget 2027",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZFZac3kxekU5RGRSYlJTWm1JVW1ScEctSk43MVNGcWoxOGkxQjA2UVZkbWRYVko4MEI1VXZHLWRidnk4X0ZveXk2b2ZJZFJJTDQ1Q3V0M0RwNndyeFJUYjZrMU0tY0M5T3g0NVVVUTZhUlV2dndUa1R2QkE1UTBZUkFVQ3BaS3huU1RzdUQ4d0lpZmdaTmk3Y3VzOTJNNDBybEJ4azY0cEJCWEJZeFZoWEtoWUNxT3JwendoOWN6ZGtPV0tKMmw3YUx6SUVwSFdZSkdmQ1kyZF9nUTN0dWFSZW9aQnE3WnA0WE0zeUFzdU1neElYc0hibTk2WVlEblEzWTJxa1RtUQ?oc=5",
+   "host": "latribune.fr",
+   "site": "https://www.latribune.fr",
+   "source": "La Tribune",
+   "tier": "presse",
+   "ts": 1794988800,
+   "theme": "budget"
+  },
+  {
+   "title": "Patrick Martin (Medef) : « Au vu de l’effort demandé aux entreprises dans le PLF 2027, celui des collectivités locales paraît nécessaire »",
+   "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOQ29uVDl5VUVVX29ueWlwZjNXeWZ2dkh1dmZWc3hyYldKbWZNcnVGQnlrVDZ2NFh3RmJYRWYxNHV6aUo1N0VLZkJkM3lhQUt6UTlJSGJxYUw4THhZQm91dWFMbFJJUkhhTTdZVmFUWWZKVnVUZUVteXlMMkJvVml5X1JZVUE3TDNfaFdxNm5vUGFhTURla1ZDRktBVFNzR1R2MVY4YzU2dDV4Nm9PM3k2eV8yU2Raa2s2Vk82YU1LbWdVRklSOFltQ25nUnJ3WjY2ZXFWdi1jTHBMV0p1SlVvZWR0TUpXWEtjWU44YkYtbExEZmRYb0I1UDFQcENtODVrY2pObUxadkRVcEszOEVqUFZ1VlZhOEQzczFTTG0ta2ZxbVRsNGtIX2xIbmlBWFVSVnVRakZhME9DOFhqRkcyM3p6TEpVNUk3V1VGVF9PVzlROFhaalcybXJaTjlpekxRMHYtaTdB?oc=5",
+   "host": "lagazettedescommunes.com",
+   "site": "https://www.lagazettedescommunes.com",
+   "source": "La Gazette des Communes",
+   "tier": "presse",
+   "ts": 1794988800,
+   "theme": "budget"
+  },
+  {
+   "title": "Ces « dingueries » fiscales du budget 2027 que dénonce le collectif de dirigeants « Trop, c’est trop »",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSkhINTZXeTdDUnBYUE1US0RrSV8xUmVVVXVISi13TmRSM2IweWFtWTdaWFVqSXJUMUUtWUlpU0IxUkVUUjRSOHZvdVBEOXdjbFpOMTJNRXM2WnFpa1BlekFNazNpZnpTZURUUDFHWmZSRklWUHN0RTN6MndKeVJmcm9OZUFRYTNlWFp0VHpWUzhTNW80WU1LNm1xODBCOEZEQkRiRjZTQm5rTzBoSGRQVDZSeGQxbVctc0wxZVpwQU5VVmhrSE5LNkg3NldiLUFWS3NEeg?oc=5",
+   "host": "lefigaro.fr",
+   "site": "https://www.lefigaro.fr",
+   "source": "Le Figaro",
    "tier": "presse",
    "ts": 1794988800,
    "theme": "budget"
@@ -559,6 +719,16 @@
    "tier": "presse",
    "ts": 1794470400,
    "theme": "fact"
+  },
+  {
+   "title": "Abattement « retraités », allégements de charges, donations… Les propositions surprenantes du Sénat sur la fiscalité",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNREpGMGZ2dWtLRmF5ODVNVjM4NGNVTGRuNDItYW5fSDM4WWpkX0pPa1RPRG9hOTMwVkViZEY4Y1NMdWltbUQwangtaXJRT1BpeGRNQjRmdXc3SUt4VlJNZ18yWnA4d1NGVFVheEFTRmw3VmItR1lWaXIyWVFBMjFvQUo3dHp5OVlGTUFqX19FVXMwTC1PN3RrU3RmcFl4Y1lCVEktYUZKM0I1clpFbFdDcWhqRkhIZjNkeWdDaXRNMEhLbXVMaHVkNWdkZmc2TTlhWDlpVjFLd3RhVjlGUDRvekxaRWp6dw?oc=5",
+   "host": "lefigaro.fr",
+   "site": "https://www.lefigaro.fr",
+   "source": "Le Figaro",
+   "tier": "presse",
+   "ts": 1794470400,
+   "theme": "budget"
   },
   {
    "title": "Budget 2027 : Pouvoirs publics - Avis n° 162 tome X",
@@ -1511,6 +1681,16 @@
    "theme": "fact"
   },
   {
+   "title": "Budget 2027 : sans aucune voix pour, les députés enterrent leur propre copie",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPckhDVFU5OXAyekZsLUo2SWFqcUFtUFBwWUhpNkRTMXc4UnBaeEJLV3Yxa3daMjhQcG5IXzdCbFlWZGdDSm5wbTRwYmZ3cHAwSFNKazAxdkxra3JSR3VXd1ZIaGx2cnkxTVFQOWtUYTFYX3Q4UTVYU2h5TjFXY01FTlVxVDVpOHNkNU9pOHZZenFRM2hwbFJRQnVPdEQtQWpFSldyS0RIZ2NzUDA1VWxFb3RiQUFCVDFGTzA5dkVTWC0?oc=5",
+   "host": "capital.fr",
+   "site": "https://www.capital.fr",
+   "source": "Capital.fr",
+   "tier": "presse",
+   "ts": 1793865600,
+   "theme": "budget"
+  },
+  {
    "title": "Financement de la sécurité sociale pour 2027 - Avis n° 139",
    "link": "http://www.senat.fr/rap/a26-139/a26-139.html",
    "host": "senat.fr",
@@ -1529,6 +1709,36 @@
    "tier": "officiel",
    "ts": 1793810136,
    "theme": "fisc"
+  },
+  {
+   "title": "La hausse d’impôt sur la location meublée annulée par les députés pourrait revenir dès le rejet du Budget",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMUtqS0FqckxjTGVVQjhpQVN0d0lZNEt2TWpsNUkzOVhDdVZmOWxES1o1SWpuYVlGbW1ZYnhLcjI0V0hyblhRN3NzUHM5MmZnSzlUTTJKOFBVZm9GdXlPYlpXNkdLS05vQlJnWWZwTmN3SlVvbDQzb0UwalkteXdQMXpXeW5DYVFXWHVKbzl5XzNHeDdtOWdSa0k0M1M4d3JROE5NdExvMEtnQ0tfdXBZcVpxczM?oc=5",
+   "host": "capital.fr",
+   "site": "https://www.capital.fr",
+   "source": "Capital.fr",
+   "tier": "presse",
+   "ts": 1793779200,
+   "theme": "budget"
+  },
+  {
+   "title": "Compte rendu de la deuxième séance du mercredi 04 novembre 2026",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRmw5NWZrckhXUm5PWW80bnlIazlBZDZRVkl5R2lyNk84dWt2a3ozdkt0aVEtOTlVb2JWazJIdmh4d0tqb0pVZXhoQkFraTJtSktBRDU4eWhod2hYU005WGtlRW9RalJfNk50S3N5Zmx6RmQzWDBrSjE0M1ZXSlNXV3FjV2taRGYtOWc4Qk1WWFN3SllUdVZYXzU4TkZkZHlWUGthOFRtRDhZT3QxSzdpeUljX05SQkhHN2dIZjhjYzJMN0RadEhyb19abDlDY2h4WEZ2Q2dB?oc=5",
+   "host": "assemblee-nationale.fr",
+   "site": "https://www.assemblee-nationale.fr",
+   "source": "Assemblée nationale",
+   "tier": "officiel",
+   "ts": 1793779200,
+   "theme": "budget"
+  },
+  {
+   "title": "« Cette proposition de taxation est assez délirante » : la trésorerie des holdings à nouveau dans le viseur",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX3BkcUFPbHF1NzlQTzBrN2owMjVkOWJzcTVRVWQzRTZyMUl0SnFZejRBcm51V18tNEpfWl85aXdWbS10SUJGY0Q4RFhJRVdtdVlERG1HdmVuTlpRLVRYajZUQ1JpcEN1WnQtaElwcDBhNkYyVmEtS0t6TVFiSDBLT0tQZzN6Tl8tbTVzYnhrdTJIQlVuR1d1ZFBFNGxEbXNsZEtJN0UyZVlpV3pSNktIbGJCVFVzZWFTcjVfUmVfZ3ByRGZ1bFBGdFh3S2NYLWstMk45WlczTDJ3d21UNWxxSUxNTnZqdw?oc=5",
+   "host": "lesechos.fr",
+   "site": "https://www.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1793779200,
+   "theme": "budget"
   },
   {
    "title": "Commission des normes d’information en matière de durabilité",
@@ -1559,6 +1769,16 @@
    "tier": "officiel",
    "ts": 1793609971,
    "theme": "fisc"
+  },
+  {
+   "title": "PLF 2027 : LMNP, exit tax, Dutreil… les amendements adoptés les 29 et 30 octobre",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeHlkWVZwQTh3OXhoYTVTSTNUWlpLekV4aE1oSVo3WUxhVEpQdFZPNmJpZ0pQeGZ2TVpTSkFRellVVFZMcEZwVFFvMHBQZVlZTlRmTWYxUkVUWGx1RUctNk1WNlNKZldtMjY4NW1YZVNDM29PX1oxV0tHWEhBaDI3RUx2NkE1WXFjUGU1elNZRjVZV1VzaGxDZkxETU5QZzF1dUhIOVNOZUVvbmpOODlnZkNKYVQySVprSUx4Qw?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1793606400,
+   "theme": "budget"
   },
   {
    "title": "Financement de la sécurité sociale pour 2027 - Texte n° 138",
@@ -1611,6 +1831,26 @@
    "theme": "budget"
   },
   {
+   "title": "Compte rendu de la première séance du vendredi 30 octobre 2026",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSDVVVUc4Z2RvYVpXdkxWZEpSaFZRN3hPdEdweHV2b0kzWGFGVXAyTXNGdjRwUVVuZUR1NjNzaDF1WHdXMHpMTEZ1SUNoVW5rbGZGMjF2RnlfSlAzN1E2cnlSQjlBUHRPLXc3cERRRHduYVNUbF9HZUdiNExhN1JtNkRDUE9FMkY1RDNsSHlIMEZ2ZWdJaHB4SHRjYTdhb245dzhpc1FLLTgycnFGYU45cmxDcHo2a0ZTZkNiMkJJOFFEckQzRWZiMV85VjJmV2pUQlF5Uw?oc=5",
+   "host": "assemblee-nationale.fr",
+   "site": "https://www.assemblee-nationale.fr",
+   "source": "Assemblée nationale",
+   "tier": "officiel",
+   "ts": 1793343600,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : les députés votent de nouvelles taxes sur les grandes entreprises et adoptent le « pacte Papin »",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMU5kZ2VKLUowV0NZVEtzS0lnVl9lSGd0SDVFWjdhMG41aEY0VzFEUURXQXN4dllDanU1MG9LVm9YWEZCXzJYckJNQlc1d1BWWkp4TWMta1BYMWcwNWk5ZXVtNnZxbXNuTWUwQ2hTc0FPSGVzRDlEaERGZThuQ0lTV0VNY1g1WjdjdHVydmE3ZWFYQnNjbEg4Y3U0TnNPQkhGYUVsb0QwdW1qMnlzRy1wbGhDT3dGeHRMVXRLYi1kOUN2dEQxUHNlOWh6di1Jd2x2LXlSOXd6d1VsODNxYjhaajF0NTlPUFlBR3NvRnBaOWtyVWwzQXVnR2otRTdscnkxU2FDTGptMA?oc=5",
+   "host": "lemonde.fr",
+   "site": "https://www.lemonde.fr",
+   "source": "Le Monde.fr",
+   "tier": "presse",
+   "ts": 1793343600,
+   "theme": "budget"
+  },
+  {
    "title": "Résoudre le fléau des désordres fonciers outre-mer - Rapport n° 115",
    "link": "http://www.senat.fr/rap/l26-115/l26-115.html",
    "host": "senat.fr",
@@ -1641,11 +1881,51 @@
    "theme": "fisc"
   },
   {
+   "title": "PLF 2027 : Et si l’IFER était la nouvelle imposition sur le grill ?",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQTVhrTEJ5dlFoc3V0RzVIX3Vvdms3cEpNSnQxNGxIVV9QTDVJOExlMDBFOFdtUWh0RXpVeEdJaG1nZTlBc1lvX3lZWmR1WHhBUlVuN1laTE8tbHpXeUl1WU5OQWhGM1VRRTBxTDRDaVBqZ0pwLWMxZGxDY1JsTFVVNVdUNnJoQTY4WC1hWUhhV2VHOVUzT09Gc09Jb0M2dWFZNUhtTHdpcU11MjdObnpOaG1faTk4U3c4U0hxOFFLNGdXVjBZaTQtUVFNWUV2cTgwdzNaa1R5cDNpOUtEcmJzZkFVUGlzMkRwaU5sZ0dxYUdMZGtJbFc1bjhxLXktZWhSeDFkcFc4dGlsNnR1VFE?oc=5",
+   "host": "lagazettedescommunes.com",
+   "site": "https://www.lagazettedescommunes.com",
+   "source": "La Gazette des Communes",
+   "tier": "presse",
+   "ts": 1793257200,
+   "theme": "budget"
+  },
+  {
    "title": "Budget 2027 : les députés rejettent la surtaxe sur les grandes entreprises",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcVRyMXpsazlPbW9PdTlZZW9jRGFqekNZdmZhOU9QR1JZRDFCenFnWkRlS0E0ZTJ6eUpVN2FYRGNGM3VvWUxCb3NxUzBzM3p2akt2dFczX3JFNl8wOWVSVkxDYXBIRVRUY2NmSEFvTkYxUW1QLVRzSDVEQ3UzZzdyRGozaF9kb1NVTTM2akxfQXpSYlVwc3JMdnRVVXNIX1lfZkZENHpJMHdQVDE3NFdlakhEemVHNVYxQld2eU1hQ1k3ZXcwUEU0eTVUR3RPa1NwS3VTMnMxVjcwTDg2?oc=5",
    "host": "lemonde.fr",
    "site": "https://www.lemonde.fr",
    "source": "Le Monde.fr",
+   "tier": "presse",
+   "ts": 1793170800,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : la surtaxe sur les grandes entreprises rejetée par les députés, nouveau revers pour le gouvernement",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPYWdYNWU4ZEVYZHYyM0hpVHlVOXR2UFludkFlcDc4UTFjLVNpSHlLdXUyY3ZwSU9pOWJzWkI3VURuei0wUXJ6UTlEcDZxYnpnUDB5R1hBbHpjY0wxNG9iNmxrZC1kR1daam13b2Q5bnZlM2pSb2xTaVB1Y1BrNUZBSHYtRDM1c21HX2FFa0wzZWd6UnJxS2RVRkpGS05PcFhaSlhQNU9nbUNNdDBZSEhRNHJaVkFtV3JJNEpJajBvNTVJMGZxVXgxSFRKLUprYU5vUmxrMkN4bVg5SlR0MWNxYXBlZTR4dkpGRmJwRXVzSjlwN2hmWVdxNWdGUXBUeTBGQzJteEZn?oc=5",
+   "host": "lesechos.fr",
+   "site": "https://www.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1793170800,
+   "theme": "budget"
+  },
+  {
+   "title": "Compte rendu de la première séance du mercredi 28 octobre 2026",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTGVEaDU0S1lJc3JzamxmV1RhWWdtM0UxMkJYRENhTmVhNF9LbURYM3ZsR20zby1NOEVSWEFpcGJUN0twYkZlRkltWGRMc3JHSENiOTRnbUE0ZGdGV01JeldNX016N3hBX0hiQjdvY3h4NkY5STg4NXNlUUJmYWNUUUhaQi1KVWtHbVJFeGUtVFNOSlBUdzJkeHFOSU9wM04zUHNVbmVLUGxTRFExR0RtQmNac2xSd2otTjRjYnY0Zld2WTF4RDRabjhtbngyejBVeG5VTA?oc=5",
+   "host": "assemblee-nationale.fr",
+   "site": "https://www.assemblee-nationale.fr",
+   "source": "Assemblée nationale",
+   "tier": "officiel",
+   "ts": 1793170800,
+   "theme": "budget"
+  },
+  {
+   "title": "Taxer les « riches » et les grandes entreprises : la folie fiscale de la gauche tenue en échec à l’Assemblée nationale",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSDd4cHU2ckt3VzI1eW5MQTduNWZCRjlxN0RLNHJXU1dDeDFuSW93eEpoT2ExNGl6SkxHQ0JyY0haV2lidmg4Rm43OEowYzZLR1h6eVY4QWhaTjd3cGZiemV1WHJFSS13RW0zUG9TZ3NmN051dDRXQ3h3T3ZXWnhmRUVHbVVib0ZHcmtYZzJmb0FnMGF2TTNPbVNGWDVQN3ctbnppSWtVbU43aVVDenJPOWtsa3I4VUJma0RNQU1RRi1tU2g3RjRySGdHaUxDd2xyejdHby0xQVN6MjRqZW1Na0NjbExHMFh3VXZyS3R3?oc=5",
+   "host": "lefigaro.fr",
+   "site": "https://www.lefigaro.fr",
+   "source": "Le Figaro",
    "tier": "presse",
    "ts": 1793170800,
    "theme": "budget"
@@ -1841,6 +2121,16 @@
    "theme": "fisc"
   },
   {
+   "title": "Amendements PLF 2027 adoptés par les députés : la suite",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVNrcFF6MEg2VEhVTU1iTWk3UVZwX2tJcE01N1RMM09yX1FhZExMRXBmLWd4cHFnaGpSNVVfbnN5Yk1YbkdZRHBNajV2VWJ0SHZITmhfUTdEZS13aVl3RFZZVm9GdlpkdmhDTVV3RTJLT3pkVVZLR2lLTVR5TUUzNnJoWTlCRkhkc2NLSHJXN0p6SlgzcHBuRDBkV3pfWEU?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1792566000,
+   "theme": "budget"
+  },
+  {
    "title": "Bulletin \"DGFiP Analyses\" n°11 - Manque à gagner en matière d'impôt sur les sociétés : à partir des données de contrôle fiscal 2015-2019, une première estimation à 6 Md",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ05YcWtuRTFfNjdXSkZwaXhIb21OXzdsVjBxTUdRTWYzXzF1bHNJNUdaZXdqN01oSUxlUnlzWERWQmFNVGpIMjFzQ3U3cy1sUjdYXzZyTlRLdTk3TkF4U0hiYS1HbHlQaGhmaFd0VUNvWnozbzhDOFphT3BRdVdUUnBlMVl1NDBudnZLNGNBZTBxV0U2emMyVVBxTldpYmRSb0o5UklrRWsxOHhUdTJwazV5V0JWRHNKLTRvRDlhUkk?oc=5",
    "host": "impots.gouv.fr",
@@ -1849,6 +2139,16 @@
    "tier": "officiel",
    "ts": 1792502666,
    "theme": "fisc"
+  },
+  {
+   "title": "PLF 2027 : la taxe sur les réductions de capital ajustée pour l'actionnariat salarié et les fusions",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSGZfa2t6Qy1Zc3hKSTVDR2lBTnlkY2w4NFNfVGJPQ3Q4WnAxbXNZRHdJdEVJcU95SnpOM0dFTm1hN2ZGV25zbHY5NE9wLVFuc09xb1dvdUtoNkMxMXJXMU1HRnQwV1lWaE8zUS1nZ09Dcm9ZU0h0eDhfanhkSEFWZ2ZuMGZoMEptQ0hDek1YZHQ3aC16bHNicU5zVmtmQmJTV09mcWJZUmZRZ0RlS25hYlVwenYzdmJGVEpKWll5Qi1EczA?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1792479600,
+   "theme": "budget"
   },
   {
    "title": "Taux réduit de TVA sur les matériaux réutilisables de chantiers - Texte n° 40",
@@ -1871,333 +2171,33 @@
    "theme": "fact"
   },
   {
-   "title": "[Vidéo] Les dernières mesures d’aide et de soutien face à la hausse des prix des carburants",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYjRhUUF5U0d3dVp3cU44UzhVOFRRZnNIUDVyS0E4bjBkcmMxX2tTVXQtXzctazR0SXhOQXVLd04tUDJzc0JJbXBCQXh0dm1Ta2xqcWpLWDE0VGV5dUMzMmppQW5jU1pmcWhZVEVpbmZTWXBLN0RxUHRHUmVVZjNyQVVLUU5sbkl4d0hzaVdBRklEaWNQNHh3WU1xWjZMZ3U2bFFNWG1jVDhIMmdIQkpZQjFqXzcyNjd1VGF1Vm9mVkR4SFRr?oc=5",
-   "host": "economie.gouv.fr",
-   "site": "https://www.economie.gouv.fr",
-   "source": "economie.gouv.fr",
-   "tier": "officiel",
-   "ts": 1792134000,
-   "theme": "fisc"
-  },
-  {
-   "title": "Brèves de l'ASEAN semaine 42 (2026)",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVkRLRWN1NDRReWZfN19jSlI3YVA0cDhqcEZ3MGgzcVI1SGIxTmQxelZnMTQ5bXBvbUlyeV9ZM3dySmNNU29KOWpWRVE5UHp5em5LZXN1NUJJMTdmMFNDcEY2VUNIN1pXeU1mc0hhaW5Rei04akRaVHpoMXZxVWcyc1h0Y3cwZkhEWE0ydFZHWmxvcDg?oc=5",
-   "host": "tresor.economie.gouv.fr",
-   "site": "https://www.tresor.economie.gouv.fr",
-   "source": "economie.gouv.fr",
-   "tier": "officiel",
-   "ts": 1792134000,
-   "theme": "fisc"
-  },
-  {
-   "title": "[DOSSIER SPECIAL] Projet de loi de finances pour 2027",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZmFISUp5akhJeDVqd19FWXdSaGdkd2FyOFRvYTd1ekdSTHhzZDk1UURhTnJ4dzRnWDRpQWRPbTlnM2kzNEs4eUxYa21TcFAtUUpCNTJndmxyeE55QUxkdmJRVFA5ZXRlYnRzWFh0S0sxdElVdGtpQWY2dnZ6aDlmREwxUWdvaUEwUXNvQVNqaUpidGlZN0tDc3U0RW15M3pIeDZEUkxrUmtITVE?oc=5",
-   "host": "efl.fr",
-   "site": "https://www.efl.fr",
-   "source": "Éditions Francis Lefebvre",
+   "title": "Budget 2027 : le compromis trouvé à l'Assemblée nationale sur l'apport-cession survivra-t-il aux remous budgétaires",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPS0xBbUZDbk9RaURBT1U0ZXFMQVgtY1FPMERUX1l2UTlyQXd2bkhLaXZxaDlneTRpekE3WE01S09lVmJGQmF5bUJ2U2wzUFRjQmNIY2xxRm8wZktoRUZ2Uk4xaE83aXNndnBYakUyM2h5TW45WmFxVUFwR3FfeHdpMnpMMU5pTmVZWm90TGwtRWdXczlrdkpEeHYwVkZCZWtHVzdxa2pRUFVOMDEtOEpSMEE3Q3lINkxJYnYta3JROU51WVgxazAxQUtpcnJRVldxVE9XbmV6cDZOd1c2aHBpSVl6WlJPWllEaVpVdWd3YnVIUms?oc=5",
+   "host": "lesechos.fr",
+   "site": "https://www.lesechos.fr",
+   "source": "Les Echos",
    "tier": "presse",
-   "ts": 1792134000,
+   "ts": 1792393200,
    "theme": "budget"
   },
   {
-   "title": "Facturation électronique : cas d'usage n°33 - TVA sur la marge",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcktwakEzbkFOM2J2ZjhoekFXSG5sVFRNR0pkR2h6RnhEcXM1OVRqa1FBelVrdFhOYmRSSUY0SmJfcVc4cW9sZTBKUG9Kdmg4S3RrOEs3b2w3RjE3VklIOVQzb3NQdU9EOGRtektqT2VNTDhockRBVkFYYkNUUHd2R0VhWVFDNVVPR1A1eU5yVVVxZ28xUy1YTUt6aHhGeDIzSmZrSDMyMXNDUkdkaDJiRWszNGcxRGNnUGYtS2VZTXM?oc=5",
-   "host": "legifiscal.fr",
-   "site": "https://www.legifiscal.fr",
-   "source": "LégiFiscal",
+   "title": "Budget 2027 : l’Assemblée nationale multiplie les cadeaux fiscaux non chiffrés",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYW9PclRWLWtZNV9Sb1RxRTIwTjI4c0xQX0JPbXpUM0pFRGJQUENET0t0UUo4NnhKSzR2MVkxOUdmTXJKTmdybm1TZkd3YUdNa1h2aVdxdmIzZG41bHYzUlFvbjd2cjBqWXJmUC0xM1g5Q2hSV1M2c21iTG9WS3JPRDFKNUNERWtGNnlkdlZoVzJrLWYyRVBudFBJN1piWFIyYXI5SHk5Z3Mxa01oampsMTVGWkp0QnNFQUxza1hn?oc=5",
+   "host": "lefigaro.fr",
+   "site": "https://www.lefigaro.fr",
+   "source": "Le Figaro",
    "tier": "presse",
-   "ts": 1792134000,
-   "theme": "fact"
+   "ts": 1792393200,
+   "theme": "budget"
   },
   {
-   "title": "FOIRE AUX QUESTIONS",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNN3Y2OTdvQ2RkT2ZYMl92UlQ2elBYVjV5bThPQXRvR1pibXNHdlUwSjQzaF9PaVlRN2VIOExJYWZmOEk5RmZNWHpTTngzcDBuS2lLV2tibE1pdDNxZWZzWGFIa0Fmc0dkcnBmMVA0el9MZmxSbnBTX3NZQWxxeFAzTURtaHBnZ2dhM0tGVlNHeDlCTzBlN1lRUWF1d2lRQzRmcmhuWWZaT0JTeF94ZHBTRm9uc1pERzR3MkdTb0tSQkFwQmNENU1FQjNYU1BFV2ZjYjZNN0I1RTdyTUM0M0lQeDNkakdsUm5xdUM5RTNvT2xodzRZdnc?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1792133515,
-   "theme": "fisc"
-  },
-  {
-   "title": "Si j’utilise la filière EDI pour mes déclarations et mes paiements, dois-je tout de même créer un espace professionnel",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUDhhMS1EZGxYTnJ3dkEwb2VzTElEU3AtRzlJTG8yV0Q2TWFlWUw0N2tKOEpUXzF5Mkp0REwwZzVNczVnSG9FRExFaXI4WEJpdmhmUzROUlJQY0NxSzBZR3FSTVNXZ0hUSXRXSUp6NXR0RXBmTWdpdlVHTVQ3Y3Bpc3NNV29aVklOb1N3M1c2T3hhOUZ5eFVlSXRLOE5nMnFIci1Mek1WcjlZQ21LUGFHd0F3aDB6YlpTTnRsTVJTWW9MZw?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1792047600,
-   "theme": "fisc"
-  },
-  {
-   "title": "Dans quel délai puis-je faire une réclamation ?",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNNdUFVY1dfN2diS3d3WVpCOUVOcWo5aGNUWmVNUndjdnhtOE43bGw4c1NfNWUtSHAzaTFQVXVnazBhYnNobmlHNTZuak9CUEU3alNBazhSMEx4cGlZYWpmYldXeWNGcFM4MlM4dUZkWmJRX09kcllvYzFWOUdybFEtOHlCd0RNcGlmT0d4VGdiTDBpRTFhN0lac00?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1792047600,
-   "theme": "fisc"
-  },
-  {
-   "title": "Comment puis-je contester mon impôt professionnel et à qui dois-je adresser ma demande ?",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeEFtaXljZGc5M0t6QlpJZ1ZDOGx5Wi1QMGZrV01iWG1lVzd6MTZNbW8xNThocHlLT0VqN1hSd3ZKTEp5OUMtdHZVbXlMOG9FSGxDcXpUaHFWd21USDZCY1ZIZ2p2X1A5Z3RIbUpjbi03cjlDZzBENTg1QTRmZWJDNzVZWXNSb1NWYnNubW9LRGpENVlOSWs1aUxTQkFkVy0yblRmRnZNY3JJalppQzk5eURGdU55QVcyaXM2ODRtLXRfZw?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1792047600,
-   "theme": "fisc"
-  },
-  {
-   "title": "Quelles sont les suites d'une demande de remboursement de crédit de TVA ?",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONW4tWTFHaldRdGlGNVhsRHVCNXN5aHNsUUtrRTAxUGFzdU01SFczdVN1QVdyRlc5M3lzQXBvc0hqcGdKdHZrYVZLaWZXSU9OaEd6ekYxXy1yUFFhVXBORVBWTW9xbU00UHFmTTVGMFQxaG1IVWZOd0lScS1vSTEwQ1JnclBIeHMwdDZCTWY3bVpUMjlsN3QtZGVrWDBDaVZlZWJMeGwzSFlCQUwza0RWSUV2TWpjcWtjbzBYMnBvZTdqMmxG?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1792047600,
-   "theme": "fisc"
-  },
-  {
-   "title": "Dois-je faire une réclamation lorsque je corrige ma déclaration de TVA en ligne ?",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTE5zbzR4Q3BuMmdtd1pFTzkybGptYW9jSkVIN21ueUhQTFNHYi1DaWpRUnBJVlM1WTZxei1Lekh6aDlFS2tCaGJhQlNBTGdrTGQwMmJFNjVMVkNFMmoxUG9aNEZEZEVrVGZpRVl2TXhaa1BFUmhxaExYb3lDWnBVbWFjaTdOVk8ybDJqWi1NZ1YyYkFlMkd0eVF2WTlXM2daYnA5eHRGS1QxQTdpRHZpS0FrUkRlNXF3VHFCNXRUVTk3Zw?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1792047600,
-   "theme": "fisc"
-  },
-  {
-   "title": "BOI-RSA-ES-20-60 - RSA - Épargne salariale et actionnariat salarié - Actionnariat salarié - Management packages",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON21IRGFaZjI1WjhTZDVvbVFnTnY4SXh5YTBpUzhCc0NzakU0QjhuZVZSTXdqdEJnbG1scHE1OHNoeWIzN0xNNlRpbzk0ZklERFpmM2dELXQ1VS1ualhKY3ZkV2E1NHh3ek0xNThNbzM5Zkdpd0JBUGdzUnotSWdieGd5UXpiaUZubkd1cG1nU0JkMzg?oc=5",
-   "host": "bofip.impots.gouv.fr",
-   "site": "https://bofip.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1792047600,
-   "theme": "fisc"
-  },
-  {
-   "title": "Puis-je modifier mes acomptes d’impôt sur les sociétés ?",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeHYyVzNWZ1cwSUhhdlYzUnQ2ZjJQUXJYTXA1LU1fWWRDQmpFcUtlTXM2WFFocXp3ODlKYVBaVGh2dUVhT1pNeTJSeFlSU25GZDQ3MGZhQWc4R1VXZFhSTEFpUi04cGswVmtnWERnaW94RFU0azhPMkJ2ZHNJSTFZQVA4cWFvZGM4S1Y5N2cxSXM5am5qR3MwYjRwa0dRdFowMC1RT1drRQ?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1791961200,
-   "theme": "fisc"
-  },
-  {
-   "title": "Je suis micro-entrepreneur, puis-je déduire des charges ?",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTDBWTG1RUXNVRmlCSlpHWkc5eW1iNndDeEFpSkFWRVh5dnU1WWhLMjhadk9IN2JLTFV0bzFNUE80V2swand2ZlhmQWF2cXFSazdpRUR1S0xBRGp5bG1NcmlXRWdGVWFHbUZvTHBPRGNZZkN0R2c3UVVPLTBhQnYtX3pQa25PYWpnNkJYTk5PTHNJNjRjUjFpamFPQ3dldkswUzFMdWFwa2g?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1791961200,
-   "theme": "fisc"
-  },
-  {
-   "title": "J'ai un contrat de prélèvement mensuel ou à l'échéance pour payer ma CFE, et le compte bancaire associé n'est plus valide. Comment le modifier",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZHVkZkZleUJFblV1MHMwVW1wM1ZEendLek9Fa3h3ZkxIMm05NHNhekp2NEswQUlaaEhYdzFMUWJXbVJsdmd0dlJqVEpGUVJPR3JHczlTNFp5Y0lMSTZxUm5SWTdacHJfRUI0akRsZTk5TnVxdURmbElGVG9DdC1XcXJfcGF2QlFaUG9mYzQyZnljWG9DRnlOR1ZlbTc5dS1SOFNTdHBrQWkyZ3I0S2ZmbGllMTQzaDRuR0RJSW5Tczk2OGc?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1791961200,
-   "theme": "fisc"
-  },
-  {
-   "title": "Quelles sont les conséquences si je ne respecte pas l'obligation d'enregistrer un acte sous signature privée",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNE9hZVZvLTB0NWw0NEM0RlhhQVY5MENLa1BTQjd5Rjl0UTI1WkJEcnNvMDlJVThiRGJmMnNXdFRlcFBwWjB3Wk1RdHRiRExjaGdJdUxfYmVkS2ExTnAtMTY1anp3SU5BNzZycnpjY2VHOGQzd3NMZk45c2RQQWVxcGtMYkF4RkVFd2F2dGQtdGIybHJzMnVSS0NqMjZnS1F5aEtqbmZFLVdodnJweHJJZWw3V2tjUW1aWHc?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1791961200,
-   "theme": "fisc"
-  },
-  {
-   "title": "Brèves économiques d'Irlande - 3e trimestre 2026",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1RFaE4zY2N6QnRfeE5Rd0JpLWFhZEJIdThEQkZzOWhsOVo4bWlLUHZGMUtscTRPblNZU3Z6TU9lV012Z0tqN0N6cmFkdEdSajhxbzdmaXROMEticXlHWnlHSGw4YmlLV2d6Szh6ZEtXbzkzVXJSOHVxT3Z3MHVSTElmTjdaSXVsdVZSUGQ3bndWblRYSEVmeEN5eFRZWG0xVWFXTw?oc=5",
-   "host": "tresor.economie.gouv.fr",
-   "site": "https://www.tresor.economie.gouv.fr",
-   "source": "economie.gouv.fr",
-   "tier": "officiel",
-   "ts": 1791961200,
-   "theme": "fisc"
-  },
-  {
-   "title": "#PLF2027",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQW5tdVUzYWFLazhrbl9YRlRlVy0tanB0MU13Z0hLdVdPTFN6WUZUdFZfQkg2YWlGalNMM0VyYTBaak5tVXhId2dONWZvRXdnVk02cndkTHRTbmVCUEhBaHRhNER2bzA0TURYSjBQeE9YRDgxOWF1M25zWFVuVlJ1b1hjbkRzSzRLdmc?oc=5",
-   "host": "economie.gouv.fr",
-   "site": "https://www.economie.gouv.fr",
-   "source": "economie.gouv.fr",
-   "tier": "officiel",
-   "ts": 1791901778,
-   "theme": "fisc"
-  },
-  {
-   "title": "Frais de transport des salariés : quelles sont vos obligations ?",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUktSUDVLNG9qYW5Ib0t6bm1sWldBUzdmRmdvR0JGYW9CTlBONUMxY0o0dVNmQ0ZTei1ERTh6cGV3NnlBMzh2OHRORnNXNjZ1QVR0MDgxT2YyaEd4ZmNTSVlGSm5qZmRIOXhTYlN1ZUZjUmZLWTJwWmNEWnNvTFh5NVZuWUxlUndLLVM4WkxmZGlFQ0xlRG1aZkRjNlJEaVpkaEs2TEZ5RHRGWHA1d2lwUkJvSXNYU1ZaMVVpa01BdGtXd3pWMEV2enZuVDBfR0xrVUE0VG1nbmVTcmFZVkVPNg?oc=5",
-   "host": "economie.gouv.fr",
-   "site": "https://www.economie.gouv.fr",
-   "source": "economie.gouv.fr",
-   "tier": "officiel",
-   "ts": 1791890070,
-   "theme": "fisc"
-  },
-  {
-   "title": "Je cesse mon activité, ai-je droit à une exonération en cas de plus-value professionnelle ?",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVnE2TXR3MXZuSE0wTnZWN2xKODlleW56Tnl5OUgySDBkdjJfSXZYQUk3Yllsa0RqQ2djRkZMNzRoWXdfMmpPdXVOX3l4ZVVDSFQ3YTBaSG9yVk4tZHc0alp1bldGWFVZZUtjd2lSRHZaZXhHejBEODdzUEdFM2JEVXlucjhUS1g0cXg5TW9mYXpvb3BKenBpZGVCb3Uzc2g5?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1791874800,
-   "theme": "fisc"
-  },
-  {
-   "title": "DGFiP Analyses | Manque à gagner en matière d'impôt sur les sociétés : à partir des données de contrôle fiscal 2015-2019, une première estimation à 6 Md",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQemc4UGxpNHp5VFdMZHFBSlhTMkhtbGFqZDFxTG1xMzJxQUdRckRGcG9Fa05iSFpLV2wxUkZFa0ZDVlJreEZxMzFJYVotMG1EeFdTb0Z2OWEwbW9WV01SQ0V2d2JZNVh1LV9MdzFWQzh3VGlIMWJWeG1kOU5wZWJDOFk4OEdOVzFXMGh0dmVDNUl4WHZRRU8zOVdMYlBLTTRwcncyODBROFFCbU5xU3pwUWtUQmJDQ0lwVVhNeFhn?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1791874800,
-   "theme": "fisc"
-  },
-  {
-   "title": "Les téléprocédures Créer un espace professionnel simplifié et adhérer aux services",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZU9sOUtYWVF0TXN4STZRXzFZczJJRGZSWVRlZktScGZldTlDZTY5VXJWOG1RRjVGanBqR3piajVJXzBxZEczQ0ZiaUtmTGNhUGM4QzNmNjhBUFRWLUxiZ1JWa3BkMVMta0dKSFdLZllfRlpua3Rrb0VwNUF0bXF6TFhkTXhrd3NjS1A3cXlSTmZGZS14ckJ3WlhnaEtzNU9kWU1OWQ?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1791788400,
-   "theme": "fisc"
-  },
-  {
-   "title": "Les téléprocédures Demander une adhésion aux services en ligne (mode expert)",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX1c1aDZQdnBDdTh5VDBMT2k1bEFVV082TG5WOXJBUlgwVGRnNzVuUVhlMzFpUlhEQTdwUkFLNkpHTEFQaWFiUmE0MFlXTkdicHljRmpITnRreF8wV3ZaS1haN0JnVVlIZzJjeVVpYjlNOWNoeGwxTGdjV1lheW5FcWs4ODB4Z2pRWHlCX2FSeUZhZG14ZTFmWDhB?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1791788400,
-   "theme": "fisc"
-  },
-  {
-   "title": "Les téléprocédures Cabinets comptables et professionnels de la comptabilité- gestion",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZXZRVWtReG5MY0RPak41UzdzNWsyZEN6Q2xLeUZId0QtRi1PLUNWM3R5V1NYQTVEc3pmU1JEYTRVTXR5a0NTSllEbF9rZG95MUczaXJuYjFNTVFYZkoxMTk0ZktzOTNhbk1wSHB1b3VvN0ktWlF1V0RFZzljb3dCbEVXWWozSlIxa0R6QUVoaWRLZHJjN21ERjFB?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1791788400,
-   "theme": "fisc"
-  },
-  {
-   "title": "Demander à remplacer le titulaire d’un service (substitution)",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMS1mMkhSaTZyWnJmSkRnLTN1VUxMTWlFd3llUzZ3dUZ2TXQybWJfT0Q3ZUNZVmVJd2JaVkVRWFRxUnplX2ZHd2oxZk1XMjJabi1HcFJsSnNwTmJobFFrYmF1UFNZSFNuN3VUWE5STUlNR0laTXB4eHdCbDQtWVU1dmNraTZJcDFWa0ZULW1rUFo4OTVCbE5Wa01pVQ?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1791788400,
-   "theme": "fisc"
-  },
-  {
-   "title": "Les services en ligne de l’espace professionnel",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DUWhFSHFLYm4weTEyd3pGNnNRdnE4STZobWJBYi03RGw0TXpOWmNWY1l3czh3RlEwbU5zSjB2M1E4aThROFR6MlRVSlNCU25Rd2VTX3d3?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1791788400,
-   "theme": "fisc"
-  },
-  {
-   "title": "Gérer les comptes bancaires de l'entreprise",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbXJoaUN6ZXpvTlhUY04xbzU4bkFJazZ2LVJBcWlpRERoZS1taFREdFk1blR5X1lIV00xSDlYekpjX0dwRU91eGhGNGo4NXkzZzNHb2U4alJtXy1paWl6MDRjUWVtZFFnNDM4UWg5emh2dVpMWUhER0pWQTlsZUNYQmdFRHF0b18ycFRoNS1EbW5Id0ZkUVlQRFVqTnVuVlE2aGJjbHpZNzdHT1M3eEE?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1791788400,
-   "theme": "fisc"
-  },
-  {
-   "title": "Les téléprocédures Désigner des délégataires (Acteur Délégant ou Acteur) et consulter les délégations",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaVFkbVExSEkzOWw5TF84NVdzTUdtNFRmVEJiOFh1UmNBRTJvZjdtejcxOE0wVVBSMVFUUVhRRG5vNldzby02OXRERWVkLUp3S1czeTdxNHJXajF0WVpycGlxdm5IT3ZpMXFQVVp5bVlscVQxOVFyenFIeHZfdzJ4dk5NbTZMZjNWTW1tdWNIdDBQR1BPMDQ2WA?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1791788400,
-   "theme": "fisc"
-  },
-  {
-   "title": "Les téléprocédures Créer un espace professionnel expert",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0RLMVlqbXBFNUFfdkhKa0dvSjlNMXl0WTM4bzN2Sk5tR1ZPWWpjZzd6V3BxQzV6LUhrNXlxVmtMOWRzSk5Tbml3blJSRDUwVmZocjNUMHJFZ2RTU3VXcjVNZEIwa01KSWVMREJCU25rWnAxWTdwamhONDYxWWptTE4tT09rdms5ZzlsczRySFo4dmJzamY1emlCWGdOaVJGS3d4cWYtTENuZnlSVUE?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1791788400,
-   "theme": "fisc"
-  },
-  {
-   "title": "Les téléprocédures Désigner un Administrateur Suppléant",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHlDNjE4SUFtal9kVTZYVE9oT1JlOWowS2ZQYUZqRzNCbjRhNFRjTW5JVFlLVDhYczZQVlhMTHk5WTFLeEZvLVE2c21kS2E2ZXZJOU0wbldYbEtBcVBtSm1zTTVyRFI0bXJmNzVaeE1XYlBCc1VvNFlyNFdKcFF3Sw?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1791788400,
-   "theme": "fisc"
-  },
-  {
-   "title": "Les téléprocédures Consulter et supprimer vos services (habilitations)",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNUJ5djVyekxOZ0xrMlM3cVB3VTI5VERhYzhNZ0xmMzYwcmdKT3NxX1RsbXYtelJPbVRJeVk2cGJVeExNMDdzVnBIaGFrU2ZYNDZuZ2lMVzdoT25KSnRPTnVYbENZamZUZVhHeFlmcnNlX2Qzc3M3VzRoNXZsS2ZDRQ?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1791788400,
-   "theme": "fisc"
-  },
-  {
-   "title": "Quand une SCI passe à l'impôt sur les sociétés par les associés",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSlJNRm01ZTkzemkyQmEzVm1WUEF2eDdnbUl4N3VWejhVSG80QlVTVWFSOUYwb09Rcjk0OXpVYTJXQnhrWmpZbjRKZUJQVDR6eGMyLTNvTnp1VzZRR2xjTlZrUktfaHhPOWZYTlgyRTdVUnVrdTc4bVQydHRXSHhvbkNXNEpQTXBLU2NsSHV5VnQtWkI1T1dtaA?oc=5",
-   "host": "legifiscal.fr",
-   "site": "https://www.legifiscal.fr",
-   "source": "LégiFiscal",
+   "title": "« Les seuls dispositifs qui fonctionnaient encore vont s’arrêter » : pourquoi le budget 2027 inquiète les professionnels de l’immobilier en pleine crise du logement",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOMmF5N2FXbEh4VGxsb1hheXUxcGNfd0FzS2lFSzdudkwwektjclBOZC1pQU94VmwyaTh4UWFRbG53UDBvLXhxZVhIdXhUcWFRX2o1OU81bDdBNW9jM0N1VlRBUkUxMmFkWXV2Y2FLeV9xMWVseXpYMGN1VjN1SVk0LUQ1SE9YVE1XQ0RaenJ4eGp1N3JxR2Qzdm1feFM1MlotMmxTd2dLUU14Rnh1ZUFpVVN6bWU2Zm93N1JvNUxHRnNWczFhQzl1M0dqTjRtbEJvdTNDSko0LWVDYzhvVVFjVTlPRFdYM0xQbS1jTnJQcVE4UUxkRElDbVB4T2dKanJESmtVb1pxU3dfUzNQalZBMTd6dko3amM0VFVDcUVfaTUzb1hhMHZz?oc=5",
+   "host": "challenges.fr",
+   "site": "https://www.challenges.fr",
+   "source": "Challenges",
    "tier": "presse",
-   "ts": 1791788400,
-   "theme": "fisc"
-  },
-  {
-   "title": "Cessions de titres de sociétés à prépondérance immobilière : un guide pour sécuriser la pratique des avocats",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWDJLaE9HdWN1RmFzOUQtaFo1ME91dnVnbzRuNHVlazR2bzNrdXZ1Wk1WT3FSa2VxQ3hvWFNuX0t0NG94dmpfNW8zN296Zmd3QlJtaTN4UDBRMDAzZzE3MzVNSmF1aGZYY0xPZ1V4NHhITkVWOHI5b1JKLWl4NjJ2bDNqRjBMcWdFX2xNZkx3bEtzWEtXWXJLa1lTTmEyNTVuRVZTNWxWYk5uTVY4WWREdXFwd2l6U2xyWG8xLVV6by1QeUx0OEJ4bHB3czlWc3ZUZFNwSg?oc=5",
-   "host": "cnb.avocat.fr",
-   "site": "https://cnb.avocat.fr",
-   "source": "Conseil national des barreaux - CNB",
-   "tier": "presse",
-   "ts": 1791788400,
-   "theme": "cess"
-  },
-  {
-   "title": "PLF 2027 : la Commission des Finances de l’Assemblée nationale rejette le texte",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNE1wa0h0aklCMmlKSl96NmV6Y1I5bDJvWE9wQ3NlSmpoMTZQdklRLWhreDRfN1lmamJWYlo5WTRMRHJpSlNyUHBodHlBY1NrUjFyZVd4NVM2MzI1dGVobzlGYjVaYnMxLVdlU1I0OUFaR2hWSW9hNElOQ295M2RiZEZzTUE3QXVNWHNfSW12WDFRWEliQmpxQTRtRHo0czJsLWo1aHZmdnVWTy0waDJpRTVCdWROM2l5YlBTOGxqaF8?oc=5",
-   "host": "kpmg.com",
-   "site": "https://kpmg.com",
-   "source": "kpmg.com",
-   "tier": "presse",
-   "ts": 1791788400,
+   "ts": 1792306800,
    "theme": "budget"
   }
  ]
