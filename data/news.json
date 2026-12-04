@@ -1,3 +1,816 @@
 {
- "items": []
+ "items": [
+  {
+   "title": "Bénéficiaire effectif de société : déclaration au registre, injonction du président et sanctions encourues en 2026",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNUotQ1k2NmwyRV90eElNOGQwSzB3SlNKVnBhSWZ2dGl5TElGb0J5bmw4YTBOb0EzUk5VZWE0ME1QcmI0M1g0YUpQR2dxT0J0UndBUjhrZmdzRk4tcFYyWmQ4ODlrYkJvbkxhX296RXlmRUtGcWZ0bllLUWRXSFJJSmhsbXV6QS1WTVp2Q0JfSUxZRUJscXpZZlNzczNoc1NUSGpsTFptbVpIdjFQT2ZDYmhB?oc=5",
+   "source": "Reda KOHEN",
+   "ts": 1796357880,
+   "theme": "assoc"
+  },
+  {
+   "title": "Le PLF 2027 adopté par la Chambre des conseillers par 47 voix contre 15",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc2hxSFVXTWtJdkNtSmxGUURNeEFTaTItXzZRYVRxXy0wMVcxWXBRZ29xaGNlMFNvRnA4VTBGWHhNeVY3czlQdEcybTkzcmdvV3JxRUEzRGcwZ1RLeHVCeHpXLU5pejBhZm51TWJLaTVNT1Rsdm8tUWZBT2c2Y0NnZTlTX2N2ZzhPYTFadG4yUGxjWXNhX3RQRks2R2JrY3g5Wmc?oc=5",
+   "source": "Le Desk",
+   "ts": 1796343420,
+   "theme": "budget"
+  },
+  {
+   "title": "Projet de loi de finances 2027 : un avantage fiscal pour les équipements solaires et le stockage de l’électricité",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcTQ3QVlyWTNvUTdXczZCVU1VazR0ZENMakVITVhMdnFiaE5DQ0pFcXdWdjk3TlVaVEtydDBGdWpYRDJPWDhBemM0TXJjS1dGMEpYZFB3Y3BDdk9iNGxCanlRSGp3R0pZSHM4Vm5fakNNeHNEdVBwUmo0R1pEQUItQjQ2aUZhV2lfT01mZXotZ0YydzJxa0dMazZWRnZBRFdUVVZKVnJqdDFrZVZnQ0NqNC1Td0RoOGNobl9icER0bVlVLXQ1U1FCZGhGUVd3NzVqdHE3bGRCMUR0MEJo?oc=5",
+   "source": "Tunisie Numerique",
+   "ts": 1796332500,
+   "theme": "budget"
+  },
+  {
+   "title": "Projet de loi de finances 2027 : déduction fiscale pour le solaire",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkpTUlhEcktkT21RTUtxNU42V1ZBdHBwZEd1ZmpTS1ZWWFdKTEhJOGFVWDRNMHE2YXpSNk90THlLajZYSTkzQW1aci0yUkNWNTV5U2RnM0lucDBUbFlzdDZmVG5MSHpELVlvYnVkNnVabldneHZDYUJWV2FDNDFua0gwQzlJLXJJYlAyVDh0a21KSTZEekRkSDF4QjZtcFZQZ1haUk9CX19wem5UQ2MzedIBtgFBVV95cUxNd1J4eXVRdjMtQ09PUW5vcFdPOU9oSjd6TnYzZjRVbzEtZ1h3bTZIanBkUi11c29naDgxckJSYlEtOWk4aEE1UENtWWdLaXdnWWhxLUVPUDFOY2Zpa3Y4VVdaTTZSQTRhZWdsUUIzQ0M3UDI0WEV0clhKS0RPOGNOWURWaENURmJzYjZXNzEyR0Rxc1FOWDVTdjhNZU5UdWR1ZFJpYVFOSkgzdHhVNmYwTmdUaDlHQQ?oc=5",
+   "source": "Nessma TV",
+   "ts": 1796323020,
+   "theme": "budget"
+  },
+  {
+   "title": "Dispositif Jeanbrun : les assouplissements promis aux investisseurs repoussés à 2027",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN0RHb1VWOWZXN0kzRG1VUnFIU2JNT3NjUHNGOVpldDZUTEdVUlVhZjNGVG5tMm91WUhPNzlpQ2ZJSXFXallOQlk0M1I5akRQendwc1ppQ2hyaVF1ampUOUUyRVdnOVF1R1hlYUx3YnlYZkxVU21KMWFjUE04QTNYcmFPU0RNd1QzeVhyUy1vNTFjbTVFeVRTVXhDRk9WWDVxZHUwWHhMRnNkTUg3OFBzYnB4NVp3eGZCS19FaXptc3A4QQ?oc=5",
+   "source": "Capital.fr",
+   "ts": 1796317200,
+   "theme": "budget"
+  },
+  {
+   "title": "PLF 2027: les derniers arbitrages des conseillers",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUlZIcHJhMDlTLVI1N3VHbGNpM05VSTlYV20zYmlyQzVaU1ZyODllREg5Yk1NV1pPVUx3NzQ2ak9pTHZYdWUwci1MbVFSb2hnam5OT094bTNsNy1HdHd5Ny1PZFFnR3BHTTJabWZWNV84WXdwLVdVU01BZWgxR0ItWFdNQjdxalU?oc=5",
+   "source": "LesEco.ma",
+   "ts": 1796297232,
+   "theme": "budget"
+  },
+  {
+   "title": "Ancien inspecteur des impôts, il révèle les 5 situations qui déclenchent quasi toujours un contrôle fiscal",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVDdVZ1ltdjJodTFzNzJ5cW1TZnhWZ3FYRjhFdE9HTGhvTVBoemh0dGtCU2h3cmZ5cVd6cDNYSHMzRFliNFlQOUFidHlCdmVqVEVQT3JUODRla3A2azZCYVNiUE5VemVkY3c2dFRKN2lQdEN5SzRnUFhueXlPZGowVEkxYjQ2UE9taGc0ODhFQWFibVJNcHdyUl96VnA?oc=5",
+   "source": "Le Tribunal du Net",
+   "ts": 1796292000,
+   "theme": "fisc"
+  },
+  {
+   "title": "PLF 2027 : ce que changent les amendements retenus à la Chambre des conseillers",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc19PNzFGMEVsX2VmdURzWmZwNmUzN3pyeS1mNmN4Wjl4UV9kbE43eGFVSjEyS1Y3OGl5MzRVLXdYR21Db05RQ2VsTnp2eTRPcHpQR1BhcmR3QzlBT2F6bUJXS09XVzJ3eUZUN1RBejZQUVRoWnJxejh2WU5GcF9BUWRyYXoyeU94WUFCRGFJYU9DVUQ4NnhZcU9YMlpiVGpwNFJ0VmRR0gGrAUFVX3lxTE5TS2FVZzE2RXpJZG5Ba3QtVTRqNWtPOWpJQV8zQ3U0MDBDTm84MV93cnJUUlFHQ0IwLXpBMm9oaVBtWWFDcm1zUjUtNGNIc3VhdF9MX1l2bEh5QkhEb3ZYZjZzSVlGOHlCd2pxaFd1ZlllWmxsUm1OOU11NDB6WDlLWlRScjdtelZhQ1JybUJlQ2tUd2xOX1lCNEJMa0hNbUJHbVpaZVlyanZLOA?oc=5",
+   "source": "Le Matin.ma",
+   "ts": 1796244300,
+   "theme": "budget"
+  },
+  {
+   "title": "LMNP : le budget 2027 veut plafonner l'amortissement, ce qui change pour les investisseurs",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWFIzSkxqSGUyOEhsamE1ck9ieV84T09fQm9DdHpfLS03MzdodGNWM3V1XzVQOXFUUkNJN19QekxrZEtMVmF4M19EVUJpWUMwOXUtQVZhMExSWlVSbmZfNkJqc0FMS3BuTjBfUlViN3FKVnpIdWZJUEJ3bmh3LV9JYVdZcFd3bnhqbmZyZ1V4YTZlMF96OU1kbGZOTTg5cUVjS1cybm5kUG5lM25OdUpLby1Gb0h3S3BHbUxnWTQ2QndwVVJPdTBsMUs1VVFqMEVFcnhYTmpOdnFpZ1lJOEE?oc=5",
+   "source": "JDN",
+   "ts": 1796235455,
+   "theme": "budget"
+  },
+  {
+   "title": "PLF 2027 : smartphones, IS, déduction pour les familles… les amendements adoptés en commission",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWWJFb2E5Vks5NUtDdjUxd3huODM2ZG5iNmE0elY4YWlKQ1ljNlBJOFZQaTl2LW1GQjNDZXEzZkQxX1l0OHVxeVROdXZjX2lyMWh6OGI0VEtlREpKQVRiS1BzUmFrMUVmSTIwbG5IR2RFOTBFR3N6RmNyaWF3N1RJUE16cGVDWjgtNmcxVHRkYkxvQVd1d3U5bHhrZ1JfSlJGbkMwOERtSkRrWGNPZWRjRUh6cmh5c1h6XzkxcDgyZ3JaVTZ2Zm9aNERkVGM2aXpqbWx1Sm9BRlQyajBLZlE?oc=5",
+   "source": "Telquel.ma",
+   "ts": 1796220280,
+   "theme": "budget"
+  },
+  {
+   "title": "La société rennaise de gestion en immobilier Aalto Reim muscle de 50 % ses capacités de financement",
+   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOdTQ0NFZQR2hadnJNNXhaRTlSdHdXSDFIdWQxaW8xZDVMLUd5cVZWYzh5Vjc2SThzcG5fYTMwMC1kX2llRUdsYTk5UUdHelU1bE1XTl80SU93bTVWblNpMWZlWkhYRlBoNlRJVFJOcXd2RzhUWmUyV25wNEFSNmRQVzJqRHJDbElEZVZUR3NHT2FpSF9nbnhEd294Y3Z0blNRSERZZEhBUDlYTUkxT2FKb0V1SkticW8tX1BQSHJQTjB0d3p0UDRWMkczS09fTV9BVnpjVlFFdkdGenhDQWRmcEdkVkpvWENxZVhXOFBWaXRTMUY5Skc4QXdzc1prZEwzN1RVQTdpQnJmSExtamlxX3RaX3diRVg2X0VXdS1CeEdvRmtHaE9xdXhIa3VrNFliN0xncUYtZEJnTUxjTEduMEI5MnY?oc=5",
+   "source": "Ouest-France",
+   "ts": 1796212365,
+   "theme": "budget"
+  },
+  {
+   "title": "La Commission des finances à la Chambre des conseillers adopte à la majorité la première partie du PLF-2027",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdEVQQ0llSFo0Q1k4WldFNDQyZmJpLVpfQzdDbFFYVlBnWmc1cTVvR3RXNE96d0ZIdTJkbmVvVV9hZ1VjXzhuM1N3TzJUVnFxeTZlMWZiWVRSdDl2VXdKMUsxWkV1cEFhRDlMLWRuaEctVlhNM09QRVA2NER1bTZvY3ZCNjF4M1Z0bTlfdHl5em5OYlh1RklYVllfRzBHUHJqUHZkYnVSUGxMQ1ZscmRjSktkcFJSOV9jbUpybkktRjRXTFZTeGo0Rzl6cFlWUHdrUWhLbU42NWdMR2RT?oc=5",
+   "source": "La Vie éco",
+   "ts": 1796212342,
+   "theme": "budget"
+  },
+  {
+   "title": "Présidentielle 2027 : six dispositifs fiscaux au cœur du débat",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORDVyRXJwdWVqMnlsd1JqZ3dXdS1HM1VkWTRXSFZXT0JlRy16Wlh4cWZwTl9mOEVUV3UzQzZlalI5aFgxLUxtQTZpX3Z1YW9pREVkVGFvWFRRa01nY2htMUxsb3hET0FMV25IMDF2RWRmaWdfaXBwYWNyZGw3MUJWUmhicUZtUTE0cUU5UXpOYWl0TkNDZW9WX2MtZjNWckF1SVBJTEgyLUl5UXBIbmF5NmVoOVhPVFUzVWZCeHQ0eWc5UQ?oc=5",
+   "source": "Le nouvel Économiste",
+   "ts": 1796211779,
+   "theme": "budget"
+  },
+  {
+   "title": "Investir en LMNP en 2027 : pourquoi le meublé reste gagnant",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Eb3gwN1pZYkUxTjV5aEY3UDYxdFhYaEtmRklha3JBNUh3SHFFOC1iNkU4V2RvQlFhOFp5RG5sdlpraVdMN1VjSXREQURmZk9Db2pkaV92RE1NdnlSYjBzam1tUQ?oc=5",
+   "source": "Actual Immo",
+   "ts": 1796211125,
+   "theme": "budget"
+  },
+  {
+   "title": "Loi de finances 2027 : l’État reprend les dettes de quatre entreprises publiques envers la CNRPS",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeXM3Nmx4dHRmOVpaS0t3b3ZCT2JRYnVQWUNPTmhRMjlfR0JPVWJKV1Q3YzNFYnJadGxKbkZXbi1qazA4TGh3bGRVMGd6bXE1LXVRVDN5ejRmR2c3WnlNNjhMLUVVeHZ3VWhRWFotVDk4bU05TS1qRmI0TWdYeGVBZUlvTmpUUGNoR3pWVXFURTlPS2pORUdSX0U3UGx0S3VwTWthanNhRFk0VlYwSzlzQ2pscDlnQUNieFppOWdZUkxFdGlDVzZLbGhGUDUtY0txOGRZOEdFbzB3UQ?oc=5",
+   "source": "Leconomiste Maghrebin",
+   "ts": 1796209120,
+   "theme": "budget"
+  },
+  {
+   "title": "PLF 2027 : va-t-on payer plus d’impôts ou perdre une partie de son épargne ?",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQXlUTE5VRTRhQWFLVUhhc1Z2TVpwTHRZYkwtdEI0ck15WDBlbzMzeS01Y0Raem9KZlRfU1BPWGtmT3Y4anRvS0dlemdGbk80LVNlUmlZN2VLeGNWR21tdExwc0Vmdk83dlpWSWdhRWdhMU9mb19Pd2dYZW1LQnAzenlMazZWSVJEVWpwcFJCR0Rrd05mc21xLUdYNnAyczk5cS1OQmNUVVRrV3VxWHo5ampmanVuaF9USGVv?oc=5",
+   "source": "Business News",
+   "ts": 1796200500,
+   "theme": "budget"
+  },
+  {
+   "title": "PLF 2027 : quatre ans d’exonération fiscale pour encourager la création d’entreprises",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxON2xKb0tkVmJVazFFRno1aWdZQUdPNVZhalRnMXNSRDJHOU14WkhvZDMyb3BXQUJzSUhRSlpORjBWN0N3Z1k3ZnZoaUozNWctdFdfTHFSUkZzRDBpNEI0ZkJNaFA1VVY0ekZhUFMyTmdLNlZoa1FFc3RZOFR3Zk1KcEpFMUYyN0tmMHhjeXJFWU1FMWZ3N050Wm1TYnYxbUcyajRPWTlwUlpQSEo0Y1QxWXdkc01PaFZKVEVaTm0xUGpVWFAzajdwQWdTMXVsUQ?oc=5",
+   "source": "Webmanagercenter",
+   "ts": 1796200129,
+   "theme": "budget"
+  },
+  {
+   "title": "En 2027, le Cameroun entend offrir jusqu’à 30% de crédit d’impôts aux entreprises formant et recrutant les jeunes filles",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSW1YaWdGeFRvc0Q4bmtzVzg2WThHbGRLdmE2SXlmZE9UOFdUX1BYVlBwYmxMRUFxOVZBYTZ1dlg5RVNDYzVKNFZSSDI3cWY5OWFqaFppMllPR3JMcmQ5MlEwaUlIMExyb2xZQzg2eXlYTHZTUGlURnNKVHRhT2k4QzlXZVlhZ0JWbTMzVGg1MXU0T2xheS1kTGdoOTNSSWJncm9FMVU5T3dqdFlsMW5ZOHpDSERnNFU5VW5QM2pHRGhwVGN0RW9GWndMZlc4akhXUlpZUXU1YV9wdjRmSTAzU043QnlKY2lkVlhhNGQwNmhXQ3F4SmZROWtYNGFmWXRWYlVOZ0JjM3dFbW5tTVE?oc=5",
+   "source": "Investir au Cameroun",
+   "ts": 1796194320,
+   "theme": "budget"
+  },
+  {
+   "title": "Immobilier : loi logement, budget 2027, ce que les propriétaires bailleurs peuvent craindre… ou espérer",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb202YkFJcmE3cWZqR05NdDNDWnNfWXR3MmJ2NENjZTlhQnQ1Qm1WMjhEbVZFWGFSWl83UHc5dW5DRjRUc3FrbjNmb1dyaUI5eDZ1UjVMY0hpRHkwRDZjQml0dm5QaVVraTdQbWRzTWdHTGZKbjd1dkx4Qko0VWx5RHJZQlBHbl9hNU9ralhrd09tRWxtZzlXZVB3NHJGVDZJYmJqUE5YYzN4TW11ZDV0Y1puUmNacEt0WXFUd1hCWkZmZ3JXNE9mcU5mVWYzRmxuVDVYc3pCaFhhTVVFMkhZUmpKT2Q4RFU?oc=5",
+   "source": "Les Echos",
+   "ts": 1796190008,
+   "theme": "budget"
+  },
+  {
+   "title": "Projet de loi de finances 2027 : adoption des articles 22 et 23 visant à alléger la charge fiscale des entreprises",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQnl4WlVtQnhDTE4wdk5GYW10dFQxbjhHcUlKRm9IWElfT3FtclFPcGVhQW4xQ1NvYTJUVEFxb2U3MWU4Rm00cFRsMWk5cEZXWHZVdVZsdE1WQlItVXBQT054X2ZPQlR1ZXNBSzF4VnlVNmlMZVljdWRQbUdSLXkxcVp4dVNoekgwWUtOOXhWcllHUmJzWlpJMTk4Yk55c1ZyNWxyeDI3XzQtR3czVlg5cGt2Y3Q1WEhSblNDdlhmX1pTRFIyWEgyNmNweVBmclFrTU9wbTE3TERVNGNpX2JV?oc=5",
+   "source": "Tunisie Numerique",
+   "ts": 1796164200,
+   "theme": "budget"
+  },
+  {
+   "title": "Projet de loi de finances 2027 : les commissions parlementaires valident une version amendée axée sur le soutien aux entreprises, à l’industrie et à l’investissement",
+   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPeVhiSzlpeU94bFdDVHJiTDZEU1Z5Z3VLM3VHTl9GMEt4cVhXZWpTMGU1V0VwY2Y4T2lWd21KdWJlZDRIdUdGYUJlQ3hJaWxFZmF5a3pHNVNXMFE0bmJvTkg5VHBsTWc3b2ZwRHRoYi1ZX3ZYQVp5aVBsb0VFaVZYYkF6UzdqQTJ0UW5WcGktWmc3UThtZEtKRkdsc0J0Rms5QXlLQW9qS0VJVno2TklTRllOTk04dXRRNzRWTi10X2J1UEs4Z1NLakJZWUM1SWdBZ2FCYzNyczV0a0RHazRzcGFiZ0ZyNkxrUU9aR3lmQlJuV1hLQVI2UXVkaWFuRXlES1pSRzJjOUpMSklSZkpUbUNnamhjRlVRYW5ORm9vN2VBWkJZQVNtem1uVWlxUVUyU1NNcVh4cw?oc=5",
+   "source": "Webmanagercenter",
+   "ts": 1796157631,
+   "theme": "budget"
+  },
+  {
+   "title": "adoption de mesures visant à alléger la charge fiscale des entreprises",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWUJlY1pjNHNoMDZzUWp1a0NqVG96aGptTy1xZndMdzRqZkNieThIR2dpdzY3TEo4bVBCOThTSFFKaXV4cWpqc2NXMm5pTk9zaEJJZVoxdEhHUllUSUJKS0tnTW5lOGpxOEd0eXlOYzdWRUhFQXNnRlZTTkFQOXNldDNmZW10eENvNEZocWwxd1FySU1Ta09LWnZIYy1rdC01YUUzQjA5WmdVNkthM0xCYW1UUno2cmI5UElkOXhmLWY5YzA?oc=5",
+   "source": "Mosaique FM",
+   "ts": 1796154600,
+   "theme": "budget"
+  },
+  {
+   "title": "PLF 2027. Les principaux amendements votés par les conseillers en commission",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMVhtbTlBbmQyU0thRVl4VXpFOElrWWk1M3dRUDF6Slg0dW04cUV1b3lQOVE0WEZTQ05DRW11NHp2UkhoQVZjcTdHeTdCSUh2M2JpU3RNWTRtemI2MDhQa1VMWTZqdFE1RDE2cHp6UEY1Z2JicUNqWnQ5ano3YjdBdDgwVDlvd1ZkclNLSlFUVHRuRzhuVDdVS0VMV2NKT1ZXd2NhTg?oc=5",
+   "source": "Medias24",
+   "ts": 1796148780,
+   "theme": "budget"
+  },
+  {
+   "title": "Marquage fiscal des carburants : un amendement de la majorité avance l'échéance à juillet 2027",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYV9HaWhnZDl1WFh1WmxjTllES1FsNE9xUlRJeldjdXJSNE45MFVLS3RDQ2ZFdmtqcjFmR0FPaW10WmZ4T05jelgteWJyMWxjMHJub3FVc1ExVkJKOTZBYmN4bXppSkRINVZDNzRQcUlHdW5vbkJ1aDVZQTdjVDlfNEhmczdJTDNnUDU0dklfRjlMTlJQUGx6OG5DQ3haV1hOeUV6S1dVcGcwVjc5VWQ0QVloXzhERFZLMXM2Z2JB?oc=5",
+   "source": "Le Desk",
+   "ts": 1796143140,
+   "theme": "budget"
+  },
+  {
+   "title": "PLF 2027 : la CGEM veut un IS par tranches et l’abandon de la surtaxe des pétroliers",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdFVvQlljeXBPNS1KY1JveTd0emJUMlk0cmJtVk1KUjBKRjJyR2hMckt4T1dQdkZEOGx5V2VFZWhTeUU0NXg4TVRlMHBvTW51azVKOE9rcVRtVklWdDdrWlFoSzBTWnVIYjJSbEZULWxfMklYOG10WlZ6SnAyU2FGLTB3TVotTEpkc0JNVThLcHg0djlsVEtUR0JBZnFVRDJ4amJHSjM3al9Ucno5WVljMQ?oc=5",
+   "source": "Le Desk",
+   "ts": 1796140620,
+   "theme": "budget"
+  },
+  {
+   "title": "PLF 2027: la Chambre des conseillers rebat les cartes, voici les principaux amendements adoptés en commission",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPX2ZUaVZVRTd0ZHdCeHhhV0QteXdXRFlpckVkVV81VHRGMUJ1RGdtYUJ1WmVaZjJYR01wbW0wR2cyYnQ1NzYtYnhIS29MZnVaRHlKeURoSVpSUUc5RTdfRm5Ib0pUWkU0aENnTDRDalR3UDNRVFU0cG5sbWQybXg2MDU0SDVJdmFsRFNMSDNnNThwcFZuLVF6X3EtTG90dmRvWUQ5Z0VzM1YxQjUxLXBsY0xJeXlGUmZlWUxqc1lqUFRJc1dfcXI1YXlQRG5qWFJDNGV5WXdKQ05zRG9xN2tBRUVMdTdOM0ZN?oc=5",
+   "source": "Le360",
+   "ts": 1796138040,
+   "theme": "budget"
+  },
+  {
+   "title": "Séance publique du 1 décembre 2026 (après-midi)",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSWwzWTM2NUlTelFQYVdyRnhfamlYalBpTkhGemhMbjFPZE5iZFFHM2hnYjJneldySUVrRlVyYkpYLTAwOTU4YmJERTh2V1d4cDV5Y1JNNExWRF9lYWZVZGk4LVZzYm9VcHgxaWZaWVNCblI2cDVCZnYzTEMteXh0UnA5bjdYcm5hZkpmY09CWUQ4MEo4X01RRC1YeE1IZw?oc=5",
+   "source": "Direct Sénat",
+   "ts": 1796129336,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : les élus communistes de Meurthe-et-Moselle appellent à rejoindre la mobilisation des maires",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMWJHYS1VMFVrb01MX1ByaGxjM3ltcTR3ZmY4TW1YT1cyNjJpWEVid0tLbWp5Y2Z4OVZnV3FQQ2RNeDhaR2RmSVUyd0lBWlRUcWpSTTRzSEp5eFktZ0hOWXFKa1ZCZ3VTdHg2Q0JYekoxNXdnWnBwN3p1ZzhSSVR6S0hqWGMyUkpxUjFKVng3UFJnOWFPV3NGSXY0NjZ2Y0ROM1Z2SndUaGxzNFRGeTgzeE5vYVhKNlFZNE9iRGx4TlRjS3h6d1BFOHR6bkNMQQ?oc=5",
+   "source": "MAGNUM LA RADIO",
+   "ts": 1796109592,
+   "theme": "budget"
+  },
+  {
+   "title": "Taxe foncière : le Sénat vote une mise à jour des bases à chaque changement de propriétaire",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaDNMcUttTnRfbmZxNFVYR1BQVUttS0ZFVV9NV0xrc2J3cFptc3BXNWNqY3NlaHo4Q2VyeTUzb3A2bzQ0M0c3Qm9VSVQ4ZnE2dmljSmIyNW9kNVpJLTg3SkQtaUtuUzd3TzNvUlNuQ0ZhRmxNazFmalZoUDF6eWx1M3ZYVFhoc0JWMk1wMmNKU3JfQ0ViVWR6UDJES3pjMTJEeW5wMnhlQy1tQnJpd0hDaDNEc1ZNY1lRR2lkWk56dDF2bzJ5SXNoMnBIcnp2RHdYSHhmYzJDWVpKQQ?oc=5",
+   "source": "MoneyVox",
+   "ts": 1796044441,
+   "theme": "budget"
+  },
+  {
+   "title": "Investissement immobilier locatif en 2027 : TVA à 5,5 %, loyers revalorisés, dispositif Jeanbrun boosté… Le retour des investisseurs",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNdzJROFFZNTFGQTRlYkFkdVJrdjZBbGVxb1VHUndockVEeGpYTy1vSC1HV2ZQWFlZdGdtYWh6dm9fUk5vTVY2ZHluQWllcUtVOHFKVExMV2NxQ2hLdkZRUjc4bXZIZ2NMZWUtU0VLSHFnRGxiSklaSlhXU0tRMkZ0eGE4WFdTZ21waVRMenJpb3dQUG5ubm9wZjVZY3UteExnZXRuUGkwR1lZOUVGNzN4dU0yMi1oWDdlVXE0eGFrU1RmSVNTcnoxbmVJX1hTOF8xS2lkU3FYSVZDMHdzTmpsUDJCNTBuNnJ5NWx0SlhBSV9qdmJpTGp5Y3hlQ3BnRXdKcVNtenpBczhhcndhZWdSaVpmNndWTDg0WnZRR2lQTXVfVmJBTmtScHNwQVc4b2U2WTgwNGctTUNwUTNUcWlTSlFDWUx4UQ?oc=5",
+   "source": "Médicis Immobilier Neuf",
+   "ts": 1796040436,
+   "theme": "budget"
+  },
+  {
+   "title": "LMNP, PTZ, plus-values : ce que le Sénat a voté pour l'immobilier",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdU5aNWllNGo4VmJCbmVQWkNFS0E0eEhwYTRtT2dNSW5nWHlKOWNDY2xYdUZ6N25lTGhOZmhMeXIxT0pTc1A0OHpPRV9jeGEwR0dwYnpBY0dkU1BmMW5uOUlWdUdqLTN6WkVudjd2a3VIVXdqNlQ2ZDl5VUxaakpqZzZSdUFsSFJ5VU9INmllb19xVHlONmMxc0p4TUFEdkFMajhRRExn?oc=5",
+   "source": "Capital.fr",
+   "ts": 1796037336,
+   "theme": "budget"
+  },
+  {
+   "title": "Fiscalité de l’assurance vie, TSCA, surtaxe d’impôt sur les sociétés, management packages : ce que contient le projet de Budget pour 2027 adopté par les sénateurs",
+   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQLW1TWWxld1VyWG1zeVRSMllNM0dHelVnZkJjSjVNcFlTeXd6bl9DSkRSTF84UjltN3FrQndkWEJwNF83YlpNRnRuUFhUQjN3eE9MQXVwREpoUThYMkpxdE9DNFJPaHFwQWtpSTVwdlRyU2F0UWVsZ04yUm8wN1VnN1JXb1A3cGZYMWZDdEljWGNDZGNxOTFWdlhfZDZqUkhyNUhiUEc4N2JDdllSQVpNTkx0cm9SZTV2VmZBUGs3RlVKOUxkcmNqMGxmZTlVbU9Ea0g2YUZoNWszenhjR1ZQWmU1Rm1nYVZGWE9GSUdrS0U0eEVtb2dTTTRpRktzUl9JZ0dnRHEzaUtSUURTbkp6TC1RQkcxc3dnUllFbWhFN2JEMUxCNURmaV92ZzJHUUk0YXBxTGVtcmhJNm95dFBLWFhQMktwTTVSRFIwVFFYZ0VCWGVOYjh5dXExRGhPVF96T3E5V0x6bFRVU0tnbHc?oc=5",
+   "source": "L'Argus de l'assurance",
+   "ts": 1796033344,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget : que contient la partie recettes adoptée par le Sénat ?",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUVItbHJGN1JIaHZJcl9LR1B3NjR4NUY1d1QzbWc0cy1WZ3RnMTY3TW1UaWdFcDliOVlfbUhFSld4RWZ6RG0tbjZxVU5wV0FyYkg3MXJiWHhXVmUybVFXTU9WZ0VEdlk4WXlqcWpodmRRMktpVnZJR2ljWTRWOE1TSzFONDBvUGhjZmhoZkpUNUJpNE1TdWVZdndtUzdpWmROVTVZQTJ4M2FZb3c?oc=5",
+   "source": "Public Sénat",
+   "ts": 1795978954,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027: le Sénat adopte la partie \"recettes\" du projet de loi de finances après l'avoir modifiée",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPV2ZqdXI5NldJbjJ4RWxaOHZRV040ZDQtZ3JBcWV1UjAtc1Z1SjJRckw0UGJPSFhZbVRRbk82NzJDNnhKdWVXbWZtcmtab19UT281b1JPUFF3MlNEOTJDeDhydnJoekdvLTQyNHdmOEczNGRscGZxNDhlWGkwd1N2MllkYlMxSlBWc2xfTm93eFNJVmc0aExnR2JvSGdfMUxCaHpZdGdoRlhLN1plUDZkM2JTZ0R1dHNnMEZMaEZDN25HNk9KM0JBUWUyVDZ4ZzV5Qzh0VzlHZUNGT01DS3NoSGMzTUpDU2xzSXhPbWJLYllwVTJUeHpnc2Vfa1JWWVdTLWMwWHVlemxVQUo4MmRNRkpR?oc=5",
+   "source": "BFM",
+   "ts": 1795974957,
+   "theme": "budget"
+  },
+  {
+   "title": "Acompte CRL au 15 décembre : SCI à l’IS ou à l’IR, qui doit le verser, combien et peut-on le réduire",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWEJtUEdtaU5XbVgySDEyQ2V5YjBSbmVQS3Vlc2pWTzFzT3hONzhqbHV2bWs5WVlzRzBJU01VNkhCMFRMZnhLZGdNbllleDg2XzRNd0VtYXBHbGdJNURsZFp2SU85UThUTTlieU1UVlJRSWxGRnBjWVptaG1SbFVSaHhtQnVMbTlvdUJXb211LUNSeWhsOVE?oc=5",
+   "source": "Hassan KOHEN",
+   "ts": 1795974780,
+   "theme": "fisc"
+  },
+  {
+   "title": "Meilleur PER : comparatif & classement 2026 !",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9uRXFsbzhSQ0tqbzYwc001anVacWpya2dZOFFBLUxLVHhOb3VUd1Z0SnJyQXVhRTQ5OGJseTR5WlpfUWhoM2xINUZoRGtvSmxu?oc=5",
+   "source": "Finance Héros",
+   "ts": 1795766400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Projet de loi de financement de la sécurité sociale (PLFSS 2027) : qu'est-il prévu ?",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUThSNU9mdy1mWUV6RDhIazRDeUZ1MFNTUUJFZUllOTE4YjZPeFd2UVJ1THFBXzQtR0pKTU9TSUJQY1ZSUzExMHB1ZkppeWdPSFdUSmJXWXBUS2FzRnNDYTJheFZRX0ZhajRyRTFXTXRBT0tPN29vc2pjb3ItRlV6WjhwOHJuX09yVXg3TUV6XzlDOVVBQW4zV3k4NU5fMjdhN3F3Nm5CeU52TnhuMjZOekFqaVZ2b1ZINlBtZVdPZFFsX2c?oc=5",
+   "source": "Juritravail",
+   "ts": 1795680000,
+   "theme": "budget"
+  },
+  {
+   "title": "Fiscalité du patrimoine : les hausses et les baisses d’impôt du PLF 2027",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbXRIRlI5NnB4Y3RwX3dWdnM1bk1qamdPdlkzME5YYmF1X3ZQdTQwc2dNcURMc191a1VocVEyMzNPRkxZQUp6UXVrd1dwTzM1U09sX0JSMHhrYm5lbjFBOEl2S3pqeV9VenVIMUIzSTVVUUNHRkNCc0FfXzJremw1NkVjejJ1RlpBczNUY2hyYU02clRkb0NV?oc=5",
+   "source": "Tout Sur Mes Finances",
+   "ts": 1795540788,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : le coup de pouce fiscal pour les donations familiales se précise",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSEdxOTlYbmlVU2tDVUlJcmFUckJReDZDZUdmMWFEN1kwOENwQ1gxX2I3VXlreUtGbTVVdkVTck1fRUlUSHdGSXdpZjhCNENZemdFc0ZOdFFqanpmd0ZEeTN2dTVpa2s1N1A3M2d0VU5HQjhkSzNabVJJeG04bHd0WHFaekFfeGdWQ2ZvMU9FcnVqeWF1dU80V3BIZWNCcXBxRnZrUzM4d1VkRlpqZkNEV0lFcG51YUxqYkItLU5hazJvSXljemVvUFFPTkVLRFk?oc=5",
+   "source": "Les Echos",
+   "ts": 1795507200,
+   "theme": "budget"
+  },
+  {
+   "title": "Projet de loi de finances pour 2027 : Le budget de 2027 et son contexte économique et financier",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sWXRyd25rTWtyUjVtM2NtMWF0dkItbDRBdDl1LWdfYzhrVkw4SFFTUUxWODY2SzU1S2Z0SHM4Tm9Td3BpSmZHZW5QZTFXSHR6Nm9IY2ZBSlliVFo0ZU9Jaw?oc=5",
+   "source": "Sénat",
+   "ts": 1795075200,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : « La droite veut amplifier les injustices fiscales et sociales », accusent les sénateurs communistes",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaUNIUENZaHdIUXVyNEVUa091OEZkR3dmTDBzQ3lNcUNIRExMT3Bra1VwN3F1clJWamtGTmJGWDBmTWY0QXI2R1hhdWNoYlFwY19MTXRmWE9fRnBhbll1bkpObmRmMXdiSDVUZlk0Zi0xSmtQNVM1VnRfQ2x0aW5ITmplTXNOY3VralRScmJIWjVxdlNGRGt3RTQ2MVdXaldncmVXRGNjVk5DR3lUdkhPN1FvQ3dXTTVkUU9iWVdCYkNHcjhlbG0xOUJJWHJnSnRBOVNRYTZXNm03N2cwNUV5Mi0yUHlZblJFUjZF?oc=5",
+   "source": "Public Sénat",
+   "ts": 1795075200,
+   "theme": "budget"
+  },
+  {
+   "title": "CFE et SCI : seuil de 100 000 euros, SCI à l'IS ou familiale, quand la société doit-elle payer ?",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRkNhd3lYa2FCMndlbk95SV8zWFF6NkQwdGtFeU05TlE3YTZIc1R3WGVGczVnR2RlUzlkMXhYTmFaMUdPM2NlWEpWbHozOTkxY0MwdzV3UjVCU241V3YydGVNUG1aWkh2aE1xRWJCZFFmNFdTcEFfMFFEb2l4RkE3MEpxeHJuM3JWUWt6azhETkRneWstY1E?oc=5",
+   "source": "Reda KOHEN",
+   "ts": 1795061400,
+   "theme": "fisc"
+  },
+  {
+   "title": "SCI et location saisonnière : le risque de passage à l’IS",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeDFBTEdmSWJJT1JzRUdQSzZQM0IzUlcxbEZMcm1FMWFjQUVxTkdjVlAySWN4UWx0QndYcmdJOW8wX3RTaVE0dndIUHJzMmhQbXJSTFZpalVOMkFQNXpvb0YyeEtkczMwVldKV0pNa2JUV1pqMUJYN2VrV0VucVNLcy1QcHBLYm1LeTNxcXhWWVJpMGoxeW5EZGN3UjRqcENmclBGNXgxYlgySkxYSWVDOA?oc=5",
+   "source": "https://www.leconseilpatrimoine.fr/",
+   "ts": 1795026709,
+   "theme": "fisc"
+  },
+  {
+   "title": "« Toutes les cessions sont interrompues » : la réforme de l'apport-cession continue d'affoler les chefs d'entreprise",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSkI3dFMzZ01lNTB0cWU5UmR0VVdPUXdxVllDS0JycjYzVE5RdDJndEctN25yMVdEdGluQUV1bmREYzREUXVpQUFxQl8tVHNPRWVERklxSkUydGxsUTdoR21nVy1NT1hidlJqaEhueEVVcHJSdHNhaDJFb0JsUC1wMDE2amZ4VTBPU0VOZm1pci0yMXFDTHNCVURsN0w0QmlpRUZ1Q2pmZXlxN2FIYU55cUs1NF93X2hQRDF0anZkamh0T093WWNHYWZHXzZVNFVjeVRMRW9Qak85QWd6NXBGMnVuODA5OGFBRmc2S0FobFd1dmJlMUU2enFZSnQzWUhUR1E?oc=5",
+   "source": "Les Echos",
+   "ts": 1794988800,
+   "theme": "budget"
+  },
+  {
+   "title": "PLF 2027 : les principaux articles adoptés par la commission des finances du Sénat",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWE5TRW16c1NPQ2hFRGxQRXZGYWhLcDJfRmhlU1lneW5Kd3dpVm1nTVc2dzhqWXlTdlVUbDA0SjFOajhBTGowQ3ZuUEpQX2VZWVAxcFpod3dfVXJXcVRCWHdKbDBNMjdEcTc3VmkwdGlmN010QU9RTU1Td1ptV21OUGZtYzZxSk1PM25FQ2pmR2NEWDVySUxtVXRBLUVCNUhucE5ySmk1Z255eWstRVBoZ0J6MmJXYVlyN0E?oc=5",
+   "source": "LégiFiscal",
+   "ts": 1794902400,
+   "theme": "budget"
+  },
+  {
+   "title": "SCI et location meublée, 4 semaines de location saisonnière suffisent pour être à l'IS",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNmV2eEtSRGdpQVhUbG9DZ25WelNNbk5rWEYzMzB6XzgwcHRQYktOZnllRjdwWXlNcFBVNTVsMHZyMTAwSDFyN2Y1bEdrQ2JSUlZPY3JUdTRGR2xlRkdTekFYbVR2WVZlSmFNUnMxQ1NjNFdiY1RDWjR1bzQ5SXJoQk9GN0ZYR3FKRlRlQWpGNXY1TWtPWmdaODgyOVpPUEVuLXhPV3p6RFBMeFVqeUpkV2dmZ0t3VVBKTGRfQ1FDbm10WWc?oc=5",
+   "source": "LégiFiscal",
+   "ts": 1794816000,
+   "theme": "fisc"
+  },
+  {
+   "title": "Immobilier locatif : ce qui pourrait encore changer pour les propriétaires bailleurs dans le budget 2027",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQT2lVaC12MS1zcVlQOS01V2hVQ2RsUGJ6bzF3M1RZLWxCd1VnUFJPOFVzaFRMUnp2ZWhRaU1nRmR4NXBHUmRqTlFWODJ6ZERQSkpudEQxektadkNWa3VyUHM1aHFFaFpoYXE1bmJ5NUNfZmFhNHl5NDRCZXhvSjlwSEJiQXBpT1VWWmhEelNhanhGSThsNEljUTdwQTZQM0hEd0MydjAwVVNNSUJPVklIdEwxUTFSOXExY05NTjRzNjVWRzNod0pxRFFWYTRTYmxJYjkzbDlhdkZfUXhHYWdpM0xXSzVPOWtTUTBBVw?oc=5",
+   "source": "Les Echos",
+   "ts": 1794556800,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : comment le Sénat a réécrit la réforme de l'apport-cession",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUDM3WjJoYnRZRkd0QlZrWXZLbW9KZzY1RThRelhqMVIzNWpQVEZJd1FEcDhFSktlUWVab1NYdkNwSXhpQ3dnb2VncXozaEhwdzY5RVpXNjNJNGxNUndQV2JNMHd4TmlmbEJ0YWZqNHR6OGQ1SmhYZUlvdjJna3NuRDBhVmtBR3RrOVZKRjV2dVRMcXJwcUZLbkp1cG1ZdWVadzVUZTlWQ3FwVFFrX2RveU81S1NCempNOWc?oc=5",
+   "source": "Les Echos",
+   "ts": 1794556800,
+   "theme": "budget"
+  },
+  {
+   "title": "Donations : la recette pour profiter des super-abattements prévus en 2027",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3k2TUZ1UDdnb0pEOGZXN3VjTjNoSTh3OWVRUzZ6V0JoRFo3RkY5SEx1VklMOE1LbFhDS2FBdXVaYV9uQWZPTFh5WkRabHI4b3oteFU2a3RfY2ZIT3AwUDJtbzVudmhOU2FxQ0ZGQ1BkWkgzTmVVaTlQQVFXd2pIa3N4eUR0NmJnS0lzdVpaMEcxelZIVWw5MWNPbUFvUl92WkpreHRldDl4SFpUTEEtOVBvRkRGTktzZ1F3?oc=5",
+   "source": "Le Figaro",
+   "ts": 1794556800,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : LMNP, PTZ parentalité, ce que la commission des finances du Sénat propose de changer",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT210UUJHWER4b1BVNjc4dHNfWmxyYjlQbjY2VlZVaUlwVmZPMGFwamh0SEY4T2NUV2ZIMFZxMTVzRWtneVNSekJqTzJrbnFibnZ6SjFzREFTNEFiT2NjNDRSa01tVDB2Z3VsQUpPaHVVOGlaQXRWT0daMy1odTV6UFhySEpZOC04c3NoLXBBaERyTDhiNVJPMUx1b01nZklDM0RuSEhSQmxIMzhNajVlV0xFWmZMUEtsVkFDV2wzaF9XZ0V5dVlqZ3VHWVl3bVNhbUE?oc=5",
+   "source": "Capital.fr",
+   "ts": 1794470400,
+   "theme": "budget"
+  },
+  {
+   "title": "Fin de l’abattement pour les retraités, non-remplacement d’un fonctionnaire sur deux : le Sénat veut renforcer l’effort budgétaire « de l’ordre de 6 milliards d’euros »",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNNmphcDBtWWtTOUVsTm9MOG9tanN3TFB3cHBuSXFXTjFkUWJ6SEwydmNQQjdSQkN6N1VrUUtmUnVkUlFGeG5zNFF3QXpQV1l1Ym5WY3F0M0p0MjV1cVd6dVBpR2hQUlpvVWdvSkROdDBiTm9nbThMMGtreFNhcUlJejViT0VIcDZaZXlzaTdJc05NQ1VoN1NEOWRkX3pDWmR5NWVPQzJTMy0tTUdWVDFLaHk0SGctT1F6ZUMtaGMteFdkYlkwcktwSDVMMHBfNjIyZUE3OUwxWkYyVGZoMlp1YklHMGsyZ3JmVUY5WkN4dlBnLTRUMmRMaHF3V3JhRWFVWnJoNDlSd2NEeTVJMlp5RkFENzlDZlhfczZV?oc=5",
+   "source": "Public Sénat",
+   "ts": 1794470400,
+   "theme": "budget"
+  },
+  {
+   "title": "Facturation électronique : les particuliers producteurs photovoltaïques jusqu'à 9 kWc hors du champ",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeWFhcG1BSEE2SEZINmZHNTQxWExuRXhIaG9fTlVxQU5mQmVCVVdaUkhmd3BrNlhOREJVVTdKUnk3aHBReEp5clhtYkE1MU8yMlhLdzFZMDdJSVg2eEpFelBIUTFkNmpDX0hDU1JZSllPZzZFekxqXzdoSGpMWFdIZ0JNc0xSbENXVXdLVVFUSmUzM3p6ajhuSmsta25FR05vTGhXaUR0bW1vZE42TUJDU2JPX1V0RXVSTXJWM2lFNlFhRkN4YnFnNXVCeS1tdw?oc=5",
+   "source": "LégiFiscal",
+   "ts": 1794470400,
+   "theme": "fact"
+  },
+  {
+   "title": "Le gel de la prime d'activité et des APL est-il vraiment abandonné pour 2027 ?",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BdFNwTHRDNG9BWHV4QkF5ZFFHUEhudU5zSzJpX05iRnhMb2Y3Rk9TUWUyWWE0cWotRmVmTUc4UUVYLVE4QXprSUlXTFRnQS00SDVVVEtDVkVWZHZiWXc?oc=5",
+   "source": "Actual Immo",
+   "ts": 1794384000,
+   "theme": "fisc"
+  },
+  {
+   "title": "SCI et location meublée : 4 semaines de location saisonnière suffisent à assujettir la société à l’IS",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTlpUVjZiVEpvWHV5WHFkQjlxNmdvY3ZRX29fZGEzeFBqWkdFYXVBSVNnc1VZMjB6NHN5YVFTY2pfVndXWE9iNTFRYW05Ry1QVkkzTVZ5LVdXMzhZelVSdS1ybzQzXy1CSDh4TGcwbENSbkhGTXFzclRKOGlESUlPcmdkS3MzamlUR19pYzFYVEFkRDBOUnFiQjBEOHg2alU?oc=5",
+   "source": "Fiscalonline",
+   "ts": 1794297600,
+   "theme": "fisc"
+  },
+  {
+   "title": "Le propriétaire d’un studio loué en meublé doit lui aussi recevoir ses factures électroniques depuis septembre",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaHlzQXdFZXB2a0lBNHJuMVUtR2xBamZnOGlpQXczU3UySjFBR19uSkRWN0t1LTFrVkRVRGZyLXY3N1JlYnFsRUxTMG5XMTY4MmtxTy1HQWJoUWs5RnNRSGVnMGY1WG5xdzg2RWFYeXFmWXJxOVh5bE5UR0RyOGExMWZ0UzFJbm83OUVKbWJrenNwU2M4NHdwOVlpSEF3RTJXRzZFa1kxOE9teUk3N2ZhbXZIaUVWdk9WUnNaWUhxbFpydXZvV2EzWmJoRQ?oc=5",
+   "source": "Capital.fr",
+   "ts": 1794211200,
+   "theme": "fact"
+  },
+  {
+   "title": "Budget 2027 rejeté : PTZ, LMNP, APL… Que reste-t-il pour l’immobilier ?",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYkNpMDFLYmxQWjZrRXd2S2VWNnZSYngzSENKSzZwMEtfbHFlejdRUkJOQ0d2VmxFZ052V1d6ejN4dlcxWU51UFdfMEFmWGl2Q1psOVhJTzh6Q2hYY1RtVlYwSFA2R1VWazJLYW92MUMtenc2ejEzdzRCalZKbll6cmQ2Zm5JalE?oc=5",
+   "source": "MySweetImmo",
+   "ts": 1793952000,
+   "theme": "budget"
+  },
+  {
+   "title": "PTZ 2027 : les parents déjà propriétaires pourraient y avoir droit",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTUM4T2o3SDJ4Q1VYdmxoQzdxR1o1ZE91R3VTTHZjODZlQVlpTllLNTc5ZVFFTUcyZ3dObHlFYmRRQlVyOGJmLUFUU3NrcDNJMzF5SzFybkhGNUVuX2VUZWNEVVdrTC1HRWlHd24telFOcW9QYkw1WFl1MmhxMjVBX2JFdFloSTBjc3A5cm1FdXZGUGo0a1dkX1NjaWxCYV9sLV92RXJJampsSl9nMmlwdzdB?oc=5",
+   "source": "Tout Sur Mes Finances",
+   "ts": 1793952000,
+   "theme": "budget"
+  },
+  {
+   "title": "Cessions de parts de SCI : attention à la nullité",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY1pnR09sUXNmTlhqanFrQmxUODlXTWFaQllFcEJTVUM1S2NnMlFpd2VObmN5Q2JyTGg2UFFkdXE0R2RvUmRUMWtMbjFFcDVrOUpJaUhxbmRuWUwySlV2ajZnQWVpNEV0RnJYMTJzdzRNZVNlWTJ2eWRYQkFVYUUwOTdNdXhvcHpIMVE?oc=5",
+   "source": "l'Opinion",
+   "ts": 1793865600,
+   "theme": "cess"
+  },
+  {
+   "title": "PLF 2027 rejeté à l'Assemblée : ces amendements qui pourraient revenir au Sénat",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWFxNU5sbGt4RVppZXhQeDFPZW9PeGVVX2pKQUh4eVg4Q2g1dDJvZXctY2xuODIxZXBDNWdCVkVMM3YxTXZDd1ZGTy1ZLTNVbjUxWnN4b3RPdzVPOG1tQTNoZGhudFlHTkxwUXpnLWZmakxiVEhwdEpYVjRmaHJzV2pZMmw1Y1RLTHZwWU9nb1k5ZXh1dGhSdW4xM1pRWV9FQjAtc05WWXJ0S051c2NKcjRwMzB6S0xEWkE?oc=5",
+   "source": "LégiFiscal",
+   "ts": 1793865600,
+   "theme": "budget"
+  },
+  {
+   "title": "PLF 2027 : un amendement supprimerait l'obligation de facturation électronique pour les micro-entrepreneurs et autres non-assujettis",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdlF2V2I5a1FzMFlBT0RfZ2UwVzI5R1hkMWlYSlJySGtIeUNDWS05bE54NUdpTXg2NVNNakY3WGg1YURYcUs3b2lhWmR3dkwyV2VUdmV3eUhQY0FJbDBHQVhLUlItdTZEQk5TLUFscUlHQWJJbDhmRXhFLS1oY1ppMzN1emo1bXRSWExMYlRwZ2x4LTZ6ZTB5cXFZZW54NFRxdWdsSlpqcTY0THI4SWFuanQ2eUpfNUE2dWFUanlna0t6b2RYYzhuNzY5RlRlY2xNZFl2S1dFOTBubmpjcFdfbVdfQURQUndyNGpB?oc=5",
+   "source": "LégiFiscal",
+   "ts": 1793865600,
+   "theme": "fact"
+  },
+  {
+   "title": "PLF 2027 : TVA, impôts locaux, facturation électronique… les amendements adoptés début novembre",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaEJjMExWVDNWYk84aEF3SGktR00zTzFhVGN0RkJVbVAxRkxvRUU2QUo5NElxcXR3dXAwY0N5TTRSZ1kwbkdzZEVGaG1rSWdUS0VZd3Ric2Q1anl6WWxFMlg3UzU3U2wzNFE1OGFucVVHcFNCdkYxWVQ2ZTJhTmhrY0VxRm9vanp6VkhaLVl0Sm1FLXFtTGw2dTlCVmlHNmIwVVZ0OV9GVngtaGV2TGkxY3ZiNTQtc2NvWUxaaUZCNndHdEtqOXMzZ09xaGdXb29CU1E?oc=5",
+   "source": "LégiFiscal",
+   "ts": 1793865600,
+   "theme": "fact"
+  },
+  {
+   "title": "Budget 2027 : l'impôt sur la plus-value immobilière baisse (enfin), mais...",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUDBFQlpPdlo1RjRMNnRKaTFhUTFXZ3VsN00ycG9RaG5DYkotdkRYRkgwNnVXTWl5WGdFaDFvQWFHLXI0dDgxWFU2TFZpWEtuTHY0ejAxMDNNMUpxWGEzQlJCcUZnbGJhUnN2ZldvVVJESFpkQ1cxRkZ0bjhfNkZ6cXVXOHROa1FWY25CUWpsc3RSZGE1eGFvZjcyY2JPbE1sNzkybnJB?oc=5",
+   "source": "PAP",
+   "ts": 1793606400,
+   "theme": "budget"
+  },
+  {
+   "title": "SCI à l’IR ou à l’IS : fiscalité, revente et critères de choix",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU2kzWVdsbFVyQU9uQUhhWHFydzZSMWNUczd6UEtTa1Ywa2U1cm41NVNfVGtlLWtTM2tINFFQc21yRVpUNjU4MXpjcUdvUTNkUm1yaXFFY1BxTlBRZlVmcllueDcyS3Z0ZHhQelNhNThTay1UT3NoOF9tZlZ4d2hyaktTOUs5RVRqRXpPYUlPZHgtamZRVEtxeUxNMWJLcDFpNlBHMFJGRUV2bjhRS3hUeWhseTY0SWRkaWwteVR0TGotYmJQ?oc=5",
+   "source": "BFM",
+   "ts": 1793343600,
+   "theme": "fisc"
+  },
+  {
+   "title": "PLF 2027 et taxe sur les holdings : les députés veulent y faire entrer la trésorerie dormante",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUTVGcHdycFFicjZ3bXRNOUtyb09aeUc5VTRLeFV2VUFyWVFuNHE3SGh3Sm5aZGdOMXhNOTZ5cTUtM0Q5eUlnWmNHUzVqZUdpUVRiYTNKUVNkUDRRcWxUQVlnSHNEem9YMFI5SDNPaU1rYXM5NlNMUjZsSlhSNDNZVGVXVkFScGY0bWhFSFkwNmhPRGxSZGdIcmJvZ0JBM3BMcXctREtLcWRXMU1McXhNWXlpMlhsWGR3OE82VU5n?oc=5",
+   "source": "LégiFiscal",
+   "ts": 1793343600,
+   "theme": "assoc"
+  },
+  {
+   "title": "Budget 2027 : les amendements et articles adoptés par les députés",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTWdGQV9LQWJiQ0xLNURqMVMwS24tRTNKcFZOTmVDWTJtWFlCN0hkX2RQTE5QcFhFdXByOTdySmRjckRvMkdlbVF5Zm5hMkJkWHlfem5lVHIwT3R3ZjZxTzdhaE9oalNEM1o3M3d1RWt1X1lyTk5Fb1YtU3JRNjl2ZjllamJuOEZiR19VTU9LeHd4aDQwcGRFM3VoeTkyZGxFSjBrTUo3djFxbmU0bDdRamJoeFJGRHozSkE?oc=5",
+   "source": "Les Echos",
+   "ts": 1793343600,
+   "theme": "budget"
+  },
+  {
+   "title": "Tout savoir sur la facturation électronique",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRERkSGhfYnR6d0hMNmhQOEpLX0ZYdWZCUUV3VC1sdFpxajVxQVRPWmZMOXFmRFZxV2l4SGJnVmpuVkhBOWt2Qm03NlR1dklhS3BRREZBT2FLRnVqanhtYk9EaUhWY0FJV2M0bEN1RzRYT25CenlvM1MwbUN3VVdiVExCYnVRX2tsaXRRVlQ3XzA0OEVreTl2d2I3eGs?oc=5",
+   "source": "La Gazette de Nîmes",
+   "ts": 1793257200,
+   "theme": "fact"
+  },
+  {
+   "title": "Holding Luxembourg et SCI en France : comment sont imposés les loyers et la taxe de 3 % ?",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSlNvS0pVMkVfMHNCTmU3VkVfYy1VcWJxaG16NmFEWC10OFlHR3doZ3RIS1lWS1RtNFduOWQ0U0pLdE5PTG13d25ROWF5NGxHalRxaXEtV0JuYS1nNldiSzBjT1IxajhLMHZBdHdiOXhqQ0NJNTBGcWRBbF9jM05UUTY1aDl4czN6WWotRGxtRVZZS00?oc=5",
+   "source": "Reda KOHEN",
+   "ts": 1793170800,
+   "theme": "fisc"
+  },
+  {
+   "title": "Déduction impôt sur les intérêts d'emprunt immobilier 2024-2025",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmRMVTVMa1FINXJGOHdmQUlTaFdIWHZiNnRxaXJFT3ZMcjN4a183dTZJOENiTzVIeUozdGtRZjltMVRRYzZzbjRkZm4wMWtFYUdJaXNHWW1QX3RsNkpPeW5LNUlmRjFMNkgzVGEySkRFMlpQWEd3bHl6RHFvNGJUT1BjN3VBajV6S2J6cTdrNlBIbDFBMy1neU9MV01lSVVPc2dLM0hLMA?oc=5",
+   "source": "Tout Sur Mes Finances",
+   "ts": 1793170800,
+   "theme": "assoc"
+  },
+  {
+   "title": "Budget 2027 : les députés rejettent la surtaxe sur les grandes entreprises",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcVRyMXpsazlPbW9PdTlZZW9jRGFqekNZdmZhOU9QR1JZRDFCenFnWkRlS0E0ZTJ6eUpVN2FYRGNGM3VvWUxCb3NxUzBzM3p2akt2dFczX3JFNl8wOWVSVkxDYXBIRVRUY2NmSEFvTkYxUW1QLVRzSDVEQ3UzZzdyRGozaF9kb1NVTTM2akxfQXpSYlVwc3JMdnRVVXNIX1lfZkZENHpJMHdQVDE3NFdlakhEemVHNVYxQld2eU1hQ1k3ZXcwUEU0eTVUR3RPa1NwS3VTMnMxVjcwTDg2?oc=5",
+   "source": "Le Monde.fr",
+   "ts": 1793170800,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027: l'Assemblée vote un dispositif pour contrer \"l'optimisation fiscale agressive\" des multinationales",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdzR3T3NQeEtwc1JKcE13UUFqeXhCYXVyU1p6YUVockVuQ19xMXFNS1daejJJdnp4cGNlalJZNlpPMUxxaDFWNmxvVl9MWVozWGtmMGw5cnFNblE3a1o3Q2dkZ0JKRUZHdFp0TkpLSDdFU19HTUpBT1hyVGFoQWRsaUw1WVAwYk1EaHdBOWk0LVhuaTZYdWpaQUtfWGFHWGJlRlZIT3k0QzQ1dTNuSTludWdaZmo?oc=5",
+   "source": "LCP-Assemblée nationale",
+   "ts": 1793170800,
+   "theme": "budget"
+  },
+  {
+   "title": "Déclaration 2023 : tous les imprimés en ligne sur impots.gouv",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV3RIWFVwbjZSNzZHZVcya3U3ZTdYTEE4Y2xySkdQODd4aV9OOV9XbEhueThYNHg5UXpRNDNxYUh4bUM4SnFRTDlDRUJhMEd6NFJVbFlFT2locDJqaTdGQUtkSUlJV3JtTUl3V3NOanIzbENaTWhlTjdsbVktQ0pncV9zOW13dk1iczF6UUtad0xKOGNudDRzR01ON0pGODJFeGo1V2xPaF9YUQ?oc=5",
+   "source": "Tout Sur Mes Finances",
+   "ts": 1793084400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Cessions de titres à prépondérance immobilière : nouveau formalisme et enregistrement",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVmNhUlJKd0thbU5UOW1IelZPZ1VuRDVENk80SVNacEt0ekpjbllUR3h6Znl3ZFdmV1hyNHdLaGF5UXdqdDhwVGRDX0JnMHpEM2hwQUxSS0JkaEhwVWFOX3lCQjBUOUROUnlYaml4STAyYWFSbjRuS3ZocUZGS04tTl9teGQtdWxSckxXWGR2UjQ2YnUzc1pMUWdlcjBGZl84QlktT2ZHdHlaOEhpc1JxWC16d25rQlUx0gG4AUFVX3lxTE1WY2FSUkp3S2FtTlQ5bUh6Vk9nVW5ENUQ2TzRJU1pwS3R6SmNuWVRHeHpmeXdkV2ZXWHI0d0toYXlRd2p0OHBUZENfQmcwekQzaHBBTFJLQmRoSHBVYU5feUJCMFQ5RE5SeVhqaXhJMDJhYVJuNG5LdmhxRkZLTi1OX214ZC11bFJyTFdYZHZSNDZidTNzWkxRZ2VyMEZmXzhCWS1PZkd0eVo4SGlzUnFYLXp3bmtCVTE?oc=5",
+   "source": "Deloitte",
+   "ts": 1793084400,
+   "theme": "cess"
+  },
+  {
+   "title": "APL Étudiants 2027 : Fin des Aides et Nouvel Arbitrage ?",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMG9NcEhCSVZVX0NWQWFPT3VXSmdaV0F6cEVWTGJ2RVR6bDgzZ1BmR3l2dnFXQnlDSDFLUkpTN0lqVjRiTDd6amw0X3F0c0VHYjh6M2J0UmZ2RWs3ZEtjTTFfMnM1OC1QdGhvT2djY2xmaHlRSFZOcWlhcDJOZkIyQmtKU1hvUTdDS1BF?oc=5",
+   "source": "Myimmobilier.com",
+   "ts": 1792479600,
+   "theme": "fisc"
+  },
+  {
+   "title": "Taxe de 2% sur les holdings familiales : Quelles conséquences pour les investisseurs ?",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRy1IZTUxbkNNYXZGSVN1NDhubUFYeDdnYTltcFdiZFFILVpkbGVsTV9XZTFMaVdhZmxENi00OFNCOUhWUmVpbFlFc3VfV1JRTDRrSnRjWU5yWEVCMklvOUU0eXkwbzA4MmNzSnB5dnA0ODVjNVhULXZXSHN5aEE0RXNnZXcxbjRwVDNGa2l6YW1NcGs?oc=5",
+   "source": "https://www.leconseilpatrimoine.fr/",
+   "ts": 1792393200,
+   "theme": "assoc"
+  },
+  {
+   "title": "SCI et sociétés à prépondérance immobilière : ce qui change pour les cessions de parts",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVlUODdId0dRdlNXM2hHX3FTR1NESUxFOHBtLURPcVl5MGVqVTFxeGE3MFk5VTNNTmVsVS1ETWtUclBGdklMcVRfQTRNVWlEV2lmZW5LQklCTUlnUjRmazRHOVo2RTVlYmtKZWpoQlZoZ2YwMzRMR1JfWlF2YWlqelBpcnZvMzZ1NG1yTzFMQVl5MEVuRGJYN2M5bWVEUnVidDdqcG51RzZPamRfVlQ0TDR1QnlQSkRGZTY0d1lnXzgybk0?oc=5",
+   "source": "Journal de l'Agence",
+   "ts": 1792393200,
+   "theme": "cess"
+  },
+  {
+   "title": "PLF 2027 : Impacts sur le PTZ, le LMNP et les Donations",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQUEtc0xsUGdyNzhqUFpRc2VNTGdZREZjWWxWMmgzVkNFQ0FoTEhGWlFiVkxMTFE3MU5FZXpTRFZsQWFYVjI1YnRnYmFJOGpCTFo2YnBsX1JTSlVTYUFYM0ZpZlVfckQ2VXVHbnM2ZEpOdng3ajg0NWRfNU9Eb1FwR0RwREFKRXBOaS05VmF3?oc=5",
+   "source": "Pretto",
+   "ts": 1792393200,
+   "theme": "budget"
+  },
+  {
+   "title": "Facturation électronique : les bailleurs en LMNP, LMP, à ce jour concernés ou pas ?",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS1p3YzhwQkFYV1p4dHZIcVlfcXI2M0ZBMi1MQ3ZLdFE5dk9yUlNYbWMwSXc1V1dMcW85NHRnQi1uYTF4QktMbGpoQ2JTOVBDVU53a1ctc0tZMmV0NXN0RTZzZzlxY0RTeVMtc24tMERJNzhKOWtoczgtOHdPLVA4OEFOQmNlZVI4aDZuUU5wWC1nbHk2S2x5MXVtQTVzX1dhVUswNWI5dmJWeVZvOThESkgwMlg?oc=5",
+   "source": "LégiFiscal",
+   "ts": 1792393200,
+   "theme": "fact"
+  },
+  {
+   "title": "[DOSSIER SPECIAL] Projet de loi de finances pour 2027",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZmFISUp5akhJeDVqd19FWXdSaGdkd2FyOFRvYTd1ekdSTHhzZDk1UURhTnJ4dzRnWDRpQWRPbTlnM2kzNEs4eUxYa21TcFAtUUpCNTJndmxyeE55QUxkdmJRVFA5ZXRlYnRzWFh0S0sxdElVdGtpQWY2dnZ6aDlmREwxUWdvaUEwUXNvQVNqaUpidGlZN0tDc3U0RW15M3pIeDZEUkxrUmtITVE?oc=5",
+   "source": "Éditions Francis Lefebvre",
+   "ts": 1792134000,
+   "theme": "budget"
+  },
+  {
+   "title": "Fiscalité : l’essentiel du projet de loi de finances pour 2027",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLXhLWnZJVWpCcGgzbVJqcW9NcHRiakJHNVJYbnc2NkprdThDMEd6Y3RKVVF4TWZNZ0ktQ09kd2R0bXhoOU83dGpFOHczOTgzOGNWYUtYRHRPaGJWWkdiNngzLTRLczBodU5LcjNhOVJHb04xVEpNS0JCaTdLeEVYWFYtSkxUUEQ2M2txaFk0Q0E2OFNGbW1J?oc=5",
+   "source": "TGS France",
+   "ts": 1792134000,
+   "theme": "budget"
+  },
+  {
+   "title": "Facturation électronique : cas d'usage n°33 - TVA sur la marge",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcktwakEzbkFOM2J2ZjhoekFXSG5sVFRNR0pkR2h6RnhEcXM1OVRqa1FBelVrdFhOYmRSSUY0SmJfcVc4cW9sZTBKUG9Kdmg4S3RrOEs3b2w3RjE3VklIOVQzb3NQdU9EOGRtektqT2VNTDhockRBVkFYYkNUUHd2R0VhWVFDNVVPR1A1eU5yVVVxZ28xUy1YTUt6aHhGeDIzSmZrSDMyMXNDUkdkaDJiRWszNGcxRGNnUGYtS2VZTXM?oc=5",
+   "source": "LégiFiscal",
+   "ts": 1792134000,
+   "theme": "fact"
+  },
+  {
+   "title": "Achat immobilier : qu’est-ce que le \"PTZ parentalité\" prévu dans le budget 2027 ?",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUWpGUlpDUldxaE1EYlhtci1OcUhEZ0JIMnBfYXZ0SFowcXRCOVlqUE82RlRDVExva2F6WUJXYzU4Wm1ZS3hhS3kyd0k5Z2w1N3paT1oyYjk1Qm9LQ1pfdWpnUUJBMWczMFRmTlFjVDFnY2RiOVVNUVBSbG5wV0hMT2dWWDh2MVNHb0d4cw?oc=5",
+   "source": "Magnolia.fr",
+   "ts": 1791874800,
+   "theme": "budget"
+  },
+  {
+   "title": "Quand une SCI passe à l'impôt sur les sociétés par les associés",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSlJNRm01ZTkzemkyQmEzVm1WUEF2eDdnbUl4N3VWejhVSG80QlVTVWFSOUYwb09Rcjk0OXpVYTJXQnhrWmpZbjRKZUJQVDR6eGMyLTNvTnp1VzZRR2xjTlZrUktfaHhPOWZYTlgyRTdVUnVrdTc4bVQydHRXSHhvbkNXNEpQTXBLU2NsSHV5VnQtWkI1T1dtaA?oc=5",
+   "source": "LégiFiscal",
+   "ts": 1791788400,
+   "theme": "fisc"
+  },
+  {
+   "title": "LMNP : allez-vous payer 18,6 % de prélèvements sociaux sur vos loyers meublés de 2025 ?",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JajZvVFNkS0pHQ19yM3hXbVM4WW5qOXVHTDBMTFJkYm9manY1ZVZBZ0d0OE5NTHRIaDduOEFaRlZWc3Q2czRQTlpKV3VodkNadUdYYVVHUndkWkRZanpldHJ1UQ?oc=5",
+   "source": "Actual Immo",
+   "ts": 1791788400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Cessions de titres de sociétés à prépondérance immobilière : un guide pour sécuriser la pratique des avocats",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWDJLaE9HdWN1RmFzOUQtaFo1ME91dnVnbzRuNHVlazR2bzNrdXZ1Wk1WT3FSa2VxQ3hvWFNuX0t0NG94dmpfNW8zN296Zmd3QlJtaTN4UDBRMDAzZzE3MzVNSmF1aGZYY0xPZ1V4NHhITkVWOHI5b1JKLWl4NjJ2bDNqRjBMcWdFX2xNZkx3bEtzWEtXWXJLa1lTTmEyNTVuRVZTNWxWYk5uTVY4WWREdXFwd2l6U2xyWG8xLVV6by1QeUx0OEJ4bHB3czlWc3ZUZFNwSg?oc=5",
+   "source": "Conseil national des barreaux - CNB",
+   "ts": 1791788400,
+   "theme": "cess"
+  },
+  {
+   "title": "Logement : ce que le projet de budget 2027 pourrait changer",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY1lFWHlNYlBQcFlVWE9BQl84aE1teGVBaF91MHJYRGdKRFBXZ1JBR0ZiekRldENYR0ZiRUV1bDI2d1B4VUhnUjBaNm54QXREbE1YdG1GZVAwTVdRU3ZzaVNIQy1KWUtOYV9UX0lfVG5qbWdfdkZoaWxQVzFwQTdzQlphbVpBRzAwU3lhcXMzaXdnTTRURDlCbWFrdkpnVzVscUppUDVaUnJSc0dtS3J4bzgwUzVJcDRoWnlEZEVqYXhuaHl6Z0hGb3ZlRDhwN20wc2c?oc=5",
+   "source": "Le Parisien",
+   "ts": 1791788400,
+   "theme": "budget"
+  },
+  {
+   "title": "Contribution du CESE au Projet de loi de finances 2027",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbk85d3Y4cWZ5NWJ4ZEhYOWtEM1BxLUllM204a1pQZzNvS2FsaUdCYmhaRXFqUXhueWJLMzNqcUM5X3pSU2d4eHNoMkx2UUNPV04taWxudnljZ2xybTJmeC1sYmxTb0UwYzlPZkc5VFdRY1E5cXNxczhtbURJYTJIc3hqUUxNWVcyUlNlWFNzNlI?oc=5",
+   "source": "Le Conseil économique social et environnemental",
+   "ts": 1791788400,
+   "theme": "budget"
+  },
+  {
+   "title": "PLF 2027 : la Commission des Finances de l’Assemblée nationale rejette le texte",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNE1wa0h0aklCMmlKSl96NmV6Y1I5bDJvWE9wQ3NlSmpoMTZQdklRLWhreDRfN1lmamJWYlo5WTRMRHJpSlNyUHBodHlBY1NrUjFyZVd4NVM2MzI1dGVobzlGYjVaYnMxLVdlU1I0OUFaR2hWSW9hNElOQ295M2RiZEZzTUE3QXVNWHNfSW12WDFRWEliQmpxQTRtRHo0czJsLWo1aHZmdnVWTy0waDJpRTVCdWROM2l5YlBTOGxqaF8?oc=5",
+   "source": "kpmg.com",
+   "ts": 1791788400,
+   "theme": "budget"
+  },
+  {
+   "title": "PLF 2027 : la commission des finances rejette la partie « recettes » après avoir creusé le déficit d'environ 10 Md",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaHFDNTVxRGlMM0dsd0VEVTMzVzVCc3puRnNGVTJsNGNJLU5FN0U1SG9ZNjRXbk5ZZ1AwSU5YbUx5ODZsVEFLSzMyVGZYUEhyUkw4ZHJlblNOaUxTTHQ4NUY2SzlLcTRVNk9tNkpVYXliWGE3NXRrcUctaV9FdmRJTURpLXRxeE01bXhGN29OUmg5WmRZeEtlNTFCTmVDTFVxSXFib1YxNkR6SXFvR3dUd0pfR0E1M0lxdzhFZjlFV1FHSEthbC1KbGNnMHVtcE9XT1Zr?oc=5",
+   "source": "LégiFiscal",
+   "ts": 1791702000,
+   "theme": "budget"
+  },
+  {
+   "title": "[Tribune] PLF 2027 et location meublée : Où en est-on en ce début de mois d’octobre ?",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcFpGeUl1N2VKV1NTSWYzdmZGb21BTk8zenJYUmpFQ3V2ZjRRU2lFbGFxVFdURnpRWXVyQklQUFdacjUyMnp5WlFMeWQzWDNCcWhOamNqTGNIbi1mb29ZNjYwV2hrWkZYaWxFdTZCRDJ6UWhZUVVXbXR0ZnVlT0t5Qk9sYWtLaW0xTW41MTNkWXgxVEhuUTJZaFlTeGxJTUstN0FtX3dVUkR5cWk0eEVsZlZlRXZ0NzZXR19zbnc5Y0gtc2RNYmJjWU5xVDhsajRjdDZSOHVNclFHZ1N6UU5nMldhajZMOHVSUDktSi1GX2xOU3pOTkxJdg?oc=5",
+   "source": "Gestion de Fortune",
+   "ts": 1791529200,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget: en commission, les députés durcissent la fiscalité des holdings familiales et des grands groupes et soutiennent l'agriculture",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNGpJcmM4T2V1MjBXVTlKZWpIVnkzTkZMUVZfbGtzZUUxYWpMWklwMmZ3Y2lrZERjUThodGJnTlN6Y0M5d1QyTV9uSnBRckc5RFVKckFGVmNTamJrelNiM0JIaGRQdG15Tm1oUFI2TEVBWVptX3JpLTJiZFhTWXVQTXNFbExPb3lpWlVkNEVzMXNNSXJJTEpuRXlrbUdBc3l0UTVIUkUwREVJNDdCSXV5Vm42bw?oc=5",
+   "source": "LCP-Assemblée nationale",
+   "ts": 1791529200,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : le durcissement de la fiscalité pour la location meublée se concentrerait finalement sur les meublés de tourisme",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQckYwblZ6RFJDQUhxWUYtdkl2RGVpaFMySUlHN0VHMV9HWFR1cXZLS2UzSWwxd0VUZFo2QkJqWFZJZEZlOFBsWW5zeW50d0x5S1dCbUc0SElpaUdTZkF6aEM2T0E1akFPVnJWaTB1dGt2WFhvLW0xeE1mSV9GQmhkLUFrWDNpSWs1MVlRTWZvbGNvUTlXZVFEMWtIaXFac0FxcGNtWlBCOGdZNWZMc0lXNnIydmloQklGR1h2dTZRbWxETndNZ080bUIyRE4zcGVxR2x5V2pZbElDYkJsTU04dTFXT1BlLVpiNWJnQUk3OVlnOHVkS3BMOVk3ZzhLaEo0RUx1bFVmWmh2MVk?oc=5",
+   "source": "Les Echos",
+   "ts": 1791442800,
+   "theme": "budget"
+  },
+  {
+   "title": "Projet de loi de finances pour 2027",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZzdBUERleGFyOHNtZGRxSVNKbXI2Z0pfMUd2c3ItYjdhQWpNTHdYa2Nyb1A0dFFxY2NuT3NDcURGRTNSd2tCb2p6T3hMT1FDdlNkSThIT1E5R1VJaEtXUDhQblFCWmlKU1BKdHdEem8ycXZCamlra3ZRN3BsbU5WSV9Oc0NiSWVkTnV6Q2FhakFOSzc5eEhQQWVZMA?oc=5",
+   "source": "Mayer Brown",
+   "ts": 1791442800,
+   "theme": "budget"
+  },
+  {
+   "title": "Facturation électronique : les bailleurs en LMNP, LMP ou SCI aussi concernés",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQd3ZxbE0zemF0ZFlISEMwYmVQZVBxZlQtNVh5bTRKVzk0QlZaTmpSLVRhOXNNaWFHQnJIQm9lXzhySnZ4Nk9sYXBCQ2EwM1k2SW9SaEE3d2xuWTRrNFF1Q01ITnlUcUFVNU1pOHlRSnQ2QXhnR1dwMUZXbVRuNktUUkRNTGJIblF1V2hLRUNGWktSOUxZMDBJVmt1U25TNWo3b3p5SW9qOVVTbmstYkNIb3NKbjlSTlIxczNfZXRhWF9yQ3pwT1h4V3pndXNFbm1SMFl1d2xDU0FNd2c?oc=5",
+   "source": "Le Figaro",
+   "ts": 1791442800,
+   "theme": "fact"
+  },
+  {
+   "title": "Quand une seule opération d'achat-revente fait basculer une SCI à l'impôt sur les sociétés...à cause des associés",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV0N6M29wNGt3TzhJN3NjYkN4U21rZTFqX1RmNnJvbzlRU0F1dUFLSkRqaThzNFRQTERxTWZKa1oybWVfNmVqQlZtY1BSdTl5cTZQdVpWY2xZeFJfMlJvRERFMldkSVVwVy16a0JsYkVKU3dVOXk1a2ZUZnhyRTloMXAwblgxWXNLUG1BVjljNzdnZE55dENEa2w5MTVzc01zczNBMEtQZmc?oc=5",
+   "source": "Fiscalonline",
+   "ts": 1791356400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Budget 2027 : ce que risque de coûter aux bailleurs la nouvelle fiscalité dissuasive des locations meublées",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQb0tuQWRBUmZnV1pKaWNSM0EtOU5zVEk3XzB3TVh1aUtjb1czUjZaMjVCSE03TUI5ZEJFUDZaSnJILVpfZXlLRzM1SmNQM1h1NGY0MzhmWEstSFJXM0FWSWRaNUNJRTA1a2ZMUUt3ZXlPY0o1b3FNa1B3SW11T1FCR2ZOaVdkOTB6RWVIakgta042YUF0VWpUdFkwWGhTMzRxdVQzSzUySG1jNDlVLW96aDJlNVpYY3ZEckxwMnZ2WWd0VnZFY1VqOFVNNDhWdXdLbXQxekt5alNuOFJ4dHB6UmxxaGdEZGJJZ0I4YV9WQ1U?oc=5",
+   "source": "Les Echos",
+   "ts": 1791356400,
+   "theme": "budget"
+  },
+  {
+   "title": "Location meublée : cet avantage fiscal que le budget 2027 veut réduire",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSlg5bjFUQ2dUZUQxQS1VQlRuMEtiZWZvaUpGT2xuS3NrbUlPZkZfT1FxRktJRzRRU1FEV3g5SE1ETnpqTVJLaWFoVWN0djFmalZXZzlEVzljTThNODc3bWEwa043bGliSS05cEp5N3U3WTFzWGpmd29hLVNvOUdUSkw0VFFwcmNyaXVEWll6V0poTURBblZ6b3hGVVdMbTBZamw2ZlJuNkMxZGdlQkN4aENaeG5ZemRfWDBYdFBIX0ZOUQ?oc=5",
+   "source": "SeLoger",
+   "ts": 1791356400,
+   "theme": "budget"
+  },
+  {
+   "title": "Lois de finances 2027 : tour d’horizon des principales mesures fiscales et sociales intéressant les particuliers",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPT1BEejkyMldJQzBHMGFLdTRURFVpYnU5d1JDUU9FbnZrWF9IVnhqTXFNS2pSZWgxNE5Tb2VhdGdRYTg4Ni1KQ1o0TDRnSEFRWDc4azV2S0VoSEd2Q09Bd1loMUFKQWdESmtYd2NORHhCYzFFME1sM1Q4QnNRYnJfdkVhR0l0S2hncnRoampSWmFxZXFLdS1lV2VzOWlDWmVreVFyYXc2S1NtQWh4NkRwa0JFeVlzUHZwaUMzV2JFZ3ExNHc4NFBjZDJySi1WM1ZVSTR5eGtqU01TTmpBbFN5VDZlbw?oc=5",
+   "source": "www.weblex.fr",
+   "ts": 1791356400,
+   "theme": "budget"
+  },
+  {
+   "title": "PLF 2027 : le silence de l'administration vaudra accord sur les rescrits des entreprises en relation de confiance",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3dYb2hpWEd2enRJalI4d0ZWWnUyVFpyOFdXMk5xWjF6OFk4bHBHajZxVl9zdFZiRExpOHMtMnJHYmotNFFTbVVSNTA5bG01THMtVUhwNTMxa2dSaGRZN1hvbVBVQlFqMkZZbV80U21LTzFjM1BYUlhFcVVSSHRldFRkUlpfa2lZcWgzSGo4aXZxX1I3RkNITl85R3FXOWxobmY5Umlma1pVaFpzcGtwMGx6Tk8wU0lRTGZuX05XT24xNmFTNDVud29aT1RnOV9zdHRidldSOU8?oc=5",
+   "source": "LégiFiscal",
+   "ts": 1791356400,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : les débats sur le projet de loi de finances débutent à l’Assemblée ce mercredi",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNVlfTi1FUmZVVlVOZ2o1eWlhNzVSTXhfV2YyWTNWYnhERTk4dXktS2loTVdKRXllLXk4cFpDRlNkTXhTZlZIX1FrdUJ0Y2ZtdThIOTE3N25OQjF3ZmptMUxzemZvNE9Rck5fY2NXX3Zjb241MnY5Y1l4N1M3UkVaOFFrMkZibENWc3h4LWNWWklGbDhWdU92M0tqVUJtNzZfX1ctVWE3bnV3Q0QxQ0JJSjVJTEE0dFNXYTRmWThEYU1aVXo4U1RfUDJoR1FlM29u?oc=5",
+   "source": "Le Figaro",
+   "ts": 1791356400,
+   "theme": "budget"
+  },
+  {
+   "title": "Bénéficiaires effectifs non déclarés : injonction du tribunal, radiation du RCS et 200 000 € d'amende — comment régulariser et contester en 2026",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObXczQTZhUkdkcXNBMmZFblh3NUkwWDliX29OcDZrVG42ck9iUUdrRzdJWGFNMEFKU1F0a0NwZW9nUVNBYTFlcW9OQmNmSVhDN240TTQ4X0xEU0dweWhPdS1GNmJDb1BvY0tGWHNBOWdFR2R6UXRZTzdybWF3WWdZWVI4YXpWd19Fa2paOWFYclBOVm83aElRRDdidGZDYlowdVY2S1lFNFpEU1o2WloxVHowQ0I4WlFLMXZlZTJ5ajJjYktCR3d5MERTWjZ4ZGM?oc=5",
+   "source": "Reda KOHEN",
+   "ts": 1791270000,
+   "theme": "assoc"
+  },
+  {
+   "title": "PLF 2027 : quelles mesures impactent l’immobilier ?",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdlhKQVIzc2V6MlJHMFl4dTFDODdQWTRCZU5sMXFiMjdkbGdEY3VteEYwU1dkMi1TTVNHQlFBT1pGbElHbm1ydkRsSW56VkUtS0g1Tkx2QUhGUG44UWZiZ0hEOGdVZUVTUXo0YnFoSkp2OEtaT1YzYlRGQ0c2c0xLMmEtYzQ3cDlDeGtYR2xMbWs?oc=5",
+   "source": "Journal de l'Agence",
+   "ts": 1791270000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : ce qui pourrait vraiment changer pour votre patrimoine",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdEZZTWFBUlhBNkFSdzdOLUJZQ21LVE1TQmxUTDl4NDhNd016UGRkbWpIZWxGbU5vQWFiTm8wUkVtUm5kWGM5YzhxUTlFSXVUVjZSUTI3c2RrMF83MVFPVHVkajllLXRaTGJIVmtOWkV2X0wxVHNGMEpXcVVjT19ZekNrbVdIT0xtdGVHZnFnOEFRU2pRN2pxTEhxRnNmRkQxY1c0SERLS3BELXBsYWlDbXRCcXZXREx2TTV6OWg1VXNZUTlHck9nNk8zV0RoNHRibnUxTTA5My13dDBD?oc=5",
+   "source": "Boursorama",
+   "ts": 1791270000,
+   "theme": "budget"
+  },
+  {
+   "title": "Donations 2027 : qui pourra bénéficier du taux réduit de 6 % ?",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdHgySGMta0NWZURfV1psY21UY0U0UFVlQUJOejVSYkxkOFk5clpCQ01YbTVvNFhDQnNmRXY3dFVLQmNnczNfVTdyVm1kMngxX0EtRnUzUVQwdHhpX0R0LVhleXlqQjlKekVWajRscUREN2JiTHhqcWxwdE1nbEgxLXU3bHJycVJZdWFsZnJ3?oc=5",
+   "source": "Selexium",
+   "ts": 1791270000,
+   "theme": "budget"
+  },
+  {
+   "title": "Location meublée impôts : ce que le bailleur peut encore décider avant le vote du budget 2027",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSU1yMmp5T3gtbjRYZV84YXUxRGFqMkg3NU1ac05VLU9Td0xJUGtFWkdnRThZSlhrSERxMl9zWmkwaEp6aEFRZ293WEJwN1dtXzItUWtSa0FiUXI3YXhjVFdhNGtkZ2hNSDRQZ1B6emdSczVxOWtvR0FkWVBKR3FSeUF3MTJjTHlvQ0F1Y3pOeDg2bXJnMVdFc01MTjdLZ3lDLUJF?oc=5",
+   "source": "Reda KOHEN",
+   "ts": 1791270000,
+   "theme": "budget"
+  },
+  {
+   "title": "PLF 2027 : un prêt à taux zéro « parentalité » pour les familles qui s'agrandissent",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbmNjaDZjN3lnbmF1LTh6ZUppTmNnUEd1LXVQSEQ0ZUw2VVRaeDQ3bVE3bkVQTXQ5N1RnZkI4T3ZaaVNWaFMwMHJwTnpkdmVzRFc2WE5HU2doNHczeHpZeXdZN3VFWnRHd0FXU0JnUklucWY5OWZsUFVRV2RTUnltV09FN3JsUGZVNWV0SnVCcW0yYzZJczBSS2FKM20xcHl5VHdSa2FLRHpycDVFai10RXJiRQ?oc=5",
+   "source": "LégiFiscal",
+   "ts": 1791270000,
+   "theme": "budget"
+  },
+  {
+   "title": "Donation à 6 % prévue en 2027 : pourquoi votre enfant pourrait être trop âgé pour en profiter",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcWhLREo5Z082c3Z2dDBISDhaV1ZxRWtWck9Ydk1OY3RMbEtKbmlQbUNEODJxM2l6UU15YnZNdldsQ28wa2N5S3NuUko2c21OYnkwUmpyWnM3MS05Q3RmdkpqekRaWFNXUlVMeDNFREVwZ1ZBRWVMbkZrLUNyUkdBcDB0NUlEWi1Ja2lYMTN2Mm5aWkN6a1ZZ?oc=5",
+   "source": "Selectra",
+   "ts": 1791270000,
+   "theme": "budget"
+  },
+  {
+   "title": "PLFSS 2027 : tableau de synthèse des principales mesures",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS1Fja2lXMDJhRVRWUm9HaGNDeUI5OEFOSi1pcGtic1JxOVFTVHk3UTVZQ3Bwemp0bUVTVlIxZzhJUlE0OTFjYVNJZGpucGh5RlVaSkRBc080dkF1LXlvRjY1X0NSZ09vMndZOV9qNHZnZ0hfZjgzVTZhZ3pzdHR2aWVQQ0RlYm5xMTN5NmlscTVpeTlIR0E?oc=5",
+   "source": "LégiFiscal",
+   "ts": 1791270000,
+   "theme": "budget"
+  },
+  {
+   "title": "Les fermages sont-ils concernés par la facturation électronique ?",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPLURnS3JleUZxX19uNzRpTzB5VDJhYl9RNFF5cERfTkdVX2xFeHdKdmxkQWNWWUJBX1kxWXJ6R19vRGM0V1hhbms3bUdtYUJyN2gzT0RMMFo0Q3N1LTN4dENvVGcxX1NTMlNQTnZVT0ZBeHJldXh0aG5oUXd2cE0zVkozR2lyaE05eERlWGQ0V2hrVzBwbDYxTGZKVUVjVTY2MnlxQWZhdTdXanJuQnM0NW9uUXliMzFBNTFQOERvWnJRY0Z2aEREQU1QZmt2Q19pa2V2V3BmbGhhbWvSAeABQVVfeXFMUHRZVVZNdndKZTBNVGc2bXlnM3FaU3l2X1J5VUxOdWMxOGx4RzlzclRPMjVULXdUS3EzV1RkcjNZUExvU2N6ZzZtckRxNDlrRWtpSFViM2t1Q1AtQUkyUkptTkQwOF96NHh6d0czU2ZWSzEwdnQ2MW5mNDh1VllBZ0gtODRoTk9tc092Z0lHekQxM2RMM2huVjRvSUJmVDIzR1JKUnpHMEwtOENGZ2tRTWk0c211SllweXJxaVV2dlVteGtWWlRRMWs5WG1aNkV1OEVBTUxRdHIwTFdKRUZRbWI?oc=5",
+   "source": "La France Agricole",
+   "ts": 1791270000,
+   "theme": "fact"
+  },
+  {
+   "title": "Les taux d'impôt sur les sociétés en 2026 : 25% et 15%",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWW8zZkxwZnpORUZIaE5ydDA1MHBhdUxxajhRVmc5Z2JBQkdGVF80YlUxUW9MOG1fZEFDVmZGQ0NETEJaaEtQVDZZQkkwam9hbkRWcFN1dzdPeDQxSE83ZTRoMU5oaDFfaThKZHJiWUlsZzRtT1E?oc=5",
+   "source": "Compta Online",
+   "ts": 1791183600,
+   "theme": "compta"
+  },
+  {
+   "title": "PLF 2027 : Ce qui changerait pour les propriétaires de logements loués meublés",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVpFa2FGb19iblNKY29LV3hTb3VJMkdia3lFUW5LTU9CakhfelNfWnBadGdNX3YwWWI1NlFRMTV5dFVJNGxIcEQtS0dwSDBjRXdnWGgtZTVxVUxhYk9VTl81UEhpUndQWFI5Vk1CT1ZVUy1zTzJUUG1jTUdGaS1Bel9DazJSRXhraEZrR0I4TGFlaTFFWG9BWWNMTDJKZGp1WkhSdmlYemxWaWlyMTNyaEhxVHptczg?oc=5",
+   "source": "MySweetImmo",
+   "ts": 1791183600,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : forte hausse d'impôt pour la location meublée",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQjRlTHFyNUxXX09BdWVKN210V3l4UGx0cFdGeDN2Q0hKdENjSHhycHJ3RnpEZ01ORVlJNm9tall1VWZTUmJYdExabXp2enBQSVpmcHI0YjhMS3NzMFIwRHhsd2prd19tczJkN3c1RE0xY1lKMGJaeDBEdW4yZTg4MWd2N2ZDZjZHX3pYUVg4UDBlOW1sMTlpMg?oc=5",
+   "source": "PAP",
+   "ts": 1791183600,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Conséquences de la Diminution des Droits de Donation",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96SEJMUExfQjhvZmpETndlN29yRWtSOTdKdkpVTW5vTnJpTF9aaU1NdU1GenZzeVNxQ25UdEpyd0djRzBBWlYzRUxpNjUzeUY5MnJ6NXdmLXJ5aW9JbHFWWHN4OU9BQlFsRlJpZ0VYY18?oc=5",
+   "source": "Cyril Jarnias",
+   "ts": 1791183600,
+   "theme": "budget"
+  },
+  {
+   "title": "Retraites, arrêts de travail, APL…: les principales mesures contenues dans le budget 2027 du gouvernement",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmd6YkpvdjdvQm9VVlhfS1RDM2pXc0xQbF9aanczZDJZZV9wSnVUWENjLWtiaEpTN1JMTUhfUjh3aTJNc0FmdzFxbHl6c3lqOGl2YkZjYjJ6VFNRUEM5cTg4RGtoMkpzMEtyLThCbUkyR2IyT2VvMEx4UTZYU1c5U2NMN3BPZjNNRXhEU0pkNkx0XzZtZEhuQzlfZUxHN09qUUZkUlRmY3FaM1hMOTd5LUhmSG4?oc=5",
+   "source": "LCP-Assemblée nationale",
+   "ts": 1791183600,
+   "theme": "budget"
+  },
+  {
+   "title": "PLF 2027 : la récente récupération de la TVA sur les véhicules de tourisme quasiment supprimée",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUnRPeEVYQlAtdjdRNlNDMk9hY3M4b2QtTGk5TlNXZGJCWWh1aUdPaGpiOVdxbTlHRFVqX0VQWnZFalZ3cmRoaXVNUk15Q3NPMzJSLUdYVThRWGduMlN3VXJ3WVpRXzI0RDJORzMxY09kVHhmZVYtTm9ZUmU0aVUxSjhwQ09MWDlwd1BYOElwR2tGZjV0R2E3LWd0NC1WNldhSnlxdUhfbnZzRnhXa283T0I2M2Q2ZS1yNWZzaU4xNEV3bFVsZVFz?oc=5",
+   "source": "LégiFiscal",
+   "ts": 1791183600,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 et assurance : la fiscalité de l’assurance vie est épargnée, mais plusieurs hausses de taxes sont prévues",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPM3psUUkzMHFoMmtIc0dlYkd5ZEpoZ3hGTEM1c2drZ0ZpWUJDVm1PUFF0TnBORGN5OVJ5MFVUZ1pkeFc2UEVHdmlvRVhLdWhfb1hrUFFtaWw5M1hGZkxVbGEtX09LTTZlel9zdVNHMm04bW1BV3FMT3JQdlBkUFV6dUcyLVp1VWNneUcxX19uQzBQOXprNld1VG1aVnhXNVJCY3Exc0N6OGNtYW1yQTc5cC1qQXdoRklUOXNqRXN0emNPUklkeWlvYWdMWVljbVdBZC1NaXFkMjd2OWRvNEpYOG13TzMzM0ZvVGI5eG9BT0hDMldPYnlQUi14TjIyem02SENUUTJtdXNsMzJobjdpdHlRXy1CV2djdXBvS2dmYmFNWkJubHhabw?oc=5",
+   "source": "L'Argus de l'assurance",
+   "ts": 1791183600,
+   "theme": "budget"
+  },
+  {
+   "title": "Facturation électronique et LMNP : L’administration fiscale change sa doctrine et limite le champ d’application",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRDhrTjgtcWNob0laNzhZUk5fVVd2dHp1dXVLaG5ZY21qN0hxNUZKUFlMNkFCcE0xanJ3VHUzODdZWHNNNUk1MzllcE1wQ1dfZl9xdG5MWHlzd0hlcUdJbTAxcHlPMkFXTFR4QmJNREI2bnZhUTFrMC1Vc2lROFhYYUFhNzYzODdXMlltQ2MwbjJWcjlTZ1ByWVFsVjhZSFVScU5nbG9qalFKdzBMeXp1S09GcmRJanpmbGt0UWNNQzY0OGN3S0pfcFBSUG9MZGpqVFNtYlkweWVLd2V4cGdjNUVfMEFmLVcwT0tpeTNkdUhET0tnNlhFSjJzTGYyWTE4RWhR0gGIAkFVX3lxTE9Sb1F4X19uOEFsOFJpSXJpSy1HOTdaMG5sWWNUV0NPbjU0Q1hFWEdKQk9OM28wUS1idUlIOHBCOTNKOHhSNW42ZXhOX3ZPUGg5U2N2M2ZnYUNOUW50ekpZQlhwRU9hWjRyUEZkX3pIV1BOcWNhUFpBRHdJQXR1MDVSbERtWWxSZ2lQR3MzbWVjcmg5ekczTG81R2JtdDA5Nl9CWVg1RmdCRDlRSzdNa2UyNWJ3MjZMWEV0dDVJVHZXNE1mOXFwZzluaWNvckJsc0ZGOGxIcVNKNjlZSUM4cEFoQVlmZzVoNGl6S09ncWE3aVdxallJb0o3ZzVqc1JsNXllUXN2aGRoSg?oc=5",
+   "source": "Le blog Patrimoine",
+   "ts": 1791183600,
+   "theme": "fact"
+  }
+ ]
 }
