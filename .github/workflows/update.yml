@@ -25,10 +25,33 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Vérifier les fichiers du site
+        run: |
+          missing=0
+          for f in template.html scripts/build.py data/journal.json; do
+            if [ ! -f "$f" ]; then
+              echo "::error title=Fichier manquant::Le fichier $f est absent du dépôt. Envoie-le de nouveau (dossier scripts et dossier data compris)."
+              missing=1
+            fi
+          done
+          exit $missing
+
+      - name: Vérifier que GitHub Pages est activé
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh api "repos/${GITHUB_REPOSITORY}/pages" --jq '.build_type' > pages_type.txt 2>/dev/null; then
+            echo "::warning title=GitHub Pages inactif::Va dans Settings, puis Pages, et choisis Source = GitHub Actions. Relance ensuite ce workflow."
+          elif [ "$(cat pages_type.txt)" != "workflow" ]; then
+            echo "::warning title=Mauvaise source Pages::La source actuelle est « $(cat pages_type.txt) ». Choisis GitHub Actions dans Settings, puis Pages."
+          fi
+          rm -f pages_type.txt
+
       - name: Collecter les actualités et construire le site
         run: python3 scripts/build.py
 
       - name: Enregistrer les nouveaux articles dans le dépôt
+        continue-on-error: true
         run: |
           git config user.name "veille-bot"
           git config user.email "veille-bot@users.noreply.github.com"
