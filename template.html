@@ -4,138 +4,175 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Veille SCI à l'IS : fiscalité, comptabilité, associés, cessions</title>
-<meta name="description" content="Veille quotidienne sur les SCI soumises à l'impôt sur les sociétés : fiscalité, comptabilité, dividendes, cession de parts, taxe de 20 %, budget 2027, échéances et simulateurs.">
+<meta name="description" content="Veille automatique sur les SCI soumises à l'impôt sur les sociétés : publications officielles et presse spécialisée, avec le lien vers chaque source. Fiscalité, comptabilité, dividendes, cessions de parts, budget 2027.">
 <link rel="canonical" href="{{SITE_URL}}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="Veille SCI à l'IS">
-<meta property="og:description" content="Actualités fiscales et comptables des SCI à l'impôt sur les sociétés, mises à jour toutes les heures.">
+<meta property="og:description" content="Publications officielles et presse spécialisée sur les SCI à l'impôt sur les sociétés, mises à jour toutes les 30 minutes.">
 <meta property="og:url" content="{{SITE_URL}}">
-<meta name="theme-color" content="#1E6B57">
+<meta name="theme-color" content="#14305C">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="favicon-96.png" sizes="96x96">
+<link rel="icon" type="image/png" href="icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:image" content="{{SITE_URL}}logo-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="{{SITE_URL}}logo-512.png">
 <!-- GOOGLE-VERIFICATION : colle ici la balise meta donnée par Google Search Console (voir le README) -->
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"Veille SCI à l'IS","url":"{{SITE_URL}}","inLanguage":"fr","description":"Veille fiscale et comptable sur les sociétés civiles immobilières soumises à l'impôt sur les sociétés."}
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Veille SCI à l'IS","url":"{{SITE_URL}}","inLanguage":"fr","description":"Veille fiscale et comptable sur les sociétés civiles immobilières soumises à l'impôt sur les sociétés."},{"@type":"Organization","name":"Veille SCI à l'IS","url":"{{SITE_URL}}","logo":"{{SITE_URL}}logo-512.png"}]}
 </script>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,700&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-/* Concept : un grand livre. Les actualités s'écrivent comme des écritures datées (date en mono, libellé, thème),
-   les montants et dates sont en chasse fixe, un filet double marque les totaux. Rouge = à retenir (encre de correction). */
+/* Concept : une gazette officielle. Bandeau marine en tête, titres à empattement, dates et chiffres en chasse fixe,
+   un tampon « Officiel » pour les sources de l'État. Le laiton marque uniquement l'officiel ; le rouge, les points d'attention. */
 :root{
   color-scheme:light;
-  --bg:#F2F4F1; --surface:#FFFFFF; --ink:#15241F; --muted:#586963; --rule:#D3DBD6; --soft:#E4EDE8;
-  --accent:#1E6B57; --accent-ink:#FFFFFF; --alert:#B3261E;
-  --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --bg:#F3F5F9; --surface:#FFFFFF; --ink:#0E1B33; --muted:#55627A; --rule:#D5DBE6; --soft:#E6ECF5;
+  --hero:#14305C; --hero-ink:#FFFFFF; --hero-muted:#B9C7E0;
+  --link:#1D4E9E; --brass:#8A5D0E; --brass-bg:#F8EFD9; --alert:#A3262A;
+  --btn:#14305C; --btn-ink:#FFFFFF;
+  --f-display:"Source Serif 4",Georgia,"Times New Roman",serif;
   --f-body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
   --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --bg:#0E1613; --surface:#15201C; --ink:#E6EEEA; --muted:#98AAA3; --rule:#27362F; --soft:#1B2B25;
-    --accent:#5CC2A4; --accent-ink:#0E1613; --alert:#FF8F86; color-scheme:dark;
+    --bg:#0B1322; --surface:#121C30; --ink:#E7ECF5; --muted:#9AA8C0; --rule:#243251; --soft:#192640;
+    --hero:#101C34; --hero-ink:#E7ECF5; --hero-muted:#9AA8C0;
+    --link:#8FB4F0; --brass:#E0AE4E; --brass-bg:#2B2416; --alert:#FF9A94;
+    --btn:#8FB4F0; --btn-ink:#0B1322; color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
-  --bg:#0E1613; --surface:#15201C; --ink:#E6EEEA; --muted:#98AAA3; --rule:#27362F; --soft:#1B2B25;
-  --accent:#5CC2A4; --accent-ink:#0E1613; --alert:#FF8F86; color-scheme:dark;
+  --bg:#0B1322; --surface:#121C30; --ink:#E7ECF5; --muted:#9AA8C0; --rule:#243251; --soft:#192640;
+  --hero:#101C34; --hero-ink:#E7ECF5; --hero-muted:#9AA8C0;
+  --link:#8FB4F0; --brass:#E0AE4E; --brass-bg:#2B2416; --alert:#FF9A94;
+  --btn:#8FB4F0; --btn-ink:#0B1322; color-scheme:dark;
 }
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 img{max-width:100%}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.55;
-  padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px));padding-block:0 56px}
-.wrap{max-width:960px;margin:0 auto}
-a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
-a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.12}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.55;padding-bottom:56px}
+.wrap{max-width:980px;margin:0 auto;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.15}
 .mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
 
-header.top{padding-block:40px 28px;border-bottom:3px double var(--ink);
-  background-image:repeating-linear-gradient(to bottom,transparent 0 31px,var(--rule) 31px 32px);background-position:0 8px}
-.kicker{font-family:var(--f-mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-h1{font-size:clamp(2.1rem,6vw,3.6rem);font-weight:700;letter-spacing:-.02em;margin-block:10px 14px;background:var(--bg);display:inline-block;padding-right:12px}
-.lede{max-width:60ch;margin:0;background:var(--bg);display:inline-block;padding-right:10px}
+/* bandeau */
+header.top{background:var(--hero);color:var(--hero-ink);padding-block:44px 30px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{width:68px;height:68px;border-radius:8px;border:1px solid color-mix(in srgb,var(--hero-ink) 30%,transparent);flex:none}
+.kicker{font-family:var(--f-mono);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--hero-muted)}
+h1{font-size:clamp(2.2rem,6.5vw,3.8rem);font-weight:700;letter-spacing:-.01em;margin-block:12px 14px}
+.lede{max-width:62ch;margin:0;color:var(--hero-muted);font-size:18px}
+dl.stats{display:flex;flex-wrap:wrap;gap:12px 40px;margin:28px 0 0;padding:18px 0 0;border-top:1px solid color-mix(in srgb,var(--hero-ink) 28%,transparent)}
+dl.stats div{min-width:0}
+dl.stats dt{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--hero-muted)}
+dl.stats dd{margin:2px 0 0;font-family:var(--f-mono);font-size:1.7rem;font-variant-numeric:tabular-nums;color:var(--hero-ink)}
 
-nav.bar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--rule)}
-nav.bar .wrap{display:flex;gap:4px;overflow-x:auto;padding-block:8px;scrollbar-width:none}
-nav.bar a{flex:none;text-decoration:none;color:var(--ink);font-family:var(--f-mono);font-size:14px;padding:7px 12px;border-radius:6px}
+nav.bar{position:sticky;top:0;z-index:20;background:var(--surface);border-bottom:1px solid var(--rule)}
+nav.bar .inner{display:flex;gap:2px;overflow-x:auto;padding-block:6px;scrollbar-width:none}
+nav.bar a{flex:none;text-decoration:none;color:var(--ink);font-size:15px;font-weight:600;padding:8px 13px;border-radius:6px}
 nav.bar a:hover{background:var(--soft)}
 
-section{padding-block:44px 8px;scroll-margin-top:56px}
-.sec-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-bottom:18px}
-h2{font-size:clamp(1.5rem,3.6vw,2rem);font-weight:700}
+section{padding-block:46px 6px;scroll-margin-top:60px}
+.sec-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin-bottom:20px}
+h2{font-size:clamp(1.55rem,3.6vw,2.05rem);font-weight:700}
 .sec-note{color:var(--muted);font-size:15px;margin:0;min-width:0}
 
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
-.chip{font-family:var(--f-mono);font-size:13px;padding:6px 12px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:999px;cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+/* tampons de source */
+.badge{display:inline-block;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;padding:2px 7px;border-radius:3px;vertical-align:1px}
+.badge.off{background:var(--brass-bg);color:var(--brass);border:1px solid var(--brass)}
+.badge.press{color:var(--muted);border:1px solid var(--rule)}
 
-.ledger{border-top:3px double var(--ink);border-bottom:1px solid var(--ink);background:var(--surface)}
-.entry{display:grid;grid-template-columns:128px minmax(0,1fr);gap:4px 20px;padding:18px 16px;border-top:1px solid var(--rule)}
+/* à la une */
+.une-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.une-card{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.une-card .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-family:var(--f-mono);font-size:12px;color:var(--muted)}
+.une-card h3{font-size:1.15rem;font-weight:600;overflow-wrap:anywhere}
+.une-card h3 a{color:var(--ink);text-decoration:none}
+.une-card h3 a:hover{text-decoration:underline}
+.une-card .date{margin-top:auto;font-family:var(--f-mono);font-size:12.5px;color:var(--muted)}
+
+/* filtres */
+.filters{display:flex;flex-direction:column;gap:10px;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chips .lbl{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+.chip{font-family:var(--f-body);font-size:14px;font-weight:600;padding:6px 13px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:999px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--btn);color:var(--btn-ink);border-color:var(--btn)}
+
+/* liste d'actualités */
+.ledger{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);background:var(--surface)}
+.entry{display:grid;grid-template-columns:116px minmax(0,1fr);gap:4px 20px;padding:18px 16px;border-top:1px solid var(--rule)}
 .ledger>.entry:first-child{border-top:0}
-.e-date{font-family:var(--f-mono);font-size:14px;font-variant-numeric:tabular-nums;color:var(--muted);padding-top:3px}
-.e-date b{display:block;color:var(--ink);font-weight:500;font-size:15px}
-.pill{display:inline-block;margin-top:6px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:4px;border:1px solid var(--rule);color:var(--muted)}
-.pill.next{border-color:var(--accent);color:var(--accent)}
+.e-date{font-family:var(--f-mono);font-size:13px;font-variant-numeric:tabular-nums;color:var(--muted);padding-top:3px}
+.e-date b{display:block;color:var(--ink);font-weight:500;font-size:14px}
 .e-body{min-width:0}
-.e-body h3{font-size:1.18rem;font-weight:600;margin-bottom:6px;overflow-wrap:anywhere}
+.e-body h3{font-size:1.2rem;font-weight:600;margin-bottom:6px;overflow-wrap:anywhere}
 .entry.news .e-body h3 a{color:var(--ink);text-decoration:none}
 .entry.news .e-body h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-.e-body p{margin:0 0 8px}
-.theme{font-family:var(--f-mono);font-size:12px;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
-.retenir{margin:8px 0 0;padding-left:12px;border-left:2px solid var(--alert);font-size:16px}
-.retenir strong{color:var(--alert);font-family:var(--f-mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-right:6px}
-.src{font-size:14px;color:var(--muted);margin-top:8px}
-.src a{margin-right:12px}
-.empty{padding:24px 16px;color:var(--muted)}
-.fresh{font-family:var(--f-mono);font-size:13px;color:var(--muted);margin:12px 0 0}
+.theme{font-family:var(--f-mono);font-size:11.5px;color:var(--link);text-transform:uppercase;letter-spacing:.08em;margin-bottom:2px}
+.src{font-size:14px;color:var(--muted);margin-top:6px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+.empty{padding:24px 16px;color:var(--muted);margin:0}
+.fresh{font-family:var(--f-mono);font-size:12.5px;color:var(--muted);margin:12px 0 0}
 
-.table-scroll{overflow-x:auto;background:var(--surface);border-top:3px double var(--ink);border-bottom:1px solid var(--ink)}
+details.etat{margin-top:14px;border:1px solid var(--rule);border-radius:6px;background:var(--surface)}
+details.etat summary{cursor:pointer;padding:12px 16px;font-weight:600;font-size:15px}
+details.etat .table-scroll{border:0;border-top:1px solid var(--rule);border-radius:0 0 6px 6px}
+.ok{color:var(--link);font-weight:600}
+.ko{color:var(--alert);font-weight:600}
+
+/* tableaux */
+.table-scroll{overflow-x:auto;background:var(--surface);border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
 table{border-collapse:collapse;width:100%;min-width:560px}
-th,td{text-align:left;padding:12px 16px;border-top:1px solid var(--rule);vertical-align:top}
-thead th{border-top:0;font-family:var(--f-mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500}
+th,td{text-align:left;padding:12px 16px;border-top:1px solid var(--rule);vertical-align:top;font-size:16px}
+thead th{border-top:0;font-family:var(--f-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500}
 td.d{font-family:var(--f-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
-.left{color:var(--accent);font-family:var(--f-mono);font-size:13px;white-space:nowrap}
+.left{color:var(--link);font-family:var(--f-mono);font-size:13px;white-space:nowrap}
 .fine{font-size:14px;color:var(--muted);margin:10px 0 0}
 
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-.panel{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:20px;min-width:0}
-.panel h3{font-size:1.15rem;margin-bottom:10px}
+/* panneaux et formulaires */
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.panel{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:20px;min-width:0}
+.panel h3{font-size:1.2rem;margin-bottom:10px}
 .panel p{margin:0 0 10px}
-.big{font-family:var(--f-mono);font-size:clamp(1.8rem,5vw,2.4rem);font-weight:500;font-variant-numeric:tabular-nums;margin:6px 0}
 dl.res{margin:12px 0 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;font-size:16px}
 dl.res dt{color:var(--muted)}
 dl.res dd{margin:0;text-align:right;font-family:var(--f-mono);font-variant-numeric:tabular-nums}
-dl.res .tot{border-top:3px double var(--ink);padding-top:8px;color:var(--ink);font-weight:600}
+dl.res .tot{border-top:2px solid var(--ink);padding-top:8px;color:var(--ink);font-weight:600}
 label{display:block;font-size:14px;color:var(--muted);margin-bottom:4px}
 select,input[type=text],input[type=url],input[type=number],textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:6px;padding:9px 10px}
 .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:12px}
-button.btn{font-family:var(--f-body);font-weight:600;font-size:15px;background:var(--accent);color:var(--accent-ink);border:0;border-radius:6px;padding:10px 16px;cursor:pointer}
-button.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+button.btn{font-family:var(--f-body);font-weight:600;font-size:15px;background:var(--btn);color:var(--btn-ink);border:0;border-radius:6px;padding:10px 16px;cursor:pointer}
+button.ghost{background:transparent;color:var(--link);border:1px solid var(--link)}
 button.link{background:none;border:0;color:var(--muted);cursor:pointer;font-size:14px;text-decoration:underline;padding:0}
 
 .src-group{margin-bottom:22px}
-.src-group h3{font-size:.85rem;font-family:var(--f-mono);font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:8px}
-.src-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 24px;margin:0;padding:0;list-style:none;border-top:1px solid var(--ink)}
+.src-group h3{font-size:.8rem;font-family:var(--f-mono);font-weight:500;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:8px}
+.src-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 24px;margin:0;padding:0;list-style:none;border-top:2px solid var(--ink)}
 .src-list li{padding:10px 0;border-bottom:1px solid var(--rule);min-width:0}
 .src-list a{font-weight:600}
 .src-list span{display:block;font-size:14px;color:var(--muted)}
 
 .check{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--rule)}
-.check input{margin-top:6px;accent-color:var(--accent)}
+.check input{margin-top:6px;accent-color:var(--btn)}
 .check label{margin:0;font-size:17px;color:var(--ink)}
-.notes{list-style:none;margin:16px 0 0;padding:0;border-top:3px double var(--ink);background:var(--surface)}
+.notes{list-style:none;margin:16px 0 0;padding:0;border-top:2px solid var(--ink);background:var(--surface)}
 .note{padding:14px 16px;border-top:1px solid var(--rule)}
 .note:first-child{border-top:0}
 .note .meta{font-family:var(--f-mono);font-size:12px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
 .note p{margin:6px 0;overflow-wrap:anywhere}
 .tag-ex{color:var(--alert)}
 
-footer{margin-top:56px;padding-top:18px;border-top:3px double var(--ink);color:var(--muted);font-size:14px}
+footer{margin-top:56px;padding-top:18px;border-top:2px solid var(--ink);color:var(--muted);font-size:14px}
 @media (max-width:560px){
   .entry{grid-template-columns:minmax(0,1fr)}
   .e-date b{display:inline;margin-right:10px}
-  .pill{margin-top:0}
 }
 @media (prefers-reduced-motion:no-preference){ html{scroll-behavior:smooth} }
 </style>
@@ -143,73 +180,73 @@ footer{margin-top:56px;padding-top:18px;border-top:3px double var(--ink);color:v
 <body>
 
 <header class="top"><div class="wrap">
-  <div class="kicker">Société civile immobilière · Impôt sur les sociétés</div>
+  <div class="brand"><img src="logo-512.png" width="68" height="68" alt="Logo : un K en pinceau avec une flèche montante"><div class="kicker">Société civile immobilière · Impôt sur les sociétés</div></div>
   <h1>Veille SCI à l'IS</h1>
-  <p class="lede">Les changements de fiscalité, de comptabilité et de droit qui touchent une SCI soumise à l'impôt sur les sociétés et ses associés. Actualités mises à jour toutes les heures.</p>
+  <p class="lede">Les publications officielles et la presse spécialisée qui touchent une SCI soumise à l'impôt sur les sociétés et ses associés. Chaque ligne renvoie au site d'origine.</p>
+  <dl class="stats">
+<!--STATS-->
+  </dl>
 </div></header>
 
-<nav class="bar" aria-label="Sections"><div class="wrap">
-  <a href="#actus">Actualités</a><a href="#journal">Repères</a><a href="#echeances">Échéances</a><a href="#bases">Notions</a><a href="#outils">Simulateurs</a><a href="#sources">Sources</a><a href="#carnet">Mon carnet</a>
-</div></nav>
+<nav class="bar" aria-label="Sections"><div class="wrap"><div class="inner">
+  <a href="#une">À la une</a><a href="#actus">Toutes les actualités</a><a href="#echeances">Échéances</a><a href="#bases">Notions</a><a href="#outils">Simulateurs</a><a href="#sources">Sources</a><a href="#carnet">Mon carnet</a>
+</div></div></nav>
 
 <main class="wrap">
 
+<section id="une">
+  <div class="sec-head"><h2>À la une</h2><p class="sec-note">Les dernières publications officielles, ou à défaut les plus importantes de la presse.</p></div>
+  <div class="une-grid">
+<!--UNE-->
+  </div>
+</section>
+
 <section id="actus">
-  <div class="sec-head"><h2>Dernières actualités</h2><p class="sec-note">Articles de presse et sites spécialisés des 60 derniers jours, collectés automatiquement.</p></div>
-  <div class="chips" data-target="news-list" role="group" aria-label="Filtrer les actualités par thème"></div>
+  <div class="sec-head"><h2>Toutes les actualités</h2><p class="sec-note">Mises à jour toutes les 30 minutes. Seuls les sites officiels et une liste de médias et d'experts reconnus sont retenus.</p></div>
+  <div class="filters" data-target="news-list"></div>
   <div class="ledger" id="news-list">
 <!--NEWS-->
   </div>
   <p class="fresh">Page générée le {{UPDATED_LONG}} à {{UPDATED_HOUR}} (heure de Paris). {{COLLECT_LINE}}</p>
-</section>
-
-<section id="journal">
-  <div class="sec-head"><h2>Repères</h2><p class="sec-note">Les changements de fond, sélectionnés et résumés. Chaque ligne renvoie à ses sources.</p></div>
-  <div class="chips" data-target="journal-list" role="group" aria-label="Filtrer les repères par thème"></div>
-  <div class="ledger" id="journal-list">
-<!--JOURNAL-->
-  </div>
+  <details class="etat">
+    <summary>État des sources interrogées</summary>
+    <div class="table-scroll"><table>
+      <thead><tr><th>Source</th><th>Méthode</th><th>Résultat</th></tr></thead>
+      <tbody>
+<!--STATUS-->
+      </tbody>
+    </table></div>
+  </details>
 </section>
 
 <section id="echeances">
-  <div class="sec-head"><h2>Échéances</h2><p class="sec-note">Les prochaines dates pour une SCI à l'IS avec exercice sur l'année civile.</p></div>
+  <div class="sec-head"><h2>Échéances</h2><p class="sec-note">Calculées automatiquement pour une SCI à l'IS avec exercice sur l'année civile.</p></div>
   <div class="table-scroll"><table>
     <thead><tr><th>Date</th><th>Échéance</th><th>Reste</th></tr></thead>
     <tbody id="deadlines"></tbody>
   </table></div>
-  <p class="fine">Les dates sont celles d'une clôture au 31 décembre. Pour une autre clôture, elles se calculent à partir de la date de clôture. La date de la liasse 2027 est calculée d'après la règle appliquée en 2026 : confirme-la à l'ouverture de la campagne sur impots.gouv.fr.</p>
-
-  <h3 style="margin:28px 0 10px;font-size:1.1rem">Le rythme d'une année</h3>
-  <div class="table-scroll"><table>
-    <thead><tr><th>Quand</th><th>Quoi</th><th>À vérifier</th></tr></thead>
-    <tbody>
-      <tr><td class="d">15 mars, 15 juin, 15 sept., 15 déc.</td><td>Les quatre acomptes d'impôt sur les sociétés, avec le relevé d'acompte n° 2571</td><td>Le 15 décembre, le solde de CFE est aussi à régler.</td></tr>
-      <tr><td class="d">5 au 20 mai</td><td>Dépôt de la liasse fiscale 2065 et de ses annexes</td><td>Le 5 mai est la date légale, avec 15 jours de plus en téléprocédure.</td></tr>
-      <tr><td class="d">Selon le régime</td><td>TVA, si la SCI a opté pour la TVA sur des locaux professionnels</td><td>Périodicité mensuelle, trimestrielle ou annuelle selon le régime.</td></tr>
-    </tbody>
-  </table></div>
-  <p class="fine">Un dépôt tardif coûte une majoration de 10 % à 80 %, 0,20 % d'intérêt par mois et 150 € d'amende par déclaration non déposée (SWIM Legal).</p>
+  <p class="fine">Pour une autre date de clôture, les dates se calculent à partir de la clôture. En téléprocédure, la liasse bénéficie de 15 jours de plus que la date légale du 5 mai. Un dépôt tardif coûte une majoration de 10 % à 80 %, 0,20 % d'intérêt par mois et 150 € d'amende par déclaration non déposée (SWIM Legal).</p>
 </section>
 
 <section id="bases">
-  <div class="sec-head"><h2>Notions clés</h2><p class="sec-note">Les règles de base à avoir en tête pour lire l'actualité.</p></div>
+  <div class="sec-head"><h2>Notions clés</h2><p class="sec-note">Les règles de base pour lire l'actualité. Rédigées le 4 décembre 2026 d'après des sources publiques.</p></div>
   <div class="grid2">
     <div class="panel">
       <h3>L'option pour l'IS</h3>
       <p>Une SCI relève par défaut de l'impôt sur le revenu. Elle opte pour l'IS avant la fin du troisième mois de l'exercice concerné, par notification au service des impôts ou en cochant la case du formulaire d'immatriculation. Une mention dans les statuts ne suffit pas.</p>
-      <p>Depuis la loi de finances pour 2019, l'option est révocable jusqu'au cinquième exercice suivant celui de l'option. Après, elle devient irrévocable.</p>
-      <p class="src" style="margin:0"><a href="https://bofip.impots.gouv.fr/bofip/822-PGP.html" target="_blank" rel="noopener noreferrer">BOFiP</a></p>
+      <p>L'option est révocable jusqu'au cinquième exercice suivant celui de l'option. Après, elle devient irrévocable.</p>
+      <p class="fine" style="margin:0"><a href="https://bofip.impots.gouv.fr/bofip/822-PGP.html" target="_blank" rel="noopener noreferrer">BOFiP-Impôts</a></p>
     </div>
     <div class="panel">
       <h3>Le taux de l'IS</h3>
       <p><span class="mono">15 %</span> sur les 42 500 premiers euros de bénéfice, puis <span class="mono">25 %</span>. Le taux réduit demande un chiffre d'affaires inférieur à 10 M€, un capital entièrement libéré et détenu à 75 % au moins par des personnes physiques. Sinon, tout le bénéfice est à 25 %.</p>
-      <p class="src" style="margin:0"><a href="https://www.investissement-locatif.com/imposition-sci-is.html" target="_blank" rel="noopener noreferrer">Investissement-locatif.com</a><a href="https://hayot-expertise.fr/blog/loi-finances-2026-immobilier-sci-plus-values" target="_blank" rel="noopener noreferrer">Hayot Expertise</a></p>
+      <p class="fine" style="margin:0"><a href="https://www.investissement-locatif.com/imposition-sci-is.html" target="_blank" rel="noopener noreferrer">Investissement-locatif.com</a> · <a href="https://hayot-expertise.fr/blog/loi-finances-2026-immobilier-sci-plus-values" target="_blank" rel="noopener noreferrer">Hayot Expertise</a></p>
     </div>
     <div class="panel">
       <h3>Amortissement et plus-value</h3>
       <p>La SCI à l'IS amortit la construction, par composants, sur 20 à 40 ans selon les biens. Le terrain ne s'amortit pas. À la vente, la plus-value est professionnelle : prix de cession moins valeur nette comptable, sans abattement pour durée de détention.</p>
       <p>Pour les parts, la cession relève du régime des valeurs mobilières.</p>
-      <p class="src" style="margin:0"><a href="https://www.investissement-locatif.com/imposition-sci-is.html" target="_blank" rel="noopener noreferrer">Investissement-locatif.com</a></p>
+      <p class="fine" style="margin:0"><a href="https://www.investissement-locatif.com/imposition-sci-is.html" target="_blank" rel="noopener noreferrer">Investissement-locatif.com</a></p>
     </div>
     <div class="panel">
       <h3>Distribuer aux associés</h3>
@@ -262,7 +299,7 @@ footer{margin-top:56px;padding-top:18px;border-top:3px double var(--ink);color:v
 </section>
 
 <section id="sources">
-  <div class="sec-head"><h2>Sources à suivre</h2><p class="sec-note">Les sites officiels d'abord. Mets-les en favoris ou active leurs alertes e-mail.</p></div>
+  <div class="sec-head"><h2>Sources à suivre</h2><p class="sec-note">Les sites officiels, pour vérifier une information à la source.</p></div>
   <div class="src-group"><h3>Fiscalité</h3><ul class="src-list">
     <li><a href="https://www.impots.gouv.fr" target="_blank" rel="noopener noreferrer">impots.gouv.fr</a><span>Espace professionnel, IS, TVA, taxes.</span></li>
     <li><a href="https://impots.gouv.fr/professionnel/questions/comment-declarer-les-resultats-de-ma-sci" target="_blank" rel="noopener noreferrer">Déclarer les résultats d'une SCI</a><span>La page de l'administration fiscale sur les déclarations des SCI.</span></li>
@@ -271,8 +308,7 @@ footer{margin-top:56px;padding-top:18px;border-top:3px double var(--ink);color:v
   </ul></div>
   <div class="src-group"><h3>Budget</h3><ul class="src-list">
     <li><a href="https://www.assemblee-nationale.fr/dyn/opendata/PRJLANR5L17B3210.html" target="_blank" rel="noopener noreferrer">Projet de loi de finances 2027</a><span>Texte déposé le 1er octobre 2026 à l'Assemblée nationale.</span></li>
-    <li><a href="https://www.senat.fr" target="_blank" rel="noopener noreferrer">Sénat</a><span>Textes adoptés, amendements et calendrier.</span></li>
-    <li><a href="https://www.legifiscal.fr" target="_blank" rel="noopener noreferrer">Legifiscal</a><span>Actualités fiscales détaillées.</span></li>
+    <li><a href="https://www.senat.fr/dossierleg/pjlf2027.html" target="_blank" rel="noopener noreferrer">Dossier législatif au Sénat</a><span>Étapes du texte, amendements et textes adoptés.</span></li>
   </ul></div>
   <div class="src-group"><h3>Comptabilité et profession</h3><ul class="src-list">
     <li><a href="https://www.anc.gouv.fr" target="_blank" rel="noopener noreferrer">ANC</a><span>Autorité des normes comptables : plan comptable général et règlements.</span></li>
@@ -314,28 +350,32 @@ footer{margin-top:56px;padding-top:18px;border-top:3px double var(--ink);color:v
 </section>
 
 <footer>
-  Les actualités sont des liens vers des articles publiés par leurs éditeurs, repérés via Google Actualités. Les repères résument des sources publiques et ne constituent pas un conseil juridique ou fiscal. Pour une décision, consulte un expert-comptable ou un avocat fiscaliste et reviens au texte officiel.
+  Les publications sont collectées automatiquement sur des flux officiels et via Google Actualités. Chaque ligne renvoie à son site d'origine, dont le contenu appartient à son éditeur. Une publication qui paraît importante peut mettre jusqu'à une heure à apparaître ici. Ce site ne constitue pas un conseil juridique ou fiscal : pour une décision, consulte un expert-comptable ou un avocat fiscaliste et reviens au texte officiel.
 </footer>
 </main>
 
 <script>
 (function(){
   var THEMES={fisc:"Fiscalité",compta:"Comptabilité",assoc:"Associés",cess:"Cessions",budget:"Budget 2027",fact:"Facturation"};
-  var DEADLINES=[
-    ["2026-12-09","Fin prévue de l'examen du budget 2027 au Sénat, puis commission mixte paritaire"],
-    ["2026-12-15","Quatrième acompte d'IS et solde de CFE"],
-    ["2026-12-31","Clôture de l'exercice : première application de la taxe de 20 % sur les actifs non professionnels, pour les sociétés visées"],
-    ["2027-03-15","Premier acompte d'IS de 2027"],
-    ["2027-05-19","Liasse fiscale 2065 de l'exercice 2026 (date calculée, à confirmer)"],
-    ["2027-06-15","Deuxième acompte d'IS"],
-    ["2027-09-01","Émission des factures électroniques pour les SCI assujetties à la TVA"],
-    ["2027-09-15","Troisième acompte d'IS"],
-    ["2027-12-15","Quatrième acompte d'IS et solde de CFE"]
+  var TIERS={officiel:"Officiel",presse:"Presse et experts"};
+  /* Échéances qui reviennent chaque année : calculées à partir de la date du jour. */
+  var RECURRING=[
+    [3,15,"Premier acompte d'IS"],
+    [5,5,"Liasse fiscale 2065 et annexes (date légale pour une clôture au 31 décembre, 15 jours de plus en téléprocédure)"],
+    [6,15,"Deuxième acompte d'IS"],
+    [9,15,"Troisième acompte d'IS"],
+    [12,15,"Quatrième acompte d'IS et solde de CFE"]
   ];
-  var ROUTINE=["Lire les actualités ci-dessus (10 min)","Parcourir le BOFiP et les actualités de Legifiscal","Noter un sujet dans mon carnet","Relier un sujet à un dossier de SCI"];
+  /* Échéances uniques : à compléter quand une nouvelle date est connue. */
+  var ONE_OFF=[
+    ["2026-12-31","Clôture de l'exercice : première application de la taxe de 20 % sur les actifs non professionnels, pour les sociétés visées"],
+    ["2027-09-01","Émission des factures électroniques pour les SCI assujetties à la TVA"]
+  ];
+  var ROUTINE=["Lire À la une (5 min)","Parcourir les nouveautés de la semaine","Noter un sujet dans mon carnet","Relier un sujet à un dossier de SCI"];
   var today=new Date(); today.setHours(0,0,0,0);
 
   function pd(s){var p=s.split("-");return new Date(+p[0],+p[1]-1,+p[2]);}
+  function iso(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);}
   function fd(s){return pd(s).toLocaleDateString("fr-FR",{day:"numeric",month:"short",year:"numeric"});}
   function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
   function store(k,v){try{if(v===undefined){var r=localStorage.getItem(k);return r?JSON.parse(r):null;}localStorage.setItem(k,JSON.stringify(v));}catch(e){return null;}}
@@ -343,32 +383,59 @@ footer{margin-top:56px;padding-top:18px;border-top:3px double var(--ink);color:v
   function num(id){var v=parseFloat(document.getElementById(id).value);return isFinite(v)?v:0;}
   function put(id,v){document.getElementById(id).textContent=eur(v);}
 
-  /* Filtres par thème (les listes sont déjà écrites dans la page) */
-  document.querySelectorAll(".chips").forEach(function(box){
+  /* Filtres par thème et par type de source (les listes sont déjà écrites dans la page) */
+  document.querySelectorAll(".filters").forEach(function(box){
     var list=document.getElementById(box.getAttribute("data-target"));
     if(!list)return;
-    var present={};list.querySelectorAll(".entry").forEach(function(e){present[e.getAttribute("data-t")]=true;});
-    var keys=Object.keys(THEMES).filter(function(k){return present[k];});
-    function draw(cur){
+    var rows=[].slice.call(list.querySelectorAll(".entry"));
+    if(!rows.length){box.hidden=true;return;}
+    var state={t:"all",tier:"all"};
+    var groups=[
+      {key:"t",attr:"data-t",label:"Thème",names:THEMES},
+      {key:"tier",attr:"data-tier",label:"Source",names:TIERS}
+    ];
+    var none=el("p","empty","Aucune publication ne correspond à ces filtres.");none.hidden=true;list.appendChild(none);
+    function draw(){
       box.innerHTML="";
-      [["all","Tout"]].concat(keys.map(function(k){return [k,THEMES[k]];})).forEach(function(p){
-        var b=el("button","chip",p[1]);b.type="button";b.setAttribute("aria-pressed",String(cur===p[0]));
-        b.onclick=function(){apply(p[0]);};box.appendChild(b);
+      groups.forEach(function(g){
+        var present={};rows.forEach(function(r){present[r.getAttribute(g.attr)]=true;});
+        var keys=Object.keys(g.names).filter(function(k){return present[k];});
+        if(keys.length<2)return;
+        var row=el("div","chips");row.setAttribute("role","group");row.setAttribute("aria-label",g.label);
+        row.appendChild(el("span","lbl",g.label));
+        [["all","Tout"]].concat(keys.map(function(k){return [k,g.names[k]];})).forEach(function(p){
+          var b=el("button","chip",p[1]);b.type="button";b.setAttribute("aria-pressed",String(state[g.key]===p[0]));
+          b.onclick=function(){state[g.key]=p[0];apply();};row.appendChild(b);
+        });
+        box.appendChild(row);
       });
     }
-    function apply(cur){
-      list.querySelectorAll(".entry").forEach(function(e){e.hidden=!(cur==="all"||e.getAttribute("data-t")===cur);});
-      draw(cur);
+    function apply(){
+      var shown=0;
+      rows.forEach(function(r){
+        var ok=(state.t==="all"||r.getAttribute("data-t")===state.t)&&(state.tier==="all"||r.getAttribute("data-tier")===state.tier);
+        r.hidden=!ok;if(ok)shown++;
+      });
+      none.hidden=shown>0;
+      draw();
     }
-    apply("all");
+    apply();
   });
 
   /* Échéances */
   (function(){
+    var list=[];
+    RECURRING.forEach(function(r){
+      var y=today.getFullYear(),d=new Date(y,r[0]-1,r[1]);
+      if(d<today)d=new Date(y+1,r[0]-1,r[1]);
+      list.push([iso(d),r[2]]);
+    });
+    ONE_OFF.forEach(function(o){list.push(o);});
+    list=list.filter(function(o){return Math.round((pd(o[0])-today)/86400000)>=-7;});
+    list.sort(function(a,b){return a[0]<b[0]?-1:1;});
     var tb=document.getElementById("deadlines");tb.innerHTML="";
-    DEADLINES.forEach(function(d){
+    list.slice(0,8).forEach(function(d){
       var days=Math.round((pd(d[0])-today)/86400000);
-      if(days<-7)return;
       var tr=document.createElement("tr");
       tr.appendChild(el("td","d",fd(d[0])));tr.appendChild(el("td",null,d[1]));
       tr.appendChild(el("td","left",days<0?"passée":days===0?"aujourd'hui":"dans "+days+" j"));tb.appendChild(tr);

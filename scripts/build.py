@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
-"""Collecte les actualités sur les SCI à l'IS, puis construit le site statique dans _site/.
+"""Collecte les publications utiles aux SCI à l'IS, puis construit le site statique dans _site/.
 
-Utilise uniquement la bibliothèque standard de Python.
-Lancé toutes les heures par .github/workflows/update.yml.
+Deux types de sources :
+  - des flux RSS officiels (Sénat, Vie publique, Trésor) lus directement ;
+  - des recherches Google Actualités, y compris restreintes à des sites officiels (site:impots.gouv.fr...).
+Seules les sources officielles ou de la liste « presse et experts » sont gardées.
+Utilise uniquement la bibliothèque standard de Python. Lancé toutes les 30 minutes par update.yml.
 """
 import html
 import json
@@ -21,11 +24,20 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "_site"
 NEWS_FILE = ROOT / "data" / "news.json"
-JOURNAL_FILE = ROOT / "data" / "journal.json"
 TEMPLATE = ROOT / "template.html"
 
-# Adresse publique du site. Change-la si tu renommes le dépôt.
-SITE_URL = "https://kirai76.github.io/veille-bts-cg/"
+def site_url():
+    """Adresse publique, déduite du dépôt GitHub (owner/nom). Valeur par défaut hors GitHub."""
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    if "/" in repo:
+        owner, name = repo.split("/", 1)
+        base = f"https://{owner.lower()}.github.io/"
+        return base if name.lower() == f"{owner.lower()}.github.io" else f"{base}{name}/"
+    return "https://kirai76.github.io/veille-bts-cg/"
+
+
+SITE_URL = site_url()
+ASSETS = ROOT / "assets"
 
 THEMES = {
     "fisc": "Fiscalité",
@@ -35,9 +47,55 @@ THEMES = {
     "budget": "Budget 2027",
     "fact": "Facturation",
 }
+TIERS = {"officiel": "Officiel", "presse": "Presse et experts"}
 
-# (thème, recherche Google Actualités). Modifie cette liste pour suivre d'autres sujets.
-QUERIES = [
+# ---------------------------------------------------------------- sources retenues
+# Un site officiel : l'État, le Parlement et leurs organismes. Les noms de domaine se testent en suffixe.
+OFFICIAL_DOMAINS = [
+    "gouv.fr", "senat.fr", "assemblee-nationale.fr", "vie-publique.fr", "conseil-constitutionnel.fr",
+    "conseil-etat.fr", "urssaf.fr", "inpi.fr", "banque-france.fr", "ccomptes.fr", "europa.eu",
+]
+# Presse économique, revues juridiques et fiscales, ordres professionnels, cabinets reconnus.
+PRESS_DOMAINS = [
+    "lesechos.fr", "lemonde.fr", "lefigaro.fr", "latribune.fr", "capital.fr", "challenges.fr",
+    "franceinfo.fr", "boursorama.com", "publicsenat.fr", "lemoniteur.fr", "batiactu.com",
+    "legifiscal.fr", "optionfinance.fr", "actu-juridique.fr", "labase-lextenso.fr", "village-justice.com",
+    "dalloz-actualite.fr", "efl.fr", "editions-tissot.fr", "legisocial.fr", "l-expert-comptable.com",
+    "lejournaldesentreprises.com", "cnoec.fr", "notaires.fr", "cnb.avocat.fr", "banquedesterritoires.fr",
+    "kpmg.com", "deloitte.fr", "deloitte.com", "mayerbrown.com", "cms.law", "pwc.fr", "ey.com",
+    "dwfgroup.com", "lextenso.fr", "efl.fr", "wolterskluwer.com", "lamy.fr", "lagazettedescommunes.com",
+    "lesnotairesdefrance.fr", "avocat.fr", "meilleurtaux.com", "hayot-expertise.fr",
+]
+
+# ---------------------------------------------------------------- sources interrogées
+KEEP_ALL, STRICT, BROAD = "none", "strict", "broad"
+
+DIRECT_FEEDS = [
+    {"id": "senat-budget", "label": "Sénat : thème Budget", "url": "https://www.senat.fr/themes/rss/therss10.rss",
+     "filter": KEEP_ALL, "theme": "budget"},
+    {"id": "senat-fisc", "label": "Sénat : économie, finances, fiscalité", "url": "https://www.senat.fr/themes/rss/therss17.rss",
+     "filter": BROAD, "theme": None},
+    {"id": "senat-textes", "label": "Sénat : projets et propositions de loi", "url": "https://www.senat.fr/rss/textes.rss",
+     "filter": STRICT, "theme": None},
+    {"id": "senat-presse", "label": "Sénat : communiqués de presse", "url": "https://www.senat.fr/rss/presse.rss",
+     "filter": BROAD, "theme": None},
+    {"id": "vp-actus", "label": "Vie publique : actualités", "url": "https://www.vie-publique.fr/actualites-feeds.xml",
+     "filter": BROAD, "theme": None},
+    {"id": "vp-lois", "label": "Vie publique : lois", "url": "https://www.vie-publique.fr/lois-feeds.xml",
+     "filter": BROAD, "theme": None},
+    {"id": "tresor-fisc", "label": "Direction générale du Trésor : fiscalité",
+     "url": "https://www.tresor.economie.gouv.fr/Flux/Atom/Articles/Tags/Reglementation-fiscale-et-taxation",
+     "filter": BROAD, "theme": None},
+]
+
+# (thème, recherche Google Actualités). Les lignes « site: » cherchent directement sur les sites officiels.
+GNEWS_QUERIES = [
+    ("fisc", 'site:impots.gouv.fr "société civile immobilière"'),
+    ("fisc", 'site:impots.gouv.fr impôt sur les sociétés'),
+    ("fisc", 'site:bofip.impots.gouv.fr impôt sur les sociétés'),
+    ("fisc", 'site:economie.gouv.fr impôt sur les sociétés'),
+    ("fisc", 'site:entreprendre.service-public.gouv.fr société civile immobilière'),
+    ("compta", 'site:anc.gouv.fr plan comptable'),
     ("fisc", '"SCI à l\'IS"'),
     ("fisc", '"SCI" "impôt sur les sociétés" fiscalité'),
     ("fisc", '"SCI à l\'IS" option IR ou IS'),
@@ -53,19 +111,48 @@ QUERIES = [
     ("fact", 'facturation électronique SCI TVA'),
 ]
 
+# ---------------------------------------------------------------- filtres de pertinence
+STRICT_RE = re.compile(
+    r"\bSCI\b|soci[ée]t[ée]s? civiles?|immobili|imp[ôo]t sur les soci[ée]t[ée]s|\bIS\b|plus-values?|dividendes?|"
+    r"b[ée]n[ée]ficiaires? effectifs?|cession de parts|pr[ée]pond[ée]rance|holding|foncier|amortissement",
+    re.I,
+)
+BROAD_RE = re.compile(
+    STRICT_RE.pattern + r"|loi de finances|\bPLF\b|\bPLFSS\b|fiscal|imp[ôo]t|\btaxe|\bTVA\b|"
+    r"facturation [ée]lectronique|comptab|budget",
+    re.I,
+)
+IMPORTANT_RE = re.compile(
+    r"\bSCI\b|imp[ôo]t sur les soci[ée]t[ée]s|loi de finances|\bPLF\b|\bd[ée]cret\b|taxe|plus-values?|"
+    r"cession de parts|b[ée]n[ée]ficiaires? effectifs?|facturation [ée]lectronique|r[ée]forme",
+    re.I,
+)
+CLASSIFY = [
+    ("budget", re.compile(r"loi de finances|\bPLF\b|\bPLFSS\b|budget", re.I)),
+    ("fact", re.compile(r"factur", re.I)),
+    ("assoc", re.compile(r"dividende|b[ée]n[ée]ficiaires? effectifs?|associ[ée]|holding|compte courant|flat tax|\bPFU\b", re.I)),
+    ("cess", re.compile(r"cession|plus-value|prépondérance|pr[ée]pond[ée]rance", re.I)),
+    ("compta", re.compile(r"comptab|liasse|bilan|amortiss|plan comptable|\bANC\b", re.I)),
+]
+
 WHEN = "60d"          # fenêtre de recherche demandée à Google Actualités
 KEEP_DAYS = 90        # on garde les articles pendant 90 jours
-MAX_STORED = 150
-MAX_SHOWN = 60
-DEADLINE_S = 300      # temps maximum alloué à toute la collecte
-UA = "Mozilla/5.0 (compatible; veille-sci-is/1.0)"
+MAX_STORED = 220
+MAX_SHOWN = 80
+MAX_UNE = 6
+DEADLINE_S = 420      # temps maximum alloué à toute la collecte
+UA = "Mozilla/5.0 (compatible; veille-sci-is/2.0)"
 
 MOIS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
 MOIS_LONG = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
              "septembre", "octobre", "novembre", "décembre"]
 
+ATOM = "{http://www.w3.org/2005/Atom}"
+DC = "{http://purl.org/dc/elements/1.1/}"
 
-def feed_url(query):
+
+# ---------------------------------------------------------------- réseau
+def gnews_url(query):
     q = urllib.parse.quote_plus(f"{query} when:{WHEN}")
     return f"https://news.google.com/rss/search?q={q}&hl=fr&gl=FR&ceid=FR:fr"
 
@@ -75,9 +162,9 @@ def fetch(url):
     if test:
         return Path(test).read_bytes()
     last = None
-    for attempt in range(2):
+    for _ in range(2):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"})
             with urllib.request.urlopen(req, timeout=20) as r:
                 return r.read()
         except Exception as e:  # noqa: BLE001
@@ -86,36 +173,79 @@ def fetch(url):
     raise last
 
 
-def parse(data, theme):
-    root = ET.fromstring(data)
-    items = []
-    for it in root.iter("item"):
-        title = (it.findtext("title") or "").strip()
-        link = (it.findtext("link") or "").strip()
-        pub = it.findtext("pubDate")
-        src_el = it.find("source")
-        source = (src_el.text or "").strip() if src_el is not None and src_el.text else ""
-        if source and title.endswith(" - " + source):
-            title = title[: -len(source) - 3].strip()
-        elif not source and " - " in title:
-            title, source = [p.strip() for p in title.rsplit(" - ", 1)]
-        if not title or not link.startswith(("http://", "https://")) or not pub:
-            continue
+# ---------------------------------------------------------------- lecture des flux
+def host_of(url):
+    h = (urllib.parse.urlparse(url).hostname or "").lower()
+    return h[4:] if h.startswith("www.") else h
+
+
+def domain_match(host, domains):
+    return any(host == d or host.endswith("." + d) for d in domains)
+
+
+def tier_of(host):
+    if domain_match(host, OFFICIAL_DOMAINS):
+        return "officiel"
+    if domain_match(host, PRESS_DOMAINS):
+        return "presse"
+    return None
+
+
+def parse_date(text):
+    if not text:
+        return None
+    text = text.strip()
+    try:
+        dt = parsedate_to_datetime(text)
+    except (TypeError, ValueError):
         try:
-            dt = parsedate_to_datetime(pub)
-            if dt.tzinfo is None:
-                dt = dt.replace(tzinfo=timezone.utc)
-            dt = dt.astimezone(timezone.utc)
-        except (TypeError, ValueError):
-            continue
-        items.append({
-            "title": title,
-            "link": link,
-            "source": source or "Source non indiquée",
-            "ts": int(dt.timestamp()),
-            "theme": theme,
-        })
-    return items
+            dt = datetime.fromisoformat(text.replace("Z", "+00:00"))
+        except ValueError:
+            return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt.astimezone(timezone.utc)
+
+
+def clean(text):
+    return re.sub(r"\s+", " ", html.unescape(text or "")).strip()
+
+
+def read_entries(data):
+    """Renvoie une liste de dicts bruts : title, link, date (datetime ou None), source_name, source_url."""
+    root = ET.fromstring(data)
+    out = []
+    if root.tag.endswith("feed"):  # Atom
+        for e in root.iter(ATOM + "entry"):
+            link = ""
+            for l in e.findall(ATOM + "link"):
+                if l.get("rel", "alternate") == "alternate" and l.get("href"):
+                    link = l.get("href")
+                    break
+            out.append({
+                "title": clean(e.findtext(ATOM + "title")),
+                "link": link.strip(),
+                "date": parse_date(e.findtext(ATOM + "updated") or e.findtext(ATOM + "published")),
+                "source_name": "", "source_url": "",
+            })
+    else:  # RSS
+        for it in root.iter("item"):
+            src = it.find("source")
+            out.append({
+                "title": clean(it.findtext("title")),
+                "link": (it.findtext("link") or "").strip(),
+                "date": parse_date(it.findtext("pubDate") or it.findtext(DC + "date")),
+                "source_name": clean(src.text) if src is not None and src.text else "",
+                "source_url": (src.get("url") or "").strip() if src is not None else "",
+            })
+    return out
+
+
+def classify(title):
+    for theme, rx in CLASSIFY:
+        if rx.search(title):
+            return theme
+    return "fisc"
 
 
 def norm(title):
@@ -125,54 +255,114 @@ def norm(title):
     return re.sub(r"[^a-z0-9]+", "", t)
 
 
+def build_items(entries, theme, flt, now_ts, google):
+    """Transforme les entrées brutes en articles gardés. Renvoie (articles, nombre écarté)."""
+    items, dropped = [], 0
+    for e in entries:
+        title, link = e["title"], e["link"]
+        if not title or not link.startswith(("http://", "https://")):
+            continue
+        name = e["source_name"]
+        if google:
+            if name and title.endswith(" - " + name):
+                title = title[: -len(name) - 3].strip()
+            elif not name and " - " in title:
+                title, name = [p.strip() for p in title.rsplit(" - ", 1)]
+            host = host_of(e["source_url"]) if e["source_url"] else ""
+            site = e["source_url"] if e["source_url"].startswith("http") else ""
+        else:
+            host = host_of(link)
+            site = f"https://{host}/" if host else ""
+        if not host:
+            dropped += 1
+            continue
+        tier = tier_of(host)
+        if tier is None:
+            dropped += 1
+            continue
+        if flt == STRICT and not STRICT_RE.search(title):
+            continue
+        if flt == BROAD and not BROAD_RE.search(title):
+            continue
+        ts = int(e["date"].timestamp()) if e["date"] else now_ts
+        items.append({
+            "title": title,
+            "link": link,
+            "host": host,
+            "site": site,
+            "source": name or host,
+            "tier": tier,
+            "ts": ts,
+            "theme": theme or classify(title),
+        })
+    return items, dropped
+
+
+# ---------------------------------------------------------------- collecte
 def load_previous():
     try:
         d = json.loads(NEWS_FILE.read_text(encoding="utf-8"))
-        return d if isinstance(d, dict) and isinstance(d.get("items"), list) else {"items": []}
+        items = d.get("items") if isinstance(d, dict) else None
+        return [i for i in items if isinstance(i, dict) and "tier" in i] if isinstance(items, list) else []
     except (OSError, ValueError):
-        return {"items": []}
+        return []
 
 
 def collect():
-    """Renvoie (items, état de la collecte). N'écrit news.json que si la liste change."""
     prev = load_previous()
     now = datetime.now(timezone.utc)
+    now_ts = int(now.timestamp())
     started = time.monotonic()
-    new_items, status = [], []
-    for theme, query in QUERIES:
+
+    jobs = [("direct", f) for f in DIRECT_FEEDS] + [("gnews", q) for q in GNEWS_QUERIES]
+    new_items, status, total_dropped = [], [], 0
+    for kind, job in jobs:
+        if kind == "direct":
+            label, url, theme, flt, google = job["label"], job["url"], job["theme"], job["filter"], False
+            how = "Flux officiel"
+        else:
+            theme, query = job
+            label = query.replace("site:", "").strip()
+            url, flt, google = gnews_url(query), KEEP_ALL, True
+            how = "Google Actualités"
         if time.monotonic() - started > DEADLINE_S:
-            status.append({"query": query, "ok": False, "error": "temps dépassé"})
+            status.append({"label": label, "how": how, "ok": False, "error": "temps dépassé"})
             continue
         try:
-            items = parse(fetch(feed_url(query)), theme)
-            status.append({"query": query, "ok": True, "count": len(items)})
+            items, dropped = build_items(read_entries(fetch(url)), theme, flt, now_ts, google)
+            status.append({"label": label, "how": how, "ok": True, "kept": len(items), "dropped": dropped})
             new_items.extend(items)
+            total_dropped += dropped
         except Exception as e:  # noqa: BLE001
-            status.append({"query": query, "ok": False, "error": str(e)[:120]})
-            print(f"[avertissement] recherche en échec ({query}) : {e}", file=sys.stderr)
+            status.append({"label": label, "how": how, "ok": False, "error": str(e)[:100]})
+            print(f"[avertissement] source en échec ({label}) : {e}", file=sys.stderr)
         if not os.environ.get("VEILLE_TEST_FEED"):
             time.sleep(1)
     ok = sum(1 for s in status if s["ok"])
-    print(f"{ok}/{len(status)} recherches ont répondu, {len(new_items)} articles lus.")
+    print(f"{ok}/{len(status)} sources ont répondu, {len(new_items)} articles gardés, {total_dropped} écartés (source non retenue).")
 
-    limit = int((now - timedelta(days=KEEP_DAYS)).timestamp())
-    seen, merged = set(), []
-    for it in sorted(new_items + prev["items"], key=lambda x: -x["ts"]):
+    # On garde d'abord les articles déjà connus, puis on ajoute les nouveaux.
+    limit = now_ts - KEEP_DAYS * 86400
+    seen_keys, seen_links, merged = set(), set(), []
+    for it in prev + new_items:
         k = norm(it["title"])
-        if not k or k in seen or it["ts"] < limit or it["ts"] > int(now.timestamp()) + 86400:
+        if not k or k in seen_keys or it["link"] in seen_links or it["ts"] < limit or it["ts"] > now_ts + 86400:
             continue
-        seen.add(k)
+        seen_keys.add(k)
+        seen_links.add(it["link"])
         merged.append(it)
+    merged.sort(key=lambda x: -x["ts"])
     merged = merged[:MAX_STORED]
 
-    if merged != prev["items"]:
+    if merged != prev:
         NEWS_FILE.write_text(json.dumps({"items": merged}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         print("data/news.json mis à jour.")
     else:
         print("Aucun nouvel article.")
-    return merged, status
+    return merged, status, total_dropped
 
 
+# ---------------------------------------------------------------- rendu
 def esc(s):
     return html.escape(s, quote=True)
 
@@ -181,73 +371,100 @@ def fr_date(dt):
     return f"{dt.day} {MOIS[dt.month - 1]} {dt.year}"
 
 
+def badge(tier):
+    cls = "off" if tier == "officiel" else "press"
+    return f'<span class="badge {cls}">{esc(TIERS[tier])}</span>'
+
+
 def render_news(items):
     items = items[:MAX_SHOWN]
     if not items:
-        return '<div class="empty">Aucune actualité récente n\'a pu être récupérée. Le prochain essai a lieu dans l\'heure.</div>'
+        return ('<div class="empty">Aucune publication récente n\'a pu être récupérée pour le moment. '
+                'Les sources sont interrogées toutes les 30 minutes.</div>')
     out = []
     for it in items:
         d = datetime.fromtimestamp(it["ts"], timezone.utc)
+        site = (f'<a href="{esc(it["site"])}" target="_blank" rel="noopener noreferrer">{esc(it["host"])}</a>'
+                if it.get("site") else esc(it["host"]))
         out.append(
-            f'<article class="entry news" data-t="{esc(it["theme"])}">'
+            f'<article class="entry news" data-t="{esc(it["theme"])}" data-tier="{esc(it["tier"])}">'
             f'<div class="e-date"><b>{fr_date(d)}</b></div>'
             f'<div class="e-body"><div class="theme">{esc(THEMES.get(it["theme"], ""))}</div>'
             f'<h3><a href="{esc(it["link"])}" target="_blank" rel="noopener noreferrer">{esc(it["title"])}</a></h3>'
-            f'<div class="src">Source : {esc(it["source"])}</div></div></article>'
+            f'<div class="src">{badge(it["tier"])} Source : {site}</div></div></article>'
         )
     return "\n".join(out)
 
 
-def render_journal(today):
-    entries = json.loads(JOURNAL_FILE.read_text(encoding="utf-8"))
+def pick_une(items):
+    official = [i for i in items if i["tier"] == "officiel"][:MAX_UNE]
+    if len(official) < MAX_UNE:
+        extra = [i for i in items if i["tier"] != "officiel" and IMPORTANT_RE.search(i["title"])]
+        official += extra[: MAX_UNE - len(official)]
+    return sorted(official, key=lambda x: -x["ts"])
+
+
+def render_une(items):
+    une = pick_une(items)
+    if not une:
+        return ('<p class="empty">Aucune publication officielle récente sur ces sujets. '
+                'Les sources officielles sont interrogées toutes les 30 minutes.</p>')
     out = []
-    for e in sorted(entries, key=lambda x: x["d"], reverse=True):
-        d = datetime.strptime(e["d"], "%Y-%m-%d").date()
-        future = d > today
-        pill = '<span class="pill next">À venir</span>' if future else '<span class="pill">Publié</span>'
-        keep = ""
-        if e.get("keep"):
-            keep = f'<p class="retenir"><strong>À retenir</strong>{esc(e["keep"])}</p>'
-        srcs = " ".join(
-            f'<a href="{esc(u)}" target="_blank" rel="noopener noreferrer">{esc(n)}</a>' for n, u in e["src"]
-        )
+    for it in une:
+        d = datetime.fromtimestamp(it["ts"], timezone.utc)
         out.append(
-            f'<article class="entry" data-t="{esc(e["t"])}">'
-            f'<div class="e-date"><b>{fr_date(d)}</b>{pill}</div>'
-            f'<div class="e-body"><div class="theme">{esc(THEMES[e["t"]])}</div>'
-            f'<h3>{esc(e["title"])}</h3><p>{esc(e["body"])}</p>{keep}'
-            f'<div class="src">Sources : {srcs}</div></div></article>'
+            f'<article class="une-card">'
+            f'<div class="meta">{badge(it["tier"])}<span class="host">{esc(it["host"])}</span></div>'
+            f'<h3><a href="{esc(it["link"])}" target="_blank" rel="noopener noreferrer">{esc(it["title"])}</a></h3>'
+            f'<div class="date">{fr_date(d)} · {esc(THEMES.get(it["theme"], ""))}</div></article>'
         )
     return "\n".join(out)
 
 
-def build(items, status):
+def render_status(status):
+    rows = []
+    for s in status:
+        if s["ok"]:
+            res = f'<span class="ok">fonctionne</span> · {s["kept"]} gardés'
+        else:
+            res = f'<span class="ko">en échec</span> · {esc(s.get("error", ""))}'
+        rows.append(f'<tr><td>{esc(s["label"])}</td><td>{esc(s["how"])}</td><td>{res}</td></tr>')
+    return "\n".join(rows)
+
+
+def build(items, status, dropped):
     try:
         from zoneinfo import ZoneInfo
         local = datetime.now(ZoneInfo("Europe/Paris"))
     except Exception:  # noqa: BLE001
         local = datetime.now(timezone.utc)
-    today = local.date()
     updated_long = f"{local.day} {MOIS_LONG[local.month - 1]} {local.year}"
     updated_hour = local.strftime("%H h %M")
 
     ok = sum(1 for s in status if s["ok"])
-    collect_line = f"{ok} recherches sur {len(status)} ont répondu à cette mise à jour."
-    if items:
-        newest = datetime.fromtimestamp(items[0]["ts"], timezone.utc)
-        collect_line += f" Article le plus récent : {fr_date(newest)}."
+    n_off = sum(1 for i in items if i["tier"] == "officiel")
+    collect_line = f"{ok} sources sur {len(status)} ont répondu à cette mise à jour."
+    if dropped:
+        collect_line += f" {dropped} articles de sites non retenus ont été écartés."
     if ok == 0:
-        collect_line += " La collecte a échoué cette fois : les articles affichés datent de la dernière réussite."
+        collect_line += " La collecte a échoué cette fois : les publications affichées datent de la dernière réussite."
+
+    stats = (
+        f'<div><dt>Publications suivies</dt><dd>{len(items)}</dd></div>'
+        f'<div><dt>Dont sources officielles</dt><dd>{n_off}</dd></div>'
+        f'<div><dt>Dernière vérification</dt><dd>{esc(updated_hour)}</dd></div>'
+    )
 
     page = TEMPLATE.read_text(encoding="utf-8")
     repl = {
+        "<!--UNE-->": render_une(items),
         "<!--NEWS-->": render_news(items),
-        "<!--JOURNAL-->": render_journal(today),
+        "<!--STATUS-->": render_status(status),
+        "<!--STATS-->": stats,
         "{{UPDATED_LONG}}": updated_long,
         "{{UPDATED_HOUR}}": updated_hour,
         "{{COLLECT_LINE}}": esc(collect_line),
         "{{SITE_URL}}": SITE_URL,
-        "{{TODAY_ISO}}": today.isoformat(),
     }
     for k, v in repl.items():
         page = page.replace(k, v)
@@ -257,18 +474,22 @@ def build(items, status):
     (OUT / "data").mkdir(parents=True)
     (OUT / "index.html").write_text(page, encoding="utf-8")
     (OUT / "data" / "status.json").write_text(
-        json.dumps({"built": local.isoformat(timespec="seconds"), "feeds": status}, ensure_ascii=False, indent=1),
+        json.dumps({"built": local.isoformat(timespec="seconds"), "sources": status}, ensure_ascii=False, indent=1),
         encoding="utf-8",
     )
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n", encoding="utf-8")
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        f"  <url><loc>{SITE_URL}</loc><lastmod>{today.isoformat()}</lastmod><changefreq>hourly</changefreq></url>\n"
+        f"  <url><loc>{SITE_URL}</loc><lastmod>{local.date().isoformat()}</lastmod><changefreq>hourly</changefreq></url>\n"
         "</urlset>\n",
         encoding="utf-8",
     )
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
+    if ASSETS.is_dir():
+        for f in ASSETS.iterdir():
+            if f.is_file():
+                shutil.copy(f, OUT / f.name)
     print(f"Site construit dans {OUT}")
 
 

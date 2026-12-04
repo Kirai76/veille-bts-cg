@@ -1,21 +1,21 @@
 # Veille SCI à l'IS
 
-Site de veille sur les SCI soumises à l'impôt sur les sociétés, mis à jour automatiquement toutes les heures par GitHub.
-
-Adresse du site : https://kirai76.github.io/veille-bts-cg/
+Site de veille sur les SCI soumises à l'impôt sur les sociétés. Il se met à jour tout seul toutes les 30 minutes grâce à GitHub.
 
 ## Fichiers
 
-- `template.html` : la page. Le texte et le design se modifient ici.
-- `data/journal.json` : les « Repères » écrits à la main. Ajoute-y une entrée pour une nouvelle info importante.
-- `data/news.json` : les articles collectés. Le robot le met à jour tout seul.
-- `scripts/build.py` : collecte les actualités et construit le site. Les sujets suivis sont dans la liste `QUERIES`.
-- `.github/workflows/update.yml` : lance la mise à jour toutes les heures.
+- `template.html` : la page (texte et design).
+- `assets/` : le logo et les icônes (favicon, icône 192, icône 512, icône Apple). Pour changer de logo, remplace ces fichiers en gardant les mêmes noms.
+- `scripts/build.py` : collecte les publications et construit le site. Les sources sont dans `DIRECT_FEEDS` (flux officiels) et `GNEWS_QUERIES` (recherches). Les sites retenus sont dans `OFFICIAL_DOMAINS` et `PRESS_DOMAINS`.
+- `data/news.json` : les publications collectées. Le robot le met à jour tout seul.
+- `.github/workflows/update.yml` : lance la mise à jour toutes les 30 minutes.
 
 ## Si le rond devient rouge dans l'onglet Actions
 
-Ouvre la ligne en échec. Les messages d'erreur et d'avertissement apparaissent en haut de la page, dans « Annotations ». Ils disent quoi corriger : fichier manquant, ou GitHub Pages à régler dans Settings > Pages avec Source = GitHub Actions.
+Ouvre la ligne en échec. Les messages d'erreur et d'avertissement apparaissent en haut de la page, dans « Annotations ».
 
-## Si le site ne se met plus à jour
+## Logo sur Google
 
-GitHub arrête les mises à jour planifiées d'un dépôt public après 60 jours sans activité. Ici le robot enregistre les nouveaux articles dans `data/news.json`, ce qui compte comme activité. En cas d'arrêt : onglet **Actions**, puis **Mise à jour du site**, puis **Run workflow**.
+Google affiche l'icône d'un site à partir de la page d'accueil de son **nom de domaine**, pas d'un sous-dossier. Avec une adresse en `kirai76.github.io/veille-bts-cg/`, Google cherche l'icône sur `kirai76.github.io`, où il n'y en a pas. Pour que le logo puisse apparaître, renomme le dépôt en `kirai76.github.io` (Settings, puis General, puis Repository name). Le site sera alors à `https://kirai76.github.io/`. L'adresse du site dans les fichiers se règle toute seule.
+
+Ensuite, dans Google Search Console, demande l'indexation de la page d'accueil. L'icône apparaît après le prochain passage de Google, de quelques jours à plusieurs semaines.
