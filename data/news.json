@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "title": "Stratégie pluriannuelle des financements de la transition écologique et de la politique énergétique nationale (SPAFTE)",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV05ablZCVVBuWkRaN1FpYkstT1F1WF90eGhUSG9wR2NwTmNKbXdBaHFYQTZlZjlEV0lwQTJaSkIxUFM2TWZnNGZHT2p3MFVyVWROMU9nZDRKM0RzTG1YLWFvemp1N2tBRFpWaTFjVXhVWVd3NDBEbU9Md2JPQ0pBWERUSnhxNFN4RHpmcFkzYnZ2WXV5QkxjNXN2Z3dTMkNrdnpEZEFhWm9EbW5jREk3dTFYVGI1aGppLXNzb1pfSWJUdw?oc=5",
+   "host": "tresor.economie.gouv.fr",
+   "site": "https://www.tresor.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1796425431,
+   "theme": "fisc"
+  },
+  {
+   "title": "Loi Relance logement : le texte peut-il encore être voté avant la présidentielle ?",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV29Ib3NmbFNkbDZjcEVfTVRRT3ItaHNwdUxjUVhZTS1JSDlGeWNvdTlzMTI0dkxtSE1tOUgwTndxaGp3SDFWUmNpMU5XVndoWVNHWjZoeW9NYlhVYUhiZEJwZnJoeWJUTmVYQ2tHUnZndnBEVi1VWUc3dGdrcGExa1lnTGRuRFJnLTFESWlkZ2I5eldtRjVFeEdRajluQUhVTGRIdzVDMlZwNEx3LWdQRkdLS3FtVWhKLW1LbQ?oc=5",
+   "host": "capital.fr",
+   "site": "https://www.capital.fr",
+   "source": "Capital.fr",
+   "tier": "presse",
+   "ts": 1796405553,
+   "theme": "budget"
+  },
+  {
    "title": "Dispositif Jeanbrun : les assouplissements promis aux investisseurs repoussés à 2027",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN0RHb1VWOWZXN0kzRG1VUnFIU2JNT3NjUHNGOVpldDZUTEdVUlVhZjNGVG5tMm91WUhPNzlpQ2ZJSXFXallOQlk0M1I5akRQendwc1ppQ2hyaVF1ampUOUUyRVdnOVF1R1hlYUx3YnlYZkxVU21KMWFjUE04QTNYcmFPU0RNd1QzeVhyUy1vNTFjbTVFeVRTVXhDRk9WWDVxZHUwWHhMRnNkTUg3OFBzYnB4NVp3eGZCS19FaXptc3A4QQ?oc=5",
    "host": "capital.fr",
@@ -28,6 +48,26 @@
    "source": "economie.gouv.fr",
    "tier": "officiel",
    "ts": 1796233518,
+   "theme": "fisc"
+  },
+  {
+   "title": "Mauvaise nouvelle pour les familles nombreuses, le Sénat vote la suppression de la prime de déménagement de la CAF",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb0FwYVc1WXU5SE84UEdjN1RLYVk1YTk0Q3NQTU5WQ3NHQ0JCZjVaZW1uOGF5U0M5YjlweThPR0ZFRFZlc243ZzU5aGNIVHJVWk1SUDRvVnBzYmdHYlVsNV9tcHZ6SWhQQjVGak9wSElUd3V1N0I5aHFCZXhJRmRpWDlSd1NtOXh5WlVZWVJEZnBvdW9rRTV6dmdaLWw4bm00STNzcUcteFgwWmtIdWRoVlFtSE85ZER6NVpiaTlCT1AwcXJZOVBpbWVMWm1BSzJDa2w0ZmpDTU9wS1A5eXFwZDVRYmVTdGZOekdr?oc=5",
+   "host": "capital.fr",
+   "site": "https://www.capital.fr",
+   "source": "Capital.fr",
+   "tier": "presse",
+   "ts": 1796220398,
+   "theme": "budget"
+  },
+  {
+   "title": "Tiers déclarants",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5TXloSlhLOUI3QkpGUExTS3ozVnBHQlNQdGF2MzB5cXI2M3FLRWxCbklCRk1PS2RVZS1lN0ZBOEZmcU5tOGY1T3FxQzFESE9qN0dabXdQQjc?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1796198400,
    "theme": "fisc"
   },
   {
@@ -63,6 +103,16 @@
   {
    "title": "Pension alimentaire - Texte n° 204",
    "link": "http://www.senat.fr/leg/ppl26-204.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1796079600,
+   "theme": "budget"
+  },
+  {
+   "title": "Pension alimentaire - Rapport n° 203",
+   "link": "http://www.senat.fr/rap/l26-203/l26-203.html",
    "host": "senat.fr",
    "site": "https://senat.fr/",
    "source": "senat.fr",
@@ -321,6 +371,16 @@
    "theme": "budget"
   },
   {
+   "title": "BOFIP-GCP-26-0019 du 23/11/2026",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR3JZcGlWRU91ZGxIa01PR2NXVUpHcEFSMGZPcGUwR2ctNG4zWGRUTTFLVXJDbVdIOWFVZW5MOEdrVHdZQUpRaFJQaXlibUgtLWw2eGMwRGpLY1VOWTFwbnkzaVJ5LTdvTkZTd2c2cjE1RGl1Q2xIcHpfYWJfRGpFSkROTVJaOGZrZnFaMVlhNEFkVzQxQlRhOGRHOA?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1795420800,
+   "theme": "fisc"
+  },
+  {
    "title": "Budget 2027 : Cohésion des territoires - Logement et ville - Rapport spécial n° 156 annexe 5 tome III",
    "link": "http://www.senat.fr/rap/l26-156-35-1/l26-156-35-1.html",
    "host": "senat.fr",
@@ -569,6 +629,16 @@
    "tier": "officiel",
    "ts": 1794956400,
    "theme": "budget"
+  },
+  {
+   "title": "Juste part fiscale des énergies renouvelables pour les communes - Texte n° 181",
+   "link": "http://www.senat.fr/leg/ppl26-181.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794956400,
+   "theme": "fisc"
   },
   {
    "title": "PLF 2027 : les principaux articles adoptés par la commission des finances du Sénat",
@@ -1641,6 +1711,26 @@
    "theme": "fisc"
   },
   {
+   "title": "Budget 2027 : Défense : Environnement et prospective de la politique de défense - Avis n° 158 tome IV",
+   "link": "http://www.senat.fr/rap/a26-158-4/a26-158-4.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : Défense : Soutien de la politique de la défense - Avis n° 158 tome VI",
+   "link": "http://www.senat.fr/rap/a26-158-6/a26-158-6.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1794438000,
+   "theme": "budget"
+  },
+  {
    "title": "41,9 %",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObjJDd0xCWk9lVzhzcmo2c25VZThma1doTnRhb093dkJQZHc1WGV6MWpKal9USXFDN0lMSEU4TmlzWlhPekpyNGt1U0ZjRWRTS2t0ejVOd1p5V2UteGI4M0U3blVvY0ZPVXRhVlFObHBNckVCZjBiZC1ubWdYS1ZxbGZQTk9VemZlaG9XTmVwdTFaUzJPU3J1SG41bllfenEzeF9abU1LM2oyTFFJTWE4TF9MaFVDNV9jd1RESFE5M3M4QQ?oc=5",
    "host": "tresor.economie.gouv.fr",
@@ -2108,96 +2198,6 @@
    "source": "impots.gouv.fr",
    "tier": "officiel",
    "ts": 1792998000,
-   "theme": "fisc"
-  },
-  {
-   "title": "BOFiP BOI-RPPM-RCM-40-50-50 - 26/10/2026",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX2phSm5ERk1vMk9nS1RWQS1fNGZJUDlvWEk0c292MTY4dGhJblBHbmRfbF9YN3d5OWdCb3RSVmZHVGIyMk82OVYyTjFVY3V0MzVnX09mNlJGU0doWkM1c0ZmbUdfRTJvMGMxRVhWbVJmZTZTZWN5dGpKWHZDMkcxdE15V09ZMFNvZGp6ZkY0R1g1RHJtY2RDMQ?oc=5",
-   "host": "bofip.impots.gouv.fr",
-   "site": "https://bofip.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1792998000,
-   "theme": "fisc"
-  },
-  {
-   "title": "BOFiP BOI-RPPM-RCM-40-50-30 - 26/10/2026",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPamVTOU54cEY4UGdybDNzTGwtZTFpMlo0R3NwZkZDY0gzeXl6UEhKcy1TN1djTm1hMzI1Wm9vZFJTZFlBUmdjc2NPNFZ6WC1xOERFTk9OU3lVVHpndkdzZ3Q3c242S09ETlVQM0t4SDJOQTB1V05fT0p0MDFkbkFmcUJ2U0RyNC0wSDBseU9qVnhNZk0yXzBDcw?oc=5",
-   "host": "bofip.impots.gouv.fr",
-   "site": "https://bofip.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1792998000,
-   "theme": "fisc"
-  },
-  {
-   "title": "Fiche pays",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02bDZGY0x2NnB5dU50QnB0REJsMkRqeWxlV1lfMkxQVE51Q0pIN2hzZFVWd1dwaHNEeXN4SThNdUUwVEJjVFU0WU5oTXVicG0wUlg2UlBSY3l2XzUwQnMzMnVlOWs?oc=5",
-   "host": "tresor.economie.gouv.fr",
-   "site": "https://www.tresor.economie.gouv.fr",
-   "source": "economie.gouv.fr",
-   "tier": "officiel",
-   "ts": 1792998000,
-   "theme": "fisc"
-  },
-  {
-   "title": "FAQ Assujetti Unique (AU) à la TVA",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MX0h5OFN4VUREQnFLQzFlUnUtNU55OG9tYlcxYjN1clRBaW9KendwYnZDOGpfclZpVVVnSUN2NEJOR3E1T3RTNl9XbXRSMHl3cGpTb0N5NnV4Y3dTMjlfXw?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1792998000,
-   "theme": "fisc"
-  },
-  {
-   "title": "Foire aux questions Aide GNR agricole 2026 Les réponses à vos principales questions",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3eXJxb1dqZGY5VjlEZzVUY3JIRldlSDhRUDBBeDVvLVEzZnFKRURUV1pPLWhSLVkwTGtrOWtRR1FVYTgyVEg2Vk5FaC1Vck1IbnlXVTNycHVkOXB6QlYw?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1792998000,
-   "theme": "fisc"
-  },
-  {
-   "title": "La pratique de la dépense fiscale : étude de cas européens - Rapport d'information n° 80",
-   "link": "http://www.senat.fr/notice-rapport/2026/r26-080-notice.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1792969200,
-   "theme": "fisc"
-  },
-  {
-   "title": "Trésor-Éco n° 406 (Octobre 2026), \" Le système de retraite face aux défis démographiques \"",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeXF3akM2UnktaVJtdnJlaElSN0JoZms4LVV3ZjFfTm5yY09KaXFvV0RMbEFNUkVNcmJGQm9Ja2oyMHRwME1VOW13N1EwMEFweTRlMkZOUElxNENNVnp0bHdMcjlMT2hwemVITVB5dEhVWWxxemt0ekVwczdaRUkwdEgydGFqekRHYXJWaV9ScjNkanBFMDJaZjlZaXViQ2xpZjJoRTNGLV9uOTZEVmZBN2VBZFZUS0Y3clRHdGVnRXU2dw?oc=5",
-   "host": "tresor.economie.gouv.fr",
-   "site": "https://www.tresor.economie.gouv.fr",
-   "source": "economie.gouv.fr",
-   "tier": "officiel",
-   "ts": 1792881639,
-   "theme": "fisc"
-  },
-  {
-   "title": "DEMANDE D’AIDE GNR AGRICOLE au titre des livraisons de septembre 2026 consommé pour les besoins de travaux agricoles et fores",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tWVIyc3VndmU1eDlPVl9OeGRlQ19hVGFNSzhfcW1mTERiT284d29HRGVHbmRmUXc4WVhMMVByeVFkMllLb1FkSlphV2F3ZlF4Wm9YU0FXbVRUd3hWRUJ6WmkyT2FhMDhETjlWQk1uNFR3QQ?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1792738800,
-   "theme": "fisc"
-  },
-  {
-   "title": "Actualités économiques et sectorielles d'Asie du Sud du 19 octobre au 25 octobre",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPblNBR2JfYV8zRXRTQXZxbDZMOC16U0d4V3ExcmMxU25oQ0hJSk9XVXpQWVUxMF9SbEFKWklqNGpPQzUwbjBpUUdPV0tfY3NlbEhHUWZZSDU5N21vVGxRVmJDRHVua2hTU3BPQzFwNC03ejFUalJwdTFlYXpvSERhVUhBNXoyZmxpQWIweVg5YUtvRXhCNUZPUkV1SVNXVWVNbTJneXNNTktRMFRXWHdDYmp5YkI3LVNGcmdzenlEUUtwYi1XeTRRdE1Vdjd4VGNwWnc?oc=5",
-   "host": "tresor.economie.gouv.fr",
-   "site": "https://www.tresor.economie.gouv.fr",
-   "source": "economie.gouv.fr",
-   "tier": "officiel",
-   "ts": 1792738800,
    "theme": "fisc"
   }
  ]
