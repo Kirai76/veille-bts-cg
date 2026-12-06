@@ -131,6 +131,16 @@
    "theme": "fisc"
   },
   {
+   "title": "Ordonnances, 49.3, loi spéciale… Lecornu prêt à tous les scénarios sur le budget et à quelques gestes pour les lycéens et les entreprises",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOUjRtXzQzSHVOY3NoQXV6S1EyREE4VnR6Q2haWGlIbDNEZXpRbWlfc0NWckVibzJUUUFpSnRKSEdGenk1d2p4T0FNM1RfUkE2VEYwV1c1djM2THNIOWpXYUJOVkJLMmVMUG01alpuaDZVbGRXeEhmVkVuUS0zMzFTQmRkUlVFeUdtalhZdW1MUjZqVXM5QXVndGVnbWl2Y1dUeHZFaF9BQ1N3ZlhEWlNxY29UT0Q3bGNuWXJjN3pGVDBvd3BUUlZ4OVA2RDVoNVZkeGpFY3JpWXdxbFA0aXVyN1Y1OGF4Mktqd1kzMk9DUGx5eW5yVE56eEpJZVBSYnBjMjM3WjBzQnBQaEJialpPZUtldndvQkNETVd2WHNVUVdQUGky?oc=5",
+   "host": "lesechos.fr",
+   "site": "https://www.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1796150518,
+   "theme": "budget"
+  },
+  {
    "title": "APL étudiant : vers une aide dégressive selon les revenus des parents ?",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWVB1VXFMTEF3M1hVOHNUWml0Y043a1FyTk55d0Fob3FvOWNTMEpvdjBfVE1sOURJaGlDdEdBdnJ0emlaQWJ0NFo3Q3dSSG9BYlpoaGJoaU9DWDhLY1RoUFN3WmY4S2NBcDFpRDlIOG1WWW5IdXNYMlNSQWphSm9zaE9idGlaVVhxcV91ZmV0TXlEUXlzSks0NUNLWnRKaXJHRlpqak1wUXdkdEhDLXc?oc=5",
    "host": "capital.fr",
@@ -263,6 +273,16 @@
   {
    "title": "Auchan, Decathlon, Kiabi : quand la famille Mulliez prend la plume pour dénoncer la hausse du coût du travail prévue dans le budget 2027",
    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOakRmSGdTekVyOGRsZVFNNndGVkFDT292TVRBUFdiQ2RXSEhDWHMyX29jdEc1UzI0T1FvU2Nuelp4XzBpRGJyWTlXMEVPQzRKUEU5dzBrQ1dyYndWLTBhdGswMG9Xbk5xLVdaRVlvb1VnUW0wX0FGcmdnNi1sS0F5VVBUcER3dTZfWVl5Q2xrNFVpaHJkUEpzM0I2Q1dySXdpUTBPYlNBS3l2QUVZSnk2VmtBMmJKaTg0Uk9obC1DM1ZTbGRxNFlpaEY3Sk5ybldsVThVS04zWllCMDlibEs5NzU3V2tpSmtiSGFabC01VHNtdkRwZURsTG9sbDNmNk1mOFJlNEh0TTl1YkxFNklzeEV3Rm0xa1IyX3l5SzVXTFpTX2s?oc=5",
+   "host": "lesechos.fr",
+   "site": "https://www.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1795766400,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : le Sénat fait marche arrière sur les économies proposées",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQa1FGS1lGQTlzUDBEU2NYNkZ3X2NtMV84N1p2dWdjRkQzZGQ0SkRkS1M5b0oxM2FVTUxPb0ZERzJfbi15NmtraTdfU1U2TUNFNjRzczR3SVJZYndMaDJmZXNLWTdHbjlCSFpvMW1XeXQ1N04tWUZhR1Z4U0hPR29WN0k4ZmxXRU5IejVsT1MyZm56SkZRdk1Id3paMjNJdHczZGhncDk5UzVscVRiN3JTS0dycms5Qy1jLVBTajQ5d2RqajdzamZ6OU1lRHk3Zw?oc=5",
    "host": "lesechos.fr",
    "site": "https://www.lesechos.fr",
    "source": "Les Echos",
@@ -2178,26 +2198,6 @@
    "source": "La Gazette des Communes",
    "tier": "presse",
    "ts": 1793257200,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : les députés rejettent la surtaxe sur les grandes entreprises",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcVRyMXpsazlPbW9PdTlZZW9jRGFqekNZdmZhOU9QR1JZRDFCenFnWkRlS0E0ZTJ6eUpVN2FYRGNGM3VvWUxCb3NxUzBzM3p2akt2dFczX3JFNl8wOWVSVkxDYXBIRVRUY2NmSEFvTkYxUW1QLVRzSDVEQ3UzZzdyRGozaF9kb1NVTTM2akxfQXpSYlVwc3JMdnRVVXNIX1lfZkZENHpJMHdQVDE3NFdlakhEemVHNVYxQld2eU1hQ1k3ZXcwUEU0eTVUR3RPa1NwS3VTMnMxVjcwTDg2?oc=5",
-   "host": "lemonde.fr",
-   "site": "https://www.lemonde.fr",
-   "source": "Le Monde.fr",
-   "tier": "presse",
-   "ts": 1793170800,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : la surtaxe sur les grandes entreprises rejetée par les députés, nouveau revers pour le gouvernement",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPYWdYNWU4ZEVYZHYyM0hpVHlVOXR2UFludkFlcDc4UTFjLVNpSHlLdXUyY3ZwSU9pOWJzWkI3VURuei0wUXJ6UTlEcDZxYnpnUDB5R1hBbHpjY0wxNG9iNmxrZC1kR1daam13b2Q5bnZlM2pSb2xTaVB1Y1BrNUZBSHYtRDM1c21HX2FFa0wzZWd6UnJxS2RVRkpGS05PcFhaSlhQNU9nbUNNdDBZSEhRNHJaVkFtV3JJNEpJajBvNTVJMGZxVXgxSFRKLUprYU5vUmxrMkN4bVg5SlR0MWNxYXBlZTR4dkpGRmJwRXVzSjlwN2hmWVdxNWdGUXBUeTBGQzJteEZn?oc=5",
-   "host": "lesechos.fr",
-   "site": "https://www.lesechos.fr",
-   "source": "Les Echos",
-   "tier": "presse",
-   "ts": 1793170800,
    "theme": "budget"
   }
  ]
