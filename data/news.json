@@ -131,6 +131,16 @@
    "theme": "fisc"
   },
   {
+   "title": "APL étudiant : vers une aide dégressive selon les revenus des parents ?",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWVB1VXFMTEF3M1hVOHNUWml0Y043a1FyTk55d0Fob3FvOWNTMEpvdjBfVE1sOURJaGlDdEdBdnJ0emlaQWJ0NFo3Q3dSSG9BYlpoaGJoaU9DWDhLY1RoUFN3WmY4S2NBcDFpRDlIOG1WWW5IdXNYMlNSQWphSm9zaE9idGlaVVhxcV91ZmV0TXlEUXlzSks0NUNLWnRKaXJHRlpqak1wUXdkdEhDLXc?oc=5",
+   "host": "capital.fr",
+   "site": "https://www.capital.fr",
+   "source": "Capital.fr",
+   "tier": "presse",
+   "ts": 1796149219,
+   "theme": "budget"
+  },
+  {
    "title": "Séance publique du 1 décembre 2026 (après-midi)",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSWwzWTM2NUlTelFQYVdyRnhfamlYalBpTkhGemhMbjFPZE5iZFFHM2hnYjJneldySUVrRlVyYkpYLTAwOTU4YmJERTh2V1d4cDV5Y1JNNExWRF9lYWZVZGk4LVZzYm9VcHgxaWZaWVNCblI2cDVCZnYzTEMteXh0UnA5bjdYcm5hZkpmY09CWUQ4MEo4X01RRC1YeE1IZw?oc=5",
    "host": "videos.senat.fr",
@@ -2187,16 +2197,6 @@
    "site": "https://www.lesechos.fr",
    "source": "Les Echos",
    "tier": "presse",
-   "ts": 1793170800,
-   "theme": "budget"
-  },
-  {
-   "title": "Compte rendu de la première séance du mercredi 28 octobre 2026",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTGVEaDU0S1lJc3JzamxmV1RhWWdtM0UxMkJYRENhTmVhNF9LbURYM3ZsR20zby1NOEVSWEFpcGJUN0twYkZlRkltWGRMc3JHSENiOTRnbUE0ZGdGV01JeldNX016N3hBX0hiQjdvY3h4NkY5STg4NXNlUUJmYWNUUUhaQi1KVWtHbVJFeGUtVFNOSlBUdzJkeHFOSU9wM04zUHNVbmVLUGxTRFExR0RtQmNac2xSd2otTjRjYnY0Zld2WTF4RDRabjhtbngyejBVeG5VTA?oc=5",
-   "host": "assemblee-nationale.fr",
-   "site": "https://www.assemblee-nationale.fr",
-   "source": "Assemblée nationale",
-   "tier": "officiel",
    "ts": 1793170800,
    "theme": "budget"
   }
