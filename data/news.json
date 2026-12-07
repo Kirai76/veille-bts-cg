@@ -231,6 +231,16 @@
    "theme": "budget"
   },
   {
+   "title": "Le chiffre du mois Zoom sur :",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVTdsNlNOY2hkZDJzTmVRVldlWDZ5akhIRFFGRGdVX0JzMHhmMWlaeTY5SVNtc1V3cnFXZzhRMmtXQXdROTV0VW5HeTFxUXVpazYwaUVRQTMta2NmQ1l5NUptaTZZSGYxY2lCdGNFU0ZVeUlsZ2ZoOUtBb3pNbk5vaFR5Rjd2X1M0TFdpTzBzem5ERzM2R0JXcnhsZ0pxaS0zcTVKS2VUUmc0Uk8weThobHlMT2NxNXBGbzN4YmxZeXQxUQ?oc=5",
+   "host": "tresor.economie.gouv.fr",
+   "site": "https://www.tresor.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1795939200,
+   "theme": "fisc"
+  },
+  {
    "title": "ÉPREUVE ÉCRITE D’ADMISSIBILITÉ N°1",
    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNaFQ5ZzVtQVI5V2FQa25TQm80cWwxRGU0dTdhTUxtRXlfTnpsdmFNZ0Vaekd3VVRCeU44aWktUE5mNnRfRS1xX3lJVXo3NnlPUDJoTG9wVlluaGRuYUlqckVFUmllV1gxdmh5eW9fM2NrQWkwSDJsRE00dHB1TzFreW1WNW9QdFZHV2JzSERCWDduT2wtdkpEay1Ua0hYajZEaUdCUlNHdm1jN0pSS0R3WS1UWHN6VzNhSmhBa0R6bTR4VFFyX2VWTkEyckdfbWJXdG1hQzJmMkJZTDlTUm9wdEdwV0twcHJBcWs1THhSb2tyMVdIanBsR2xqUW94MkRVb18zb21pbmVVYTBfSHpQZDZEMVJWWXNYMWhjXw?oc=5",
    "host": "economie.gouv.fr",
@@ -319,6 +329,16 @@
    "tier": "officiel",
    "ts": 1795680000,
    "theme": "compta"
+  },
+  {
+   "title": "Incendies : le Sénat allège la fiscalité des PME frappées cet été, et augmente de 200 millions le budget des SDIS",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUGJMMldsM1k5emRpRzRWWW5BWV84bXpkVzROTnMzbGdFakluVlQ2VF9GM25JWHBWZldnbmR4MG83WEE4bGF1YmRUQjZJVmhiNndXWUlsTnp5VUUwVVBReU9MTzNvZTZ2d2hiUzNUeHctOU5QMmZvM2JISWZwcC1xNUxrT1JfbTVmMkZ2LWJNdXlwSmpjVDZLX016N1lfeC1jVlBpS2JEQm9aWkRtWXZsRU42NGxEYXVaMk95MHo4UDM1MVJuc0N2NFlLNnlQOUxvbGxyR1IwS3pCcTZMa0EtbzR2cG5Lck9KN0pHOElR?oc=5",
+   "host": "publicsenat.fr",
+   "site": "https://www.publicsenat.fr",
+   "source": "Public Sénat",
+   "tier": "presse",
+   "ts": 1795680000,
+   "theme": "budget"
   },
   {
    "title": "BOFiP BOI-RES-TVA-000249 - 25/11/2026",
@@ -479,6 +499,16 @@
    "tier": "officiel",
    "ts": 1795420800,
    "theme": "fisc"
+  },
+  {
+   "title": "Budget 2027 : le Sénat vote la fiscalisation intégrale des indemnités pour affections de longue durée",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaE0wd3JUalVoRXBvMlR0TXVpamNqd1g1UlkyOGRWTlh5TjVocEZCY19NRkd3R3NzemMtMFhLbzE0N0U4c3k5VWdjMHpES1cxWEd0WG5GVG1sN3YydzNRNGZ4QnlGNWowdURlalFNaEg3dTllTGc1aTlfRW9CV0UtTUJwZDEwcDNSTmJfYnJjOEVSOXNhNllTRFRNZkltLVRxdmJ1ZjZXSGN1NkRKZU5qdEdSME9YYUZ6NWp3Z1huVXV2RmhiWVVEYTljeDVWQjBVZ0wzblczQmlrN0FmT29aUw?oc=5",
+   "host": "publicsenat.fr",
+   "site": "https://www.publicsenat.fr",
+   "source": "Public Sénat",
+   "tier": "presse",
+   "ts": 1795420800,
+   "theme": "budget"
   },
   {
    "title": "Budget 2027 : Cohésion des territoires - Logement et ville - Rapport spécial n° 156 annexe 5 tome III",
@@ -2169,36 +2199,6 @@
    "tier": "officiel",
    "ts": 1793314800,
    "theme": "fisc"
-  },
-  {
-   "title": "Fiscalité des entreprises",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbnVSNFM5ODA1UUNHSjItZkl1QnJmUS1zZ0kyVEdwYnBJbDRtclU0NGZVbHRfdnJqZVo3ZFBqZy02Y2pHclE3ZS1WSHBUdzY3Rmo4di04ZXBGTWdxZHpJaHFQLU5xWnBURXZjRWlzX3V0UEZKcDZ4NC1VZHIwSEVQTmF3MVMtaXc?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1793257200,
-   "theme": "fisc"
-  },
-  {
-   "title": "Résiliation d’un accord-cadre : l’absence de bons de commande ne fait pas obstacle à l’indemnisation des frais engagés",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOGtUUUpIU0JLcmpYay1DVjhrTldlLXk0bHFTdkZtUEZLVDZMZm95YXVTdmhuUXg2dXl1di1kYjZlYVRndF9oUVdJaWw3cHF6bmZxVktXYkNwNXR5bEZVcWN6ejFJelFtaGtiT21pYzg3N3VWZG5mRDJPajZzT0hmenhmeXZpX2NYb3JUNlFmSV9Tc29NcjdVUXl6dTdQVFdtdFVpdm93Nlc5cGMtVkVzRkNCUE1kWmxXWEVRMkdPVUVZZk45TlJXeUlxdUZoMDhKMV9KaWp4V1E0NlQw?oc=5",
-   "host": "economie.gouv.fr",
-   "site": "https://www.economie.gouv.fr",
-   "source": "economie.gouv.fr",
-   "tier": "officiel",
-   "ts": 1793257200,
-   "theme": "fisc"
-  },
-  {
-   "title": "PLF 2027 : Et si l’IFER était la nouvelle imposition sur le grill ?",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQTVhrTEJ5dlFoc3V0RzVIX3Vvdms3cEpNSnQxNGxIVV9QTDVJOExlMDBFOFdtUWh0RXpVeEdJaG1nZTlBc1lvX3lZWmR1WHhBUlVuN1laTE8tbHpXeUl1WU5OQWhGM1VRRTBxTDRDaVBqZ0pwLWMxZGxDY1JsTFVVNVdUNnJoQTY4WC1hWUhhV2VHOVUzT09Gc09Jb0M2dWFZNUhtTHdpcU11MjdObnpOaG1faTk4U3c4U0hxOFFLNGdXVjBZaTQtUVFNWUV2cTgwdzNaa1R5cDNpOUtEcmJzZkFVUGlzMkRwaU5sZ0dxYUdMZGtJbFc1bjhxLXktZWhSeDFkcFc4dGlsNnR1VFE?oc=5",
-   "host": "lagazettedescommunes.com",
-   "site": "https://www.lagazettedescommunes.com",
-   "source": "La Gazette des Communes",
-   "tier": "presse",
-   "ts": 1793257200,
-   "theme": "budget"
   }
  ]
 }
