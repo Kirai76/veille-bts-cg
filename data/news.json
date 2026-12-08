@@ -391,6 +391,16 @@
    "theme": "budget"
   },
   {
+   "title": "BOFiP-Impôts : les derniers rescrits publiés",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LYVlDZTk2M0R3d3VJUWctT2prNTNzbl8xcndJMHhmQzVZTlVudnBqQnVKbDVJV1ppU3gwZ1UyaU1DbWdxbnlkS1prS3MzWkZGWHB5em92VGxqNm5mazk4VEg1UnJRM295QnBiN3h1ZW1UYXEzOVMxeg?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1795680000,
+   "theme": "fisc"
+  },
+  {
    "title": "BOFiP BOI-RES-TVA-000249 - 25/11/2026",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTDB2bWc3aXB4ZVRublNWdnRZVjFuOE1yUHdaSFJEOVZFM1E0d1EwZVNJQ3BuMTBFRmh0Ym5YcFBqalBha3NNU3lGYTV4MzQ1VEY0VWhqS242el9weTFiak5tLTBSeDR2ZEdIbTQ2Wjg3dTJucHJNRkVGQW5hN2psS093SjZxeFY5STk3WjhjTE5zd28?oc=5",
    "host": "bofip.impots.gouv.fr",
@@ -1981,6 +1991,16 @@
    "theme": "fisc"
   },
   {
+   "title": "Déclaration des bénéficiaires effectifs de la société",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HQVVROE1XYXRjeTJFdDVaVlBpTXN2V09HUmVyRlgxN0dBblVFYkRWakFtd3RId2I1eUg1ZHZnbkN2T1dhUjRvN1lCUENZNVNIVVFaT0RCaENvYmVCOUdseHVmQmR6V2o3ZmkxRw?oc=5",
+   "host": "entreprendre.service-public.gouv.fr",
+   "site": "https://entreprendre.service-public.gouv.fr",
+   "source": "Entreprendre Service Public",
+   "tier": "officiel",
+   "ts": 1794297600,
+   "theme": "fisc"
+  },
+  {
    "title": "IDIV CN/AP – Adjoint(e) au responsable du Pôle de recouvrement spécialisé du Rhône H/F",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVk9QT1Jvb3ZaMUZwcmYwdzFTZEpXZzFFcjdKckpOS1N4ZzRTOE9rUVRfVWgtRy11Z1pqbkNnXzZiNk0zeUJGLXY0TTlCMHFZY0JsXzFQU3g2UVpkeXhSUTJfZXpQanNRS0tyRVNLMFhFeVR2U0pPUUVubnlBakVIamNVTWRaQ2V3bkZselR4T181V2FObE1kdUJycTgwUkhwNGF4NUxjUnMxZFBVQjZrMTVsZFNvbEM1b25vdTZ5N09yVlFHRXY4aWUyUFVDdGVWM3dDU214cjhQbWltaXZ2ZkNpTUFqS2J1RGc?oc=5",
    "host": "passerelles.economie.gouv.fr",
@@ -2179,26 +2199,6 @@
    "tier": "officiel",
    "ts": 1793692800,
    "theme": "compta"
-  },
-  {
-   "title": "AFIPA/AHC Responsable de la 3ème division de la DNEF– Investigations Particuliers et Professionnels H/F",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNM2hBb2M3SFFUS3EtbVJNRzgyZElvelo2RkpaR2FoQjlXci11X3NaQjI3UlpzTnI2Q2NkV2RqX0otUnptaTJuM19wOHdnaXZPWmZaT1hRZkFoWjljYXFGY1E1WUxjXzBKRmY5THJRekNlVFFiVmkycDlrSXVyVnM1X25mZ09mT0F5NUdwTlczN0F6UW9vMXZrM1k2dm1Oa0w2aUhpdmI2Um9BN21BeTMzMjVnN0JzN3lGeWdvaEdTd25rX21ORjR4WGpEM0dUMGlEdXpFb0xRalF1UlhDMjZXQXQxVnpyOVVHS0NuUnZ1cGFtTk5nYmNRSzQwOXRqdS1ieFRv?oc=5",
-   "host": "passerelles.economie.gouv.fr",
-   "site": "https://passerelles.economie.gouv.fr",
-   "source": "economie.gouv.fr",
-   "tier": "officiel",
-   "ts": 1793692800,
-   "theme": "fisc"
-  },
-  {
-   "title": "Budget : la botte secrète qui permettrait au gouvernement d'ajuster sa copie",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOXk3ZElDcFNDRzR2M3RvYnBiWHBSNFVnTTY4Vk5fVjRTcm5uT1dEM0VWS212aUY1SzBZNVh0TUFmZnV4TzU3bXpIX2VnU1NyM05aWlFwSTFqM014cS1TZGxWNHpoSGFJckFkZzIwemlvXzd4Q0NIN1hMVjlnNUhBZnJna2FVX1EyNmFyaHZ2Q0tVN3c4VzhEdE5DRWFCYlE2dTdienFaNjFUdm5RM2Z3NWdsSjNzUjhJalh5ZU0tS0syV3NXUDl2bnBwREwzcnpsUkdZNg?oc=5",
-   "host": "lesechos.fr",
-   "site": "https://www.lesechos.fr",
-   "source": "Les Echos",
-   "tier": "presse",
-   "ts": 1793692800,
-   "theme": "budget"
   }
  ]
 }
