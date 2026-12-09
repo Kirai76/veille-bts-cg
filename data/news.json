@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "title": "Les enquêtes Tracfin – Tome 2 – Bilan 2025",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdlJ5NTFQc0xQSFNPd3kycHJJT00wVUxpUXlyU2llOUM2T3BDSzVQTjRSTnlTbGliUXhmTUNFME9aa1RsMVlzRUhfZ0JveC1wbkNyM0FZWUU1dHFKaTVvcElvVU9PYW5uQ3o5VFJYbjMzN0lVOElxSmdEenRSSEtvZzJ6RFhpQ1drZGNIZDh5UDFjdHJGQThDRGl5RzhFQnAyZVVST2lMVm92WmEzejZqaUN5cTBldWdDblJXcEZ0MmhxQQ?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1796841463,
+   "theme": "fisc"
+  },
+  {
+   "title": "Budget 2027 : LMNP, Jeanbrun, plus-values immobilières, ce que le vote final du Sénat laisse en suspens",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcm15cWxHNW55NVpLUmxCejAxN0hRVm95UzBWVVZNTkF3YmExMWx5aUtDbGwtdUVlcThuVU1jR2o0S1hXVVZvMDlOTmtEQ1FqRVloTkpfdUhjQXJ4TzZHbXpjTENNTjF3MTBETDBCMHB0aFp1UEJ4OG1xdVRyeWFlREFjMmx5UTVaV0c1T3lqbVVORVQ2Y0dWSmRseUxELUVXU0piNjc4MVI4MmF5Q0tYLWtBblh3cDBqNnJzcWh4SXB4dEo1eWZqTUFPQm9zR0EweFFQemNEcw?oc=5",
+   "host": "capital.fr",
+   "site": "https://www.capital.fr",
+   "source": "Capital.fr",
+   "tier": "presse",
+   "ts": 1796840888,
+   "theme": "budget"
+  },
+  {
    "title": "Le financement des obsèques : connaître les dispositifs de prise en charge",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSEx2Ung4Z2h1eXJhYlFfS3hvOTFDWngtZDZrdXByU1ctUkJMRWV1c3N4ZXJkWGNZaWY2TGx1WTZiRV9MQUdmRDNxLWVVTUEySTNhNll1UGtpYzFUS3FMWmlBakVRU21YT2gzTGtWSzZBSWpRbHZUYWFzMjJSazZ6eTRNZjNmdU05U1BoeHRrV1dlbHpvOWgzNnBfdUxDbng0dGtDVEMtWGNPaHNfR3BDTWZlSUw0cUMyanFrR1JxZV9iVWNnYUpPcw?oc=5",
    "host": "economie.gouv.fr",
@@ -108,6 +128,16 @@
    "source": "economie.gouv.fr",
    "tier": "officiel",
    "ts": 1796233518,
+   "theme": "fisc"
+  },
+  {
+   "title": "MINISTERE DE L'ECONOMIE ET DES FINANCES - Assistant administratif en fiscalité des professionnels H/F",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSHRRZk9fSzdJeURGZVF3RnJLOC1MUTd6MmVBSTVVQXlobTl0UzBoTlduYkFQcHl3dHRHXzJZOGJKMnhhMjhlMEhXcHFyMzMzWFhoRFBDVjRFbW5aa2RkbzVCTTlIdEhHNXlSRVJTMUg0RzBTR3NhMWdCRGh6QlVhVDFnOXA4WkVFMFE5WHJIVVJHck1hNVF4eXhHZG1DWGViZ0J0X0xsNG5BQXNONDlTYWZLLTl4czBra1NJVFk1WG5xY3FFeE9IbnBR?oc=5",
+   "host": "passerelles.economie.gouv.fr",
+   "site": "https://passerelles.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1796228180,
    "theme": "fisc"
   },
   {
@@ -236,6 +266,16 @@
    "host": "impots.gouv.fr",
    "site": "https://www.impots.gouv.fr",
    "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1796025600,
+   "theme": "fisc"
+  },
+  {
+   "title": "Nomination du dirigeant d’une société",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96VEtSaktIa2MwRm1yZjNBaHQ4LV8wbmFqcTdYN0NrRUxpa1BiRFhaWFYzOTE0cWJybXA0WWRFMUduZ2V2WkxOejRaLUtfYWdEMUJYNUwxOEE2Y1I3QkVDN2liVmowQUJIMVljNA?oc=5",
+   "host": "entreprendre.service-public.gouv.fr",
+   "site": "https://entreprendre.service-public.gouv.fr",
+   "source": "Entreprendre Service Public",
    "tier": "officiel",
    "ts": 1796025600,
    "theme": "fisc"
@@ -586,6 +626,16 @@
    "host": "publicsenat.fr",
    "site": "https://www.publicsenat.fr",
    "source": "Public Sénat",
+   "tier": "presse",
+   "ts": 1795420800,
+   "theme": "budget"
+  },
+  {
+   "title": "Holdings familiales : taxe de 2%, apport-cession, où en est le budget 2027",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWi1hN21qLXVubjlCVXZCUlRqRDRPVzFTYlRTaDJ5M1Fjc2xwTlI0Q1RzdWFPemNfanE1OTR4RVRlMWRTOVhVQkVwTkQ5cmNrTkZneUdURlpoaGNtNmo3cm1TS1QwWEQzYWRlSWR3U3hQOHJtdldmT1pPUUhERmk4Y2VZamRMcmttbDdhbXVOcWpaMk9HU1llQnMtNXhFc1h1dlFkWDlyaTBNNWtjTnp1RGZqWQ?oc=5",
+   "host": "capital.fr",
+   "site": "https://www.capital.fr",
+   "source": "Capital.fr",
    "tier": "presse",
    "ts": 1795420800,
    "theme": "budget"
@@ -2148,56 +2198,6 @@
    "source": "Capital.fr",
    "tier": "presse",
    "ts": 1793865600,
-   "theme": "budget"
-  },
-  {
-   "title": "Financement de la sécurité sociale pour 2027 - Avis n° 139",
-   "link": "http://www.senat.fr/rap/a26-139/a26-139.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1793833200,
-   "theme": "budget"
-  },
-  {
-   "title": "Cybersécurité : des dispositifs publics gratuits pour vous accompagner",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZDluVmdwX3RmNFRQOG1fYW1tb1R6SzhKQUhJMFJLRnBkRXQyTXNwVjc4NmEzWElyOXJnTXJSVmJPVGhkMjZsaVo2bW45QlFxeFZ4NmE2V0NCZ2xlV3ZBSXA2cEtMbGxTay1na1dhWHRfTnRHOHpoME5oRTM1cmtYWHkxc2twQVIySUFhOVFFc2Zid2xmUGMyS1IxWmlXdVNJdHdXNXpweHFKNzNWNE1HX0hkd1ZsMEFPVUFfSEUtalZFTVNwYnRreGtlTlNXbk9IZkRFejNJSjVXS2tKc3NVRl9KS2l4RDB4a0RDYlQ4TUVPMXJ3cmpWUnZLbFowMVlQenVJN1FMZERVZw?oc=5",
-   "host": "economie.gouv.fr",
-   "site": "https://www.economie.gouv.fr",
-   "source": "economie.gouv.fr",
-   "tier": "officiel",
-   "ts": 1793810136,
-   "theme": "fisc"
-  },
-  {
-   "title": "La hausse d’impôt sur la location meublée annulée par les députés pourrait revenir dès le rejet du Budget",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMUtqS0FqckxjTGVVQjhpQVN0d0lZNEt2TWpsNUkzOVhDdVZmOWxES1o1SWpuYVlGbW1ZYnhLcjI0V0hyblhRN3NzUHM5MmZnSzlUTTJKOFBVZm9GdXlPYlpXNkdLS05vQlJnWWZwTmN3SlVvbDQzb0UwalkteXdQMXpXeW5DYVFXWHVKbzl5XzNHeDdtOWdSa0k0M1M4d3JROE5NdExvMEtnQ0tfdXBZcVpxczM?oc=5",
-   "host": "capital.fr",
-   "site": "https://www.capital.fr",
-   "source": "Capital.fr",
-   "tier": "presse",
-   "ts": 1793779200,
-   "theme": "budget"
-  },
-  {
-   "title": "Compte rendu de la deuxième séance du mercredi 04 novembre 2026",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRmw5NWZrckhXUm5PWW80bnlIazlBZDZRVkl5R2lyNk84dWt2a3ozdkt0aVEtOTlVb2JWazJIdmh4d0tqb0pVZXhoQkFraTJtSktBRDU4eWhod2hYU005WGtlRW9RalJfNk50S3N5Zmx6RmQzWDBrSjE0M1ZXSlNXV3FjV2taRGYtOWc4Qk1WWFN3SllUdVZYXzU4TkZkZHlWUGthOFRtRDhZT3QxSzdpeUljX05SQkhHN2dIZjhjYzJMN0RadEhyb19abDlDY2h4WEZ2Q2dB?oc=5",
-   "host": "assemblee-nationale.fr",
-   "site": "https://www.assemblee-nationale.fr",
-   "source": "Assemblée nationale",
-   "tier": "officiel",
-   "ts": 1793779200,
-   "theme": "budget"
-  },
-  {
-   "title": "« Cette proposition de taxation est assez délirante » : la trésorerie des holdings à nouveau dans le viseur",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX3BkcUFPbHF1NzlQTzBrN2owMjVkOWJzcTVRVWQzRTZyMUl0SnFZejRBcm51V18tNEpfWl85aXdWbS10SUJGY0Q4RFhJRVdtdVlERG1HdmVuTlpRLVRYajZUQ1JpcEN1WnQtaElwcDBhNkYyVmEtS0t6TVFiSDBLT0tQZzN6Tl8tbTVzYnhrdTJIQlVuR1d1ZFBFNGxEbXNsZEtJN0UyZVlpV3pSNktIbGJCVFVzZWFTcjVfUmVfZ3ByRGZ1bFBGdFh3S2NYLWstMk45WlczTDJ3d21UNWxxSUxNTnZqdw?oc=5",
-   "host": "lesechos.fr",
-   "site": "https://www.lesechos.fr",
-   "source": "Les Echos",
-   "tier": "presse",
-   "ts": 1793779200,
    "theme": "budget"
   }
  ]
