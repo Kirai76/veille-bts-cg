@@ -401,6 +401,16 @@
    "theme": "fisc"
   },
   {
+   "title": "Budget : le Sénat reconduit la surtaxe sur les grandes entreprises, allégée de 2 milliards d’euros",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN1ZzRzNLUVlHX3FLOWdodUxqUG1tdy05MnF3MWJ5V0diLVdiRFVnTlZzUmc2eTNWMHRUQklieEUxX21kSk9sZTFGMk1BN2xFUHhsZklLXzFoZW90U3FEanF1eWdqOWIwa3p3amljZVBSbkFuT1VJMk4wajM3Zy1XbTFSX1hZNC1QX19VaEZRU3FqUmhGZTI0WTQ3S1c0SVVzSEd0d0RoMmMwd2JiRkVYemdvZGN0akhBZGZCd09OY0RzYXV0T094bFk1MVFtY1J3MmdUU1BQeGVmdw?oc=5",
+   "host": "publicsenat.fr",
+   "site": "https://www.publicsenat.fr",
+   "source": "Public Sénat",
+   "tier": "presse",
+   "ts": 1795680000,
+   "theme": "budget"
+  },
+  {
    "title": "BOFiP BOI-RES-TVA-000249 - 25/11/2026",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTDB2bWc3aXB4ZVRublNWdnRZVjFuOE1yUHdaSFJEOVZFM1E0d1EwZVNJQ3BuMTBFRmh0Ym5YcFBqalBha3NNU3lGYTV4MzQ1VEY0VWhqS242el9weTFiak5tLTBSeDR2ZEdIbTQ2Wjg3dTJucHJNRkVGQW5hN2psS093SjZxeFY5STk3WjhjTE5zd28?oc=5",
    "host": "bofip.impots.gouv.fr",
@@ -959,6 +969,16 @@
    "tier": "officiel",
    "ts": 1794816000,
    "theme": "fisc"
+  },
+  {
+   "title": "Budget 2027 : le Sénat modifie légèrement le projet de baisse temporaire de la fiscalité des donations",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSHZOV3Nlc2ZVZUt1MUlNQ2JkWFR2V3d1U3l4dWVoT1BzOGFGdHpqMkNNMnRBMGtCRHFVbkR5cU43S0ZpTlJDRndZUURGd2dEN01MelU3b0ZDZGRrU2hqWUdiSWZFcVhQMlE4c1VtYkJUejZUSUs2UENXb001aFZvS3VJODhNS1Y0Xy1lTkRDdWtGT0tybXNpbUNYN2dyQUh3UEhZSHJmV3JfaU9MUWhhZnBwLVEzR3ppY1ZWSFQ5UEhpc3JmMDJUSGdNU0tfVzVfRmw2N0RaR3Z0eHFFTm9nY2ZQTFB2eDNpQnVv?oc=5",
+   "host": "investir.lesechos.fr",
+   "site": "https://investir.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1794816000,
+   "theme": "budget"
   },
   {
    "title": "Actualités économiques et sectorielles d'Asie du Sud - semaine du 9 novembre",
@@ -2179,26 +2199,6 @@
    "tier": "presse",
    "ts": 1793779200,
    "theme": "budget"
-  },
-  {
-   "title": "Fiscalité : les entreprises face à l'insidieuse remontée des impôts locaux",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaHNYN2JsdnhSSDhsWl8zNWNuWEtjV3dEOVF1YlRVR3JtaUQ3WTVyZGVpN2xlNkNlNklzQ2JkQnRhdklRalh0UWtfVGtMSVZsVmFlV1BEX1l4ZXRrWDYxY1RzeVVSb0pvdWtmYk5vaHZHY2J6X3podG1ESS1vOGpscnhxbnNoelpUMDlCeFNhaGZIRk00a2N5QUlYVmEzeHF0UFBwZUNPaEhxODdia2JFZVJwTmt0N3Q0NVJQQ3BaaWxrVnBtRmtpTHhLekd5ZGYxS0E?oc=5",
-   "host": "lesechos.fr",
-   "site": "https://www.lesechos.fr",
-   "source": "Les Echos",
-   "tier": "presse",
-   "ts": 1793779200,
-   "theme": "budget"
-  },
-  {
-   "title": "Commission des normes d’information en matière de durabilité",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUlFZdmx6ZVFwY0dqRXBlbm9vaUVEMkw0Y3RtVjJnaWtzQkpTdkM0ZERaS1lNTFdZZUJLZHZ1M3hCaXRiQXdzdExLOU00SnFZdjd5QnE3RVZoM3FQSU9qQ0hqcDZXd3p4M2RTRy1NdkNqbTNCQ0NxUUpEV0VPR09OWDlPS2xuMm9oRTc3LW9IT2dTNXBsMWdrMTYyUkFTVmVPbWxkXzg1NElDNkg3U2NNaFl2Zzh5ZjJB?oc=5",
-   "host": "anc.gouv.fr",
-   "site": "https://www.anc.gouv.fr",
-   "source": "anc.gouv.fr",
-   "tier": "officiel",
-   "ts": 1793692800,
-   "theme": "compta"
   }
  ]
 }
