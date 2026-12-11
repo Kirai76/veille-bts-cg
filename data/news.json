@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "title": "SCI à l'IS : « Notre expérience est plutôt positive, mais l'avenir nous dira si nous avons fait les bons choix",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeERIMHBaZmxmamZKYXFULUVwZ25FeHRIOTB2Wm54RWRIeVhGODQ4NTViZVppVDdVMUVqbXBtaEE4ZGlfdFlzaFZlWTZlMTBad2UzV0k0OEZqOEpzbzRUU2ZKZ3hVYTlyUWVlZFZDM2o0M3R2ZFhqbjZtaWh5N3NZMHhWZ0ZGR1FqcF9EckprVlhRNVlPLWNfU050dGpOajF4alZZcUFaVjJEX0hTX0VWd3NrdFd2NmhIVG5iVEh5QmhCNVBZZVptTV9EbklBaFNnTU8wOE5iei1Zc0tEOFRtbVZqQ3Rib2V1UmpjcTJrOA?oc=5",
+   "host": "investir.lesechos.fr",
+   "site": "https://investir.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1796898066,
+   "theme": "fisc"
+  },
+  {
    "title": "« Mamans solos » : un allègement fiscal au titre des pensions alimentaires reçues",
    "link": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/10-12-2026/mamans-solos-un-allegement-fiscal-au-titre-des-pensions-alimentaires-recues.html",
    "host": "senat.fr",
@@ -41,8 +51,28 @@
    "theme": "budget"
   },
   {
+   "title": "APL, retraites, fonctionnaires… Que contient le budget adopté par le Sénat pour 2027 ?",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNXlfaFRmdmdXMjU4eGhYWHBBbkRMd3NVc0RWVUVobjBjQk9RMXFmQnptN05OOUtSUmpPc3JJWjZvN2JnYzBOOUZ3WTFUZDRYM1p6c015enUxMnpOb0NEakVjVURobkMydDdST01qVUhBanNGQktNZUI3MEg2cG1xVy1UeUNhcFpPeXZHN3kwdHdiaVpWYmd3ZWpJVUVIdUtLcGZXRzlhUHhmTWcxbG1fUFJRYklUQ1hxVlZWdXRNQzZ4WUp3OXktZENJRWZJUQ?oc=5",
+   "host": "publicsenat.fr",
+   "site": "https://www.publicsenat.fr",
+   "source": "Public Sénat",
+   "tier": "presse",
+   "ts": 1796839565,
+   "theme": "budget"
+  },
+  {
    "title": "Budget 2027 - Texte n° 40",
    "link": "http://www.senat.fr/leg/tas26-040.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1796770800,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 - Texte n° 263",
+   "link": "http://www.senat.fr/leg/pjl26-263.html",
    "host": "senat.fr",
    "site": "https://senat.fr/",
    "source": "senat.fr",
@@ -99,6 +129,16 @@
    "tier": "presse",
    "ts": 1796398390,
    "theme": "budget"
+  },
+  {
+   "title": "En cas d'achat en Vefa, comment s'applique le délai pour la prise en compte d'un don manuel ? » Nos conseils à André",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNV3dYS1FaNDVJMmU0N3I0bENXME8wSWRGZG40V1dlajBpVGZtQ1pJc1lpbFpmbUh1QmJpUFpSOGRQNm13X2RoWThEaVlPUUtTSmRXVV9fY2xsSDVNcENocEJ6aklZY092b2xTcGd0RTV3Rmx0RFZpVndPNkR5MjBwczR1TkFrRUxkbkdhd3RiSzZqc0tYckg0Y0F3WFBSOU5JV0hJbk9RN3B1bUwxdXBma29kWGVFczNiU19CRGlPeFJqYXFyaldDMjNYMmZsNkt3RkEyWWR6Qm1Zdw?oc=5",
+   "host": "investir.lesechos.fr",
+   "site": "https://investir.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1796375538,
+   "theme": "fisc"
   },
   {
    "title": "Dispositif Jeanbrun : les assouplissements promis aux investisseurs repoussés à 2027",
@@ -161,6 +201,16 @@
    "theme": "fisc"
   },
   {
+   "title": "Cession du fonds de commerce",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44NEJIdXJVZzdQVTV4X2k3VVZ6T1dEbENSOU9tTGdSUnhJQl9HRG5GeUpuREV4MzhkM3VBbDVkaktxLWluOThKamFnZk9wQTh2NXpQRnRJZ1BPaDRra1BfczB2OUJwNVlPYUtfdA?oc=5",
+   "host": "entreprendre.service-public.gouv.fr",
+   "site": "https://entreprendre.service-public.gouv.fr",
+   "source": "Entreprendre Service Public",
+   "tier": "officiel",
+   "ts": 1796284800,
+   "theme": "fisc"
+  },
+  {
    "title": "Enquête sur les contrats d’abonnement internet et téléphonique pour les particuliers et les entreprises",
    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQcjRZZWF2MzJ5YUZ4Y2VkQkRpaE90MmFkUG83eTlmZ3NtOGxpSnFKZjV6RmZqNzFpWFpQazNaNERGSF9UWE1QYlBwVlRYUkVCbmhzMEtiNUtLMkVDVmV4cWV4QzBHclZCOFZVaDR3aXVHY0FQaHNIS1lhNGdIVkFMRGRnTy0yQ0dIa3dtNTRDNlJZOXJCZkFSSXZjM0dLa09fQ3htLVBwTVQ5NmlTMTgtOFZGdW16ZkRMeHpDVjRTaWJFejQyQk5JY3RMbXZ2N0ZjdmxDUC1EN2txd3NidEtxZFN4Y1dqNVVhWXE5cmVhWmE2RnE2a2NwbmNGWnF6U0I2X19RTUM5eFQ?oc=5",
    "host": "economie.gouv.fr",
@@ -196,6 +246,16 @@
    "host": "impots.gouv.fr",
    "site": "https://www.impots.gouv.fr",
    "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1796198400,
+   "theme": "fisc"
+  },
+  {
+   "title": "Fiscalité d'un micro-entrepreneur : ce qu'il faut savoir",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YTUk4UWpKM3poOE1icEVRV28wQU1pXzVGdllYVkdldXFrcWRvU3gydXRfQkZ0SVAwNE8wdC0tOUI1TXotWVZqSjdreGRfT0hMOVFWT1QyMzE2NVZPS3A1dGtYRnRXamRIZ0oyMw?oc=5",
+   "host": "entreprendre.service-public.gouv.fr",
+   "site": "https://entreprendre.service-public.gouv.fr",
+   "source": "Entreprendre Service Public",
    "tier": "officiel",
    "ts": 1796198400,
    "theme": "fisc"
@@ -249,6 +309,36 @@
    "tier": "officiel",
    "ts": 1796129336,
    "theme": "budget"
+  },
+  {
+   "title": "CFE et/ou IFER 2026 - date limite de paiement des avis d’impôt : le 15 décembre 2026 inclus.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQU1NsQ0Y0ZHBpVDkweF9Va2dmVVJ4cmVabXBwQUptdU4xc3JYamlQRmh6YUdiSE1GRURQMnQwdVFCZTBVOFY4Umg5NTQtV3ZicTczV3N1U0g4QUtmTzlFTS14RmpUMHJWZHVhbDAtOWh5QmM4M3daYTJIQWZXZEo4aDZhSGxsQ3plbmV1alVOVUxPZDl2cC1TMDVlMnFkTjVJUGl5WVpuYTRFMDlVd1gwRFlLOTBtMFJtMXRJSktITQ?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1796112000,
+   "theme": "fisc"
+  },
+  {
+   "title": "Un étranger peut-il créer une entreprise en France ?",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMUdaeUlQZ0NTd1ZZTmxRdkRRTjhENUQtdzItbEk4Rk5zQjZyMnJZWms1eDdlZ1ByLWpOb0JfNTd0NHJfbmZBRnd1RDBPR05xY3hxUmNYejkxYnJCNGpUeHVRTkU4RWJBSjg5Ng?oc=5",
+   "host": "entreprendre.service-public.gouv.fr",
+   "site": "https://entreprendre.service-public.gouv.fr",
+   "source": "Entreprendre Service Public",
+   "tier": "officiel",
+   "ts": 1796112000,
+   "theme": "fisc"
+  },
+  {
+   "title": "Jeune entreprise innovante (JEI), de croissance (JEC), universitaire (JEU) ou à impact (JEII)",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVmtaemVzR2dTLVRTQnZhNGVwUzZ6c2p1XzZRaEg1dDRqbXRwdnhjZkNzOFBEOW54WGE0UHRXMFl0WXRmeHpScFJFTDBBT1U1cFUxRno4djFlWXgwemhWUjlmSjVKYTJDUFZiUQ?oc=5",
+   "host": "entreprendre.service-public.gouv.fr",
+   "site": "https://entreprendre.service-public.gouv.fr",
+   "source": "Entreprendre Service Public",
+   "tier": "officiel",
+   "ts": 1796112000,
+   "theme": "fisc"
   },
   {
    "title": "TVA : l'enseignement en activité physique adaptée exonéré au titre des soins à la personne",
@@ -431,6 +521,16 @@
    "theme": "fisc"
   },
   {
+   "title": "Durcissement de la fiscalité du LMNP : clause du grand-père et nouveau plafond d'amortissement en vue",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUEgtcmVWV3JRTUFlYlN5YlFpcmpmSjlLQlhiTndRTzIyRUlIdzJYZjlDQVZ3cmpXbFJWYjNFSHAzMUFfa0c0V3NHOHVHME1CeGdlMmJYSG5kNEQ4TTZydVgyWWhNMDJLblpWM09JS3JzYnVyVWY1UEd0NXY3S21Da3g2M1NBWnM4WFhBYmI0TXdQZXZsZ2g1U2xhdzdNNUlBNW82RXdvYUVzbXlWd3hSVHVLUjhnWGF5QkdFSVhNUEtKLXpSeUNJQTIySm1HYjhWZDl6SWhrUVNEMnBsQXQ2RXRDX3d4bEx5?oc=5",
+   "host": "investir.lesechos.fr",
+   "site": "https://investir.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1795766400,
+   "theme": "fisc"
+  },
+  {
    "title": "PLF 2027 et plus-values immobilières : un taux de 20 % après 2 ans de détention dès 2028 ?",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQS1LdHB3T3ByQllfN3lzd2UyMG1jbG9mVkI5YUFfT20xekZ0SjBCU1lxV2hrMW01dHg1U1hyRVR3bTllSFg1MWhfMnJlWmxWLVdFV010N0kwYUh1MXVzYkpuLUhvNTUyUkVnWmExTGdjblB3VE5iTmlNSmFKV0xvN3M5VjVUbXlZd2lpV1FuQzJ1TW5NTGsxdGxUelh3UU9PQ1J6UkVFOEZvZzZJbUR6WU91cw?oc=5",
    "host": "legifiscal.fr",
@@ -486,6 +586,26 @@
    "host": "publicsenat.fr",
    "site": "https://www.publicsenat.fr",
    "source": "Public Sénat",
+   "tier": "presse",
+   "ts": 1795680000,
+   "theme": "budget"
+  },
+  {
+   "title": "Société en nom collectif (SNC) : ce qu'il faut savoir",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hb1BiZFFMQnBxVzhZNGoxaDZDSElMTzZmN21MZTdKUHhSYmlqdkNGT1JLeHpXRnhJMW51dUtYM0FmT0lFVVZEc09hLWQxNTNFYW1fTGJhTVpKb1p3U1ZKLUpHUmlsTzIyc0ZvdA?oc=5",
+   "host": "entreprendre.service-public.gouv.fr",
+   "site": "https://entreprendre.service-public.gouv.fr",
+   "source": "Entreprendre Service Public",
+   "tier": "officiel",
+   "ts": 1795680000,
+   "theme": "fisc"
+  },
+  {
+   "title": "Location meublée : le Sénat sauve l'amortissement des propriétaires qui louaient avant le 1er octobre 2026",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbmRHYkpMajFaZ1hURzlCeUJOQlN6al9SVnRfQmMzSWd1cFEtWTZkRi1tUUwwbVdZMmdyOTlnaG4xV1FqOXBNZjlKZThQS2NWSW5KTE1vSVE5Tkp2bHNIQlZhYXR1VXp6SHZXUGkxWklJQTBXaHlobDl1dEYtWm9hSUdleFphWkd6MHlTVGFXMjVwc1oydC1YZGVicnZMVDJNdkt5SVZVeG5nM0RjTDhsM0VHdlU1Y0N4azJrX01lVnZYOFhSd0YweHJEaWVVRFZqMWxibENnVkRiQUNQZHA0?oc=5",
+   "host": "capital.fr",
+   "site": "https://www.capital.fr",
+   "source": "Capital.fr",
    "tier": "presse",
    "ts": 1795680000,
    "theme": "budget"
@@ -601,6 +721,16 @@
    "theme": "budget"
   },
   {
+   "title": "Budget 2027 : le Sénat élargit le prêt à taux zéro natalité à chaque nouvelle naissance",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTDJzdkdreDJpaEtNSnF2VmtGa0hRVmJCdDR2N2lVYUJNUmRkSVRyWkxsdElsdTQyRy1Sd3hzSHU2aWJMYldDSGR0c19vaWVzQ2d4OFY0VTFWWEZXZ3BNdnBVLVNHU3p1ckgxRHA2c0JjR0tTRUlTUEphaWUtY3pKMGZ4enJ4UFVYS21MeW93STZxMG16ZXB1ZEtpZllXNGxWOW00aHRxemNfQU1seXNUblRVYWtLaHhVMDF4Mk1MVnY4UUtUb3pYNEotVjRQdw?oc=5",
+   "host": "publicsenat.fr",
+   "site": "https://www.publicsenat.fr",
+   "source": "Public Sénat",
+   "tier": "presse",
+   "ts": 1795507200,
+   "theme": "budget"
+  },
+  {
    "title": "Projet de loi de finances de fin de gestion pour 2026 - Rapport n° 186",
    "link": "http://www.senat.fr/rap/l26-186/l26-186.html",
    "host": "senat.fr",
@@ -687,6 +817,16 @@
    "site": "https://placement.meilleurtaux.com",
    "source": "Meilleurtaux Placement",
    "tier": "presse",
+   "ts": 1795420800,
+   "theme": "fisc"
+  },
+  {
+   "title": "BOFIP-GCP-26-0018 du 23/11/2026",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNejJ6aEZDQVgtWWM1TDZtOVpPNlFfT0dzMlFrSkVmWk1tdFNmWkVDWFozVXllaC15dERla05vZFZOWkJVMTB1QmxGcVVXR3VBOWdBeDdxZFZZVWEzeGkyWU56aHk2RzVYbjltdU55WmhkUm41eF9oS043aERVTWx5WDU2SDEyZllGbnVEeW4yVExzRkhnVkNMQ1pGTQ?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
    "ts": 1795420800,
    "theme": "fisc"
   },
@@ -827,6 +967,16 @@
    "site": "https://passerelles.economie.gouv.fr",
    "source": "economie.gouv.fr",
    "tier": "officiel",
+   "ts": 1795075200,
+   "theme": "fisc"
+  },
+  {
+   "title": "Lever le pied à la cinquantaine sans entamer son capital : nos conseils à Julie, consultante",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNczZMZ20zcnhVaUpQUmxFREg5bV9uMWhaRXpjejY1OG1GQmhURUtDblZkM1pjNXZKY2x5NmlGeVlUdEtRZE5ia2VEUDEyUmpBci1VeC1fSDVVbDd0TzVpS2NQOVJBdmI5ZHZROHVzR05oQW9FbFlNRmJDekxzVDJ1dGJHejFpRXA4WS1BNG11NUlCT3ZMTEpDZTFHbGNudFl0Sm5RSkRUdFdDOXZDTFRKNEgtR3U1SkJhSWl1ZjYzSWlRUDY4QVRVN01FeHE4SHFuWmVKaDFwQUpyNk9X?oc=5",
+   "host": "investir.lesechos.fr",
+   "site": "https://investir.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
    "ts": 1795075200,
    "theme": "fisc"
   },
@@ -1149,6 +1299,16 @@
    "tier": "officiel",
    "ts": 1794524400,
    "theme": "budget"
+  },
+  {
+   "title": "Adjoint(e) au sous-directeur de la 3ème sous-direction de la DB * H/F",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSnI5MlVJdFdrbENILWVVbVkwZmVPNXNBVk1tVWxqWFRtd0d2empGc3JNZ2paZm02Yi1hVlVnU3d4NjBNTGxhT3FkbmlvM0gwcEpuR0xCRklXZlZpRnQ5VU1FSW1mVzZ4Z19rMjhudHlZcGlmVW0zVEoyUVNlOVZFRDhoLWJGRWFsa3g0M0dMMlphWGxLcUxySC1BalF0WVVIQnE5ZVBkV0dIME1wWEczRkt3dnlwbjVqZUZ0Zks3Mm9LSnROLUdZaXZUYzhBUGRIZFhF?oc=5",
+   "host": "passerelles.economie.gouv.fr",
+   "site": "https://passerelles.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1794497012,
+   "theme": "fisc"
   },
   {
    "title": "Non-conformité de produits en acier : les clients doivent être informés",
@@ -2039,166 +2199,6 @@
    "tier": "officiel",
    "ts": 1794438000,
    "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Remboursements et dégrèvements - Rapport spécial n° 156 annexe 27 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-327/l26-156-327.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Environnement - Avis n° 160 tome III",
-   "link": "http://www.senat.fr/rap/a26-160-3/a26-160-3.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Résoudre le fléau des désordres fonciers outre-mer - Texte n° 25",
-   "link": "http://www.senat.fr/leg/tas26-025.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "fisc"
-  },
-  {
-   "title": "Budget 2027 : Défense : Environnement et prospective de la politique de défense - Avis n° 158 tome IV",
-   "link": "http://www.senat.fr/rap/a26-158-4/a26-158-4.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Défense : Soutien de la politique de la défense - Avis n° 158 tome VI",
-   "link": "http://www.senat.fr/rap/a26-158-6/a26-158-6.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "41,9 %",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObjJDd0xCWk9lVzhzcmo2c25VZThma1doTnRhb093dkJQZHc1WGV6MWpKal9USXFDN0lMSEU4TmlzWlhPekpyNGt1U0ZjRWRTS2t0ejVOd1p5V2UteGI4M0U3blVvY0ZPVXRhVlFObHBNckVCZjBiZC1ubWdYS1ZxbGZQTk9VemZlaG9XTmVwdTFaUzJPU3J1SG41bllfenEzeF9abU1LM2oyTFFJTWE4TF9MaFVDNV9jd1RESFE5M3M4QQ?oc=5",
-   "host": "tresor.economie.gouv.fr",
-   "site": "https://www.tresor.economie.gouv.fr",
-   "source": "economie.gouv.fr",
-   "tier": "officiel",
-   "ts": 1794422048,
-   "theme": "fisc"
-  },
-  {
-   "title": "BRÈVES ÉCONOMIQUES Mexique, Amérique centrale & Caraïbes",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcTQxY2l1MnUyT1dmMFFuUTlvbFBjNmY3Rzlhdzl0Z3hScFI4RHp5YUMyRFVBbzFxcWY3UE9ZQTdxNjY2QTNiZEl5UDlMMlNMekVfTmlCSVg0dllzV2g4bFJKVXFYYXBnYlVVMS0yUG9QM0xlRUt4dzM2U3BLVnNEdHJBVE8xdWtjeFBpN2puMkVsQk1iNE1OSlpuOG9EZW1JSkExY3RSV1JYU01JVkVLb2EzbjNvZUFqbHlPR2I3MHRSdw?oc=5",
-   "host": "tresor.economie.gouv.fr",
-   "site": "https://www.tresor.economie.gouv.fr",
-   "source": "economie.gouv.fr",
-   "tier": "officiel",
-   "ts": 1794384000,
-   "theme": "fisc"
-  },
-  {
-   "title": "Lutte contre le blanchiment de capitaux",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRjBsTFlQWkdiXzFBZUV6d1k1WjM2bmVTTUhScXFWem9mWXhTcXZFekpMbllwdHl5YXAxSnA2Vml0dHowclpFdUs0RXJaOE1qYi0yUUtqeUxocF9VVTNtQ2FLX2VEbFRjaV9aZW02MkxLTi1lYTBVS1g3WC1JSURqX183MldwMURIOGdONlN6a3FvU182ZURDZUI0SDRzejY4RUE4dkFFcHc5T2NsX2RlOW1HRTdjMk1YVzVKSnhkem41UnVBTTg1WVd4UGNjWi1M?oc=5",
-   "host": "tresor.economie.gouv.fr",
-   "site": "https://www.tresor.economie.gouv.fr",
-   "source": "economie.gouv.fr",
-   "tier": "officiel",
-   "ts": 1794297600,
-   "theme": "fisc"
-  },
-  {
-   "title": "Déclaration des bénéficiaires effectifs de la société",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HQVVROE1XYXRjeTJFdDVaVlBpTXN2V09HUmVyRlgxN0dBblVFYkRWakFtd3RId2I1eUg1ZHZnbkN2T1dhUjRvN1lCUENZNVNIVVFaT0RCaENvYmVCOUdseHVmQmR6V2o3ZmkxRw?oc=5",
-   "host": "entreprendre.service-public.gouv.fr",
-   "site": "https://entreprendre.service-public.gouv.fr",
-   "source": "Entreprendre Service Public",
-   "tier": "officiel",
-   "ts": 1794297600,
-   "theme": "fisc"
-  },
-  {
-   "title": "IDIV CN/AP – Adjoint(e) au responsable du Pôle de recouvrement spécialisé du Rhône H/F",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVk9QT1Jvb3ZaMUZwcmYwdzFTZEpXZzFFcjdKckpOS1N4ZzRTOE9rUVRfVWgtRy11Z1pqbkNnXzZiNk0zeUJGLXY0TTlCMHFZY0JsXzFQU3g2UVpkeXhSUTJfZXpQanNRS0tyRVNLMFhFeVR2U0pPUUVubnlBakVIamNVTWRaQ2V3bkZselR4T181V2FObE1kdUJycTgwUkhwNGF4NUxjUnMxZFBVQjZrMTVsZFNvbEM1b25vdTZ5N09yVlFHRXY4aWUyUFVDdGVWM3dDU214cjhQbWltaXZ2ZkNpTUFqS2J1RGc?oc=5",
-   "host": "passerelles.economie.gouv.fr",
-   "site": "https://passerelles.economie.gouv.fr",
-   "source": "economie.gouv.fr",
-   "tier": "officiel",
-   "ts": 1794238176,
-   "theme": "fisc"
-  },
-  {
-   "title": "Le propriétaire d’un studio loué en meublé doit lui aussi recevoir ses factures électroniques depuis septembre",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaHlzQXdFZXB2a0lBNHJuMVUtR2xBamZnOGlpQXczU3UySjFBR19uSkRWN0t1LTFrVkRVRGZyLXY3N1JlYnFsRUxTMG5XMTY4MmtxTy1HQWJoUWs5RnNRSGVnMGY1WG5xdzg2RWFYeXFmWXJxOVh5bE5UR0RyOGExMWZ0UzFJbm83OUVKbWJrenNwU2M4NHdwOVlpSEF3RTJXRzZFa1kxOE9teUk3N2ZhbXZIaUVWdk9WUnNaWUhxbFpydXZvV2EzWmJoRQ?oc=5",
-   "host": "capital.fr",
-   "site": "https://www.capital.fr",
-   "source": "Capital.fr",
-   "tier": "presse",
-   "ts": 1794211200,
-   "theme": "fact"
-  },
-  {
-   "title": "Retraité et micro-entrepreneur : quelles sont les règles de cumul ?",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41WmdQZ1NzUVBoWVNoeUJRQlcta3N3MzIxMG42NXVMLWgtWllrYmpUdkYyd2p4MnphSGw3b3I4T1JCajc0SFNWMVFycGVQSFpIV0NPc0R6SUx6SHVaMFRYTUhRd1l0SjN1YmZ1Qg?oc=5",
-   "host": "entreprendre.service-public.gouv.fr",
-   "site": "https://entreprendre.service-public.gouv.fr",
-   "source": "Entreprendre Service Public",
-   "tier": "officiel",
-   "ts": 1794211200,
-   "theme": "fisc"
-  },
-  {
-   "title": "Déficit : les propositions décapantes de la Cour des comptes pour éviter un nouveau dérapage en 2027",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZklrbm5oUG5IY0g0azNDN2sxNmo2OUdjNElwb2xwTUtYalM1SHN0bkxWSklWM1BjNTJNSF9CdUZybnNkMkxLUEVHdHlrSjl0bTBibGdwQVVtTGt1Rmh5c3hoV3VHMV9GWWJTdEY1aEVYZVpZSHUzWW90UUFOT2tKNkh2dmM5U3prUGwxdEcxVFNKQkFaSzEzaEl1Ml92MEhiNDdtUS01ZnpjdWVGdmQyU0RTalNXaEVMLWJBZ00yZW5jWURVNmxYRU4wRUVpaHp5dG5FT1dMMk1nOXJLSEVBb0s0cG5OZVVyOC1zV1k3MFBsVGdFUHc?oc=5",
-   "host": "lesechos.fr",
-   "site": "https://www.lesechos.fr",
-   "source": "Les Echos",
-   "tier": "presse",
-   "ts": 1794211200,
-   "theme": "budget"
-  },
-  {
-   "title": "Accompagnement individualisé en cas de difficultés économiques et financières",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOGl4NTFUcWN3eHU1empUaWs1eVJycXhRWm4zYVhLWDN3ZS0wV0hSNXdZWEF6UHlUNnZZUkhZcHhISTl0bWRsRk9lYVVOR0Y4eXlRN2gzbWJrUXFnMEc4alNCZlZFOUZhcGJfZ1d4QVZoWmZkaVBPUGUxLWQtN2k3VHhland3UnNOZ0M5dFUwUGxxWVdTYThSTXVCSmZEVHFXVE5tZWM4ZlViX25yYjN0NF9FdW9BemRyUHc?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1793952000,
-   "theme": "fisc"
-  },
-  {
-   "title": "Actualités économiques et sectorielles d'Asie du Sud du 2 novembre au 8 novembre",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUWdCYlRnczNOdklKdXNrUlBwRk10QUZHMXBIdmk4TFBsbUxMRTd5b3p4TUt4X1ZaeHNKX2FjUkhsbHYzNVdsckRNOE1tb244aVYtUGg2R1BKejI3LTlxMTJkQVlxdE9HN2RTdkFMY3l0WXc2Y09pYk9vVWQ3U2NuU2tNSGlLc1NYQWk2UExjZEJrZFd3Sy1ibm00amg4RUJJRzFRQjludXdXTFc0N1BERmNCMkk0cmdXSVNMZzVsM3hIcU1Ja25qMHhQa3pXZWhrM0hSQw?oc=5",
-   "host": "tresor.economie.gouv.fr",
-   "site": "https://www.tresor.economie.gouv.fr",
-   "source": "economie.gouv.fr",
-   "tier": "officiel",
-   "ts": 1793952000,
-   "theme": "fisc"
-  },
-  {
-   "title": "L’ANC répond à la consultation de l’IASB sur son exposé-sondage : comptabilité d’atténuation du",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVVA4NXRaOWQxQ2cxTnlqTHJmY0lZWmF3WkVReU9JOWtZWnA0d0lHazdiNVEzVVZTQ2pRWnpHREx2M3dMeTVxdktTdVkzZTRTcUxBZ09QbjFPbzBkZUFmenBRWFpDOWVxNUZwTU5rMGRRY2xRTlctdU5GNzFKUVhoX2JRS05zbWVjZVFuUVFFb0dVUm1nY2hxYk1IaHloeXRrb2t3c0t5eFBqTldhZ0VzTUhR?oc=5",
-   "host": "anc.gouv.fr",
-   "site": "https://www.anc.gouv.fr",
-   "source": "anc.gouv.fr",
-   "tier": "officiel",
-   "ts": 1793952000,
-   "theme": "compta"
   }
  ]
 }
