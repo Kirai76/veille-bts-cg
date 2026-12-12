@@ -21,6 +21,16 @@
    "theme": "budget"
   },
   {
+   "title": "PLF 2027 : le Gouvernement engage sa responsabilité sur la partie recettes (49.3)",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdGRSaVI0Z0ZKM0s3bnFIOGNPUzdFSWx3TGwyVUhtRExJSkExY2Y0VW5UclpUdHVXSzhrOXN4S3NKUHluQk5Fbjhkak9SWHJGc0J5RXZvemNjSkhUUi0xd05zS3dSOE9qVUI4SWUwVHVYYlNYUXU3c1F1eng2dVJrd0FDVTJaUXdYVHpaUjlwaGFiNWVlZV9kY0lFOGh6Y0RYWmtDQUszSTBRR0NOck9PdUgzXzlmekY0eWo0?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1797008136,
+   "theme": "budget"
+  },
+  {
    "title": "Budget 2027 : le gouvernement veut mettre les grandes entreprises davantage à contribution",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOTJiZVJQc2IxclVpWlpOVTU1VkdlSDdkXzVhbElIUkI1VlZBMVBqQmg0TmFJS3FSSERpZFlUM21HZUVpVEk2ejE2R0x2SEJBTEdKOXhNS3lUT3hsbzN6TmxSU05vc1VlWFM0SWxsWTdOT0EzcjRRSmI5cDBxWXBaVEQyWExZVDdab2diWUlBRVIwYzVDZTlFbzA1ekhZNU0xeS1lRWZKSmFjMEhSTkF3S1JjNTFLNTU1TlBXWU9kYmlnMTB3WkNLRWVDZXZQbHQ5X0E?oc=5",
    "host": "publicsenat.fr",
@@ -48,6 +58,16 @@
    "source": "Les Echos",
    "tier": "presse",
    "ts": 1796974927,
+   "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : cible du patronat, la réforme de l'apport-cession a du plomb dans l'aile",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN2xXREtWSllNU2NOOE42aDVJNHVkWFNyWUtoZnRpNWFQaWxxNERyRXdVQ3NlYUc2SEdxeGdiQlhRbElLbUpRTk9kVUZwWlNfTTFMQ3BYYU5XRlBnOW5IdWxHaFFrU24zU2RHRHRZbGFzYktNYWVjMzZDZDdhYTQtS0twaDNOVjdiUEUxWTBFSVU2ZFkxZFZNSm1sU1JmWGh6dmV5ajFvUHB5Rl8xc182eUZxWEpJX2MxX2Qzc0JpbEJfTm85d3IyUVFvZXE4N3hjdElwc3V2RXJseWJsbDdB?oc=5",
+   "host": "lesechos.fr",
+   "site": "https://www.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1796920665,
    "theme": "budget"
   },
   {
@@ -199,6 +219,16 @@
    "tier": "presse",
    "ts": 1796398390,
    "theme": "budget"
+  },
+  {
+   "title": "Facturation électronique : les bailleurs sont-ils concernés ?",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR3phSFJQLTBhYThsOHRDaDV2S1hsYmxCNXlkNElGZ0ZNQ3FPTFNjamVSN0h1ZUl2QVhRNmpmMjRkVkdqSzQ0SmI5R3hJZk85ZnZVYmlnNFpKRUlOaXc2NDdMMEZYMTNaRWlyOWRxXzBfVl9CbXd0MmNzbk1jUjMwY3hEdGhBdWZUNTlIRjhFTG9QUmNiM3N3UE9QRWZjRHdhaFN0QnBBWDJsblVqMHppMnJB?oc=5",
+   "host": "investir.lesechos.fr",
+   "site": "https://investir.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1796379335,
+   "theme": "fisc"
   },
   {
    "title": "En cas d'achat en Vefa, comment s'applique le délai pour la prise en compte d'un don manuel ? » Nos conseils à André",
@@ -407,6 +437,26 @@
    "site": "https://entreprendre.service-public.gouv.fr",
    "source": "Entreprendre Service Public",
    "tier": "officiel",
+   "ts": 1796112000,
+   "theme": "fisc"
+  },
+  {
+   "title": "FOIRE AUX QUESTIONS (FAQ) TAXE DE 3 % SUR LA VALEUR VÉNALE DES IMMEUBLES DÉTENUS EN FRANCE – TVVI",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aTUpBcnNhbTdQVlRsQ2RmenZPUmRvTHpHMXhYVEluemQxQzJBV3NjRm9sS0tDbHZfNHFXUnFBUTdudFBTdUJWc3NVcUJBYnhxclB5RmtRb1FCSHIyOEJ6cHpkdHhhakNrT2kwUTV3WXV2Tmc?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1796112000,
+   "theme": "fisc"
+  },
+  {
+   "title": "Fiscalité : 5 décisions patrimoniales à prendre avant la fin d'année",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVHRlR3haRlh2cm5DS2ZNMmp2SmY2UjlwVFZZenNJU3Z4MnZDaGNhSDBiZWJySHYwMEU1Zzg4MllHUVQzbXk2REc2ZUhwQy1fazczaU5LYWp5Rl80SVFTU05pSW91ZGZtZGc1V2t4SDBZQmxRMGQ0N05mLWdRNDFfdjQ5d3hscl9fWWZTM3lacTJHWGlnRGFxOElYY3N4UkFpMFpoVjhaZUJlcTZaSWVnN3FvSG9kZ3A3elhrbQ?oc=5",
+   "host": "investir.lesechos.fr",
+   "site": "https://investir.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
    "ts": 1796112000,
    "theme": "fisc"
   },
@@ -801,6 +851,16 @@
    "theme": "budget"
   },
   {
+   "title": "Budget 2027 : coup de théâtre, le Sénat renonce à supprimer l’abattement de 10 % des retraités, mais le plafonne à 1000 euros",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOXdIc3UzTFRlVTFJNEstTmduSkhDRnl5SHFjRXpkVGgtbzN6M01HdWwwdE5BNHBjTVNZNklaU2FDZVR5MGF3NTlha3JoT2RsLUpLcjJHRTBjRmZhWjJjcjdxMTFiX0JPeUFWUGNTcEJBaHJmV3ctak9BZGJCeHY2WmNkaFoxVERKUUxjNlhCdW5LQUNmTjRtRXo5S3dBTlJCVWpwVEFoX1h6Q3B5WHNQQzE3MklfQnQta2FESzkyYUZCczNTRXlCdndGY3d0bFNqaUE?oc=5",
+   "host": "publicsenat.fr",
+   "site": "https://www.publicsenat.fr",
+   "source": "Public Sénat",
+   "tier": "presse",
+   "ts": 1795507200,
+   "theme": "budget"
+  },
+  {
    "title": "Projet de loi de finances de fin de gestion pour 2026 - Rapport n° 186",
    "link": "http://www.senat.fr/rap/l26-186/l26-186.html",
    "host": "senat.fr",
@@ -899,6 +959,16 @@
    "tier": "officiel",
    "ts": 1795420800,
    "theme": "fisc"
+  },
+  {
+   "title": "Budget 2027 : le Sénat allège la fiscalité des donations familiales",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV3licmczTG9oZEEwZXZHRjJBNkRjZ1NsNFdqcUJXOGFfMlhfZU5VVmZ2aUpwalQ3Q3k3U0NWdmM3SWdVR05rcUhoUWNpV2Q0STVLOE5ieE1MWGVHNlNwZlRMamItaVRYNVhYVjhRbHJMOU1fT2UzdFJDaGZFMzFoejMzQUFsTm11aXY0dWlxYTloVXNCbGxnRThkdFBrSE42XzRWbHFaM0dYeS1XeEh5T0ljMA?oc=5",
+   "host": "publicsenat.fr",
+   "site": "https://www.publicsenat.fr",
+   "source": "Public Sénat",
+   "tier": "presse",
+   "ts": 1795420800,
+   "theme": "budget"
   },
   {
    "title": "Budget 2027 : Cohésion des territoires - Logement et ville - Rapport spécial n° 156 annexe 5 tome III",
@@ -1171,6 +1241,16 @@
    "theme": "budget"
   },
   {
+   "title": "Budget 2027 de la Sécurité sociale : les modifications à retenir après l'adoption du projet de loi au Sénat",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRE1rR3VELWJYM0N2Mzg3eS15eExYMjd6LXpvWElNUkxLa2dIV0dIZHBWVl9lUml4Wjc0RmFBeWxRLXc3N29DMU5VRFVabFFvTHkzd2ZqWlJfdHM2LWYwaEZIU2RCU1VZSURhX0hJTkEtMmVlNUVOTUs4Q1g0eWMxbWZPTk15T28yR3Y4RS1GaVktaUFNM1RVOGJ4WFNsODZ4Zk9KTHQ5bk5pNTRJb3BkOWJFd3lMbjNXUi1TWXl1dGFyMnJSVkxxLTA5YllPTWxKVXIya2U3QXhzcUFnUEgzejlQRzA1YmJo?oc=5",
+   "host": "publicsenat.fr",
+   "site": "https://www.publicsenat.fr",
+   "source": "Public Sénat",
+   "tier": "presse",
+   "ts": 1794988800,
+   "theme": "budget"
+  },
+  {
    "title": "Budget 2027 : Sécurité routière et CAS contrôle de la circulation et du stationnement routiers - Avis n° 162 tome XV",
    "link": "http://www.senat.fr/rap/a26-162-15/a26-162-15.html",
    "host": "senat.fr",
@@ -1311,6 +1391,16 @@
    "theme": "budget"
   },
   {
+   "title": "« Il faut s'attendre à une hausse de la CSG et de la TVA, qui touchera tout le monde » : l'analyse de Philippe Bruneau, président du Cercle des fiscalistes",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPV1JuVmY3aUtmRDNNMGltN3JMQkhLWEpoc2pzSEJvV3hXMWc0VXBqLUg4Z190Nkl1d04tbERJNzdPWnF2dUQ4RjBjaGhEY21RUzRLRjEzS1lVbmVuS2U5V3ZZMTBIdEhfSnpPT3EyVW5BSUk5dG9ZaVVIZDQwdWVJSWI1NklHVUNwR3dsMWlWamdjaVVycnFyclBZc2VleHZvUHI0VFpJZzF5U2tCeHhweFdxUEZ0bjcyb0o2VGE1bUpIQWs5TFV2VTZ3dEhRbmUwSEZXcU1yU205VUFRaVhJSUlXUlZ0Wk14OHBCc2lrZGhHUU9uMklSaDRSYXVxZ2RGb0ZXVFJfRkJCdkdsdWdfRkhmZnNhdUQyQ2I4cnk0RHBna0ZsRThr?oc=5",
+   "host": "investir.lesechos.fr",
+   "site": "https://investir.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1794816000,
+   "theme": "fisc"
+  },
+  {
    "title": "Actualités économiques et sectorielles d'Asie du Sud - semaine du 9 novembre",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNclpYb1JzT1cxb1JpUk1HMHJwbEFwQXdhX3NfSDgzNU5ZcThqcXFWb25TVkJqeWhHUjVRMFFIWmk0ZDFRM1NQclJPUUhrMW92NlVhWGxZNVAtb2I4ZnJFaUtxUkp3dkZUV0tWZ21LVVdyM1VwbFgyVk92RzE4LVFvcllrU1dwQjB0OFRSREpOR05iZG9za0c2Wk5MYlNkTmdXVVJ4NzI0MDduVmo3d1RMSzZNNnUxb25BbjZiTUlMb2QxLVJES3pJSVVR?oc=5",
    "host": "tresor.economie.gouv.fr",
@@ -1369,6 +1459,16 @@
    "tier": "presse",
    "ts": 1794556800,
    "theme": "fact"
+  },
+  {
+   "title": "Budget 2027 de la Sécurité sociale : le Sénat adopte un volet recettes affaibli",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUng5N2czUS1IR1I5UVN5U2pXM1FEQnNZTzJxd3owSW5lS29xdlpFZHZNbFRlVHRXanlCSUtMRkdJTUNpemRqMXNSdGFHeHRlOHU3VHdMUFNmd1lBa0RvZEtjZ19hc3dUNjVXWTV6b0QzWEZhRmFuM1V3OWp0MURjbzU2TXpJa2pVOW1XZ202MzY0SW5KM3ZpZmlTZ3N6dkpQc2VjQzZVek5MUlAtWGZPZWpUZVFoanI4QlV3UDFOWmVhcU0?oc=5",
+   "host": "publicsenat.fr",
+   "site": "https://www.publicsenat.fr",
+   "source": "Public Sénat",
+   "tier": "presse",
+   "ts": 1794556800,
+   "theme": "budget"
   },
   {
    "title": "Projet de loi de finances de fin de gestion pour 2026 - Texte n° 172",
@@ -2093,106 +2193,6 @@
   {
    "title": "Budget 2027 : Gendarmerie nationale et police nationale - Avis n° 162 tome XII",
    "link": "http://www.senat.fr/rap/a26-162-12/a26-162-12.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Enseignement supérieur - Avis n° 161 tome V",
-   "link": "http://www.senat.fr/rap/a26-161-52/a26-161-52.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Enseignement scolaire - Avis n° 161 tome III",
-   "link": "http://www.senat.fr/rap/a26-161-31/a26-161-31.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Défense : Équipement des forces - Avis n° 158 tome VII",
-   "link": "http://www.senat.fr/rap/a26-158-7/a26-158-7.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Agriculture et alimentation - Avis n° 157 tome I",
-   "link": "http://www.senat.fr/rap/a26-157-1/a26-157-1.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Régimes sociaux et de retraite et compte d'affectation spéciale « Pensions » - Avis n° 159 tome III",
-   "link": "http://www.senat.fr/rap/a26-159-3/a26-159-3.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Écologie, développement et mobilité durables - Rapport spécial n° 156 annexe 11 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-311-2/l26-156-311-2.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Travail, emploi et administration des ministères sociaux - Rapport spécial n° 156 annexe 32 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-332/l26-156-332.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Sécurités : Gendarmerie nationale - Avis n° 158 tome X",
-   "link": "http://www.senat.fr/rap/a26-158-10/a26-158-10.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Défense : Préparation et emploi des forces - Avis n° 158 tome V",
-   "link": "http://www.senat.fr/rap/a26-158-5/a26-158-5.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Action extérieure de l'État : Action de la France en Europe et dans le monde - Avis n° 158 tome I",
-   "link": "http://www.senat.fr/rap/a26-158-1/a26-158-1.html",
    "host": "senat.fr",
    "site": "https://senat.fr/",
    "source": "senat.fr",
