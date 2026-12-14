@@ -111,6 +111,16 @@
    "theme": "budget"
   },
   {
+   "title": "Plus-values immobilières 2026 : abattements et taxation",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcDZrb3pId0t0VjlFY0tVX2NEOEp3RktCb0t0bmgzY0lqRHFxNVJ5VmZYUEpPM0hzRFBucWJEZjVmZk5EWGoxa3RnbXJ4ZnQ5ZWVtQURvd3JaM2ZZNjBnUk42NzNSUS13UWE2WENtSUFIalhoU1BwN2U3ZGRCZzVITlBrdy1tQmRnekRBVXJLQlZXZw?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1796878800,
+   "theme": "fisc"
+  },
+  {
    "title": "Budget 2027 : malgré l'échec de la CMP, les choix courageux du Sénat doivent désormais guider le Gouvernement",
    "link": "https://www.senat.fr//salle-de-presse/communiques-de-presse/presse/09-12-2026/budget-2027-malgre-lechec-de-la-cmp-les-choix-courageux-du-senat-doivent-desormais-guider-le-gouvernement.html",
    "host": "senat.fr",
@@ -198,6 +208,16 @@
    "source": "economie.gouv.fr",
    "tier": "officiel",
    "ts": 1796751365,
+   "theme": "fisc"
+  },
+  {
+   "title": "DGFiP Statistiques | Les recettes fiscales collectées par la DGFiP sur les trois premiers trimestres 2026 : + 3,6 % par rapport aux trois premiers trimestres 2025",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaTdjN1VZZ25vWHNBZnFLbS1XOTlVbHdBaktSNG1GYnR3ZnkxTmdISFN1Y1ZRX0xadTVIYUpxQlRCSUF4VkRxM1RST0ZXemphbVlReUpFZmxhOVQ5dkd1RHBndE9zUUE1czNjczlKdTBZcUlfNmx3RVE3WVY2MVVaczhsalVGT09OQzdINVNwQlFLd193YUFpZXFlSU0xQ3gwbE03T3FnYnp4RVJpWjhoME5aUDR4VEhhdGdQNGl5YnFDd3c?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1796716800,
    "theme": "fisc"
   },
   {
@@ -2173,26 +2193,6 @@
   {
    "title": "Budget 2027 : Économie - Rapport spécial n° 156 annexe 12 tome III",
    "link": "http://www.senat.fr/rap/l26-156-312/l26-156-312.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Défense - Rapport spécial n° 156 annexe 9 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-39/l26-156-39.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Culture - Rapport spécial n° 156 annexe 8 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-38/l26-156-38.html",
    "host": "senat.fr",
    "site": "https://senat.fr/",
    "source": "senat.fr",
