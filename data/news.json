@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "title": "IFIP/ATT - Rédacteur au bureau Prévention et résolution des différends internationaux (SJCF 4B) H/F",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNcEhCaGR1dXlvOFZEY2JpUElmbHJ6WnQ2MFY2VFk3aUVDcGUzUmt2eWE0NkQzbE10U3dIanVqbmNKeW0zNkJpb1pVNi14eGtrdmFLZk82LUs1TE9odEQtWHlkdVZQMm0yUFR1NmxPMENkS0tFbmxDd1V6S1A3TjlJS2dzdHdMLTBYWEV1NFJ0RGVCZ2lMLVpIQ2hLWmpfQnNrY054RVN6cWtqV3g1blZFMVU4RGRVb25ibGMtODRqRDdCNDR6NjlVc2JyWHZ5d2xCOC1DX0YyZnpxZlU5cjNuRDk3UmlTRjczMm90UUlabGt1R2hZOEozcVFB?oc=5",
+   "host": "passerelles.economie.gouv.fr",
+   "site": "https://passerelles.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1797346949,
+   "theme": "fisc"
+  },
+  {
+   "title": "Budget 2027 : le PTZ s’étend aux jeunes et aux parents",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ2NybDZkMXNsVjY4N1NuOW00MTBoczdybEtNamh3R012UUNGcHNpYVFrWDdib192MGdMZWQ3SHNZd2IzZkpEckkwaC1EYTlibkIxczE0WnRyVGZ0TDQxQkpEWnFESXFoN2VEQ2ZWQ0FaSWVYOVFQTTFBMmJNT1k5MHFsVjBoTjhJbld2TFM1M0ZnVUYwak50bjlZNXFZdm1SSi1YTTVkR3Z5c0RsUGxoQlVvSXFER3IxU3NxbWw3TTR4a2doXzg0?oc=5",
+   "host": "meilleurtaux.com",
+   "site": "https://www.meilleurtaux.com",
+   "source": "Meilleurtaux",
+   "tier": "presse",
+   "ts": 1797323502,
+   "theme": "budget"
+  },
+  {
+   "title": "PLF 2027 : ce que change vraiment le texte du 49.3 par rapport au projet initial",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWd6NXpGb3JtZDMxblJYX0JNR0ItR0ZTNi1LbUt5RlQ4dENiZEI5aDFEMXYyc1BvMU9fdHliSUdzeGdnSklpT2tPRXhrbzdEemdBby1KLWZfQlR0c1V1NU84amhpSjBnM1RHUzN4QVdkM3drTUY0d1ZoWHkwU1NmNjVkZldRZC0tclV5d3dSUUlUd0t3RXQtakYyWE92SlBMejFuN2FSZWpVdTVwWkV6MFdyWQ?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1797289660,
+   "theme": "budget"
+  },
+  {
    "title": "PLF 2027 : le barème de l'impôt sur le revenu revalorisé de 2,2 % dans le texte du 49.3",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaWg0V0tRbmRqMnJzbW1YNkQ3eVNibC1ULXNwSjk0c0V1Y3A3dDRaanY4TG5NSWpfX1VCM1JNWjlJM2dQdzNUOFNPUGpZdDNmclNPUWhvNUs5bHBseUxFV3ZtbGs2WDdHZWlnTmJDVFI1WHRmMXA0U3RzczI5YUlVMUExSU15TFo5b0dLYWFqbXdPd25aa3F6ZDRtUGlvYUpJSTg3LUNNM1ByM2RS?oc=5",
    "host": "legifiscal.fr",
@@ -28,6 +58,16 @@
    "source": "Le Figaro",
    "tier": "presse",
    "ts": 1797268152,
+   "theme": "budget"
+  },
+  {
+   "title": "Le dispositif Jeanbrun évolue avec trois mesures en 2027",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYnl6YmtLNlFTSTVCTGNWUHgwTlpqVEotRWVQbGJqSElTWndWQlY4ZEdNSFc0VVdTbGxRMC1VUV9aN1lQMmNLdERPaktVYllnN1dEajA0ZFZmaGxVR3F6NmQ0NXBwb1VpWHFCNjVNa21lR3Q2dmhPMFctbC0yQTF0OW43UWRyTF9mLTd2a1AzZUM5QjhDWkwwa0tseUFjYnpVSW1ERmhGOUVQTHV4Q2NaVTJfY2VMczZCVmI1b1Z1YVBRR2M4VFBYM3BsdXNkdw?oc=5",
+   "host": "meilleurtaux.com",
+   "site": "https://www.meilleurtaux.com",
+   "source": "Meilleurtaux",
+   "tier": "presse",
+   "ts": 1797261596,
    "theme": "budget"
   },
   {
@@ -179,6 +219,16 @@
    "tier": "presse",
    "ts": 1796898066,
    "theme": "fisc"
+  },
+  {
+   "title": "PLF 2027 : après l'échec de la CMP, le budget repart à l'Assemblée avec un probable 49.3",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUg2TURyaHJOcUtGWV9RVDhxS0w3aGtPSHI5ZTlUSmJlZUNsMU5kRTNZZ3E4YlpoNlA0Q1NRUDdoZ1JxZVNyTmFGaWFaM056UWpDMzRvZEpwZkk5bERuRUxhTTl1bXN2VWVtU3A1bDNJZjg3YVlsLVc4WHVxdVNtQnByMGZoS205aVBYYnAtMVFNR1hOMklPSEw2QVkxUklPaV94YXMzbjloUlNOM1lUSA?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1796893124,
+   "theme": "budget"
   },
   {
    "title": "« Mamans solos » : un allègement fiscal au titre des pensions alimentaires reçues",
@@ -541,6 +591,26 @@
    "theme": "fisc"
   },
   {
+   "title": "APL étudiant : le Sénat vote une aide dégressive selon les revenus des parents",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMm5xRXdSbDMtVmFoVmhWVnA3aE1zVS1YekJHQzcwVjVBRFFzbUg1SEdwMlNYN28zRUloQnFNMEJJNG43aDRuTUFHOHQwVTVPUlZsU1VQVDBlRHhldlM0QnFGWTktd2h2Q0p6cnZacjlCbTRjUGNXV3VmMmdjdE1uSXdOekh5MjNvQk1fbDFaQUlfYUVxTVNWbXJlNzVPeUlJRmo4R0Z5QnRYRl84aWY2MVQxVGQtMTFFQ3c?oc=5",
+   "host": "capital.fr",
+   "site": "https://www.capital.fr",
+   "source": "Capital.fr",
+   "tier": "presse",
+   "ts": 1796198400,
+   "theme": "budget"
+  },
+  {
+   "title": "« Notre grosse inconnue, c'est le projet de loi de finances » : à Paris, Emmanuel Grégoire présente un budget primitif sans hausse de la taxe foncière",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOTWV1b0JZUDFvTjV1QmlpWjRHVmczeFdQU1NhMmtyTjc0clhVRURyUTZidDh0TVNSdmFoMnZLYjM3aWpMM0d3WWk1aU44dWlMdENNcXJTdld5UmdxNTdwODFZNDdGVW9wSy1TQ0w5aDB3SGpvNWNabkI2MmozbnI1UGtfdUxGcTVjWEd5LWYwYWVjbDBNTmYtSkMyYWI3LWFWMkI2NTJ6QTV4aF9BVkhBRXF3WGVxZXZXcHhoNk01S25ZaGtTWUJOWkFRZ0l0V0J5bkdxTlhsNjdsQ1ZWT1BmTExVWEVWeGNKc1RQRGtFbG5NN3JwcFMxUFlDcHBJVmZsN3JFSS04R3kybzg1UVE1NHBTazBXS3k5WG5TRDMxUjg1WHdkMXc?oc=5",
+   "host": "lesechos.fr",
+   "site": "https://www.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1796198400,
+   "theme": "budget"
+  },
+  {
    "title": "Immobilier : loi logement, budget 2027, ce que les propriétaires bailleurs peuvent craindre… ou espérer",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb202YkFJcmE3cWZqR05NdDNDWnNfWXR3MmJ2NENjZTlhQnQ1Qm1WMjhEbVZFWGFSWl83UHc5dW5DRjRUc3FrbjNmb1dyaUI5eDZ1UjVMY0hpRHkwRDZjQml0dm5QaVVraTdQbWRzTWdHTGZKbjd1dkx4Qko0VWx5RHJZQlBHbl9hNU9ralhrd09tRWxtZzlXZVB3NHJGVDZJYmJqUE5YYzN4TW11ZDV0Y1puUmNacEt0WXFUd1hCWkZmZ3JXNE9mcU5mVWYzRmxuVDVYc3pCaFhhTVVFMkhZUmpKT2Q4RFU?oc=5",
    "host": "lesechos.fr",
@@ -851,6 +921,16 @@
    "theme": "fisc"
   },
   {
+   "title": "Modèles de lettres : immobilier, logement, travaux et équipement de la maison",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQVhJcTBGMTZ6bkVWZi1KMW1mQ0JwV05mN0R4UWc4X3dVZHBpVE8xX20weGJsdDRUV2VCXzJRTEpCSjBOcGNsR09lVG5fUTl5SktrcFl4T2NvQkZsa3l3VmNwTm1xREEycEtwcUk3cmJDMnhpZi1XcFBraGxEWGdPZ1BMNG4wVzNERjN2SGtvRDR3TjdrWV81UTE3NFdSaHYwOHlSQk1Bb0pXRzJFUDFUOXhQcElTQWtqclU4cTNGaEUyTF9hSmZ6MDVESThkNnp1eXl6X19tYkUwbW1qcFMzZzRZWVZwYms3d25lZHF4bHZDMWQ3VGFaM0VxeXE?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1795711222,
+   "theme": "fisc"
+  },
+  {
    "title": "Loc'Avantages, Denormandie : ce que le Sénat a voté pour les bailleurs",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT2J2eVpQaDdWLUMyQUFfMnlRZUJFZTlfNTBNWVh6alFjSUxacHJpckcwTEhqaGt4MVA1TFBaaWlyaUpxVXA4cmkyY2NTd3p2cFFtMkdxZDBhQUxraU9EVkxiUHhNSEhxOV9KS1VBSi03a01HTlllT0lpd1djUzVKWGg4ejZhckVJM1BYN3oydHBEQ1BiN3hxWUxNVEVUbk1laDRxZTgyV3B6NnNHa0E?oc=5",
    "host": "capital.fr",
@@ -1051,6 +1131,16 @@
    "theme": "budget"
   },
   {
+   "title": "Budget 2027 : le Sénat approuve un allègement de fiscalité des dons d’argent entre générations",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPREtQS0doVDMzNjcxb2hxbmxKdUw3c1FfYUE0NTg4SS1ERDZtM09FOXpacWxIbV9NNWlEcXFvSjl3eldzMkYxVkN2WDFlay13c04yTmZXX1g5M2tyR2Y4WUZvQjFodW5TWXhSb0xkNjBWZTZWVXU1cGllcGRBOC1Tc1M4dVNmMGVDVm81WHVNakVITlo3azVtNlFpMGpmdnl0Y1dwTGZVbmNVX2hWSmc3dkZjUzR6RklzU3FqbWNfYk41SGlFcW1wbWh5Rm9DTTFRNGxn?oc=5",
+   "host": "lefigaro.fr",
+   "site": "https://www.lefigaro.fr",
+   "source": "Le Figaro",
+   "tier": "presse",
+   "ts": 1795507200,
+   "theme": "budget"
+  },
+  {
    "title": "Projet de loi de finances de fin de gestion pour 2026 - Rapport n° 186",
    "link": "http://www.senat.fr/rap/l26-186/l26-186.html",
    "host": "senat.fr",
@@ -1159,6 +1249,16 @@
    "tier": "presse",
    "ts": 1795420800,
    "theme": "budget"
+  },
+  {
+   "title": "Budget 2027 : la réduction d'impôt pour frais de scolarité et l'abattement de 10% sur les pensions de retraites sont sur la sellette",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPRWd2X3VJcEhFdmxZQkZUSmFjTkVGYUFDUUdxdktVWEJpTlZIMGR6elJ0YVNlR0x0VHUxOGt0c0RnOEpzRElndVpRWmltSndmQkh5dmRGaTNlNHJVVi04MEFnSUtERmpLbFFzeFdVZlZqUlJEZTdfWW5mZ2xDZ1NTcU4wMVIyMFdGeVVGeU1mc2NMeDFHMVFDRVF5WDNCcTRiTndudnFyX1pNSmxidGZnQjBGSVRMZS16aXFib05FWnY5V2FlaFN4UDgxVkY1SVZzZUV2eWMxMGRrX0l0aDc1Z2xaOXNLd0ZXODdNYTB4cENKQXV3ZjN1ZndKU1JsT3RPcmxBdElfU3J5MjZvUVJ3?oc=5",
+   "host": "investir.lesechos.fr",
+   "site": "https://investir.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1795420800,
+   "theme": "fisc"
   },
   {
    "title": "Budget 2027 : Cohésion des territoires - Logement et ville - Rapport spécial n° 156 annexe 5 tome III",
@@ -1319,6 +1419,16 @@
    "tier": "officiel",
    "ts": 1795075200,
    "theme": "budget"
+  },
+  {
+   "title": "Règlement ANC N° 2026-05 du 19 novembre 2026",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92QzJkbG82SE5tUWNtY2R0bUU1MDB2a2xoMzYwUENmekpwcHk1MkVMbTcwd2RBRGZhUXViNTBBMFFBOHB6MC1VNGphSWpTNkhyaG1HMFVYNEtRblFjYzAybXZ1cXdodDBlSzFOS0tydGZJUjJFUlZxSnhR?oc=5",
+   "host": "anc.gouv.fr",
+   "site": "https://www.anc.gouv.fr",
+   "source": "anc.gouv.fr",
+   "tier": "officiel",
+   "ts": 1795075200,
+   "theme": "compta"
   },
   {
    "title": "Budget 2027 - Texte n° 155",
@@ -2083,116 +2193,6 @@
   {
    "title": "Budget 2027 : Pouvoirs publics - Rapport spécial n° 156 annexe 23 tome III",
    "link": "http://www.senat.fr/rap/l26-156-323/l26-156-323.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Direction de l'action du Gouvernement - Rapport spécial n° 156 annexe 10 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-310/l26-156-310.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Relations avec les collectivités territoriales - Rapport spécial n° 156 annexe 26 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-326/l26-156-326.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Conseil et contrôle de l'État - Rapport spécial n° 156 annexe 6 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-36/l26-156-36.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Transports - Avis n° 160 tome II",
-   "link": "http://www.senat.fr/rap/a26-160-2/a26-160-2.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Cohésion des territoires - Avis n° 160 tome I",
-   "link": "http://www.senat.fr/rap/a26-160-1/a26-160-1.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Enseignement scolaire - Rapport spécial n° 156 annexe 14 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-314/l26-156-314.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Agriculture et alimentation - Rapport spécial n° 156 annexe 3 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-33/l26-156-33.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Justice - Rapport spécial n° 156 annexe 18 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-318/l26-156-318.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Cinéma - Avis n° 161 tome IV",
-   "link": "http://www.senat.fr/rap/a26-161-43/a26-161-43.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Les moyens des politiques publiques et dispositions spéciales (seconde partie de la loi de finances) - Rapport général n° 156 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-3/l26-156-3.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget"
-  },
-  {
-   "title": "Budget 2027 : Sport - Avis n° 161 tome VI",
-   "link": "http://www.senat.fr/rap/a26-161-61/a26-161-61.html",
    "host": "senat.fr",
    "site": "https://senat.fr/",
    "source": "senat.fr",
