@@ -148,7 +148,7 @@ dl.res dt{color:var(--muted)}
 dl.res dd{margin:0;text-align:right;font-family:var(--f-mono);font-variant-numeric:tabular-nums}
 dl.res .tot{border-top:2px solid var(--ink);padding-top:8px;color:var(--ink);font-weight:600}
 label{display:block;font-size:14px;color:var(--muted);margin-bottom:4px}
-select,input[type=text],input[type=url],input[type=number],textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:6px;padding:9px 10px}
+select,input[type=text],input[type=url],input[type=number],input[type=date],textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:6px;padding:9px 10px}
 .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:12px}
 button.btn{font-family:var(--f-body);font-weight:600;font-size:15px;background:var(--btn);color:var(--btn-ink);border:0;border-radius:6px;padding:10px 16px;cursor:pointer}
 button.ghost{background:transparent;color:var(--link);border:1px solid var(--link)}
@@ -172,11 +172,51 @@ button.link{background:none;border:0;color:var(--muted);cursor:pointer;font-size
 .tag-ex{color:var(--alert)}
 
 footer{margin-top:56px;padding-top:18px;border-top:2px solid var(--ink);color:var(--muted);font-size:14px}
+
+/* carrousel */
+.zone-slot{margin-bottom:14px}
+.zone-note{font-size:14px;color:var(--muted);margin:8px 0 0;max-width:80ch}
+.zone,.cat{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase}
+.zone{color:var(--alert)}
+.carousel{background:var(--surface);border:1px solid var(--rule);border-top:3px solid var(--hero);border-radius:6px;overflow:hidden}
+.slides{display:grid}
+.slide{grid-area:1/1;padding:26px 26px 20px;display:flex;flex-direction:column;gap:12px;min-width:0;opacity:0;visibility:hidden;transition:opacity .7s ease,visibility .7s}
+.slide.on{opacity:1;visibility:visible}
+.c-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.cat{padding:3px 9px;border-radius:3px;font-weight:500}
+.cat.sci{background:var(--btn);color:var(--btn-ink)}
+.cat.compta{border:1px solid var(--btn);color:var(--link)}
+.slide h3{font-size:clamp(1.45rem,3.6vw,2.2rem);font-weight:700;overflow-wrap:anywhere}
+.c-date{margin:0;font-family:var(--f-mono);font-size:13px;color:var(--muted)}
+.slide .go{margin-top:auto;font-weight:600;overflow-wrap:anywhere}
+.c-ctrl{display:flex;align-items:center;gap:8px;border-top:1px solid var(--rule);padding:8px 16px;flex-wrap:wrap}
+.cbtn{min-width:40px;height:40px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:6px;font:600 20px var(--f-body);cursor:pointer}
+.cbtn.txt{font-size:14px;padding:0 14px}
+.dots{display:flex;gap:0;margin-left:6px}
+.dot{width:26px;height:40px;border:0;background:none;padding:0;cursor:pointer;position:relative}
+.dot::after{content:"";position:absolute;left:8px;top:15px;width:10px;height:10px;border-radius:50%;border:1.5px solid var(--link)}
+.dot[aria-current="true"]::after{background:var(--link)}
+.c-count{margin-left:auto;font-size:13px;color:var(--muted)}
+/* pagination */
+.entry.news .e-body h3{font-size:clamp(1.3rem,2.6vw,1.6rem)}
+.pager{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:16px}
+.pg{min-width:40px;height:40px;padding:0 12px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:6px;font:600 15px var(--f-body);cursor:pointer}
+.pg.cur{background:var(--btn);color:var(--btn-ink);border-color:var(--btn);cursor:default}
+.pg:disabled{opacity:.45;cursor:default}
+.pager .gap{color:var(--muted);padding:0 2px}
+.zdom .entry[data-zone="national"] .theme::after{content:" · règle nationale";color:var(--muted)}
+/* échéancier */
+.cl-panel{margin-bottom:0}
+.cl-row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.cl-row>div{flex:1 1 220px;min-width:0}
+tr.past td{color:var(--muted)}
+tr.next td{background:var(--soft);font-weight:600}
 @media (max-width:560px){
   .entry{grid-template-columns:minmax(0,1fr)}
   .e-date b{display:inline;margin-right:10px}
 }
 @media (prefers-reduced-motion:no-preference){ html{scroll-behavior:smooth} }
+@media (prefers-reduced-motion:reduce){ .slide{transition:none} }
 </style>
 </head>
 <body>
@@ -197,18 +237,30 @@ footer{margin-top:56px;padding-top:18px;border-top:2px solid var(--ink);color:va
 <main class="wrap">
 
 <section id="une">
-  <div class="sec-head"><h2>À la une</h2><p class="sec-note">Les dernières publications officielles, ou à défaut les plus importantes de la presse.</p></div>
-  <div class="une-grid">
-<!--UNE-->
+  <div class="sec-head"><h2>À la une</h2><p class="sec-note">Les trois dernières publications sur les SCI à l'IS et les trois dernières sur la comptabilité. Le défilement est lent ; tu peux aussi naviguer à la main.</p></div>
+  <div class="zone-slot"></div>
+  <div class="carousel" id="carousel" role="region" aria-roledescription="carrousel" aria-label="À la une : trois sujets SCI à l'IS et trois sujets de comptabilité">
+    <div class="slides" id="slides" aria-live="off"></div>
+    <div class="c-ctrl">
+      <button class="cbtn" id="c-prev" type="button" aria-label="Diapositive précédente">‹</button>
+      <button class="cbtn txt" id="c-play" type="button">Pause</button>
+      <button class="cbtn" id="c-next" type="button" aria-label="Diapositive suivante">›</button>
+      <div class="dots" id="dots"></div>
+      <span class="c-count mono" id="c-count"></span>
+    </div>
+    <noscript><p class="empty">Le carrousel demande JavaScript. Toutes les publications sont dans la liste ci-dessous.</p></noscript>
   </div>
 </section>
 
 <section id="actus">
   <div class="sec-head"><h2>Toutes les actualités</h2><p class="sec-note">Mises à jour toutes les 30 minutes. Seuls les sites officiels et une liste de médias et d'experts reconnus sont retenus.</p></div>
+  <div class="zone-slot"></div>
   <div class="filters" data-target="news-list"></div>
   <div class="ledger" id="news-list">
 <!--NEWS-->
   </div>
+  <nav class="pager" id="pager" aria-label="Pages des actualités"></nav>
+  <p class="fresh" id="pager-info" aria-live="polite"></p>
   <p class="fresh">Page générée le {{UPDATED_LONG}} à {{UPDATED_HOUR}} (heure de Paris). {{COLLECT_LINE}}</p>
   <details class="etat">
     <summary>État des sources interrogées</summary>
@@ -222,12 +274,17 @@ footer{margin-top:56px;padding-top:18px;border-top:2px solid var(--ink);color:va
 </section>
 
 <section id="echeances">
-  <div class="sec-head"><h2>Échéances</h2><p class="sec-note">Calculées automatiquement pour une SCI à l'IS avec exercice sur l'année civile.</p></div>
-  <div class="table-scroll"><table>
+  <div class="sec-head"><h2>Échéances</h2><p class="sec-note">Entre la date de clôture de ton exercice : les échéances se recalculent.</p></div>
+  <div class="panel cl-panel">
+    <div class="cl-row"><div><label for="cloture">Date de clôture de l'exercice</label><input type="date" id="cloture"></div>
+    <button class="btn ghost" id="c-reset" type="button">Revenir au 31 décembre</button></div>
+    <p class="fine" id="c-period" style="margin:10px 0 0" aria-live="polite"></p>
+  </div>
+  <div class="table-scroll" style="margin-top:16px"><table>
     <thead><tr><th>Date</th><th>Échéance</th><th>Reste</th></tr></thead>
     <tbody id="deadlines"></tbody>
   </table></div>
-  <p class="fine">Pour une autre date de clôture, les dates se calculent à partir de la clôture. En téléprocédure, la liasse bénéficie de 15 jours de plus que la date légale du 5 mai. Un dépôt tardif coûte une majoration de 10 % à 80 %, 0,20 % d'intérêt par mois et 150 € d'amende par déclaration non déposée (SWIM Legal).</p>
+  <p class="fine">Dates indicatives, calculées pour un exercice de 12 mois : un premier exercice plus court ou plus long, ou une règle particulière, change les dates. Vérifie sur impots.gouv.fr. Pour la liasse, la téléprocédure, la liasse ajoute 15 jours à la date légale. Un dépôt tardif coûte une majoration de 10 % à 80 %, 0,20 % d'intérêt par mois et 150 € d'amende par déclaration non déposée (SWIM Legal).</p>
 </section>
 
 <section id="bases">
@@ -316,6 +373,10 @@ footer{margin-top:56px;padding-top:18px;border-top:2px solid var(--ink);color:va
     <li><a href="https://www.anc.gouv.fr" target="_blank" rel="noopener noreferrer">ANC</a><span>Autorité des normes comptables : plan comptable général et règlements.</span></li>
     <li><a href="https://www.cnoec.fr" target="_blank" rel="noopener noreferrer">CNOEC</a><span>Ordre des experts-comptables : actualités et publications.</span></li>
   </ul></div>
+  <div class="src-group"><h3>Outre-mer</h3><ul class="src-list">
+    <li><a href="https://outre-mer.gouv.fr" target="_blank" rel="noopener noreferrer">outre-mer.gouv.fr</a><span>Ministère chargé des outre-mer : actualités et dispositifs.</span></li>
+    <li><a href="https://www.outre-mer.gouv.fr/fiscalite" target="_blank" rel="noopener noreferrer">Fiscalité outre-mer</a><span>Dispositifs fiscaux propres aux territoires ultramarins.</span></li>
+  </ul></div>
   <div class="src-group"><h3>Droit des sociétés et cessions</h3><ul class="src-list">
     <li><a href="https://www.notaires.fr" target="_blank" rel="noopener noreferrer">notaires.fr</a><span>Cession de parts, actes et formalités.</span></li>
     <li><a href="https://cnb.avocat.fr/medias/vademecumarticle-1865-1-ccivvdef-6afeb84397a2b3.05320443.pdf" target="_blank" rel="noopener noreferrer">Vademecum de l'article 1865-1</a><span>Guide du Conseil national des barreaux sur la forme des cessions de parts.</span></li>
@@ -360,19 +421,6 @@ footer{margin-top:56px;padding-top:18px;border-top:2px solid var(--ink);color:va
 (function(){
   var THEMES={fisc:"Fiscalité",compta:"Comptabilité",assoc:"Associés",cess:"Cessions",budget:"Budget 2027",fact:"Facturation"};
   var TIERS={officiel:"Officiel",presse:"Presse et experts"};
-  /* Échéances qui reviennent chaque année : calculées à partir de la date du jour. */
-  var RECURRING=[
-    [3,15,"Premier acompte d'IS"],
-    [5,5,"Liasse fiscale 2065 et annexes (date légale pour une clôture au 31 décembre, 15 jours de plus en téléprocédure)"],
-    [6,15,"Deuxième acompte d'IS"],
-    [9,15,"Troisième acompte d'IS"],
-    [12,15,"Quatrième acompte d'IS et solde de CFE"]
-  ];
-  /* Échéances uniques : à compléter quand une nouvelle date est connue. */
-  var ONE_OFF=[
-    ["2026-12-31","Clôture de l'exercice : première application de la taxe de 20 % sur les actifs non professionnels, pour les sociétés visées"],
-    ["2027-09-01","Émission des factures électroniques pour les SCI assujetties à la TVA"]
-  ];
   var ROUTINE=["Lire À la une (5 min)","Parcourir les nouveautés de la semaine","Noter un sujet dans mon carnet","Relier un sujet à un dossier de SCI"];
   var today=new Date(); today.setHours(0,0,0,0);
 
@@ -385,64 +433,256 @@ footer{margin-top:56px;padding-top:18px;border-top:2px solid var(--ink);color:va
   function num(id){var v=parseFloat(document.getElementById(id).value);return isFinite(v)?v:0;}
   function put(id,v){document.getElementById(id).textContent=eur(v);}
 
-  /* Filtres par thème et par type de source (les listes sont déjà écrites dans la page) */
-  document.querySelectorAll(".filters").forEach(function(box){
-    var list=document.getElementById(box.getAttribute("data-target"));
-    if(!list)return;
-    var rows=[].slice.call(list.querySelectorAll(".entry"));
-    if(!rows.length){box.hidden=true;return;}
-    var state={t:"all",tier:"all"};
-    var groups=[
-      {key:"t",attr:"data-t",label:"Thème",names:THEMES},
-      {key:"tier",attr:"data-tier",label:"Source",names:TIERS}
-    ];
-    var none=el("p","empty","Aucune publication ne correspond à ces filtres.");none.hidden=true;list.appendChild(none);
-    function draw(){
-      box.innerHTML="";
-      groups.forEach(function(g){
-        var present={};rows.forEach(function(r){present[r.getAttribute(g.attr)]=true;});
-        var keys=Object.keys(g.names).filter(function(k){return present[k];});
-        if(keys.length<2)return;
-        var row=el("div","chips");row.setAttribute("role","group");row.setAttribute("aria-label",g.label);
-        row.appendChild(el("span","lbl",g.label));
-        [["all","Tout"]].concat(keys.map(function(k){return [k,g.names[k]];})).forEach(function(p){
-          var b=el("button","chip",p[1]);b.type="button";b.setAttribute("aria-pressed",String(state[g.key]===p[0]));
-          b.onclick=function(){state[g.key]=p[0];apply();};row.appendChild(b);
-        });
-        box.appendChild(row);
+  /* ---------- Territoire : Tout / Métropole / DOM-TOM (choix mémorisé dans ce navigateur) ---------- */
+  var ZONES=[["all","Tout"],["metro","Métropole"],["dom","DOM-TOM"]];
+  var ZNOTE={
+    all:"Toutes les publications, métropole et outre-mer.",
+    metro:"Publications applicables en métropole : celles qui ne parlent que de l'outre-mer sont masquées.",
+    dom:"Les publications consacrées à l'outre-mer passent en premier. Les autres sont des règles nationales : les DOM (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte) appliquent en principe le droit national avec des adaptations, par exemple pour la TVA. La Polynésie française, la Nouvelle-Calédonie, Wallis-et-Futuna, Saint-Martin et Saint-Barthélemy ont leur propre fiscalité. Vérifie auprès de l'administration fiscale locale."
+  };
+  var zoneState=store("veille-sci-zone");if(!/^(all|metro|dom)$/.test(zoneState||""))zoneState="all";
+  var zoneHooks=[];
+  function drawZones(){
+    document.querySelectorAll(".zone-slot").forEach(function(slot){
+      slot.innerHTML="";
+      var row=el("div","chips");row.setAttribute("role","group");row.setAttribute("aria-label","Territoire");
+      row.appendChild(el("span","lbl","Territoire"));
+      ZONES.forEach(function(z){
+        var b=el("button","chip",z[1]);b.type="button";b.setAttribute("aria-pressed",String(zoneState===z[0]));
+        b.onclick=function(){zoneState=z[0];store("veille-sci-zone",zoneState);drawZones();zoneHooks.forEach(function(f){f(true);});};
+        row.appendChild(b);
       });
-    }
-    function apply(){
-      var shown=0;
-      rows.forEach(function(r){
-        var ok=(state.t==="all"||r.getAttribute("data-t")===state.t)&&(state.tier==="all"||r.getAttribute("data-tier")===state.tier);
-        r.hidden=!ok;if(ok)shown++;
-      });
-      none.hidden=shown>0;
-      draw();
-    }
-    apply();
-  });
+      slot.appendChild(row);
+      slot.appendChild(el("p","zone-note",ZNOTE[zoneState]));
+    });
+  }
 
-  /* Échéances */
-  (function(){
+  /* ---------- Actualités : filtres, tri selon le territoire, pagination par 10 ---------- */
+  var PER=10,page=1,fstate={t:"all",tier:"all"};
+  var listEl=document.getElementById("news-list"),fbox=document.querySelector(".filters");
+  var rows=[].slice.call(listEl.querySelectorAll(".entry.news"));
+  rows.forEach(function(r,i){r._i=i;});
+  var none=el("p","empty","Aucune publication ne correspond à ces filtres.");none.hidden=true;listEl.appendChild(none);
+  var pager=document.getElementById("pager"),pinfo=document.getElementById("pager-info");
+  function attr(r,a){return r.getAttribute(a);}
+  function ordered(){
+    var a=rows.filter(function(r){return zoneState!=="metro"||attr(r,"data-zone")!=="dom";});
+    if(zoneState==="dom")a.sort(function(x,y){
+      return ((attr(y,"data-zone")==="dom")-(attr(x,"data-zone")==="dom"))||(x._i-y._i);
+    });
+    return a;
+  }
+  function matching(){
+    return ordered().filter(function(r){
+      return (fstate.t==="all"||attr(r,"data-t")===fstate.t)&&(fstate.tier==="all"||attr(r,"data-tier")===fstate.tier);
+    });
+  }
+  function drawFilters(){
+    fbox.querySelectorAll(".fgroup").forEach(function(n){n.remove();});
+    var vis=ordered();
+    [{key:"t",attr:"data-t",label:"Thème",names:THEMES},{key:"tier",attr:"data-tier",label:"Source",names:TIERS}].forEach(function(g){
+      var present={};vis.forEach(function(r){present[attr(r,g.attr)]=true;});
+      var keys=Object.keys(g.names).filter(function(k){return present[k];});
+      if(keys.length<2)return;
+      var row=el("div","chips fgroup");row.setAttribute("role","group");row.setAttribute("aria-label",g.label);
+      row.appendChild(el("span","lbl",g.label));
+      [["all","Tout"]].concat(keys.map(function(k){return [k,g.names[k]];})).forEach(function(p){
+        var b=el("button","chip",p[1]);b.type="button";b.setAttribute("aria-pressed",String(fstate[g.key]===p[0]));
+        b.onclick=function(){fstate[g.key]=p[0];page=1;renderNews();};row.appendChild(b);
+      });
+      fbox.appendChild(row);
+    });
+  }
+  function goPage(n){page=n;renderNews();document.getElementById("actus").scrollIntoView();}
+  function pbtn(label,n,cur,dis){
+    var b=el("button","pg"+(cur?" cur":""),label);b.type="button";
+    if(cur)b.setAttribute("aria-current","page");
+    if(dis)b.disabled=true;else if(!cur)b.onclick=function(){goPage(n);};
+    if(/^\d+$/.test(label))b.setAttribute("aria-label","Page "+label);
+    return b;
+  }
+  function renderNews(){
+    var m=matching(),pages=Math.max(1,Math.ceil(m.length/PER));
+    if(page>pages)page=pages;
+    var cur=m.slice((page-1)*PER,page*PER);
+    rows.forEach(function(r){r.hidden=true;});
+    cur.forEach(function(r){r.hidden=false;listEl.insertBefore(r,none);});
+    none.hidden=m.length>0;
+    listEl.classList.toggle("zdom",zoneState==="dom");
+    drawFilters();
+    pager.innerHTML="";
+    if(m.length>PER){
+      pager.appendChild(pbtn("‹ Précédent",page-1,false,page===1));
+      var shown=[];
+      for(var p=1;p<=pages;p++)if(p===1||p===pages||Math.abs(p-page)<=1)shown.push(p);
+      var last=0;
+      shown.forEach(function(p){
+        if(last&&p-last>1)pager.appendChild(el("span","gap","…"));
+        pager.appendChild(pbtn(String(p),p,p===page,false));last=p;
+      });
+      pager.appendChild(pbtn("Suivant ›",page+1,false,page===pages));
+    }
+    pinfo.textContent=m.length?"Page "+page+" sur "+pages+" · "+m.length+" publication"+(m.length>1?"s":""):"";
+  }
+
+  /* ---------- À la une : carrousel de 6 diapositives, 3 sur les SCI à l'IS et 3 sur la comptabilité ---------- */
+  var HOLD=[
+    {c:"sci",t:"Consulter la doctrine de l'administration fiscale sur l'impôt sur les sociétés",u:"https://bofip.impots.gouv.fr",h:"bofip.impots.gouv.fr"},
+    {c:"compta",t:"Retrouver le plan comptable général et les règlements de l'Autorité des normes comptables",u:"https://www.anc.gouv.fr",h:"anc.gouv.fr"},
+    {c:"sci",t:"Lire la page officielle sur la déclaration des résultats d'une SCI",u:"https://impots.gouv.fr/professionnel/questions/comment-declarer-les-resultats-de-ma-sci",h:"impots.gouv.fr"},
+    {c:"compta",t:"Suivre les actualités de l'ordre des experts-comptables",u:"https://www.cnoec.fr",h:"cnoec.fr"},
+    {c:"sci",t:"Suivre le projet de loi de finances 2027 au Sénat",u:"https://www.senat.fr/dossierleg/pjlf2027.html",h:"senat.fr"},
+    {c:"compta",t:"Espace professionnel : TVA, facturation électronique, obligations déclaratives",u:"https://www.impots.gouv.fr",h:"impots.gouv.fr"}
+  ];
+  var CATL={sci:"SCI à l'IS",compta:"Comptabilité"};
+  var car=document.getElementById("carousel"),slidesBox=document.getElementById("slides"),dotsBox=document.getElementById("dots");
+  var cur=0,playing=true,timer=null,slides=[],reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(reduce)playing=false;
+  var playBtn=document.getElementById("c-play");
+  function pickSlides(){
+    var a=ordered();
+    var sci=a.filter(function(r){return attr(r,"data-cat")==="sci";}).slice(0,3);
+    var cm=a.filter(function(r){return attr(r,"data-cat")==="compta";}).slice(0,3);
+    var out=[];
+    for(var k=0;k<3;k++){
+      out.push(sci[k]?{c:"sci",r:sci[k]}:{c:"sci",h:HOLD[k*2]});
+      out.push(cm[k]?{c:"compta",r:cm[k]}:{c:"compta",h:HOLD[k*2+1]});
+    }
+    return out;
+  }
+  function slideNode(s,i,n){
+    var art=el("article","slide"+(s.h?" hold":""));
+    art.setAttribute("role","group");art.setAttribute("aria-roledescription","diapositive");art.setAttribute("aria-label",(i+1)+" sur "+n);
+    var top=el("div","c-top");
+    top.appendChild(el("span","cat "+s.c,CATL[s.c]));
+    var title,href,host,date;
+    if(s.r){
+      var tier=attr(s.r,"data-tier");
+      top.appendChild(el("span","badge "+(tier==="officiel"?"off":"press"),TIERS[tier]||""));
+      if(attr(s.r,"data-zone")==="dom")top.appendChild(el("span","zone","Outre-mer"));
+      var a=s.r.querySelector("h3 a");title=a.textContent;href=a.href;
+      var sa=s.r.querySelector(".src a");host=sa?sa.textContent:"";
+      date=s.r.querySelector(".e-date b").textContent;
+    }else{
+      top.appendChild(el("span","badge press","Repère"));
+      title=s.h.t;href=s.h.u;host=s.h.h;date="Aucune publication récente sur ce sujet : voici la source de référence.";
+    }
+    art.appendChild(top);
+    art.appendChild(el("h3",null,title));
+    art.appendChild(el("p","c-date",date));
+    var go=el("a","go","Lire sur "+(host||"le site d'origine")+" ›");go.href=href;go.target="_blank";go.rel="noopener noreferrer";
+    art.appendChild(go);
+    return art;
+  }
+  function show(i){
+    cur=(i+slides.length)%slides.length;
+    [].forEach.call(slidesBox.children,function(n,k){
+      var on=k===cur;n.classList.toggle("on",on);n.setAttribute("aria-hidden",on?"false":"true");
+    });
+    [].forEach.call(dotsBox.children,function(b,k){b.setAttribute("aria-current",k===cur?"true":"false");});
+    document.getElementById("c-count").textContent=(cur+1)+" / "+slides.length;
+  }
+  function schedule(){
+    clearTimeout(timer);
+    if(playing&&!hover&&slides.length>1)timer=setTimeout(function(){show(cur+1);schedule();},9000);
+  }
+  var hover=false;
+  function setPlay(p){
+    playing=p;playBtn.textContent=p?"Pause":"Lecture";
+    playBtn.setAttribute("aria-label",p?"Mettre le défilement en pause":"Lancer le défilement");
+    slidesBox.setAttribute("aria-live",p?"off":"polite");schedule();
+  }
+  function buildCarousel(){
+    slides=pickSlides();slidesBox.innerHTML="";dotsBox.innerHTML="";
+    slides.forEach(function(s,i){
+      slidesBox.appendChild(slideNode(s,i,slides.length));
+      var b=el("button","dot");b.type="button";b.setAttribute("aria-label","Diapositive "+(i+1));
+      b.onclick=function(){show(i);schedule();};dotsBox.appendChild(b);
+    });
+    show(0);setPlay(playing);
+  }
+  document.getElementById("c-prev").onclick=function(){show(cur-1);schedule();};
+  document.getElementById("c-next").onclick=function(){show(cur+1);schedule();};
+  playBtn.onclick=function(){setPlay(!playing);};
+  car.addEventListener("mouseenter",function(){hover=true;clearTimeout(timer);});
+  car.addEventListener("mouseleave",function(){hover=false;schedule();});
+  car.addEventListener("focusin",function(){hover=true;clearTimeout(timer);});
+  car.addEventListener("focusout",function(){hover=false;schedule();});
+  car.addEventListener("keydown",function(e){
+    if(e.key==="ArrowLeft"){show(cur-1);schedule();}else if(e.key==="ArrowRight"){show(cur+1);schedule();}
+  });
+  var tx=null;
+  car.addEventListener("touchstart",function(e){tx=e.touches[0].clientX;},{passive:true});
+  car.addEventListener("touchend",function(e){
+    if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;tx=null;
+    if(Math.abs(dx)>40){show(cur+(dx<0?1:-1));schedule();}
+  },{passive:true});
+  document.addEventListener("visibilitychange",function(){if(document.hidden)clearTimeout(timer);else schedule();});
+
+  zoneHooks.push(function(){page=1;renderNews();buildCarousel();});
+  drawZones();renderNews();buildCarousel();
+
+  /* ---------- Échéancier personnalisé : saisis la date de clôture de ton exercice ---------- */
+  function addMonths(d,n){
+    var y=d.getFullYear(),m=d.getMonth()+n,day=d.getDate();
+    var t=new Date(y,m,1),last=new Date(t.getFullYear(),t.getMonth()+1,0).getDate();
+    return new Date(t.getFullYear(),t.getMonth(),Math.min(day,last));
+  }
+  function addDays(d,n){return new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);}
+  function monthEnd(d){return new Date(d.getFullYear(),d.getMonth()+1,0);}
+  function liasseDate(c){
+    /* Clôture au 31 décembre : 2e jour ouvré après le 1er mai. Sinon : 3 mois après la clôture. Puis 15 jours de plus en téléprocédure. */
+    var legal;
+    if(c.getMonth()===11&&c.getDate()===31){
+      var d=new Date(c.getFullYear()+1,4,1),n=0;
+      while(n<2){d=addDays(d,1);if(d.getDay()!==0&&d.getDay()!==6)n++;}
+      legal=d;
+    }else{
+      var t=addMonths(c,3);legal=t;
+    }
+    return {legal:legal,tele:addDays(legal,15)};
+  }
+  function ord(k){return k===1?"1er":k+"e";}
+  function nextYearEnd(){
+    var d=new Date(today.getFullYear(),11,31);return d<today?new Date(today.getFullYear()+1,11,31):d;
+  }
+  var cin=document.getElementById("cloture"),ctab=document.getElementById("deadlines"),cper=document.getElementById("c-period");
+  function drawDeadlines(){
+    var c=cin.value?pd(cin.value):null;
+    if(!c||isNaN(c)){cin.setAttribute("aria-invalid","true");return;}
+    cin.removeAttribute("aria-invalid");
+    store("veille-sci-cloture",cin.value);
+    var s=addDays(addMonths(c,-12),1);
+    cper.textContent="Exercice du "+fd(iso(s))+" au "+fd(iso(c))+" (12 mois).";
     var list=[];
-    RECURRING.forEach(function(r){
-      var y=today.getFullYear(),d=new Date(y,r[0]-1,r[1]);
-      if(d<today)d=new Date(y+1,r[0]-1,r[1]);
-      list.push([iso(d),r[2]]);
+    var o=monthEnd(addMonths(s,2));
+    list.push([o,"Dernier jour pour opter pour l'IS au titre de cet exercice (fin du 3e mois)"]);
+    for(var k=0;k<4;k++){
+      list.push([new Date(s.getFullYear(),s.getMonth()+2+3*k,15),ord(k+1)+" acompte d'IS ("+(3*(k+1))+"e mois de l'exercice)"]);
+    }
+    list.push([c,"Clôture de l'exercice"+(c>=new Date(2026,11,31)?" : appréciation de la taxe de 20 % sur les actifs non professionnels, pour les sociétés visées":"")]);
+    var L=liasseDate(c);
+    list.push([L.tele,"Liasse fiscale 2065 et annexes de cet exercice, en téléprocédure (date légale : "+fd(iso(L.legal))+")"]);
+    var pc=addMonths(c,-12),PL=liasseDate(pc);
+    if(PL.tele>=addDays(today,-7))list.push([PL.tele,"Liasse fiscale 2065 de l'exercice précédent, clos le "+fd(iso(pc))+" (téléprocédure)"]);
+    var cfe=new Date(today.getFullYear(),11,15);if(cfe<today)cfe=new Date(today.getFullYear()+1,11,15);
+    list.push([cfe,"Solde de CFE (indépendant de la clôture)"]);
+    list.push([new Date(2027,8,1),"Émission des factures électroniques pour les SCI assujetties à la TVA (indépendant de la clôture)"]);
+    list.sort(function(a,b){return a[0]-b[0];});
+    ctab.innerHTML="";
+    var marked=false;
+    list.forEach(function(d){
+      var days=Math.round((d[0]-today)/86400000),tr=document.createElement("tr");
+      if(days<0)tr.className="past";else if(!marked){tr.className="next";marked=true;}
+      tr.appendChild(el("td","d",fd(iso(d[0]))));tr.appendChild(el("td",null,d[1]));
+      tr.appendChild(el("td","left",days<0?"passée":days===0?"aujourd'hui":"dans "+days+" j"));ctab.appendChild(tr);
     });
-    ONE_OFF.forEach(function(o){list.push(o);});
-    list=list.filter(function(o){return Math.round((pd(o[0])-today)/86400000)>=-7;});
-    list.sort(function(a,b){return a[0]<b[0]?-1:1;});
-    var tb=document.getElementById("deadlines");tb.innerHTML="";
-    list.slice(0,8).forEach(function(d){
-      var days=Math.round((pd(d[0])-today)/86400000);
-      var tr=document.createElement("tr");
-      tr.appendChild(el("td","d",fd(d[0])));tr.appendChild(el("td",null,d[1]));
-      tr.appendChild(el("td","left",days<0?"passée":days===0?"aujourd'hui":"dans "+days+" j"));tb.appendChild(tr);
-    });
-  })();
+  }
+  var savedC=store("veille-sci-cloture");
+  cin.value=(typeof savedC==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(savedC))?savedC:iso(nextYearEnd());
+  cin.addEventListener("input",drawDeadlines);cin.addEventListener("change",drawDeadlines);
+  document.getElementById("c-reset").onclick=function(){cin.value=iso(nextYearEnd());drawDeadlines();};
+  drawDeadlines();
 
   /* Simulateur 1 : IS et dividendes */
   function sim1(){

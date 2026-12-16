@@ -65,7 +65,13 @@ PRESS_DOMAINS = [
     "kpmg.com", "deloitte.fr", "deloitte.com", "mayerbrown.com", "cms.law", "pwc.fr", "ey.com",
     "dwfgroup.com", "lextenso.fr", "efl.fr", "wolterskluwer.com", "lamy.fr", "lagazettedescommunes.com",
     "lesnotairesdefrance.fr", "avocat.fr", "meilleurtaux.com", "hayot-expertise.fr",
+    # presse locale d'outre-mer
+    "outremers360.com", "franceantilles.fr", "zinfos974.com", "clicanoo.re", "linfo.re",
+    "tahiti-infos.com", "lnc.nc", "mayottehebdo.com", "rci.fm", "la1ere.franceinfo.fr",
 ]
+# Sites dont toutes les publications concernent l'outre-mer.
+DOM_HOSTS = ["outre-mer.gouv.fr", "outremers360.com", "franceantilles.fr", "zinfos974.com", "clicanoo.re",
+             "linfo.re", "tahiti-infos.com", "lnc.nc", "mayottehebdo.com", "rci.fm", "la1ere.franceinfo.fr"]
 
 # ---------------------------------------------------------------- sources interrogées
 KEEP_ALL, STRICT, BROAD = "none", "strict", "broad"
@@ -109,6 +115,12 @@ GNEWS_QUERIES = [
     ("budget", 'projet de loi de finances 2027 immobilier'),
     ("budget", 'projet de loi de finances 2027 impôt sur les sociétés'),
     ("fact", 'facturation électronique SCI TVA'),
+    # outre-mer : le dernier élément « dom » force le classement DOM-TOM
+    ("fisc", 'site:outre-mer.gouv.fr fiscalité', "dom"),
+    ("fisc", 'SCI outre-mer impôt sur les sociétés', "dom"),
+    ("fisc", 'TVA outre-mer DOM entreprises', "dom"),
+    ("fisc", 'défiscalisation outre-mer immobilier loi de finances 2027', "dom"),
+    ("fisc", 'Nouvelle-Calédonie Polynésie fiscalité sociétés immobilier', "dom"),
 ]
 
 # ---------------------------------------------------------------- filtres de pertinence
@@ -135,10 +147,29 @@ CLASSIFY = [
     ("compta", re.compile(r"comptab|liasse|bilan|amortiss|plan comptable|\bANC\b", re.I)),
 ]
 
+SCI_RE = re.compile(
+    r"\bSCI\b|soci[ée]t[ée]s? civiles?|pr[ée]pond[ée]rance immobili|holdings? patrimonial|cession de parts|"
+    r"plus-values? immobili|b[ée]n[ée]ficiaires? effectifs?|immobili|foncier|\bIS\b|imp[ôo]t sur les soci[ée]t[ée]s|"
+    r"dividendes?|loi de finances|\bPLF\b|taxe de 20|taxe sur les holdings",
+    re.I,
+)
+COMPTA_RE = re.compile(
+    r"comptab|plan comptable|\bPCG\b|\bANC\b|liasse|bilan|expert-comptable|amortissement|"
+    r"facturation [ée]lectronique|\bFEC\b|annexe|cl[ôo]ture|normes? comptables?|commissaire aux comptes",
+    re.I,
+)
+DOM_RE = re.compile(
+    r"outre-mer|outremer|\bDOM\b|\bDROM\b|DOM-TOM|\bDOM\b|Guadeloupe|Martinique|Guyane|Antilles|Mayotte|"
+    r"Saint-Martin|Saint-Barth[ée]lemy|Polyn[ée]sie|Nouvelle-Cal[ée]donie|Wallis|Saint-Pierre-et-Miquelon|"
+    r"Tahiti|Noum[ée]a|LODEOM|ultramarin",
+    re.I,
+)
+DOM_RE_CS = re.compile(r"La R[ée]union|\bR[ée]union\b(?! (?:de|du|des|d'|publique|interminist|pl[ée]ni))")
+
 WHEN = "60d"          # fenêtre de recherche demandée à Google Actualités
 KEEP_DAYS = 90        # on garde les articles pendant 90 jours
 MAX_STORED = 220
-MAX_SHOWN = 80
+MAX_SHOWN = 120
 MAX_UNE = 6
 DEADLINE_S = 420      # temps maximum alloué à toute la collecte
 UA = "Mozilla/5.0 (compatible; veille-sci-is/2.0)"
@@ -248,6 +279,28 @@ def classify(title):
     return "fisc"
 
 
+def zone_of(title, host, forced=None):
+    if forced == "dom" or domain_match(host or "", DOM_HOSTS):
+        return "dom"
+    return "dom" if (DOM_RE.search(title) or DOM_RE_CS.search(title)) else "national"
+
+
+def cat_of(it):
+    """Catégorie du carrousel : sci, compta ou autre (sans doublon entre les deux premières)."""
+    t = it["title"]
+    if it.get("theme") == "compta" or COMPTA_RE.search(t):
+        if not re.search(r"\bSCI\b|soci[ée]t[ée]s? civiles?", t, re.I):
+            return "compta"
+    if SCI_RE.search(t):
+        return "sci"
+    return "compta" if it.get("theme") == "compta" else "autre"
+
+
+def enrich(it):
+    it["zone"] = it.get("zone") if it.get("zone") == "dom" else zone_of(it["title"], it.get("host"))
+    return it
+
+
 def norm(title):
     t = title.lower()
     for a, b in (("é", "e"), ("è", "e"), ("ê", "e"), ("à", "a"), ("ç", "c"), ("ô", "o"), ("î", "i")):
@@ -255,7 +308,7 @@ def norm(title):
     return re.sub(r"[^a-z0-9]+", "", t)
 
 
-def build_items(entries, theme, flt, now_ts, google):
+def build_items(entries, theme, flt, now_ts, google, zone=None):
     """Transforme les entrées brutes en articles gardés. Renvoie (articles, nombre écarté)."""
     items, dropped = [], 0
     for e in entries:
@@ -294,6 +347,7 @@ def build_items(entries, theme, flt, now_ts, google):
             "tier": tier,
             "ts": ts,
             "theme": theme or classify(title),
+            "zone": zone_of(title, host, zone),
         })
     return items, dropped
 
@@ -309,7 +363,7 @@ def load_previous():
 
 
 def collect():
-    prev = load_previous()
+    prev = [enrich(i) for i in load_previous()]
     now = datetime.now(timezone.utc)
     now_ts = int(now.timestamp())
     started = time.monotonic()
@@ -317,11 +371,13 @@ def collect():
     jobs = [("direct", f) for f in DIRECT_FEEDS] + [("gnews", q) for q in GNEWS_QUERIES]
     new_items, status, total_dropped = [], [], 0
     for kind, job in jobs:
+        zone = None
         if kind == "direct":
             label, url, theme, flt, google = job["label"], job["url"], job["theme"], job["filter"], False
             how = "Flux officiel"
         else:
-            theme, query = job
+            theme, query = job[0], job[1]
+            zone = job[2] if len(job) > 2 else None
             label = query.replace("site:", "").strip()
             url, flt, google = gnews_url(query), KEEP_ALL, True
             how = "Google Actualités"
@@ -329,7 +385,7 @@ def collect():
             status.append({"label": label, "how": how, "ok": False, "error": "temps dépassé"})
             continue
         try:
-            items, dropped = build_items(read_entries(fetch(url)), theme, flt, now_ts, google)
+            items, dropped = build_items(read_entries(fetch(url)), theme, flt, now_ts, google, zone)
             status.append({"label": label, "how": how, "ok": True, "kept": len(items), "dropped": dropped})
             new_items.extend(items)
             total_dropped += dropped
@@ -376,6 +432,10 @@ def badge(tier):
     return f'<span class="badge {cls}">{esc(TIERS[tier])}</span>'
 
 
+def zone_tag(it):
+    return ' · <span class="zone">Outre-mer</span>' if it.get("zone") == "dom" else ""
+
+
 def render_news(items):
     items = items[:MAX_SHOWN]
     if not items:
@@ -387,38 +447,19 @@ def render_news(items):
         site = (f'<a href="{esc(it["site"])}" target="_blank" rel="noopener noreferrer">{esc(it["host"])}</a>'
                 if it.get("site") else esc(it["host"]))
         out.append(
-            f'<article class="entry news" data-t="{esc(it["theme"])}" data-tier="{esc(it["tier"])}">'
+            f'<article class="entry news" data-t="{esc(it["theme"])}" data-tier="{esc(it["tier"])}" '
+            f'data-zone="{esc(it["zone"])}" data-cat="{cat_of(it)}" data-ts="{it["ts"]}">'
             f'<div class="e-date"><b>{fr_date(d)}</b></div>'
-            f'<div class="e-body"><div class="theme">{esc(THEMES.get(it["theme"], ""))}</div>'
+            f'<div class="e-body"><div class="theme">{esc(THEMES.get(it["theme"], ""))}{zone_tag(it)}</div>'
             f'<h3><a href="{esc(it["link"])}" target="_blank" rel="noopener noreferrer">{esc(it["title"])}</a></h3>'
             f'<div class="src">{badge(it["tier"])} Source : {site}</div></div></article>'
         )
     return "\n".join(out)
 
 
-def pick_une(items):
-    official = [i for i in items if i["tier"] == "officiel"][:MAX_UNE]
-    if len(official) < MAX_UNE:
-        extra = [i for i in items if i["tier"] != "officiel" and IMPORTANT_RE.search(i["title"])]
-        official += extra[: MAX_UNE - len(official)]
-    return sorted(official, key=lambda x: -x["ts"])
-
-
 def render_une(items):
-    une = pick_une(items)
-    if not une:
-        return ('<p class="empty">Aucune publication officielle récente sur ces sujets. '
-                'Les sources officielles sont interrogées toutes les 30 minutes.</p>')
-    out = []
-    for it in une:
-        d = datetime.fromtimestamp(it["ts"], timezone.utc)
-        out.append(
-            f'<article class="une-card">'
-            f'<div class="meta">{badge(it["tier"])}<span class="host">{esc(it["host"])}</span></div>'
-            f'<h3><a href="{esc(it["link"])}" target="_blank" rel="noopener noreferrer">{esc(it["title"])}</a></h3>'
-            f'<div class="date">{fr_date(d)} · {esc(THEMES.get(it["theme"], ""))}</div></article>'
-        )
-    return "\n".join(out)
+    """Le carrousel est construit dans le navigateur à partir de la liste ; ici, seulement un message sans JavaScript."""
+    return ""
 
 
 def render_status(status):

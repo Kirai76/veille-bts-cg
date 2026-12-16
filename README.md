@@ -19,3 +19,10 @@ Ouvre la ligne en échec. Les messages d'erreur et d'avertissement apparaissent 
 Google affiche l'icône d'un site à partir de la page d'accueil de son **nom de domaine**, pas d'un sous-dossier. Avec une adresse en `kirai76.github.io/veille-bts-cg/`, Google cherche l'icône sur `kirai76.github.io`, où il n'y en a pas. Pour que le logo puisse apparaître, renomme le dépôt en `kirai76.github.io` (Settings, puis General, puis Repository name). Le site sera alors à `https://kirai76.github.io/`. L'adresse du site dans les fichiers se règle toute seule.
 
 Ensuite, dans Google Search Console, demande l'indexation de la page d'accueil. L'icône apparaît après le prochain passage de Google, de quelques jours à plusieurs semaines.
+
+## Nouveautés de la version 4
+
+- **À la une** : un carrousel de 6 diapositives (3 sur les SCI à l'IS, 3 sur la comptabilité), qui défile lentement ou à la main (boutons, points, glissement au doigt, flèches du clavier, bouton Pause).
+- **Toutes les actualités** : 10 publications par page, avec pagination.
+- **Échéances** : saisis la date de clôture de ton exercice, les dates se recalculent (mémorisée dans ton navigateur).
+- **Territoire** : choix Tout / Métropole / DOM-TOM. Les publications sont classées « outre-mer » d'après leurs mots-clés (Guadeloupe, Martinique, La Réunion, outre-mer, etc.), leur site (outre-mer.gouv.fr, presse locale) ou les recherches outre-mer ajoutées dans `scripts/build.py`.
