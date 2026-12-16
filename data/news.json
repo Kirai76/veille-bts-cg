@@ -133,6 +133,17 @@
    "zone": "national"
   },
   {
+   "title": "Logement d'une SCI occupé par un associé, sans paiement effectif de loyer",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbGY2YUJtOUpBTEVacnBfWm01OFlLMDhIRXRIWTlkTlUta1JEZklwZW0xdzYyZ0JReEF1ZUQxcVduY1RueHI5b1ZLQlp1NlpJSzZzQVM1TDdjSmxLTl9tcnFZRmoxd0c3UGJoN1N3a0pOS09MLTVmNDlxOVE2LTMxQjE0TW9jTmJuUU9zNm1rZy1lVG94LUltYk9Xc3JCUmNFaFJId2tZNnRVNnc0TU5DZA?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1797220677,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
    "title": "Défiscalisation : derniers jours pour payer moins d'impôts en 2026",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaVpGSFBxNGU0V2V6MWhBelBQcEFNQjBSLWNFd2xvcGtRZk5qdXhaVEJhazhrR1dVdWZiRjNBckFUalFoQ2wzcS1jWHY2cXFJNUw2NEFRbmoyUEt0NG5JMWdwdVlScXV0bHIxd2x5VGEtZVlFRjFRUlUxcU5ZenE4NGRTT3hBY3NaaVMwWUlWdEEteFFTbE9aU0xmVXVlcXFIcmxoVlhGRQ?oc=5",
    "host": "legifiscal.fr",
@@ -721,6 +732,17 @@
    "host": "blog.avocats.deloitte.fr",
    "site": "https://blog.avocats.deloitte.fr",
    "source": "Deloitte",
+   "tier": "presse",
+   "ts": 1796025600,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
+   "title": "Investissement locatif : le gouvernement est favorable à une TVA réduite pour le dispositif Jeanbrun",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTXA4SkJnWURSUlNNZldwSTMzRlNIUU9NSV9zR203QWNXYVJnMDl2TE9RUGhtYzVjc0N6akZJbjNtUFhJVDE2WmlUd3BSOVo3OWpNeW1uMFhLQV8zOEJlLVZiNGpSMnU5WXFKLWtPNG5RbE5sQ1R0RXN0ZkJSb1RpRWtYSFVsTnhkbXBmcWZoUTZneS1GcHJ6SzR4T2tjX2QzaVZlR3FjNjd1RFNGaGNxaGJXTGZ5aG5nY1E1aHltWWpQTWdWT0U5QTJfcncyUXdrbUlCdnBTd0NwNXowTFZybUhrb0k2SXFa?oc=5",
+   "host": "investir.lesechos.fr",
+   "site": "https://investir.lesechos.fr",
+   "source": "Les Echos",
    "tier": "presse",
    "ts": 1796025600,
    "theme": "budget",
@@ -2397,28 +2419,6 @@
    "ts": 1794438000,
    "theme": "budget",
    "zone": "dom"
-  },
-  {
-   "title": "Budget 2027 : Gendarmerie nationale et police nationale - Avis n° 162 tome XII",
-   "link": "http://www.senat.fr/rap/a26-162-12/a26-162-12.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Enseignement supérieur - Avis n° 161 tome V",
-   "link": "http://www.senat.fr/rap/a26-161-52/a26-161-52.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
   }
  ]
 }
