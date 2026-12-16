@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "title": "Entreprises familiales, le pacte Dutreil et les nouvelles mesures suffiront-elles à éviter la crise des transmissions",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMGVzaldUMnl4N3BZZ3ZDeTRsNW9nTWlfU1Jmamc5OHZRd0t5TU10Ny1uRHE0NlJyVUMtRHM4Zkp5akUwbU1CS09vZGdFei11RVFULUxDYXhQNHhzYzJEcHpRQ2ctaUFtUWtLeXJQY2t4Q3RtdDY3SVZWT2NnaEk5cmdubXZ2Y2Q5VGU5M1lWZWpOM25RRGZkOWU5X0djMmlJb0tSWWdFZmhib09NcERqdDJFMmZvNHNUYks5VUdLMC1LRTFjUEtTTW9pbjJyaGt0OENzcmdfdTdkWThiU0xBblJuSVREbHZRd2Q4ZkpXZkl5ME1keE9Pa0hxTTBGMk5Z?oc=5",
+   "host": "investir.lesechos.fr",
+   "site": "https://investir.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1797437154,
+   "theme": "cess",
+   "zone": "national"
+  },
+  {
+   "title": "IMPÔT SUR LES SOCIÉTÉS",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWENIV25lZlR4UnpBUWJqY3R0MGhLVWlLclZMQjlPaTlnZzlnS05IRHJ5bE9KbEI4Um5yWVN6Y1BPRzBldmJydmJmN0NudDlWaENhbHp4dDYtc1BickNJMTVrSkNYQzNHWHJwRU5TUndmQzNiOFFaV1ZjRW9aRTlyQkM0RmJZVVJNaXB1VGN0ZEpqdw?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1797393320,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
    "title": "Dons d'argent en 2027 (PLF 2027 issu du 49-3) : Nouvelles règles et exemple",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZXZVSGxiRTBaVFk3OGVFOGF3OXk0YTBMT0owWm02SXZKQWFqcGZremk3X0diS24zeGhjTGpPR1hlQXBHQ3FJVmhlRGZUMkJtYzM3b1JVbFhoT3k5bWViRjBod1plblVDTFl4NnFlU0FLN2JkdkhTUEt0QXJTWGlTVHR0emNNaEstZHJ3OEtGM3dEcGFlUFZhYWY1clBkejVVd3ZLWEFMR18weVlheXZUV0tGSVpWQjQ?oc=5",
    "host": "legifiscal.fr",
@@ -340,6 +362,17 @@
    "ts": 1796881807,
    "theme": "budget",
    "zone": "national"
+  },
+  {
+   "title": "Crédit d'impôt innovation (CII) 2026 : taux, plafond et calcul",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTVp6b3FaRTNQRzRJTVJneEUtdG83cWhpT0F5ZVN6QXZrSkdrNE1lWTJQU3U1TmZhdDlGRGJLbWs4TVR5MjFwQnJpNkZmNTJfNXFhUl9MalQyckVYbl9HeUZmeS1ldDRseEltVndiRHZ0VmZxcERqMHI5VXhDX01STnJjOGFIZw?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1796878800,
+   "theme": "fisc",
+   "zone": "dom"
   },
   {
    "title": "Budget 2027 : Stéphane Fouassin appelle à préserver les acquis du Sénat pour les Outre-mer",
@@ -2386,39 +2419,6 @@
    "ts": 1794438000,
    "theme": "budget",
    "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Immigration, asile et intégration - Rapport spécial n° 156 annexe 16 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-316/l26-156-316.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Solidarité, insertion et égalité des chances - Rapport spécial n° 156 annexe 30 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-330/l26-156-330.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Outre-mer - Rapport spécial n° 156 annexe 21 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-321/l26-156-321.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "dom"
   }
  ]
 }
