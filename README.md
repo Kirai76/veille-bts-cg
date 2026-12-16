@@ -26,3 +26,5 @@ Ensuite, dans Google Search Console, demande l'indexation de la page d'accueil. 
 - **Toutes les actualités** : 10 publications par page, avec pagination.
 - **Échéances** : saisis la date de clôture de ton exercice, les dates se recalculent (mémorisée dans ton navigateur).
 - **Territoire** : choix Tout / Métropole / DOM-TOM. Les publications sont classées « outre-mer » d'après leurs mots-clés (Guadeloupe, Martinique, La Réunion, outre-mer, etc.), leur site (outre-mer.gouv.fr, presse locale) ou les recherches outre-mer ajoutées dans `scripts/build.py`.
+
+Version 5 : le carrousel ne garde que les sujets SCI (IS ou IR) et comptabilité des SCI, avec des illustrations dessinées pour le site (immeubles, maison, graphique, vagues pour l'outre-mer). De nouvelles recherches sur la SCI à l'IR et les revenus fonciers ont été ajoutées.

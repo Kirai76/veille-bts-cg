@@ -115,6 +115,10 @@ GNEWS_QUERIES = [
     ("budget", 'projet de loi de finances 2027 immobilier'),
     ("budget", 'projet de loi de finances 2027 impôt sur les sociétés'),
     ("fact", 'facturation électronique SCI TVA'),
+    ("fisc", '"SCI à l\'IR" revenus fonciers déficit foncier'),
+    ("fisc", 'SCI impôt sur le revenu ou impôt sur les sociétés option'),
+    ("fisc", '"SCI" revenus fonciers 2026 déclaration 2072'),
+    ("compta", 'comptabilité SCI bilan clôture'),
     # outre-mer : le dernier élément « dom » force le classement DOM-TOM
     ("fisc", 'site:outre-mer.gouv.fr fiscalité', "dom"),
     ("fisc", 'SCI outre-mer impôt sur les sociétés', "dom"),
@@ -126,7 +130,7 @@ GNEWS_QUERIES = [
 # ---------------------------------------------------------------- filtres de pertinence
 STRICT_RE = re.compile(
     r"\bSCI\b|soci[ée]t[ée]s? civiles?|immobili|imp[ôo]t sur les soci[ée]t[ée]s|\bIS\b|plus-values?|dividendes?|"
-    r"b[ée]n[ée]ficiaires? effectifs?|cession de parts|pr[ée]pond[ée]rance|holding|foncier|amortissement",
+    r"b[ée]n[ée]ficiaires? effectifs?|cession de parts|pr[ée]pond[ée]rance|holding|foncier|amortissement|revenus? fonciers?|\bIR\b",
     re.I,
 )
 BROAD_RE = re.compile(
@@ -285,15 +289,23 @@ def zone_of(title, host, forced=None):
     return "dom" if (DOM_RE.search(title) or DOM_RE_CS.search(title)) else "national"
 
 
+SCI_ONLY_RE = re.compile(r"\bSCI\b|soci[ée]t[ée]s? civiles?( immobili[èe]res?)?", re.I)
+IMMO_RE = re.compile(r"immobili|foncier|loyers?|bail|locati|\bIS\b|imp[ôo]t sur les soci[ée]t[ée]s|plus-values?|holding|dividendes?|amortissement", re.I)
+
+
 def cat_of(it):
-    """Catégorie du carrousel : sci, compta ou autre (sans doublon entre les deux premières)."""
+    """Catégorie du carrousel. sci : parle directement des SCI. compta : comptabilité en lien avec les SCI
+    ou l'immobilier. immo : sujets proches (immobilier, IS), utilisés en complément."""
     t = it["title"]
-    if it.get("theme") == "compta" or COMPTA_RE.search(t):
-        if not re.search(r"\bSCI\b|soci[ée]t[ée]s? civiles?", t, re.I):
-            return "compta"
-    if SCI_RE.search(t):
+    sci = bool(SCI_ONLY_RE.search(t))
+    compta = bool(COMPTA_RE.search(t))
+    if compta and (sci or IMMO_RE.search(t)):
+        return "compta"
+    if sci:
         return "sci"
-    return "compta" if it.get("theme") == "compta" else "autre"
+    if IMMO_RE.search(t) or compta:
+        return "immo"
+    return "autre"
 
 
 def enrich(it):
