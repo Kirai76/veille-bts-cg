@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Jusqu'où le budget 2027 peut-il alourdir rétroactivement vos impôts ?",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ0JOTWU0S1d0dmlKZWxidGxxaFVGOHprbFg5VldmbzVoS0NWV05WS0ZITDZnMURvYmtnc2Zxek9QZ2ZuUTRjSmZmMTFKZmN3b1BEWjJPT3dWOUpNLXZ4X1dnaTRSa3RoY0VFZlJqakdmd1NDWlo0Tlp3OUZpalFHS1JHdmRjOHlmTVJUNWhYSDdUZ2JYbncxbUgzc1hKNDdBcVhuYl83MkgzaXRzaGp4TldmUDZ3aHM?oc=5",
+   "host": "lesechos.fr",
+   "site": "https://www.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1797505436,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
    "title": "BOFiP BOI-ANNX-000467 - 16/12/2026",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOci1sZmNXbDk3VktSdzR4RmZSaktDOGlhWTFDYkZKWHNBYVVkck9hX3RjMlFuWUE4cjZCN2tIUENwcmRVWDRkYXl1Y0Z1c2lDcDNhUERibWtqTF9jNmpuQnI1ZDlCVV9EaDFHWUNyRUN4a2w1SWk4Q1hud2p2WjREc3lqVXh0RzNLQTd3RlB3?oc=5",
    "host": "bofip.impots.gouv.fr",
@@ -75,6 +86,17 @@
    "tier": "presse",
    "ts": 1797437154,
    "theme": "cess",
+   "zone": "national"
+  },
+  {
+   "title": "DEMANDE D'AIDE GNR AGRICOLE au titre des livraisons de novembre 2026 consommé pour les besoins de",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGQ0Y1TTMwN2R6c2NrR21IZk5WN19XZlpmQVBwbnBmYnRDX2R6SWQyRU1FV1F2TEFZVGF2WFNMbmNOVVE5SVEwWC1wRGtzM0s3MFZ1aU9qZm0yY1JnY0tkRWFzT0xGUUpqQUd3eUY2RWNGZw?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1797431089,
+   "theme": "fisc",
    "zone": "national"
   },
   {
@@ -1728,6 +1750,17 @@
    "zone": "national"
   },
   {
+   "title": "IDIV HC/ AP - Responsable du Pôle Contrôle Revenus Patrimoine (PCRP) / Sociétés étrangères H/F",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZVlYMXE0TzBlZFVwNGN1V3lLMnNveWUxT3h0S25mdWpUamhZY2pXb1VfZXk0MmtYUHpkaXFfZlBSZmhkVElNT0p1MHJFdTVKV0x2ZnF1TWtiZEU3NmVTVHNsd0FJNkpUcERSV0l6b0ZFdVJTVkt4RjVBNUItMk1WNU1SeURSNmhHbHVuWHY4QWthdVdleHVGT2F0cTRtTHFqMG9nUlROb3ktUXdRdUNmN1ByNzJJYjBaMVV5RDVhcU9lRjVrZHc0LWNoWnM0eWh5c3pUX2toRmN4UENubXJleFlCUnA3LVdnM1QwWFpZaw?oc=5",
+   "host": "passerelles.economie.gouv.fr",
+   "site": "https://passerelles.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1794902400,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
    "title": "Budget 2027 : Crédits non répartis - Rapport spécial n° 156 annexe 7 tome III",
    "link": "http://www.senat.fr/rap/l26-156-37/l26-156-37.html",
    "host": "senat.fr",
@@ -1890,6 +1923,17 @@
    "tier": "presse",
    "ts": 1794556800,
    "theme": "fact",
+   "zone": "national"
+  },
+  {
+   "title": "Budget 2027 : comment le Sénat a réécrit la réforme de l'apport-cession",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUDM3WjJoYnRZRkd0QlZrWXZLbW9KZzY1RThRelhqMVIzNWpQVEZJd1FEcDhFSktlUWVab1NYdkNwSXhpQ3dnb2VncXozaEhwdzY5RVpXNjNJNGxNUndQV2JNMHd4TmlmbEJ0YWZqNHR6OGQ1SmhYZUlvdjJna3NuRDBhVmtBR3RrOVZKRjV2dVRMcXJwcUZLbkp1cG1ZdWVadzVUZTlWQ3FwVFFrX2RveU81S1NCempNOWc?oc=5",
+   "host": "lesechos.fr",
+   "site": "https://www.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1794556800,
+   "theme": "budget",
    "zone": "national"
   },
   {
@@ -2368,50 +2412,6 @@
   {
    "title": "Budget 2027 : Enseignement scolaire - Rapport spécial n° 156 annexe 14 tome III",
    "link": "http://www.senat.fr/rap/l26-156-314/l26-156-314.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Agriculture et alimentation - Rapport spécial n° 156 annexe 3 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-33/l26-156-33.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Justice - Rapport spécial n° 156 annexe 18 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-318/l26-156-318.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Cinéma - Avis n° 161 tome IV",
-   "link": "http://www.senat.fr/rap/a26-161-43/a26-161-43.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Les moyens des politiques publiques et dispositions spéciales (seconde partie de la loi de finances) - Rapport général n° 156 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-3/l26-156-3.html",
    "host": "senat.fr",
    "site": "https://senat.fr/",
    "source": "senat.fr",
