@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "title": "BOFiP BOI-ANNX-000467 - 16/12/2026",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOci1sZmNXbDk3VktSdzR4RmZSaktDOGlhWTFDYkZKWHNBYVVkck9hX3RjMlFuWUE4cjZCN2tIUENwcmRVWDRkYXl1Y0Z1c2lDcDNhUERibWtqTF9jNmpuQnI1ZDlCVV9EaDFHWUNyRUN4a2w1SWk4Q1hud2p2WjREc3lqVXh0RzNLQTd3RlB3?oc=5",
+   "host": "bofip.impots.gouv.fr",
+   "site": "https://bofip.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1797490563,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
+   "title": "BOFiP BOI-RES-TVA-000281 - 16/12/2026",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaEJEWE9PaXJLeENfS0NsbkR5MGtrZGFJUkdma2RVWldHWFVMaTBKWTJpQlpEcTdOWkJZZXZTcW5RdDFfcFlTT0s4ZE9QMl9IMXlxbC15b080RW1uWFl1NXFMY29BaE9PLTNCS193bGNNbk1YVnk1SEk5bm5fRUxnQ3UyazRNSnZaVV9laE45Q2FoR0U?oc=5",
+   "host": "bofip.impots.gouv.fr",
+   "site": "https://bofip.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1797490562,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
    "title": "BOFiP BOI-ANNX-000215 - 16/12/2026",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSUo5NU1wMEdWd2FEdG01YkVaZHdHRDE3YnZGMXctSlluLWkta1phOTBCYnlnUUdQQmRsMEF2VXp1QXdRaWQ1ZG5wTzljV3QwOHFlNHRaRjdFdmNSUXJDQ2xKRjRkdUxrQ2hHWWJCSW92dUhxaC01Nnh2NVNGb3dIQ2FVdkFFdTlqZVVRaw?oc=5",
    "host": "bofip.impots.gouv.fr",
@@ -859,6 +881,17 @@
    "zone": "national"
   },
   {
+   "title": "Le logement au coeur de toutes les réformes",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObzNiRzRRNTlhUlRSaUNVZTl4dzI2NUIyV05YaW1vR2l6b18wN3RILTJuMVpJY2RuVFhkWHYxSXBVSWZMbWZNRVNnNlh4NEJ2LVpEb3Y3RWhRSm5ENWtHN0R2SjZyR0pJclRZZzFmeWl6NDlIZEdXdmNMQVNIVTE1aEdyN1lERzRuSm13TzA1QmJfYnA1aXhDa1Z3RmppWVBSXy1VSw?oc=5",
+   "host": "investir.lesechos.fr",
+   "site": "https://investir.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1796112000,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
    "title": "Pension alimentaire - Texte n° 204",
    "link": "http://www.senat.fr/leg/ppl26-204.html",
    "host": "senat.fr",
@@ -1629,6 +1662,17 @@
    "zone": "national"
   },
   {
+   "title": "Devenez contrôleur des Finances publiques",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSTFQUFJiUVZxaDFxYjJ5dkZvSVJlRkZHSGctYTRvWHo0eGlzeVNNSmltUUZGQkctYnVzRDNHVjdkSHpVVlFoNUJOejZFSkItVTFJVVJZcUh2dk45c3FKS0pLWERsT0w0aG9DUUk4eXp6UzJRaWhNWWowYkQ5bjVqYmVhbUlERnlpRG9oTzQ5OGlyTmJjbTI5SmJqWVNvZW1rVlJ3b0t3TWFBdUZKcEFSbXd3ZkpxbGNFTG5JQjhVYkRRY2FnVm51X1RXUGQtY1N6ajRtbURPbDVlMUVQZGVBQlBjR1lrUkk?oc=5",
+   "host": "rejoindrelesfinancespubliques.economie.gouv.fr",
+   "site": "https://rejoindrelesfinancespubliques.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1794988800,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
    "title": "Budget 2027 : Sécurité routière et CAS contrôle de la circulation et du stationnement routiers - Avis n° 162 tome XV",
    "link": "http://www.senat.fr/rap/a26-162-15/a26-162-15.html",
    "host": "senat.fr",
@@ -2368,50 +2412,6 @@
   {
    "title": "Budget 2027 : Les moyens des politiques publiques et dispositions spéciales (seconde partie de la loi de finances) - Rapport général n° 156 tome III",
    "link": "http://www.senat.fr/rap/l26-156-3/l26-156-3.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Sport - Avis n° 161 tome VI",
-   "link": "http://www.senat.fr/rap/a26-161-61/a26-161-61.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Jeunesse et vie associative - Avis n° 161 tome VI",
-   "link": "http://www.senat.fr/rap/a26-161-62/a26-161-62.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Enseignement technique agricole - Avis n° 161 tome III",
-   "link": "http://www.senat.fr/rap/a26-161-32/a26-161-32.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Travail, emploi et administration des ministères sociaux - Avis n° 159 tome VI",
-   "link": "http://www.senat.fr/rap/a26-159-6/a26-159-6.html",
    "host": "senat.fr",
    "site": "https://senat.fr/",
    "source": "senat.fr",
