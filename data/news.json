@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "title": "BOFiP BOI-ANNX-000215 - 16/12/2026",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSUo5NU1wMEdWd2FEdG01YkVaZHdHRDE3YnZGMXctSlluLWkta1phOTBCYnlnUUdQQmRsMEF2VXp1QXdRaWQ1ZG5wTzljV3QwOHFlNHRaRjdFdmNSUXJDQ2xKRjRkdUxrQ2hHWWJCSW92dUhxaC01Nnh2NVNGb3dIQ2FVdkFFdTlqZVVRaw?oc=5",
+   "host": "bofip.impots.gouv.fr",
+   "site": "https://bofip.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1797490561,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
+   "title": "Immobilier locatif : les bailleurs sous la douche écossaise du budget 2027",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOemZabTFCNEppUjhrcWNvQzBuVGt1SGRFaXhINU9zby01Q1hrakJfQ2Fkb29jMTJ6cVFfdy1aa3Fkelp6bzdBb0pRR29SVVVVUEZ1cjVIOVVUWVg0d1VROGQySE1TY2x6WDVheDJCRHREbEZqM3lHdXNsTG9OOFdSSUZ0b2o2T3ZJaXlEaXBDaVY2eHVlZUIwdDRUZUNsZGZ5Y1RTQXpxZDdKcXo2Z0p4dC0yandXMTRsRmdKYmlXSXh1ZFVB?oc=5",
+   "host": "lesechos.fr",
+   "site": "https://www.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1797487234,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
    "title": "BOFiP ACTU-2026-00186 - 16/12/2026",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OQ3gzem84MURxeFl5bXpqQ0UwaXJSeWZ0b1RLMjJBaW0xUVpCOG5PdUxCYk02Y0FURTlWenBaRkVoMDBLVTJOaGVZT3VLdDRQc2xxaExVM0E2amdLNlpEMFFmdS1xWEtZbGh5aE5OUy1fUjQ?oc=5",
    "host": "bofip.impots.gouv.fr",
@@ -9,6 +31,17 @@
    "tier": "officiel",
    "ts": 1797456579,
    "theme": "fisc",
+   "zone": "national"
+  },
+  {
+   "title": "Budget 2027 : les censures rejetées, le PLF et le PLFSS adoptés en nouvelle lecture",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaWdSSFUzMnFaSXd6Ni1sVzVEUkFFaEJJaHF6UzBhdXlBR05kd29Jc1pROXRIT1M1UjhOX1l1VTZ3MTlZS0VMOW9TeEp1YVFyRk83M2JSR1UtbzZlb1p4UFNTSDVkN00xRWtneHZMaXNvek1xWHhpeWE4RUhaZkpKSjJyNnFYTHl6Q2pQeVhuRHVxaXdSVURnSU1MUkNCWEJYTVp5c0hGbWZCcDVIYnFuUHotYlNtSjdpUlVxeQ?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1797442396,
+   "theme": "budget",
    "zone": "national"
   },
   {
@@ -41,6 +74,72 @@
    "source": "LégiFiscal",
    "tier": "presse",
    "ts": 1797375816,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
+   "title": "Budget 2027 - Rapport n° 284",
+   "link": "http://www.senat.fr/rap/r26-284/r26-284.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1797375600,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
+   "title": "Budget 2027 - Texte n° 48",
+   "link": "http://www.senat.fr/leg/tas26-048.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1797375600,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
+   "title": "Financement de la sécurité sociale pour 2027 - Texte n° 47",
+   "link": "http://www.senat.fr/leg/tas26-047.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1797375600,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
+   "title": "Budget 2027 - Texte n° 283",
+   "link": "http://www.senat.fr/leg/pjl26-283.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1797375600,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
+   "title": "Financement de la sécurité sociale pour 2027 - Texte n° 281",
+   "link": "http://www.senat.fr/leg/pjl26-281.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1797375600,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
+   "title": "Financement de la sécurité sociale pour 2027 - Rapport n° 282",
+   "link": "http://www.senat.fr/rap/l26-282/l26-282.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1797375600,
    "theme": "budget",
    "zone": "national"
   },
@@ -534,6 +633,17 @@
    "host": "impots.gouv.fr",
    "site": "https://www.impots.gouv.fr",
    "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1796630400,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
+   "title": "Le financement des obsèques : connaître les dispositifs de prise en charge",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSEx2Ung4Z2h1eXJhYlFfS3hvOTFDWngtZDZrdXByU1ctUkJMRWV1c3N4ZXJkWGNZaWY2TGx1WTZiRV9MQUdmRDNxLWVVTUEySTNhNll1UGtpYzFUS3FMWmlBakVRU21YT2gzTGtWSzZBSWpRbHZUYWFzMjJSazZ6eTRNZjNmdU05U1BoeHRrV1dlbHpvOWgzNnBfdUxDbng0dGtDVEMtWGNPaHNfR3BDTWZlSUw0cUMyanFrR1JxZV9iVWNnYUpPcw?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
    "tier": "officiel",
    "ts": 1796630400,
    "theme": "fisc",
@@ -2302,116 +2412,6 @@
   {
    "title": "Budget 2027 : Travail, emploi et administration des ministères sociaux - Avis n° 159 tome VI",
    "link": "http://www.senat.fr/rap/a26-159-6/a26-159-6.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Action extérieure de l'État : Diplomatie culturelle et d'influence - Français à l'étranger et affaires consulaires - Avis n° 158 tome II",
-   "link": "http://www.senat.fr/rap/a26-158-2/a26-158-2.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Sécurités (Gendarmerie nationale - Police nationale - Sécurité et éducation routières) - Rapport spécial n° 156 annexe 29 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-329-1/l26-156-329-1.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Sécurités (Sécurité civile) - Rapport spécial n° 156 annexe 29 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-329-2/l26-156-329-2.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Santé - Rapport spécial n° 156 annexe 28 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-328/l26-156-328.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Aide publique au développement - Rapport spécial n° 156 annexe 4 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-34/l26-156-34.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Action extérieure de l'État - Rapport spécial n° 156 annexe 1 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-31/l26-156-31.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Avances à l'audiovisuel public : France Médias Monde - TV5 Monde - Avis n° 158 tome IX",
-   "link": "http://www.senat.fr/rap/a26-158-9/a26-158-9.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Direction de l'action du Gouvernement : Coordination du travail gouvernemental - Avis n° 158 tome VIII",
-   "link": "http://www.senat.fr/rap/a26-158-8/a26-158-8.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Sport, jeunesse et vie associative - Rapport spécial n° 156 annexe 31 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-331/l26-156-331.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Investir pour la France de 2030 - Rapport spécial n° 156 annexe 17 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-317/l26-156-317.html",
    "host": "senat.fr",
    "site": "https://senat.fr/",
    "source": "senat.fr",
