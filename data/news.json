@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "BOFiP ACTU-2026-00186 - 16/12/2026",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OQ3gzem84MURxeFl5bXpqQ0UwaXJSeWZ0b1RLMjJBaW0xUVpCOG5PdUxCYk02Y0FURTlWenBaRkVoMDBLVTJOaGVZT3VLdDRQc2xxaExVM0E2amdLNlpEMFFmdS1xWEtZbGh5aE5OUy1fUjQ?oc=5",
+   "host": "bofip.impots.gouv.fr",
+   "site": "https://bofip.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1797456579,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
    "title": "Entreprises familiales, le pacte Dutreil et les nouvelles mesures suffiront-elles à éviter la crise des transmissions",
    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMGVzaldUMnl4N3BZZ3ZDeTRsNW9nTWlfU1Jmamc5OHZRd0t5TU10Ny1uRHE0NlJyVUMtRHM4Zkp5akUwbU1CS09vZGdFei11RVFULUxDYXhQNHhzYzJEcHpRQ2ctaUFtUWtLeXJQY2t4Q3RtdDY3SVZWT2NnaEk5cmdubXZ2Y2Q5VGU5M1lWZWpOM25RRGZkOWU5X0djMmlJb0tSWWdFZmhib09NcERqdDJFMmZvNHNUYks5VUdLMC1LRTFjUEtTTW9pbjJyaGt0OENzcmdfdTdkWThiU0xBblJuSVREbHZRd2Q4ZkpXZkl5ME1keE9Pa0hxTTBGMk5Z?oc=5",
    "host": "investir.lesechos.fr",
@@ -261,6 +272,17 @@
    "source": "Public Sénat",
    "tier": "presse",
    "ts": 1797003189,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
+   "title": "Impôts : que contient précisément le nouvel amendement sur l'apport-cession qui pourrait survivre au 49.3",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPM01vUkxyQUo2RDF1bk1SVExqQ3RiRkthMjVscXV4VzVqcWZDVV9RR1ZWMzhpeW1WbkNvVjBiMi0tM1Q0aUs5ZHNsQV9rLVY3VS0wRElfODh6V2FPcGllaV9fYURYVFk4UnprcjhSZTRwcGhydjZsSklfNnp1S2M1Y2t4aE8zaTljd1FuRTRMT2pxM0dPTXE0UWRiN1g2YzFtZlZmeUxxbHBPMXNUWlJOS29vN1JiWENtNkl6c1N3emVGdU01VWxNaC0wTDBQTjNNUkJpOGVPdUFyQ0Nyam4wMS1yblJYbUk?oc=5",
+   "host": "lesechos.fr",
+   "site": "https://www.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1797002741,
    "theme": "budget",
    "zone": "national"
   },
@@ -672,6 +694,17 @@
    "zone": "national"
   },
   {
+   "title": "Budget 2027 : le Conseil des ministres autorise le recours au 49.3 sur le PLF et le PLFSS",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTFhpVGFobG9IQ2hzUlZaS2FYdFpOR3EwTVNSckRJeHdrcjBsVjVzdEFIMDg5LXEwYm53NWV1MGRHS2NLQmRZQkRadWxja0J3Q1p3YzhRMEdlY3UyQmpHWVZONlNiRkI5RDFlaWhCSXdsejViODhBR05YMHlKejFnYkhaTGVBekgyYmlKZFlkdE5XOTlLc3NkdFdaWjlXSFEtVG9YSFF2Ukd1ME5qYlpyaWMxYXZoM3c?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1796198400,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
    "title": "2025 Activité et impact – Tome 1",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZUlBTk5xcWJycVVpM1BnM0tYd3hjMTNiVGVnWUVlQkFmYzFuOWlrbXMycndyaFJldTMweDBzZDlpOFVzZm1JVkdEQ0RVNlVRNHRDeEFQZjBzM3lDV2hLN0lpNFZrSEhNTjhUdGV6ckJHUXllYm9oc1ROTll5aTZYMHpGbVBrMWpZRXNDeTBlOU01THgxZXN0UzQyTjNBMVpqTG5ZaE1ZdFlOWWdSSDRYQlRiOEhzZlFzemt4RG1ScTU0emF0?oc=5",
    "host": "economie.gouv.fr",
@@ -980,6 +1013,17 @@
    "zone": "national"
   },
   {
+   "title": "PLF 2027 : le Sénat épargne le plafonnement des amortissements sur les locations en LMNP commencées avant octobre 2026",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS2liOGNacnpYcDc5VjVNZEdiWmtadHdqb0hGcWRTZ0dYeXRpUVhUcllOamJsWTdEVi12SUc2NEF5NktMc3FQMTJWZTdZbEtMOVlJeXVxSGFXdXJKRjJ0aEp1bl93N2ctbF90TzdrSE1aeFNqTlJEbEV5eFl4aXdGUm43bUlxXzhzT01ZaVFXb29GaWNPYk1HYUV2NmtjTW1Ga3FTalFLMUFRVVVUelU3d2JtVlB6MHFVVkMtSjhBYVRqZ3NRaVdKUXBzVmlRd1N3STgyZFdNVkdidlRwRlE?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1795680000,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
    "title": "Financement de la sécurité sociale pour 2027 - Texte n° 195",
    "link": "http://www.senat.fr/leg/pjl26-195.html",
    "host": "senat.fr",
@@ -1088,6 +1132,17 @@
    "ts": 1795507200,
    "theme": "fisc",
    "zone": "dom"
+  },
+  {
+   "title": "Héritage et donations en France : les clés pour anticiper la transmission de 9.000 milliards d'euros d'ici à 2040",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQM0d1RWVOTU1hM3FaTFZja0xtU0J3Nnh6emd5VjA4UkpmMk5qeFJiR0RZb3NtNmd0dXhFeGVxR1hXVkJMMG9yNFFqVnpsUm9QbmhfSTJweFUzdksxWkcxXzZTS0VxWkpxZ1hJZUhIN0VHZDN2U0tEal83ZmZaM3Ftb21wektvdzAzQTZVblhuRnk2eFkwQURTdXpSNURGbW5OVkdrWE1hdGR5a2VEeWpfVm4zNjhZdzZhbXFHQVA1bkNtaDdxN0huS2FTVnlLMUhkZVBTdGVHY1BFN05zUFFOS0tFcWNZMUhZalJHeEl4eW9ocGlDSGc?oc=5",
+   "host": "investir.lesechos.fr",
+   "site": "https://investir.lesechos.fr",
+   "source": "Investir Les Echos",
+   "tier": "presse",
+   "ts": 1795507200,
+   "theme": "fisc",
+   "zone": "national"
   },
   {
    "title": "Projet de loi de finances de fin de gestion pour 2026 - Rapport n° 186",
@@ -2357,61 +2412,6 @@
   {
    "title": "Budget 2027 : Investir pour la France de 2030 - Rapport spécial n° 156 annexe 17 tome III",
    "link": "http://www.senat.fr/rap/l26-156-317/l26-156-317.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Économie - Rapport spécial n° 156 annexe 12 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-312/l26-156-312.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Défense - Rapport spécial n° 156 annexe 9 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-39/l26-156-39.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Culture - Rapport spécial n° 156 annexe 8 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-38/l26-156-38.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Défense : Soutien de la politique de la défense - Avis n° 158 tome VI",
-   "link": "http://www.senat.fr/rap/a26-158-6/a26-158-6.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Défense : Environnement et prospective de la politique de défense - Avis n° 158 tome IV",
-   "link": "http://www.senat.fr/rap/a26-158-4/a26-158-4.html",
    "host": "senat.fr",
    "site": "https://senat.fr/",
    "source": "senat.fr",
