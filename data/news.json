@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Simplifier et sécuriser le droit immobilier français - texte N° 260",
+   "link": "http://www.senat.fr/leg/ppl26-260.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1797559414,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
    "title": "Donations, assurance-vie, loueurs en meublé… Ce que le budget 2027 devrait réserver aux épargnants et investisseurs",
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdnJKdm1pMGRoR3BUc0ZhNWVBdENPVTlKaVEyeGI2azRGbVpFQkNCNGY0QWlhbG1zNmRzeWd5VTBZclpXZzF5SDhxbnhtdGpBemQwMUdzR2VETEl1Z256QkMtVXdqUTdlRkZUYWNhLV9lTHJWbko2VTQ0bFl5Z3JuSGN1ZHNOa0NsTUhCTHo5WFZRR0JCSmlrZ0dOeTFQU0RUcVdnLXFUWHJhWWtxd0lLMTV1bmhidWlyQjJVQl9ZRlZmcEVDS2hqS2VZXzZiUFhsM2tvOHlFSXg1UXltdnpTVzZQVGVFa01wQUNheDRrR09oZkdabTdEVEpTQQ?oc=5",
    "host": "investir.lesechos.fr",
@@ -20,6 +31,17 @@
    "tier": "officiel",
    "ts": 1797532441,
    "theme": "fisc",
+   "zone": "national"
+  },
+  {
+   "title": "Aides au logement des étudiants : dès 20 ans, les familles aisées devront choisir entre l'allocation et leur avantage fiscal",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMkVldmNhSXNCT3JacHlPSzJkNXNSazlvSko3MzJJZFVpTnpvLUlfUURqMlRRMTJudkhObllOVTk0dE9neFlVR0pfRDBJb2xacUF3NjMxYktIeGt6SVRwNlJQUDNFMC1fdHNHMWR3SHNta3I0UzlsZWdSTDRLcTNhdUZLQVJqckdRc3Rhd2d2Wmk2WjF1THE1czhGQWVZb2k5?oc=5",
+   "host": "capital.fr",
+   "site": "https://www.capital.fr",
+   "source": "Capital.fr",
+   "tier": "presse",
+   "ts": 1797531783,
+   "theme": "budget",
    "zone": "national"
   },
   {
@@ -562,6 +584,17 @@
    "zone": "dom"
   },
   {
+   "title": "Facturation électronique 2026-2027 : calendrier, obligations",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUDQtWHVEVzVZSTFWNjRrb2NwY1gxck03cnY5b1c5YjJGS2Rnem9aMXA0VFJHOXVsbmNnb0hSN2JCNWUwNVRfZ2FKalRuRUFIOUFsbWYtXzVpbC1qS3laNWJDWGhpLVFDUVRGQVdNSU1YM2R4V1FyZkl2QVFqalFWS1FtMUpVdGU2eTVBY1N0RVV4SUk4am1GUGFn?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1796878800,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
    "title": "Budget 2027 : Stéphane Fouassin appelle à préserver les acquis du Sénat pour les Outre-mer",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR2VjVElOODYxRDZLRjlJeTNuXzhSQUJaWFFCSEJPeklCRUZ5VG1WenQwekk5NTBnaHFUdi1BdnBkNGl5bEVCZDdaaUpUdUNTNWhKY0kyZW9Od1ZJYTFicjc3SVA0THhsYUFJWmktT1VwUG5wb2h6MWdFcnoxR3dRcHR6OENzT29uaGMtM0tYQlI5U3NvQmFhX2Nrb1FDbGJxR0NBR3FnUXFuMXNvMUpQclloUVZGQQ?oc=5",
    "host": "zinfos974.com",
@@ -804,6 +837,17 @@
    "zone": "national"
   },
   {
+   "title": "Impôts : attention à l'actualisation automatique du taux de prélèvement à la source en janvier",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcExMdy1HQlZBYlZmSnpocVctMjY3dFhBOEJRd3R6ZVFZYkhiYTFXTkhrNnoyWHV4bG42ZEwzT2hXRjVpRklTWEtuTUJUanA3WVFpWENvM2JQVWpGZHNQZnNadEwtYnJFb2xTaEF0WU10RVlmakNyZWo5VnVmQkd5cGtMVm1HUHRIUDFRVDA3SHhmMmRrak5laGRBNXprbFhPQ3FmaXcyTmtoYWduRGVWNjhIdjNENjV2Ti04Y1ltR05lc01GbDYyUEpjcDh0TjcyeHVTdkpsVzNoUkRoNVRn?oc=5",
+   "host": "investir.lesechos.fr",
+   "site": "https://investir.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1796284800,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
    "title": "Tiers déclarants",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5TXloSlhLOUI3QkpGUExTS3ozVnBHQlNQdGF2MzB5cXI2M3FLRWxCbklCRk1PS2RVZS1lN0ZBOEZmcU5tOGY1T3FxQzFESE9qN0dabXdQQjc?oc=5",
    "host": "impots.gouv.fr",
@@ -933,6 +977,28 @@
    "tier": "presse",
    "ts": 1796112000,
    "theme": "budget",
+   "zone": "national"
+  },
+  {
+   "title": "Les recettes fiscales collectées par la DGFiP sur les trois premiers trimestres 2026 : +3,6 % par rapport aux",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSEVRTjl6eEFycWU0dmxid3RsazBlZEN1Y0VUSnFiN1lnb2hKZ1RuQW9sUHZXOU9HZ2J4SGhhaFYzM2ZBX0xjQlNCUE9rUTN3eENGZkJzdTQ0eENNTmp4bGFFM1BKT3pWeFFvNFhDd2RTMFZMS0IyVTEwYVNwM3gwOWJYbjY4QVNac20xa3MxeGFXWXByN09ON0s1YnJLbzdFVVBkVVBnTkVqU0loWFBpbEdrZFlMOUVScDVJNUJwWjJCbzBTVkE3d2NZdWtMdWc4c3NPc1gxTUlSRnJsVTBwQ3g1dHJTbGlPM0pEQw?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1796112000,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
+   "title": "IFIP/ATT – Rédacteur au sein du bureau B1 - Assiette de la fiscalité des entreprises – Section 2 H/F",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUWFJNmhjLUZBQ0pWT0t2Y2lsSU1aa2NYc3JUbDZqRDZpV3lIMWpUTERxcUsyOHpDZEFnSlRmUDljMUpDdlk3OEtOUnRKeV9rRmxmUUdGNzZqSnROM3o0Z0Exa0ZDZ0tiR0d1el9OVjJncWlhY0VqS0d0eDZidE5WUTBjRWFQa0hGY2I0TXRiTFZNREtYaGxzVEU4cWZMbDVJNWNORUdveDZRdk5idVdwUjFpU1k1YVhqOEJCbUdBWmVhMkZMbmRaWG5jSkVOMkYyQWpiSkUyLWZxYVZGbUR5S2tsQ1lCb3VRendKMXhMdU1HeGM1eWpMZFIzcUpwOGYyWGthcVMwb2JZU1Vv?oc=5",
+   "host": "passerelles.economie.gouv.fr",
+   "site": "https://passerelles.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1796112000,
+   "theme": "fisc",
    "zone": "national"
   },
   {
@@ -1332,6 +1398,17 @@
    "zone": "national"
   },
   {
+   "title": "PLF 2027 : le Sénat fiscalise les IJ d'ALD et réduit le plafond d'exonération des apprentis",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcmFBVHROUFE2TlFfOHpqQzJQdUpqMTY0bVRScVF3SlNROERDZi1UZkNiYmVIdWIyZVRKS09ZM19NZV8xbF93Z0dmaUNscEt6YmNOUXVOTk8yM0s2MWZLbTVETEc3LTZWcnlCaDlkRUlkX2N2RlZaUUMxV0p0NF9zNzhNYkw0OUtGLXYwM0N0Zm44QndrVVlGalpHSm1wTjJrQUg0NmhETXhrX2RTeVZjV25mb1NhaUtjSy1JaXJ6YXh5dw?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1795507200,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
    "title": "Projet de loi de finances de fin de gestion pour 2026 - Rapport n° 186",
    "link": "http://www.senat.fr/rap/l26-186/l26-186.html",
    "host": "senat.fr",
@@ -1714,6 +1791,17 @@
    "tier": "officiel",
    "ts": 1794988800,
    "theme": "fisc",
+   "zone": "national"
+  },
+  {
+   "title": "« Management package » : cette nouvelle bataille fiscale qui se joue en coulisse",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZTBWSnVSNnFoRExCY0Y0UXg5TVpLV2FoYm42eWdaN1QxbERGWUVTQzVoVjQwV0RHTlZYM3o4R0VQTjFxNENTVWliN1UwTmU3RFk3ckdYcmRMc3hzWFlBQWlwVE1kYzJqMk02TnBtYmJVdHFJTGR6a25DM296SWxhVV9mQ3BFWmUwU1NsVi1rbzF6cWRkQ3M0QmZUY3ZsQUFMRFRCdDltdEpjb0N0TmN4aF9MQ2otTXE4NUNSWDc3Wk9ETmc?oc=5",
+   "host": "lesechos.fr",
+   "site": "https://www.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1794988800,
+   "theme": "budget",
    "zone": "national"
   },
   {
@@ -2324,94 +2412,6 @@
   {
    "title": "Budget 2027 : Cohésion des territoires (Logement) - Avis n° 157 tome VI",
    "link": "http://www.senat.fr/rap/a26-157-6/a26-157-6.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Recherche et enseignement supérieur - Avis n° 157 tome V",
-   "link": "http://www.senat.fr/rap/a26-157-5/a26-157-5.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Forêt - Avis n° 157 tome IV",
-   "link": "http://www.senat.fr/rap/a26-157-4/a26-157-4.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Économie - Avis n° 157 tome III",
-   "link": "http://www.senat.fr/rap/a26-157-3/a26-157-3.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Écologie, développement et mobilité durables (Énergie) - Avis n° 157 tome II",
-   "link": "http://www.senat.fr/rap/a26-157-2/a26-157-2.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Pouvoirs publics - Rapport spécial n° 156 annexe 23 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-323/l26-156-323.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Direction de l'action du Gouvernement - Rapport spécial n° 156 annexe 10 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-310/l26-156-310.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Relations avec les collectivités territoriales - Rapport spécial n° 156 annexe 26 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-326/l26-156-326.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Conseil et contrôle de l'État - Rapport spécial n° 156 annexe 6 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-36/l26-156-36.html",
    "host": "senat.fr",
    "site": "https://senat.fr/",
    "source": "senat.fr",
