@@ -892,6 +892,17 @@
    "zone": "national"
   },
   {
+   "title": "Budget 2027 : la piste d'un nouveau geste pour soutenir le pouvoir d'achat des fonctionnaires",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQVY1UTJ3SkdFdmEwN25CTmkzTDNrNFUwbTg5akl5OVZNQWhtZUZiek5vcGdEZHpzVEluV3BwLWNWcTZDM093X0Z2cDJXMl84bnk4a1RrQ19hd3p2NXMtVG0wdTN4R1RnX2poaTRZUk9lTWxESlk4MUZxWElTZ2d3UzBiX25wWlA3TjFjZjlUZDYzNXd3cmhtMEhXSXVqZTZKSk1sOTFjM0c0RTNnMTJvQUlrbmk2eE5acDVPQjNxeW15YWU0TDViV1B3VEp3VkgycGpUdHhvS1hCNVpQWHRHb1lWY29mZHhkMnc?oc=5",
+   "host": "lesechos.fr",
+   "site": "https://www.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1796544000,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
    "title": "Comment a évolué l'impôt sur les sociétés en France ?",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSW5VWXdmelEySDRWOHprMzJpemRySDFlZlFlSGhBZm42RWlZRnJObXplRUFwaEdWMmp3aUtwSFNUT2Q0aENSRTJfYXlPbzBBNTV6dFhxU21lWnRUR3hEQ1k5bXJ2cUhaSUdFWFRtSFNGMW1pcjRabUoxWmRXWEQ3aHhFeE1UX0J4bUt2bEV5UG5VUVc4Y2tqT3JlVGFjS3FFNHdiQTJGTWc2a3dRdDVTRWxKSERyUQ?oc=5",
    "host": "lesechos.fr",
@@ -900,6 +911,17 @@
    "tier": "presse",
    "ts": 1796457600,
    "theme": "budget",
+   "zone": "national"
+  },
+  {
+   "title": "Stratégie pluriannuelle des financements de la transition écologique et de la politique énergétique nationale (SPAFTE)",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV05ablZCVVBuWkRaN1FpYkstT1F1WF90eGhUSG9wR2NwTmNKbXdBaHFYQTZlZjlEV0lwQTJaSkIxUFM2TWZnNGZHT2p3MFVyVWROMU9nZDRKM0RzTG1YLWFvemp1N2tBRFpWaTFjVXhVWVd3NDBEbU9Md2JPQ0pBWERUSnhxNFN4RHpmcFkzYnZ2WXV5QkxjNXN2Z3dTMkNrdnpEZEFhWm9EbW5jREk3dTFYVGI1aGppLXNzb1pfSWJUdw?oc=5",
+   "host": "tresor.economie.gouv.fr",
+   "site": "https://www.tresor.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1796425431,
+   "theme": "fisc",
    "zone": "national"
   },
   {
@@ -2390,28 +2412,6 @@
   {
    "title": "Budget 2027 : Livre et industries culturelles - Avis n° 161 tome IV",
    "link": "http://www.senat.fr/rap/a26-161-44/a26-161-44.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Presse - Avis n° 161 tome IV",
-   "link": "http://www.senat.fr/rap/a26-161-42/a26-161-42.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Diplomatie culturelle et d'influence - Avis n° 161 tome I",
-   "link": "http://www.senat.fr/rap/a26-161-1/a26-161-1.html",
    "host": "senat.fr",
    "site": "https://senat.fr/",
    "source": "senat.fr",
