@@ -1585,6 +1585,17 @@
    "zone": "national"
   },
   {
+   "title": "L’ANC répond à la consultation de l’IFRS-IC",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qRkFKT0NOUko0c2JJUjB0SkFMT3VhdDdVRE5YMUlkdm1Kc1Z2cl9ISWhHUjdEMkhZc0FiNUZYSlY4c19nb1E3VmlFdy1vTi15Yjc0YlFzNVJZTFRoQXl1bnhlNjczZjJPeXhzQ3MtZVZOUGc?oc=5",
+   "host": "anc.gouv.fr",
+   "site": "https://www.anc.gouv.fr",
+   "source": "anc.gouv.fr",
+   "tier": "officiel",
+   "ts": 1795680000,
+   "theme": "compta",
+   "zone": "national"
+  },
+  {
    "title": "Financement de la sécurité sociale pour 2027 - Texte n° 195",
    "link": "http://www.senat.fr/leg/pjl26-195.html",
    "host": "senat.fr",
@@ -2407,17 +2418,6 @@
    "tier": "officiel",
    "ts": 1794470400,
    "theme": "compta",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : LMNP, PTZ parentalité, ce que la commission des finances du Sénat propose de changer",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT210UUJHWER4b1BVNjc4dHNfWmxyYjlQbjY2VlZVaUlwVmZPMGFwamh0SEY4T2NUV2ZIMFZxMTVzRWtneVNSekJqTzJrbnFibnZ6SjFzREFTNEFiT2NjNDRSa01tVDB2Z3VsQUpPaHVVOGlaQXRWT0daMy1odTV6UFhySEpZOC04c3NoLXBBaERyTDhiNVJPMUx1b01nZklDM0RuSEhSQmxIMzhNajVlV0xFWmZMUEtsVkFDV2wzaF9XZ0V5dVlqZ3VHWVl3bVNhbUE?oc=5",
-   "host": "capital.fr",
-   "site": "https://www.capital.fr",
-   "source": "Capital.fr",
-   "tier": "presse",
-   "ts": 1794470400,
-   "theme": "budget",
    "zone": "national"
   }
  ]
