@@ -1035,6 +1035,17 @@
    "zone": "national"
   },
   {
+   "title": "MINISTERE DE L'ECONOMIE ET DES FINANCES - Conseiller en centre de contact des professionnels (CC Pros) H/F",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONDJJem1oUlh1VGphTVJhVFBGY0hNZ0ZXV3J3amhaRG1uZko0ZzFoZUh2NGdqMDFUb3dBaWppQWpRSVBRZFg3RVFjUnVleFZQYVpHbmx5Z0lXOWF4X3BMOWZoMm42b2ZzdzRTMFUteHdLNlpSREN2OHNreDZOWjU4eHNBeGVUOTJ1dmhVazZUUVFDTGg2MTJYRk9fMmg5eWRfRFFsZmVtTUV1eGN6Q0V6UTN6aW9PMDFTR2JZQ2h3OWcybnZsODBYR0lRUjFYQQ?oc=5",
+   "host": "passerelles.economie.gouv.fr",
+   "site": "https://passerelles.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1796205754,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
    "title": "Tiers déclarants",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5TXloSlhLOUI3QkpGUExTS3ozVnBHQlNQdGF2MzB5cXI2M3FLRWxCbklCRk1PS2RVZS1lN0ZBOEZmcU5tOGY1T3FxQzFESE9qN0dabXdQQjc?oc=5",
    "host": "impots.gouv.fr",
@@ -2401,17 +2412,6 @@
   {
    "title": "Budget 2027 : Direction de l'action du Gouvernement - Publications officielles et information administrative - Avis n° 162 tome IX",
    "link": "http://www.senat.fr/rap/a26-162-9/a26-162-9.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1794438000,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Administration générale et territoriale de l'État - Avis n° 162 tome I",
-   "link": "http://www.senat.fr/rap/a26-162-1/a26-162-1.html",
    "host": "senat.fr",
    "site": "https://senat.fr/",
    "source": "senat.fr",
