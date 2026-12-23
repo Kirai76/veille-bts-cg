@@ -1662,6 +1662,17 @@
    "zone": "national"
   },
   {
+   "title": "PLF 2027 : le Sénat adopte la partie recettes, avec un déficit porté à 5,1 % du PIB",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWRSUzF6anltVjdJU2N2YlByS0JGM3c4ZW5talBHeWtiVUZ3NjVJb0xybHhheGVOdFZJZ2RuVEtDdlRuUXpPMlFpZHp1Tk5yNWltYzgzcDJxbC1DNzg1OS1ZTnBrM0dpeXV2V09mRlprNS1RU0RQUjgtTlRjRGVPZWo1NWIyYjVkdTg0YUlPM1RHSUhJQ1M1cTd0eGJwZU80b3pPaWZObUJtOUtrWmlKMEhJWTE?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1796025600,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
    "title": "Résidence secondaire : votre taxe d'habitation pourrait être majorée jusqu'à 80% au lieu de 60%, vote le Sénat",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc2RCQmw1YV9IZEhnVkZsVGsxNFBlU0tyalZXREtKd01JZEpub1FHUlByd1UxQ1Q2X200X09aS0c0N0ZVMWhjZ0NCWEZ5WEFnR3FmQlBUcG1pQWdFbk1jcDJqQnd0a1RBOWhUU0VoWVZDRHQ1SHRPbHZvWUJrbFFWRFNWVkhrZ1hjdmZ2dks3WEJ4aUJVX3N6SDhETml0dUpXd1VJZWxOdE1oUzB2d0NoLTNqc01NSnlfTDY0c2ZtMGpnWjliRVBNWDFSd0tNS0NpLXVLVXdvVnFORWRCV3h3bQ?oc=5",
    "host": "capital.fr",
@@ -2003,6 +2014,17 @@
    "zone": "national"
   },
   {
+   "title": "IFIP/ATT - Rédacteur - Conventions internationales et prix de transfert H/F",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYy1YY0stckFGb0p5NzdlTU5qcHZHd1B4QmJFanZBV3BsSnVOZUs0RXo5SDVIcXBFNHJPandLdFBZMXBhZldvczFacEh5Y2hlYk4wYWtNMW92RUNRTnpWMWF2b3VsNnJIeUxwQUtzN2Rha2E3bW12RXZtdHRBLUd1c0dWNDBsSFdseDZkcVFtbHN1WnBnMmtTcTBfUFZNMWtiREEzS29fbnZna3ZlSjdPcmlESEk3dkZRNEtDY0NzZ2JWX1FmVEEyckcxTmV0WFFWTTdwdjNLS1pmdw?oc=5",
+   "host": "passerelles.economie.gouv.fr",
+   "site": "https://passerelles.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1795593600,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
    "title": "Budget 2027 : Administration générale et territoriale de l'État - Rapport spécial n° 156 annexe 2 tome III",
    "link": "http://www.senat.fr/rap/l26-156-32/l26-156-32.html",
    "host": "senat.fr",
@@ -2188,6 +2210,17 @@
    "ts": 1795420800,
    "theme": "budget",
    "zone": "national"
+  },
+  {
+   "title": "Tout ce qu'il faut savoir sur les droits de succession et de transmission en Nouvelle-Calédonie",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaUlLcnZMclVQWlozWEc3djZGQ05waUtBdlNaSzBzWWgxYmFvU3NRWHU0UzBIUlg1NnQ5QUdCX2lPSTRDbnE0VjlHeUtwWFdwWUs5QjVvNG40ekptX2N6dVZnRkZSOFZDcTBIRmF6RFU1WFd6WkdfYzQzaXVTeTltMU8wLTJXYWNjbXpRcS0tUnN4Um9TUWE3SWVYWGxxTVY2dVluR2hWRHFqSmZ1YUdmWXlUMUk1SG1Mb3VUNEZERFh6RU1jQlkybTFQWXRUcHUwUjRxOEgwTUk5TUtEMEZzZU8yMExSc1J1T2ZN?oc=5",
+   "host": "la1ere.franceinfo.fr",
+   "site": "https://la1ere.franceinfo.fr",
+   "source": "Outre-mer La 1ère",
+   "tier": "presse",
+   "ts": 1795420800,
+   "theme": "fisc",
+   "zone": "dom"
   },
   {
    "title": "Budget 2027 : Cohésion des territoires - Aménagement des territoires - Rapport spécial n° 156 annexe 5 tome III",
@@ -2384,39 +2417,6 @@
    "source": "senat.fr",
    "tier": "officiel",
    "ts": 1795042800,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Projet de loi de finances de fin de gestion pour 2026 - Texte n° 34",
-   "link": "http://www.senat.fr/leg/tas26-034.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1795042800,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 - Texte n° 155",
-   "link": "http://www.senat.fr/leg/pjl26-155.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1795042800,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Patrick Martin (Medef) : « Au vu de l’effort demandé aux entreprises dans le PLF 2027, celui des collectivités locales paraît nécessaire »",
-   "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOQ29uVDl5VUVVX29ueWlwZjNXeWZ2dkh1dmZWc3hyYldKbWZNcnVGQnlrVDZ2NFh3RmJYRWYxNHV6aUo1N0VLZkJkM3lhQUt6UTlJSGJxYUw4THhZQm91dWFMbFJJUkhhTTdZVmFUWWZKVnVUZUVteXlMMkJvVml5X1JZVUE3TDNfaFdxNm5vUGFhTURla1ZDRktBVFNzR1R2MVY4YzU2dDV4Nm9PM3k2eV8yU2Raa2s2Vk82YU1LbWdVRklSOFltQ25nUnJ3WjY2ZXFWdi1jTHBMV0p1SlVvZWR0TUpXWEtjWU44YkYtbExEZmRYb0I1UDFQcENtODVrY2pObUxadkRVcEszOEVqUFZ1VlZhOEQzczFTTG0ta2ZxbVRsNGtIX2xIbmlBWFVSVnVRakZhME9DOFhqRkcyM3p6TEpVNUk3V1VGVF9PVzlROFhaalcybXJaTjlpekxRMHYtaTdB?oc=5",
-   "host": "lagazettedescommunes.com",
-   "site": "https://www.lagazettedescommunes.com",
-   "source": "La Gazette des Communes",
-   "tier": "presse",
-   "ts": 1794988800,
    "theme": "budget",
    "zone": "national"
   }
