@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Loi de finances pour 2027 : les principales mesures concernant les professionnels",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYzFqYUVMZHRBQVZZZld0ZXI2cmYxUk4xT0ZOOWJ2ZzNrMWVFemtob2o4b1ljT19Dd0tUN1VJdm9aeUFZSV9NZUNMY3AtejZJeVRqdWNPT1lHaFAwN1k0V1hrUmdrREw1bXB2UHFwNTI3c21qS0s0WER2OTFaTmFEX1JDNVBTUmRjMjBmRENhUFNNM3lmTm1uTUE1V2ZDRnFhU2RxNndTc0ZDTmhUcGVVV3NjUzFrRTBMZUN3?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1797980859,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
    "title": "IDIV CN/AP - Adjoint(e) au responsable de la Brigade de Contrôle Patrimonial (BCP) H/F",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUWp2X1lmNWg0LW5lTWFLd05NbjBGYXdYOHlwY1djVDVYSzJDbGlONU9adnBldFlHWkdqakJVSVZlR3pQd2lHRjA5dV9ySWxfOGp0VXNsWEFYX1M1WGIyblpmejJEQXdGaDktTExwaldVREh0Ykc5dWRqdTZDcFFCUzV2OTU2X1pidjk0Zl9Za3owUjFYLU5hMFNBSVl4WjlvLW1OSlZkUjlRVGNQOThJRmNsQ2haODVQSlo4cDJfalVEVllCWk4xVDQ1aTVSUE50dDRBZnp1UHlrc1p5X0g1Z1A4OWhLaGc?oc=5",
    "host": "passerelles.economie.gouv.fr",
@@ -580,6 +591,17 @@
    "source": "impots.gouv.fr",
    "tier": "officiel",
    "ts": 1797431089,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
+   "title": "Succession : abattements, démembrements, assurance-vie… les stratégies pour alléger la facture successorale",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdGwxQ2FMUGVkTGpDQ2VKdXotMnJrN3Y0WXlEZzRVSklLbVdCdXU3aExxRG1ESlI1XzdsNDlVMC1NZnJnb1BsazUzR2UyTjBzVXFrOGh1ZkxsZDF4Q3JrMTJJU3AtQ0xCZHdvU3dWRU4xYk12ZlNhc3ZXSGFLRUVONkN2OTZ4OVk2REVtdjNGT3l0MHhSd3BTbzh3dkNnd2RYdlY1WUZrZVNEMmp6MHVtbXFQekZGLTMycDByYkdhSEU4VW1TUjFMRXFyX0VWVWRwVC11aDcyUXVTWVVEN1BjSnY1Nk5zMTNPb2Z4SVdR?oc=5",
+   "host": "investir.lesechos.fr",
+   "site": "https://investir.lesechos.fr",
+   "source": "Investir Les Echos",
+   "tier": "presse",
+   "ts": 1797429933,
    "theme": "fisc",
    "zone": "national"
   },
@@ -2393,28 +2415,6 @@
    "host": "lagazettedescommunes.com",
    "site": "https://www.lagazettedescommunes.com",
    "source": "La Gazette des Communes",
-   "tier": "presse",
-   "ts": 1794988800,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "« Toutes les cessions sont interrompues » : la réforme de l'apport-cession continue d'affoler les chefs d'entreprise",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSkI3dFMzZ01lNTB0cWU5UmR0VVdPUXdxVllDS0JycjYzVE5RdDJndEctN25yMVdEdGluQUV1bmREYzREUXVpQUFxQl8tVHNPRWVERklxSkUydGxsUTdoR21nVy1NT1hidlJqaEhueEVVcHJSdHNhaDJFb0JsUC1wMDE2amZ4VTBPU0VOZm1pci0yMXFDTHNCVURsN0w0QmlpRUZ1Q2pmZXlxN2FIYU55cUs1NF93X2hQRDF0anZkamh0T093WWNHYWZHXzZVNFVjeVRMRW9Qak85QWd6NXBGMnVuODA5OGFBRmc2S0FobFd1dmJlMUU2enFZSnQzWUhUR1E?oc=5",
-   "host": "lesechos.fr",
-   "site": "https://www.lesechos.fr",
-   "source": "Les Echos",
-   "tier": "presse",
-   "ts": 1794988800,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Impôt sur les sociétés progressif, « pack natalité », ISF climatique… la recette des sénateurs écologistes pour le budget 2027",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZFZac3kxekU5RGRSYlJTWm1JVW1ScEctSk43MVNGcWoxOGkxQjA2UVZkbWRYVko4MEI1VXZHLWRidnk4X0ZveXk2b2ZJZFJJTDQ1Q3V0M0RwNndyeFJUYjZrMU0tY0M5T3g0NVVVUTZhUlV2dndUa1R2QkE1UTBZUkFVQ3BaS3huU1RzdUQ4d0lpZmdaTmk3Y3VzOTJNNDBybEJ4azY0cEJCWEJZeFZoWEtoWUNxT3JwendoOWN6ZGtPV0tKMmw3YUx6SUVwSFdZSkdmQ1kyZF9nUTN0dWFSZW9aQnE3WnA0WE0zeUFzdU1neElYc0hibTk2WVlEblEzWTJxa1RtUQ?oc=5",
-   "host": "latribune.fr",
-   "site": "https://www.latribune.fr",
-   "source": "La Tribune",
    "tier": "presse",
    "ts": 1794988800,
    "theme": "budget",
