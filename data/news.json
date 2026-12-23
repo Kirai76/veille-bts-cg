@@ -210,6 +210,17 @@
    "zone": "national"
   },
   {
+   "title": "TVA e-commerce : les diligences des plateformes pour écarter le régime du fournisseur présumé",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcXIwSU9yeV9rWjByYjZTbUVlRFN6bElWa0FXOGlibGVyaTF1UWdoXzR5TVduVjUyTUhOYTRpaWhaMVpubDFHXzZZVFExZW83akQtRGdDSkNOd2duQzdzRmRIYnIyTzdpSE1KN0t2X0tzWEg0ekROUHRYY2s1UThVOEIxbTFsZWQzRFA3WDRtYlVxWjdsUlJiZ3NFZVNsbTBLY2FKeHdIVWxfRlJQV2R4RzBHZHpaSGI4Q2pnVDY4bVl0STRQZ2hR?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1797808213,
+   "theme": "fact",
+   "zone": "national"
+  },
+  {
    "title": "PTZ, LMNP, MaPrimeRénov' : tout ce qui change dans l'immobilier en 2027",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSHM3b1RlV3pLUHpKMHBDeFNGN3FoRWlpM0d3eDEtbngxblJ6cWxZUC1DN2ZoMU96M0tGR1ZMQ00td1JtWXNmaEY4bXNMMXV2TjV6WGk5LTR4aVg2dW5nOGtrMzUzZU5QX2xiXy1fTlAzOENiZG5yRUlRQks0RHpYY2x0N1gxSjIyNExFRF8wNVpIRU4zcHBDV2VyLXUzR3cxcGNiYTU0eVZrSVRw?oc=5",
    "host": "capital.fr",
@@ -826,6 +837,17 @@
    "zone": "national"
   },
   {
+   "title": "Rétablir les règles d'exigibilité de la taxe d'aménagement - Texte n° 130",
+   "link": "http://www.senat.fr/leg/ppl26-130.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1797289200,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
    "title": "PLF 2027 : le barème de l'impôt sur le revenu revalorisé de 2,2 % dans le texte du 49.3",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaWg0V0tRbmRqMnJzbW1YNkQ3eVNibC1ULXNwSjk0c0V1Y3A3dDRaanY4TG5NSWpfX1VCM1JNWjlJM2dQdzNUOFNPUGpZdDNmclNPUWhvNUs5bHBseUxFV3ZtbGs2WDdHZWlnTmJDVFI1WHRmMXA0U3RzczI5YUlVMUExSU15TFo5b0dLYWFqbXdPd25aa3F6ZDRtUGlvYUpJSTg3LUNNM1ByM2RS?oc=5",
    "host": "legifiscal.fr",
@@ -1065,6 +1087,17 @@
    "tier": "presse",
    "ts": 1796974927,
    "theme": "budget",
+   "zone": "national"
+  },
+  {
+   "title": "Recettes fiscales 2026 : +3,6 % sur 9 mois, portées par la TVA et les successions",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbWtHUlpwLUVwd3dnVzhlTG1wWjMxSV9yV2lCMXFlWlh0VXdjQ1c0ck9tVnlEVzY1cHJFNXJkcEI0Q0FGMTFuREw5NndFYkRUckhOcjJDRlh2Sk82RDNKV0Q1anBBZWRSSENTTE14VUlKdG9UQ3E3UFQ3cGhwN3dfNGlvMlB0YUljdVA5SjZmc251ZEt5MHMxb0lZVFh3bi02eWMwekJWemVtcFhJUWliZWVR?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1796943661,
+   "theme": "fact",
    "zone": "national"
   },
   {
@@ -1428,6 +1461,17 @@
    "tier": "officiel",
    "ts": 1796371200,
    "theme": "compta",
+   "zone": "national"
+  },
+  {
+   "title": "Juste part fiscale des énergies renouvelables pour les communes - Texte n° 181",
+   "link": "http://www.senat.fr/leg/ppl26-181.html",
+   "host": "senat.fr",
+   "site": "https://senat.fr/",
+   "source": "senat.fr",
+   "tier": "officiel",
+   "ts": 1796338800,
+   "theme": "fisc",
    "zone": "national"
   },
   {
@@ -2374,50 +2418,6 @@
    "tier": "officiel",
    "ts": 1795129200,
    "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Projet de loi de finances de fin de gestion pour 2026 - Texte de la commission n° 187",
-   "link": "http://www.senat.fr/leg/pjl26-187.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1795129200,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Page 1 sur 98",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNzBkLThKXzlUTTJqNWxzbEFWYmlLS255VzhSVm5fbHF0d1JNbFlFRlVYYTVzZFd0LU40VTFtOGloZVpMcWl0UG1VSGVJVGVFWmwzRFFZeXZ3bW8yeUdtSHhhVXM3MlVVLXI5SnEtVmh6UzdnOHc1cHV1WWNCT2JMajRSVDhnZTVxbThkUlhGNmZZMFR1UG1CMVctYmtyTWRqQl8xSHdvUUx5UQ?oc=5",
-   "host": "economie.gouv.fr",
-   "site": "https://www.economie.gouv.fr",
-   "source": "economie.gouv.fr",
-   "tier": "officiel",
-   "ts": 1795110312,
-   "theme": "fisc",
-   "zone": "national"
-  },
-  {
-   "title": "Règlement ANC N° 2026-05 du 19 novembre 2026",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92QzJkbG82SE5tUWNtY2R0bUU1MDB2a2xoMzYwUENmekpwcHk1MkVMbTcwd2RBRGZhUXViNTBBMFFBOHB6MC1VNGphSWpTNkhyaG1HMFVYNEtRblFjYzAybXZ1cXdodDBlSzFOS0tydGZJUjJFUlZxSnhR?oc=5",
-   "host": "anc.gouv.fr",
-   "site": "https://www.anc.gouv.fr",
-   "source": "anc.gouv.fr",
-   "tier": "officiel",
-   "ts": 1795075200,
-   "theme": "compta",
-   "zone": "national"
-  },
-  {
-   "title": "Lever le pied à la cinquantaine sans entamer son capital : nos conseils à Julie, consultante",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNczZMZ20zcnhVaUpQUmxFREg5bV9uMWhaRXpjejY1OG1GQmhURUtDblZkM1pjNXZKY2x5NmlGeVlUdEtRZE5ia2VEUDEyUmpBci1VeC1fSDVVbDd0TzVpS2NQOVJBdmI5ZHZROHVzR05oQW9FbFlNRmJDekxzVDJ1dGJHejFpRXA4WS1BNG11NUlCT3ZMTEpDZTFHbGNudFl0Sm5RSkRUdFdDOXZDTFRKNEgtR3U1SkJhSWl1ZjYzSWlRUDY4QVRVN01FeHE4SHFuWmVKaDFwQUpyNk9X?oc=5",
-   "host": "investir.lesechos.fr",
-   "site": "https://investir.lesechos.fr",
-   "source": "Les Echos",
-   "tier": "presse",
-   "ts": 1795075200,
-   "theme": "cess",
    "zone": "national"
   }
  ]
