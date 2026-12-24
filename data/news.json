@@ -89,6 +89,17 @@
    "zone": "national"
   },
   {
+   "title": "Loi de finances 2027 : 6 saisines du Conseil constitutionnel, les indemnités de rupture en première ligne",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLWlPYnRuaVN6OG4wcW1OZWFaM0Vha0g1cnJYalphcnpyNGxHdlpqQ0EwbzRhSlM2UHlyMEZ6OWNrdHhGc1dPNXRRdjJYN1JNSEI4azlWcHpxU014ckNxdm5mQUU5SGlCNEtqZktjSE1scjZiSG5WQmhLU2t4VTVTSHJUU0ZlQ2F4b3FPVlkyc3lueXNaWVdJcnJNNE9iSHFWUnZKVEFiLWUyNXJQSXd3RnNGYWR2ems4UG1MUzlMa0lBX0trQm1lWi1qb3lFb3UwRVMxd2VuZ3RyUQ?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1797932400,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
    "title": "BOFiP BOI-RES-CF - 21/12/2026",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkdtUUlySnpjLUxiU0tMbW9La2JqSXNWaDRZUWo2U0xodUxqVGZqaFFfU2ttZnZSU2xleDJ5a3A0eFFTWTRia2lvaklxRGd6N1Z0cmVSVjZBYWt2dnJOcUpkeExyVmF1YnY1alJQVGlmOUlReTloWGp4NVdvMEhqMzRwU2hUNjJF?oc=5",
    "host": "bofip.impots.gouv.fr",
@@ -1640,6 +1651,17 @@
    "zone": "national"
   },
   {
+   "title": "PLFSS 2027 : tout comprendre à la RGDU en paye et au projet contesté d'intégrer l'épargne salariale au calcul",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOam9QRjlhVG9FQURWb1JEaEwzalpQZFJCdFZjR2NmT0luSng0UE9kSmZGSXU2aGdkcmpzc1JreXk1QlNPTGpnV1RsRFNtc0Y1SnJXRHViSF8yeDg4cGdzeHZ3Y012MEJSZkdCT2N2RmFQMUoyaEdGYTJzZHNzMnMwbk5WckVUUFpNbVJXcVgtSl9mZWdoVjFyYVBnTjd0Qk53d1ZPLXB1MFVSQnRfeGJPbi1ZUUg3ZDIxYU5obm1LU2NMNExEdTZEbEZMdk9PcVFPcUFv?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1796198400,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
    "title": "2025 Activité et impact – Tome 1",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZUlBTk5xcWJycVVpM1BnM0tYd3hjMTNiVGVnWUVlQkFmYzFuOWlrbXMycndyaFJldTMweDBzZDlpOFVzZm1JVkdEQ0RVNlVRNHRDeEFQZjBzM3lDV2hLN0lpNFZrSEhNTjhUdGV6ckJHUXllYm9oc1ROTll5aTZYMHpGbVBrMWpZRXNDeTBlOU01THgxZXN0UzQyTjNBMVpqTG5ZaE1ZdFlOWWdSSDRYQlRiOEhzZlFzemt4RG1ScTU0emF0?oc=5",
    "host": "economie.gouv.fr",
@@ -2397,28 +2419,6 @@
    "ts": 1795420800,
    "theme": "fisc",
    "zone": "dom"
-  },
-  {
-   "title": "Budget 2027 : Cohésion des territoires - Aménagement des territoires - Rapport spécial n° 156 annexe 5 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-35-2/l26-156-35-2.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1795388400,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Budget 2027 : Cohésion des territoires - Logement et ville - Rapport spécial n° 156 annexe 5 tome III",
-   "link": "http://www.senat.fr/rap/l26-156-35-1/l26-156-35-1.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1795388400,
-   "theme": "budget",
-   "zone": "national"
   }
  ]
 }
