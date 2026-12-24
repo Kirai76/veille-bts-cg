@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "title": "BOFiP BOI-RES-TVA-000280 - 23/12/2026",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3BnQ3FPQXdQRzdycHZHcXJxeXFTQ0djZDBMcHd4RVE5RWNWempRNkIyVkJ3cUJmbTVhNXMwZ0x3N21QUDY0TGFZX3duQ3pibFo1S0pvbWt4VnFrV2tPNzlVa3VhNnFtc1Z5M01HZVNVNHMxbEh4Y3V4ZHh2ZFhINW9fYmQtY3gtWjZlN2FjVVBNekE?oc=5",
+   "host": "bofip.impots.gouv.fr",
+   "site": "https://bofip.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1798087004,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
+   "title": "BOFiP BOI-RES-TCA-000282 - 23/12/2026",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzF4TG1xOTg2U1VSZVgwRjA5RGpiNG80U3h0ZzBqb0F5MkVpT01jbzA2MEl4UnJmbFNHVWJfRFI0QnBfVHkxNHpJaEJSMTl2M2xneU5yaDlwYjh3UUZBWlUyYUtlUVFRMTNYSWJLSlZqR2JJdVc5M2pFMUtVNXlzY1R4NEtfNHc2MWc0ODNwUUN6NGZIYWc?oc=5",
+   "host": "bofip.impots.gouv.fr",
+   "site": "https://bofip.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1798087004,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
    "title": "Taxe sur les bureaux en Île-de-France : sa non-déductibilité de l'IS n'est pas discriminatoire",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXppdzR4dTQ0SnBLeG5BeVV4eTVJSjlqQ0M0bk96c2hPUEV5OWllR2JVcXdQdG9pZTc5Z193NnRBQ3JUSjFmblJ5eTdSSER6TG9xQUVOcVR4S0FjM05LOEZBcmU2QXFFaFVTZENIbzdDQUJnNmhveElVa1Q4bm1NRTk3R0R4SHpDdHlPVnBzc2dzaTJiVGdya1pHQkRjTUt5aTF6NS1tRkVyb21ielRDOU55RDVmbTA?oc=5",
    "host": "legifiscal.fr",
@@ -2157,6 +2179,17 @@
    "zone": "national"
   },
   {
+   "title": "IFIP/ATT au sein d'une brigade de Contrôle des Revenus (BCR) internationale H/F",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUFpoQzBSUFRVMDVGaGo1SWQybENsUFdUcHhEU3dQanlNLXBqTEdrdDJOS1dfZjVoVW5UaGxyeERucjZPd2xKSkw3ckVGby1SejQxS1d0ZnVCWmcwNlJpNGZyeldiRkx5TmFRMWc2TXN2X3VTeHVUNTd5bEdJZ1NycEZQeTlBd0wwbUlUR1p2dElTZFdRNWJsWlJvMUdOVTVJN3pRTnVwd3FLcmtDMWlvaWt0bnY0NF80U2QtLXdRTmFmWHJyWm8tT1JFOWdsU0gzQzJxMlZtb01vRl9kWEJFcXhR?oc=5",
+   "host": "passerelles.economie.gouv.fr",
+   "site": "https://passerelles.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1795515485,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
    "title": "Budget 2027 : le coup de pouce fiscal pour les donations familiales se précise",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSEdxOTlYbmlVU2tDVUlJcmFUckJReDZDZUdmMWFEN1kwOENwQ1gxX2I3VXlreUtGbTVVdkVTck1fRUlUSHdGSXdpZjhCNENZemdFc0ZOdFFqanpmd0ZEeTN2dTVpa2s1N1A3M2d0VU5HQjhkSzNabVJJeG04bHd0WHFaekFfeGdWQ2ZvMU9FcnVqeWF1dU80V3BIZWNCcXBxRnZrUzM4d1VkRlpqZkNEV0lFcG51YUxqYkItLU5hazJvSXljemVvUFFPTkVLRFk?oc=5",
    "host": "lesechos.fr",
@@ -2385,39 +2418,6 @@
    "tier": "officiel",
    "ts": 1795184529,
    "theme": "fisc",
-   "zone": "national"
-  },
-  {
-   "title": "Surtaxe sur les bénéfices, retraites, prime d'activité… les grands enjeux du débat sur le budget au Sénat",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTUc4M0x2ZWc4dzEtZEI5X3N6amY3bkcwQ2JMNFJrX2JTa01aUDd1eVRVeGdWdWQ5ZWRfZ1BCMktuZktIWmtPa3dlRmpNR1ZDdUtXelJJQi1wdUVfeUliVUJqTkhfTHIxZC1ydFlRU2czaTl4NkF3cy1ScGg5ZEJkSXhiV28tSjE5ZXpPVVNsNHVtZGVReUF4WmVkeVpqQ09DUm4xdDZEeHNhdzdCZlpMTHZRRk9WcUxGZFpjQTdVU3BwbGU1WmYwN2stUXpMOU5YZzBnNWY2b3E0Ti05dndfTV9EekhCWlp3NTI0STZKd25sc1BwRS1ZNVlB?oc=5",
-   "host": "lesechos.fr",
-   "site": "https://www.lesechos.fr",
-   "source": "Les Echos",
-   "tier": "presse",
-   "ts": 1795161600,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "\"Tout est arrêté, le coût de la transmission devient totalement prohibitif\" : des entrepreneurs dénoncent la réforme de l'apport-cession",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPV2VIYlVOUW1vZEF3YzFLeXhtWVd4ZUVDSVl2YlN5ZkRqOGZtbFNaMU5SdXdnSkp1OHg5VWtjSWRpRWNFLXJJdVBiS3JjT3RCTk0xNzRKM2NBTGtSOEszbG40OEhScl9STUswazd2eUEtVExWS0xsUHpVZ0pJSGdTRDYzTHV3cW0tVWVnTGFTT19JOFlpOVFSUEtFVEFVbHlNbm11cHV4c202WHk4aDZnU05GN19iXzhXOXRDMnpZUFFLeDFBMDFqSmJMb0I0bklvTjhHUGt5dlN5M0NrTFVkcV9SU1dIZkFNRm9aOVVacWs0SkFicnVvdGg4ZlItZGctb0I4S0JYY3V1TUpyd09ReENzQUVobmw4V3Rz?oc=5",
-   "host": "franceinfo.fr",
-   "site": "https://www.franceinfo.fr",
-   "source": "franceinfo",
-   "tier": "presse",
-   "ts": 1795161600,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Financement de la sécurité sociale pour 2027 - Texte n° 33",
-   "link": "http://www.senat.fr/leg/tas26-033.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1795129200,
-   "theme": "budget",
    "zone": "national"
   }
  ]
