@@ -23,6 +23,17 @@
    "zone": "national"
   },
   {
+   "title": "Immobilier : le budget 2027 ne fait pas de cadeaux aux loueurs de meublés non professionnels",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTHJ6TWpWcEpUM2NEZm9IV0duellFY0ZRd1lYQkNOR3RramhRXzBDZVNoOVcyaTF6cXlROHdpdEFSMzlJUG04T3JwNEJZNENNaUlocTR5VHo5a0cyZWZlSjhETXpTUFJtLV9ET2ZrNXNzV3pZTE1WNjJmZmVDM3kyM1IyZ1ZocV9fN2Y1dWItd3Y3dGZSeEpQOW1kRQ?oc=5",
+   "host": "batiactu.com",
+   "site": "https://www.batiactu.com",
+   "source": "Batiactu",
+   "tier": "presse",
+   "ts": 1798028580,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
    "title": "Taxe sur les bureaux en Île-de-France : sa non-déductibilité de l'IS n'est pas discriminatoire",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXppdzR4dTQ0SnBLeG5BeVV4eTVJSjlqQ0M0bk96c2hPUEV5OWllR2JVcXdQdG9pZTc5Z193NnRBQ3JUSjFmblJ5eTdSSER6TG9xQUVOcVR4S0FjM05LOEZBcmU2QXFFaFVTZENIbzdDQUJnNmhveElVa1Q4bm1NRTk3R0R4SHpDdHlPVnBzc2dzaTJiVGdya1pHQkRjTUt5aTF6NS1tRkVyb21ielRDOU55RDVmbTA?oc=5",
    "host": "legifiscal.fr",
@@ -2102,6 +2113,17 @@
    "zone": "national"
   },
   {
+   "title": "Directeur(trice) de projet Sécurité des investissements et partenariats étrangers-SISSE-POLOP-047 H/F",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQUVnOFE4T182Y0l1VFFmNXBydXJyQTI4WXpfUlR5bi1SNFlSVmNLemIyZS1pYmdkMTdfaUFoanB4ekt1R0FYS2dOc2pvaWVod3FsaUxZVkVuV2RubUNnZUJnbk5HaHFoaWg2YnNfVnhkaWR6Wm1wdm9salpnODJzQk9MbTZLT1NER3JaRDJhODBNX0JORFZEWjh2N19VTmNicWNqeFN5THB4cmU1N1BkclhmdFVSb2xtT0M2dVkzTVd0M3dMOW8wN0NBdS0zaDVsNk1jVnhzM3NxOVJYcTgxSW5ENkF2OFVUTGVKYXlSVThIQ1JIcm9Ec2RCUnIwQUQ3?oc=5",
+   "host": "passerelles.economie.gouv.fr",
+   "site": "https://passerelles.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1795622378,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
    "title": "BOFiP BOI-RES-TVA-000249 - 25/11/2026",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTDB2bWc3aXB4ZVRublNWdnRZVjFuOE1yUHdaSFJEOVZFM1E0d1EwZVNJQ3BuMTBFRmh0Ym5YcFBqalBha3NNU3lGYTV4MzQ1VEY0VWhqS242el9weTFiak5tLTBSeDR2ZEdIbTQ2Wjg3dTJucHJNRkVGQW5hN2psS093SjZxeFY5STk3WjhjTE5zd28?oc=5",
    "host": "bofip.impots.gouv.fr",
@@ -2396,28 +2418,6 @@
    "tier": "officiel",
    "ts": 1795388400,
    "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Le Golfe à flux tendus ?",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZjRtWVNyMkpud29yNDdYX0VOTzl6VzlNZjk0T0xrcWg0N1pFX3lUVHZwaDcybDRiaFNTdmtidUZONU8tNUpHZVliby15bHJxMGN3aHlWLTNkd19JQ2d0c29tN1pON1VueS1IdGk3SVRLbGs2VEFVQV8ySDh5S0tWRnZFODY?oc=5",
-   "host": "tresor.economie.gouv.fr",
-   "site": "https://www.tresor.economie.gouv.fr",
-   "source": "economie.gouv.fr",
-   "tier": "officiel",
-   "ts": 1795388400,
-   "theme": "fisc",
-   "zone": "national"
-  },
-  {
-   "title": "ATTESTATION DU SERVICE DES IMPÔTS DES ENTREPRISES (SIE) OU DE LA DIRECTION DES GRANDES ENTREPRISES DEMANDÉE AU TITRE DE L’AN",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMzJTdDEzTWVpYXBxRHFkVWNYUEg4VzBvUzVtbTVRZFV3U2lYNW9Xc0JLc0w5S2xXd2dfeDg1cUtZeHBTOVI1djVYUTkxOUZGNHpuU3dfbjg1V3JyTmpybnJkQXRJcnVCam1aRVVKRzVFNmhmSW8zb2dYa0RXc3V2RXNDMmJOZGhzQ2F6LU5uYmFRZw?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1795184529,
-   "theme": "fisc",
    "zone": "national"
   }
  ]
