@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "IR - Contribution différentielle sur les hauts revenus - Champ d’application, assiette et calcul de la contribution",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iUU9oam5mekE4UkJWUlRtRmhaM3FiVnFKanRXay02ekk1UUE4R2hXcml1U05BbFdqR3dVLUhjYTRkVVBfR3Nza3hFOTIzTTl6VGlOZkJpaGpTZw?oc=5",
+   "host": "bofip.impots.gouv.fr",
+   "site": "https://bofip.impots.gouv.fr",
+   "source": "BOFiP",
+   "tier": "officiel",
+   "ts": 1798377444,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
    "title": "Donation d'argent : comment bien utiliser la fenêtre de tir fiscale exceptionnelle de 2027 pour vos dons familiaux, même après 80 ans",
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbEVEc0RWR0kyU3NyM3oxM2wzUlpfM2hMeGtaVUNDemF4UDZnTnZ1OWF2WmV2OEJJNWozLUZFdjhLczZ4MmU0aE5ZZWhidXJCTFpRRUNPQkcwRndMbG5SMVZNNEFzaDRVREw3VW01RnQtY1h3d1d1MEhvb2Z3anJaRkloYUJrSjNiS1lOSXVTdzFRM1A4MGN6MTBqeG12MzJ3YVNOZ2s4RGtCbUVVRzBWdG1hMUdZX0llbnFOV0VLam9yWWQtbjRnS3dkU1lyd0VEZGNvcG91cVRzQ3I2QVp1YlRVRlVxOXNqZTk0T1VTZzRBc21HSWpXZzk3Mm9qUnRsYlBGVnZISENRaDA?oc=5",
    "host": "lesechos.fr",
@@ -382,6 +393,17 @@
    "source": "Meilleurtaux Placement",
    "tier": "presse",
    "ts": 1797603207,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
+   "title": "PLFSS 2027 après 49-3 : Taxe sur le sucre étendue aux produits transformés",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNekNrMnp6UHF3TWhVM1pJSGVoTEh6cWVybldGb1ZuSUNnelR3SW1fMHRFZXFSWUJPb3AxNDBsSElxcU1HYkhPM1RnVURvZW5kNElkT1ZxWjJLU2tZT3lWd0hWd1kxVVBTS0dFMmE0NHJLLXVZYk91SVA3YU9pSmFBcktlM1VPaTVUZXdyRnJGaDBZaWtlVmdHOEpYdnYyQm91b2VLMUhnU0FEMVhBaEVxNA?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1797580800,
    "theme": "budget",
    "zone": "national"
   },
@@ -2396,28 +2418,6 @@
    "tier": "presse",
    "ts": 1795420800,
    "theme": "fisc",
-   "zone": "national"
-  },
-  {
-   "title": "Taxe de 20 % sur les holdings patrimoniales : votre SCI familiale est-elle concernée ?",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdUZDYmxXZ2lJUVA1YjdSelNaanIwNVpwNWlBSW9BczFKcWJKWkNBZlVaV21ITXZnaVNrWHQtMFV6T3ExX1JXd3hRZ1IxZWhlM29aMTNQLWZwSVBJb3FXSEpIVlNKdmk3STM5UGlZN3loU2ZBamFJazBydC05ZVpqbTkyTVllZDNsNG1rZXZSajVlZlhSWHM5Qkk4RHJIXzRwY0ZBeUh0eXFic3YtWGEtaXlMdVM0NkdVY1haendjTk9tUjlFLW1wR2UzQ2F4aDc4SmcyR3dybVdabEhLTEZGUEtn?oc=5",
-   "host": "placement.meilleurtaux.com",
-   "site": "https://placement.meilleurtaux.com",
-   "source": "Meilleurtaux Placement",
-   "tier": "presse",
-   "ts": 1795420800,
-   "theme": "fisc",
-   "zone": "national"
-  },
-  {
-   "title": "LMNP 2027 : 18 amendements au Sénat pour supprimer le plafonnement de l'amortissement",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSFdvNmFBSXd2N1lLcmVlQzUzQmNKc2c3Wk5ET1VBTjhtSFFRZFJBT3lMVE5aWV92c1ZrTlprTnVBOGRUWVVOR1V6dENQTUdicUtfdzFwVVdYSTlsZEp5YVNrZ01KQXlBUjd3d1EtV2VXUWxGUWxNd0xFVFZaWkdpUk1Wd3d2WElxRmdkOVVzcmtwdnU4RFN0cTRrODd4aVlmUFZkSjc0b3hpXzFESzNPMEVqNVhQOXhqTi1IaHZvUXl4WkE?oc=5",
-   "host": "capital.fr",
-   "site": "https://www.capital.fr",
-   "source": "Capital.fr",
-   "tier": "presse",
-   "ts": 1795420800,
-   "theme": "budget",
    "zone": "national"
   }
  ]
