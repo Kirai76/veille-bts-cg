@@ -1299,6 +1299,17 @@
    "zone": "national"
   },
   {
+   "title": "Budget : la dernière offensive des entrepreneurs pour tenter de sauver le régime de l’apport-cession",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY19IUm8xQXlmcXVRbHhOYm5vTmM3b21MaHdzaUpEcllrWVFDZng3SEdaMjJmbElUX3VIbm5fZ2p4N3pLZGttRm5mNUdHM0pVYlVsemtPRkVRVWFaYTFiSkZDekVvUFNhUV9uaXlIb1pUVHhqcUFuaXYzTldGOVFTNDloZnpUUXRMTm94ZGN1MUxoOHhvZ09qY0VTN2c2dFppbDljRkVlMEhfYnR5ZkhLQkN2YUhWTUo5NFM3ckJ6dkFIdHRBOWkyYnFEaXdvNldENi1zdFZsbw?oc=5",
+   "host": "lefigaro.fr",
+   "site": "https://www.lefigaro.fr",
+   "source": "Le Figaro",
+   "tier": "presse",
+   "ts": 1796889600,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
    "title": "Transmission et fiscalité : ce que change la réforme de l'apport-cession",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbDJVQy1ST1I1R0t0c1FqM0x1bXVLOWswbnJvM1pqQl9RR3BvaGJjZzdCYWdIeldOVkNIX2NnYkw1djQ0WFQxbXk3RmRxVVVuMXMtcWRyblNwa2xDY0tmeEdYQmExb3VPYWxKS2hlWjA2RDZkaFF0NFJULUxSRkVENFU4TEdudWtDdENxWUlJbkdYb1hPYWtPVzhFOUZtR2FjZDV0SmxLQU50Qmhaak5XQkhHemRZcW94blhj?oc=5",
    "host": "lesechos.fr",
@@ -1475,6 +1486,17 @@
    "zone": "national"
   },
   {
+   "title": "Transmission d'entreprise : le pacte Dutreil face aux critiques de la Cour des comptes",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRkFzZUQyYU1uRjBiV1dYWXFpNnJlQ1AtSFJGb2RyQncyNndmVTBHUzI3WVB0cUJ3eUdDWl9LdWszRE9WRTJzVm56NHYtQ2lLWkh5RDRTOUI2amdmWEJTNndCa0VoMnNReWlacmd4RUZtUGRxQ2NNLXFJdXV0aFNwS3hHcmd5eTFZQWU3WFRKUHdKNk5aSVJ1cFBiMnF2RHNQLXRiSHYtM3daSE1CTjNkZ1ZUX0VoT3pHRDJ1cTc1R19xSXF1UVQ2ckxYN2hzUQ?oc=5",
+   "host": "lesechos.fr",
+   "site": "https://www.lesechos.fr",
+   "source": "Les Echos",
+   "tier": "presse",
+   "ts": 1796716800,
+   "theme": "budget",
+   "zone": "national"
+  },
+  {
    "title": "Taxe sur valeur vénale (TVVI)",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQTJ3c0ZUdXltbW83emxIZXJnbDRfZXNXQ1JEUEF5LWRUR0VkLVE4aHJBSUctQ1RQOXhPWWlBOGFKajFqaEpIVTFJUkVNMmo0YnBtdGxUekhmSGlXYXU5OTAybXNGRzdnWDJIcVRqTG1oMXJXNXFWSFlWMk02Q0tHS2VtcHgxdw?oc=5",
    "host": "impots.gouv.fr",
@@ -1505,6 +1527,17 @@
    "tier": "officiel",
    "ts": 1796630400,
    "theme": "fisc",
+   "zone": "national"
+  },
+  {
+   "title": "Au Maroc, la première ministre Fatima Ezzahra El-Mansouri promet un « budget social » pour 2027, sans rupture franche",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMVNFdnVtNjB2SElEd3RTdGoyY3RnNENza3JISlY3LVF2OGY0ek0tQ0txZF81WWJoOHNpSnd2WGh0QXBCWU5GM0NEcExTWDV5V2htOFhST1V3MWwtOUh4QkhYTUpyTk84OWw2cm9YVTBkS1MtRnhtVlU4eHJxRzI3Z0xJRkoyTml3MDdsTW5jam9oUXpKMGVBSU5sb19TME14bkROWnNmQmdZQmFYMnhBY1Nvb193SDdqVm82QkRTVHhQMThqamJJU21Ed191T1p4Z2QzT0FmcHFCdFBHMzU1Q295YlA1OF9jUWowY2xHOHVJR1pUczhyZGo3dmNNQmgwQ0pSTXdGTnpwems?oc=5",
+   "host": "lemonde.fr",
+   "site": "https://www.lemonde.fr",
+   "source": "Le Monde.fr",
+   "tier": "presse",
+   "ts": 1796630400,
+   "theme": "budget",
    "zone": "national"
   },
   {
@@ -2385,39 +2418,6 @@
    "tier": "presse",
    "ts": 1795507200,
    "theme": "fisc",
-   "zone": "national"
-  },
-  {
-   "title": "PLF 2027 : le Sénat fiscalise les IJ d'ALD et réduit le plafond d'exonération des apprentis",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcmFBVHROUFE2TlFfOHpqQzJQdUpqMTY0bVRScVF3SlNROERDZi1UZkNiYmVIdWIyZVRKS09ZM19NZV8xbF93Z0dmaUNscEt6YmNOUXVOTk8yM0s2MWZLbTVETEc3LTZWcnlCaDlkRUlkX2N2RlZaUUMxV0p0NF9zNzhNYkw0OUtGLXYwM0N0Zm44QndrVVlGalpHSm1wTjJrQUg0NmhETXhrX2RTeVZjV25mb1NhaUtjSy1JaXJ6YXh5dw?oc=5",
-   "host": "legifiscal.fr",
-   "site": "https://www.legifiscal.fr",
-   "source": "LégiFiscal",
-   "tier": "presse",
-   "ts": 1795507200,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Séance publique du 24 novembre 2026 (après-midi)",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0Y1THEybkd4MVB1Q1ZyRkdQVWNyZE53eV85ck16ZTQyYmNGWU9VNTJYZ3Zsekl3dTJsYWhfaU5DelB1M3FURi1sTnNkUXVhNWVaRHNHb0ExdEZtNHlCLXBUY29WOWtOVHpEUDdZQmdkQklCSmRMNWEwWGRvSnlaT284N05DSkluZmtBbDNQV1JJamFzOTVRNElyaUlzUDA?oc=5",
-   "host": "videos.senat.fr",
-   "site": "https://videos.senat.fr",
-   "source": "Direct Sénat",
-   "tier": "officiel",
-   "ts": 1795507200,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Projet de loi de finances de fin de gestion pour 2026 - Rapport n° 186",
-   "link": "http://www.senat.fr/rap/l26-186/l26-186.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1795474800,
-   "theme": "budget",
    "zone": "national"
   }
  ]
