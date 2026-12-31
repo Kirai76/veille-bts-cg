@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "title": "IFIP/ATT - Chargé(e) de mission auprès du contrôleur budgétaire régional (CBR) H/F",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTFlfOFg5Rm1IaFJkaVFHN2R4cTNTT0Q0MnRqQm16OWE0Sm9WTXR6bG9LOTNWc1JKbFZIdk00bldMWC1zQi12aG1pM01jaW9BMmNvZlpDOFI5azRLcVhKWFM3SVVXV0F0YXptaVJrMGFHVjd5VXFWN0dxQXo5SW5pbVRGR284TUVjcmlySnhfNnluS0lwZEs3UVBZaG9PUTd2NHRzRTVhRGpnRi1kdHN0S1pING5jSFlraUgyOWJDd1F4RDJTaEFOQ1hhWlBLV0h4RU1icGJIT0tDS1VfMDl4VkQwRXVSc1E?oc=5",
+   "host": "passerelles.economie.gouv.fr",
+   "site": "https://www.passerelles.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1798705195,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
+   "title": "Rétrospective fiscale 2026 : deux budgets et la facturation électronique",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUUM3Qk1BSDFGaENQRkZGY0tHNmd3VXZIUWhyeWxtQkdpWTdVS0t4SUJnVFowTldkaDlXYWdNZzVHMXdUTlN1WXpLeVNqR3Z2QmRqakdsLVpFWEpkTkUweU9RUzVzNGZyaGJQNTBZd0VqakVWYm9oTGpubnp2c0FzNktQVml5U0E5UjdCM2ZSc0dWSGZYbE1FNzlkQ2lZV2stb3FKUkZ0REJuMjdvTHVsUDRXbVhTQQ?oc=5",
+   "host": "legifiscal.fr",
+   "site": "https://www.legifiscal.fr",
+   "source": "LégiFiscal",
+   "tier": "presse",
+   "ts": 1798672064,
+   "theme": "fact",
+   "zone": "national"
+  },
+  {
    "title": "Taux d'usure au 1er janvier 2027 : les nouveaux seuils pour les professionnels et les particuliers",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcXNpSlhoTTY4R3JMODZPZDhEZW0xei0wLWc1ZWNqMjZCQ0lDVUxNT0dWaFdyakFOQzB5YXQwUXhXT0RyX2VSRnNtSGI2WXRJaHBiV01IV0JhWGR2WEJ0MkhSdHVrVnMzREpRaVF3OVM5RWlnUHh5bjBPOTZMbVItN3ZnNUJMdzdlaHFzOHJVcVdBdTdUaEZWc2JOLXVEclgyeUl3UzFkLWd5X0ZXS3gxeDk4U2NURGczcUdZVHhxVXBvWWV3dWc?oc=5",
    "host": "legifiscal.fr",
@@ -823,6 +845,17 @@
    "tier": "presse",
    "ts": 1797487234,
    "theme": "budget",
+   "zone": "national"
+  },
+  {
+   "title": "https://www.impots.gouv.fr/calendrier-fiscal/2027-12",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rajJxZE1DSjZPTWdoeVVxNTA5ajdZMF83R0tQdnZhVHlGRDJpQ1JlMjliZ2p0cHNBdlRleE9PTVgyb1lnWEdzUElHMkRYaGg4MFRaZzlBVjA0dGlObkpGMlZ3?oc=5",
+   "host": "impots.gouv.fr",
+   "site": "https://www.impots.gouv.fr",
+   "source": "impots.gouv.fr",
+   "tier": "officiel",
+   "ts": 1797487003,
+   "theme": "fisc",
    "zone": "national"
   },
   {
@@ -2385,39 +2418,6 @@
    "tier": "officiel",
    "ts": 1795647600,
    "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "https://www.impots.gouv.fr/calendrier-fiscal/2027-04",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qeVphTlRER0lPRzN4cE01UVdXdndyQTkzOHM3UHkwOTliWWZrWmpmY002RXhISnlmSFh0N3JGVzZ4SXZLSUptd29yclBHQXJva3pqRVgzb0Y1SjVHQUllb0Zn?oc=5",
-   "host": "impots.gouv.fr",
-   "site": "https://www.impots.gouv.fr",
-   "source": "Impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1795623429,
-   "theme": "fisc",
-   "zone": "national"
-  },
-  {
-   "title": "Directeur(trice) de projet Sécurité des investissements et partenariats étrangers-SISSE-POLOP-047 H/F",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQUVnOFE4T182Y0l1VFFmNXBydXJyQTI4WXpfUlR5bi1SNFlSVmNLemIyZS1pYmdkMTdfaUFoanB4ekt1R0FYS2dOc2pvaWVod3FsaUxZVkVuV2RubUNnZUJnbk5HaHFoaWg2YnNfVnhkaWR6Wm1wdm9salpnODJzQk9MbTZLT1NER3JaRDJhODBNX0JORFZEWjh2N19VTmNicWNqeFN5THB4cmU1N1BkclhmdFVSb2xtT0M2dVkzTVd0M3dMOW8wN0NBdS0zaDVsNk1jVnhzM3NxOVJYcTgxSW5ENkF2OFVUTGVKYXlSVThIQ1JIcm9Ec2RCUnIwQUQ3?oc=5",
-   "host": "passerelles.economie.gouv.fr",
-   "site": "https://passerelles.economie.gouv.fr",
-   "source": "economie.gouv.fr",
-   "tier": "officiel",
-   "ts": 1795622378,
-   "theme": "fisc",
-   "zone": "national"
-  },
-  {
-   "title": "BOFiP BOI-RES-TVA-000249 - 25/11/2026",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTDB2bWc3aXB4ZVRublNWdnRZVjFuOE1yUHdaSFJEOVZFM1E0d1EwZVNJQ3BuMTBFRmh0Ym5YcFBqalBha3NNU3lGYTV4MzQ1VEY0VWhqS242el9weTFiak5tLTBSeDR2ZEdIbTQ2Wjg3dTJucHJNRkVGQW5hN2psS093SjZxeFY5STk3WjhjTE5zd28?oc=5",
-   "host": "bofip.impots.gouv.fr",
-   "site": "https://bofip.impots.gouv.fr",
-   "source": "impots.gouv.fr",
-   "tier": "officiel",
-   "ts": 1795593600,
-   "theme": "fisc",
    "zone": "national"
   }
  ]
