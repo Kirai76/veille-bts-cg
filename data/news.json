@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "title": "Tout savoir sur le crédit d'impôt pour la création de jeux vidéo",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOR1VUczFCd1M1VWIxelZST1FvNE1NRFRpbFVfQWVKNFlpZ1VYWURQVXkxazEtZHVPWGtjZ1RiZndjN18wNENpMDQ5UW91OVBvRHJOLTQwTWh1YzlHUWZIbE9mNHJjTmdQcFF5bEdrVXlCLTJDdlBCcVdpMmpWLWFYcW9Gd2VYRkpCcUdNZ1Q0N3hXcjJjaDJqdDdKRXBvUU41dE5FOXJjYUZGWTFNODhRZDNKZjlac01YV0dPVUxJRjJQT3VPT2doYU43WDBOUURnNlZrX3picnZLVGtUWlRpYmFjS044dTBDdnFmeHFFVTVFOFdILUxHZGZtLTZ4NEdEd1dmVmJ1Zw?oc=5",
+   "host": "economie.gouv.fr",
+   "site": "https://www.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1798717126,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
    "title": "IFIP/ATT - Chargé(e) de mission auprès du contrôleur budgétaire régional (CBR) H/F",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTFlfOFg5Rm1IaFJkaVFHN2R4cTNTT0Q0MnRqQm16OWE0Sm9WTXR6bG9LOTNWc1JKbFZIdk00bldMWC1zQi12aG1pM01jaW9BMmNvZlpDOFI5azRLcVhKWFM3SVVXV0F0YXptaVJrMGFHVjd5VXFWN0dxQXo5SW5pbVRGR284TUVjcmlySnhfNnluS0lwZEs3UVBZaG9PUTd2NHRzRTVhRGpnRi1kdHN0S1pING5jSFlraUgyOWJDd1F4RDJTaEFOQ1hhWlBLV0h4RU1icGJIT0tDS1VfMDl4VkQwRXVSc1E?oc=5",
    "host": "passerelles.economie.gouv.fr",
@@ -2289,6 +2300,17 @@
    "zone": "national"
   },
   {
+   "title": "Document de Travail de la DG Trésor n° 2026-3 (Novembre 2026), \" Mieux comprendre l'impôt sur le revenu grâce à un",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR0tqcHROYTZHZ0E3LS1kSUVUT3p0dXlTVHV1LXJSTUJiV0J6MkxiTzRKZV91SjRJeTBQVFRRenFmZ2tWMWgzZVE0dmdsX0tQZ3NrV3NZTVRjcVdjNVhCMl9TV2hKb0dSVklxbWhQNndqVWhLWXBLcFRiZGlEVWQ1aW5mRS0yWnp0M1BTYWoyVzU2aHdzMlg1SmsxV3J4NUVtTWZqbC1VQmhzTFpTWnRYb1BnRjVoWHA4UEJEcDZnU0N5UQ?oc=5",
+   "host": "tresor.economie.gouv.fr",
+   "site": "https://www.tresor.economie.gouv.fr",
+   "source": "economie.gouv.fr",
+   "tier": "officiel",
+   "ts": 1795724135,
+   "theme": "fisc",
+   "zone": "national"
+  },
+  {
    "title": "Modèles de lettres : immobilier, logement, travaux et équipement de la maison",
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQVhJcTBGMTZ6bkVWZi1KMW1mQ0JwV05mN0R4UWc4X3dVZHBpVE8xX20weGJsdDRUV2VCXzJRTEpCSjBOcGNsR09lVG5fUTl5SktrcFl4T2NvQkZsa3l3VmNwTm1xREEycEtwcUk3cmJDMnhpZi1XcFBraGxEWGdPZ1BMNG4wVzNERjN2SGtvRDR3TjdrWV81UTE3NFdSaHYwOHlSQk1Bb0pXRzJFUDFUOXhQcElTQWtqclU4cTNGaEUyTF9hSmZ6MDVESThkNnp1eXl6X19tYkUwbW1qcFMzZzRZWVZwYms3d25lZHF4bHZDMWQ3VGFaM0VxeXE?oc=5",
    "host": "economie.gouv.fr",
@@ -2396,28 +2418,6 @@
    "tier": "officiel",
    "ts": 1795680000,
    "theme": "compta",
-   "zone": "national"
-  },
-  {
-   "title": "Financement de la sécurité sociale pour 2027 - Texte n° 195",
-   "link": "http://www.senat.fr/leg/pjl26-195.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1795647600,
-   "theme": "budget",
-   "zone": "national"
-  },
-  {
-   "title": "Financement de la sécurité sociale pour 2027 - Rapport n° 194",
-   "link": "http://www.senat.fr/rap/l26-194/l26-194.html",
-   "host": "senat.fr",
-   "site": "https://senat.fr/",
-   "source": "senat.fr",
-   "tier": "officiel",
-   "ts": 1795647600,
-   "theme": "budget",
    "zone": "national"
   }
  ]
